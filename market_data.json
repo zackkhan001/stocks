@@ -1,14 +1,13 @@
 {
-  "updatedAt": "2026-11-30T15:43:00.288840+00:00",
-  "updated": "2026-11-30T15:43:00.288850+00:00",
+  "updatedAt": "2026-11-30T16:56:12.444735+00:00",
+  "updated": "2026-11-30T16:56:12.444744+00:00",
   "quotes": {
     "AAPL": {
-      "price": 355.98,
-      "change": -2.56,
-      "changePercent": -0.71,
-      "chg": -0.71,
+      "price": 352.55,
+      "change": -5.99,
+      "changePercent": -1.67,
+      "chg": -1.67,
       "history": [
-        351.58,
         352.9,
         353.22,
         352.65,
@@ -25,10 +24,10 @@
         356.93,
         357.99,
         356.14,
-        355.98
+        353.97,
+        352.55
       ],
       "sp": [
-        351.58,
         352.9,
         353.22,
         352.65,
@@ -45,7 +44,8 @@
         356.93,
         357.99,
         356.14,
-        355.98
+        353.97,
+        352.55
       ],
       "sd": [
         0,
@@ -70,26 +70,25 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "Micron Soars 7% as Memory Rebound Extends: KB Securities Says AI Demand Is \u201cStill Being Underestimated\u201d",
-          "source": "TIKR",
+          "title": "Microsoft Has Grown Its Dividend Over 650% Since 2009. These 3 Tech Stocks Keep Paying More",
+          "source": "24/7 Wall St.",
           "date": "Nov 30, 2026",
-          "snippet": "Key TakeawaysMicron rose 7% today as KB Securities argued that AI memory demand is still underestimated. KB expects AI memory to take 32% of the big memory makers\u2019 DRAM wafers in 2027, squeezing buyers like Apple and sending memory makers to ASML for tools."
+          "snippet": "Their yields look too small to matter, yet three megacap tech giants quietly pour cash back to shareholders while AI spending threatens to squeeze the budget. Which one has the safest payout, and which one is stretching?"
         },
         {
-          "title": "Can Qualcomm Keep Paying More Than It Brings In?",
-          "source": "Trefis",
+          "title": "Apple, Amgen Lead 5 Dow Jones Stocks Holding In Or Near Buy Zones",
+          "source": "Investor's Business Daily",
           "date": "Nov 30, 2026",
-          "snippet": "Today's big story: Will The Nasdaq Jump Before Dec 31."
+          "snippet": "These Dow Jones components have show strong relative strength in a tricky market. Most are actionable now, including Apple stock."
         }
       ]
     },
     "CSCO": {
-      "price": 97.33,
-      "change": 0.29,
-      "changePercent": 0.3,
-      "chg": 0.3,
+      "price": 97.71,
+      "change": 0.67,
+      "changePercent": 0.69,
+      "chg": 0.69,
       "history": [
-        93.04,
         93.2,
         94.18,
         94.29,
@@ -106,10 +105,10 @@
         96.29,
         96.46,
         97.37,
-        97.33
+        97.56,
+        97.71
       ],
       "sp": [
-        93.04,
         93.2,
         94.18,
         94.29,
@@ -126,7 +125,8 @@
         96.29,
         96.46,
         97.37,
-        97.33
+        97.56,
+        97.71
       ],
       "sd": [
         0,
@@ -157,20 +157,19 @@
           "snippet": "AI borrowing has jumped fivefold since 2023, and the last time companies took on debt this fast to build ahead of demand, the lenders collected first. Which of today's spenders look most like the telecom casualties, and which have the cash to survive?"
         },
         {
-          "title": "Can Ericsson's LG Uplus Partnership Drive AI Network Innovation?",
+          "title": "OKTA Gears Up to Report Q3 Earnings: Should You Buy the Stock?",
           "source": "Zacks",
           "date": "Nov 30, 2026",
-          "snippet": "ERIC's successful trial with LG Uplus advances Packet Fronthaul and network automation technologies to support AI-native networks and future 6G development."
+          "snippet": "Okta heads into fiscal Q3 earnings with strong enterprise demand, new-product momentum and AI-agent security prospects."
         }
       ]
     },
     "COF": {
-      "price": 184.82,
-      "change": -0.11,
-      "changePercent": -0.06,
-      "chg": -0.06,
+      "price": 185.21,
+      "change": 0.28,
+      "changePercent": 0.15,
+      "chg": 0.15,
       "history": [
-        181.88,
         182.66,
         182.77,
         181.9,
@@ -186,11 +185,11 @@
         185.47,
         186.08,
         185.55,
-        184.49,
-        184.82
+        184.46,
+        184.69,
+        185.21
       ],
       "sp": [
-        181.88,
         182.66,
         182.77,
         181.9,
@@ -206,8 +205,9 @@
         185.47,
         186.08,
         185.55,
-        184.49,
-        184.82
+        184.46,
+        184.69,
+        185.21
       ],
       "sd": [
         0,
@@ -246,12 +246,11 @@
       ]
     },
     "SCHD": {
-      "price": 35.48,
-      "change": -0.19,
-      "changePercent": -0.53,
-      "chg": -0.53,
+      "price": 35.45,
+      "change": -0.22,
+      "changePercent": -0.62,
+      "chg": -0.62,
       "history": [
-        34.81,
         34.9,
         34.95,
         34.96,
@@ -268,10 +267,10 @@
         35.6,
         35.65,
         35.46,
-        35.48
+        35.45,
+        35.45
       ],
       "sp": [
-        34.81,
         34.9,
         34.95,
         34.96,
@@ -288,7 +287,8 @@
         35.6,
         35.65,
         35.46,
-        35.48
+        35.45,
+        35.45
       ],
       "sd": [
         0,
@@ -327,12 +327,11 @@
       ]
     },
     "KO": {
-      "price": 96.26,
-      "change": -1.14,
-      "changePercent": -1.17,
-      "chg": -1.17,
+      "price": 96.1,
+      "change": -1.3,
+      "changePercent": -1.33,
+      "chg": -1.33,
       "history": [
-        98.14,
         97.98,
         97.93,
         97.81,
@@ -349,10 +348,10 @@
         97.37,
         97.6,
         96.4,
-        96.26
+        96.36,
+        96.1
       ],
       "sp": [
-        98.14,
         97.98,
         97.93,
         97.81,
@@ -369,7 +368,8 @@
         97.37,
         97.6,
         96.4,
-        96.26
+        96.36,
+        96.1
       ],
       "sd": [
         0,
@@ -408,12 +408,11 @@
       ]
     },
     "MSFT": {
-      "price": 494.63,
-      "change": 1.78,
-      "changePercent": 0.36,
-      "chg": 0.36,
+      "price": 490.55,
+      "change": -2.3,
+      "changePercent": -0.47,
+      "chg": -0.47,
       "history": [
-        496.14,
         500.99,
         496.7,
         494.62,
@@ -430,10 +429,10 @@
         490.46,
         491.66,
         494.13,
-        494.63
+        491.71,
+        490.55
       ],
       "sp": [
-        496.14,
         500.99,
         496.7,
         494.62,
@@ -450,7 +449,8 @@
         490.46,
         491.66,
         494.13,
-        494.63
+        491.71,
+        490.55
       ],
       "sd": [
         0,
@@ -489,49 +489,49 @@
       ]
     },
     "NVDA": {
-      "price": 148.71,
-      "change": -1.78,
-      "changePercent": -1.18,
-      "chg": -1.18,
+      "price": 151.04,
+      "change": 0.55,
+      "changePercent": 0.37,
+      "chg": 0.37,
       "history": [
-        151.47,
         153.83,
         153.48,
         153.23,
         152.79,
-        155.47,
+        155.48,
         143.28,
         142.11,
         143.77,
         147.46,
         148.08,
         148.18,
-        149.29,
+        149.27,
         146.97,
         148.77,
         149.35,
         148.32,
-        148.71
+        149.71,
+        151.04
       ],
       "sp": [
-        151.47,
         153.83,
         153.48,
         153.23,
         152.79,
-        155.47,
+        155.48,
         143.28,
         142.11,
         143.77,
         147.46,
         148.08,
         148.18,
-        149.29,
+        149.27,
         146.97,
         148.77,
         149.35,
         148.32,
-        148.71
+        149.71,
+        151.04
       ],
       "sd": [
         0,
@@ -556,26 +556,25 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "The AI chip war has become a tale of two CEOs",
-          "source": "Yahoo Finance Video",
+          "title": "What lawmakers say they'll ask Jensen Huang during his appearances this week",
+          "source": "Yahoo Finance",
           "date": "Nov 30, 2026",
-          "snippet": "Yahoo Finance Executive Editor Brian Sozzi compares the diverging paths of the AI trade, as exemplified by the recent scandals surrounding Nvidia (NVDA) CEO Jensen Huang and the latest successes driving AMD (AMD) CEO Lisa Su."
+          "snippet": "Jensen Huang could face questions from over 100 lawmakers this week as he faces four congressional committees across two days of testimony."
         },
         {
-          "title": "3 things to watch as Nvidia's Jensen Huang testifies before Congress",
-          "source": "Yahoo Finance Video",
+          "title": "Wall Street goes Cyber Monday shopping for chip stocks \u2014 just not Nvidia",
+          "source": "Yahoo Finance",
           "date": "Nov 30, 2026",
-          "snippet": "Yahoo Finance Executive Editor Brian Sozzi takes a closer look at what Jensen Huang's upcoming congressional testimonies could mean for Nvidia (NVDA) stock's resilience. "
+          "snippet": "A week after the S&P 500's best week since April 2025, bargain hunters went back to the chip aisle on the last day of November, scooping up memory makers and Broadcom and walking right past Nvidia."
         }
       ]
     },
     "UAL": {
-      "price": 106.87,
-      "change": -1.22,
-      "changePercent": -1.13,
-      "chg": -1.13,
+      "price": 107.7,
+      "change": -0.39,
+      "changePercent": -0.36,
+      "chg": -0.36,
       "history": [
-        106.22,
         107.46,
         107.49,
         107.54,
@@ -592,10 +591,10 @@
         107.36,
         107.97,
         106.36,
-        106.87
+        106.87,
+        107.7
       ],
       "sp": [
-        106.22,
         107.46,
         107.49,
         107.54,
@@ -612,7 +611,8 @@
         107.36,
         107.97,
         106.36,
-        106.87
+        106.87,
+        107.7
       ],
       "sd": [
         0,
@@ -651,12 +651,11 @@
       ]
     },
     "GOOGL": {
-      "price": 286.87,
-      "change": 11.91,
-      "changePercent": 4.33,
-      "chg": 4.33,
+      "price": 291.36,
+      "change": 16.4,
+      "changePercent": 5.96,
+      "chg": 5.96,
       "history": [
-        277.02,
         278.47,
         278.96,
         278.68,
@@ -668,15 +667,15 @@
         271.23,
         273.04,
         272.1,
-        272.95,
+        272.98,
         270.84,
         273.23,
         273.71,
         286.73,
-        286.87
+        289.54,
+        291.36
       ],
       "sp": [
-        277.02,
         278.47,
         278.96,
         278.68,
@@ -688,12 +687,13 @@
         271.23,
         273.04,
         272.1,
-        272.95,
+        272.98,
         270.84,
         273.23,
         273.71,
         286.73,
-        286.87
+        289.54,
+        291.36
       ],
       "sd": [
         0,
@@ -718,26 +718,25 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "Stock Market Today: Dow Up, Nvidia Dips Ahead Of Jensen Huang Testimony; Chip Stocks Pop (Live Coverage)",
-          "source": "Investor's Business Daily",
-          "date": "Nov 30, 2026",
-          "snippet": "Stock Market Today: The Dow Jones index rises Monday, but Nvidia slips ahead of Jensen Huang's congressional testimony. Chip plays pop."
-        },
-        {
-          "title": "Wall Street\u2019s AI Borrowing Binge Looks Like the Telecom Boom. Here\u2019s How That One Ended.",
+          "title": "Microsoft Has Grown Its Dividend Over 650% Since 2009. These 3 Tech Stocks Keep Paying More",
           "source": "24/7 Wall St.",
           "date": "Nov 30, 2026",
-          "snippet": "AI borrowing has jumped fivefold since 2023, and the last time companies took on debt this fast to build ahead of demand, the lenders collected first. Which of today's spenders look most like the telecom casualties, and which have the cash to survive?"
+          "snippet": "Their yields look too small to matter, yet three megacap tech giants quietly pour cash back to shareholders while AI spending threatens to squeeze the budget. Which one has the safest payout, and which one is stretching?"
+        },
+        {
+          "title": "Market Chatter: Google DeepMind Credits Recursive Self-Improvement for Recent AI Advances",
+          "source": "MT Newswires",
+          "date": "Nov 30, 2026",
+          "snippet": "Alphabet's (GOOG, GOOGL) Google DeepMind has attributed its recent advances in AI capabilities and f"
         }
       ]
     },
     "CCL": {
-      "price": 28.33,
-      "change": 0.18,
-      "changePercent": 0.64,
-      "chg": 0.64,
+      "price": 28.42,
+      "change": 0.27,
+      "changePercent": 0.96,
+      "chg": 0.96,
       "history": [
-        27.61,
         28.04,
         28.17,
         28.26,
@@ -754,10 +753,10 @@
         28.08,
         28.01,
         28.28,
-        28.33
+        28.38,
+        28.42
       ],
       "sp": [
-        27.61,
         28.04,
         28.17,
         28.26,
@@ -774,7 +773,8 @@
         28.08,
         28.01,
         28.28,
-        28.33
+        28.38,
+        28.42
       ],
       "sd": [
         0,
@@ -813,12 +813,11 @@
       ]
     },
     "SCLX": {
-      "price": 0.96,
-      "change": 0.05,
-      "changePercent": 5.5,
-      "chg": 5.5,
+      "price": 0.85,
+      "change": -0.06,
+      "changePercent": -6.6,
+      "chg": -6.6,
       "history": [
-        0.58,
         0.59,
         0.6,
         0.61,
@@ -835,10 +834,10 @@
         0.75,
         0.85,
         0.94,
-        0.96
+        0.83,
+        0.85
       ],
       "sp": [
-        0.58,
         0.59,
         0.6,
         0.61,
@@ -855,7 +854,8 @@
         0.75,
         0.85,
         0.94,
-        0.96
+        0.83,
+        0.85
       ],
       "sd": [
         0,
