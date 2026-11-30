@@ -1,13 +1,14 @@
 {
-  "updatedAt": "2026-11-27T22:34:11.762714+00:00",
-  "updated": "2026-11-27T22:34:11.762726+00:00",
+  "updatedAt": "2026-11-30T14:24:42.967346+00:00",
+  "updated": "2026-11-30T14:24:42.967354+00:00",
   "quotes": {
     "AAPL": {
-      "price": 358.7,
-      "change": 3.12,
-      "changePercent": 0.88,
-      "chg": 0.88,
+      "price": 357.99,
+      "change": 2.41,
+      "changePercent": 0.68,
+      "chg": 0.68,
       "history": [
+        349.69,
         351.43,
         351.58,
         352.9,
@@ -24,10 +25,10 @@
         355.45,
         358.42,
         356.93,
-        357.99,
-        358.7
+        357.99
       ],
       "sp": [
+        349.69,
         351.43,
         351.58,
         352.9,
@@ -44,8 +45,7 @@
         355.45,
         358.42,
         356.93,
-        357.99,
-        358.7
+        357.99
       ],
       "sd": [
         0,
@@ -70,25 +70,26 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "Apple gains smartphone share as memory crunch squeezes budget Android phones",
-          "source": "Yahoo Finance",
-          "date": "Nov 27, 2026",
-          "snippet": "Apple's share of US smartphone shipments jumped to 57% in the third quarter from 50% a year earlier as rising memory costs squeezed makers of budget Android phones, according to Counterpoint Research."
+          "title": "Memory Costs Hand Apple 57% of U.S. Smartphone Shipments. That\u2019s a Problem for Qualcomm",
+          "source": "TIKR",
+          "date": "Nov 30, 2026",
+          "snippet": "Key TakeawaysApple\u2019s (AAPL:NASDAQ) share of U. S."
         },
         {
-          "title": "AI Chip Stocks Swung Wildly\u2014While Warren Buffett\u2019s Apple Climbed 26%",
-          "source": "Investing.com",
-          "date": "Nov 27, 2026",
-          "snippet": "Investing.com and Yahoo Finance LLC may earn commission or revenue on some items through the links below."
+          "title": "Stock Market Today: Tech Futures Rally But Nvidia Slides Ahead Of Jensen Huang Testimony (Live Coverage)",
+          "source": "Investor's Business Daily",
+          "date": "Nov 30, 2026",
+          "snippet": "Tech futures rally premarket Monday, but Nvidia stock tumbles ahead of Jensen Huang's congressional testimony."
         }
       ]
     },
     "CSCO": {
-      "price": 97.09,
-      "change": 2.89,
-      "changePercent": 3.07,
-      "chg": 3.07,
+      "price": 96.46,
+      "change": 2.26,
+      "changePercent": 2.4,
+      "chg": 2.4,
       "history": [
+        96.85,
         93.72,
         93.04,
         93.2,
@@ -105,10 +106,10 @@
         94.18,
         95.84,
         96.29,
-        96.46,
-        97.09
+        96.46
       ],
       "sp": [
+        96.85,
         93.72,
         93.04,
         93.2,
@@ -125,8 +126,7 @@
         94.18,
         95.84,
         96.29,
-        96.46,
-        97.09
+        96.46
       ],
       "sd": [
         0,
@@ -151,25 +151,26 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "Cisco (CSCO) Upgraded to Strong Buy: Here's Why",
-          "source": "Zacks",
-          "date": "Nov 27, 2026",
-          "snippet": "Cisco (CSCO) might move higher on growing optimism about its earnings prospects, which is reflected by its upgrade to a Zacks Rank #1 (Strong Buy)."
+          "title": "The Dot-Com Bubble Burst 26 Years Ago. Here's What AI Investors Can Learn From It Today.",
+          "source": "Motley Fool",
+          "date": "Nov 30, 2026",
+          "snippet": "The internet lived up to the hype. Many internet stocks didn't."
         },
         {
-          "title": "Exploits Arrive in \u201c10 to 15 Minutes,\u201d Patches in 45 Days, per Cisco\u2019s Jeetu Patel. Cue CrowdStrike",
-          "source": "TIKR",
-          "date": "Nov 27, 2026",
-          "snippet": "Key TakeawaysCisco\u2019s Jeetu Patel says attackers can exploit a newly announced software flaw within 10 to 15 minutes, while patching takes about 45 days. Patching faster brings its own risk, as recent outages at JPMorgan Chase and Microsoft show."
+          "title": "Tom Lee Says 2027 Has The \u2018Best Odds Of A Double-Digit Gain\u2019 For S&P 500 Since 2023, Sees 20% Rally Next Year",
+          "source": "Stocktwits",
+          "date": "Nov 30, 2026",
+          "snippet": "In an interview with CNBC, Tom Lee said the recent stock market pullback may be nearing its end and sees a potential rally into year-end."
         }
       ]
     },
     "COF": {
-      "price": 184.9,
-      "change": 2.38,
-      "changePercent": 1.3,
-      "chg": 1.3,
+      "price": 185.55,
+      "change": 3.03,
+      "changePercent": 1.66,
+      "chg": 1.66,
       "history": [
+        180.09,
         181.24,
         181.88,
         182.66,
@@ -186,10 +187,10 @@
         182.62,
         185.47,
         186.08,
-        185.55,
-        184.9
+        185.55
       ],
       "sp": [
+        180.09,
         181.24,
         181.88,
         182.66,
@@ -206,8 +207,7 @@
         182.62,
         185.47,
         186.08,
-        185.55,
-        184.9
+        185.55
       ],
       "sd": [
         0,
@@ -234,23 +234,24 @@
         {
           "title": "3 US Consumer Credit Stocks Facing The Next Rate Test",
           "source": "Simply Wall St.",
-          "date": "Nov 27, 2026",
+          "date": "Nov 30, 2026",
           "snippet": "Markets are heading into the November jobs report and the December Fed meeting with nerves already frayed, volatility elevated and questions mounting over how much more pressure higher rates could put on US domestic-oriented cyclical stocks. That mix can punish crowded trades yet open the door for investors willing to reassess what the recent swings might be mispricing. This article walks through three stocks from the screener that appear especially exposed to the latest news catalysts and..."
         },
         {
           "title": "Capital One Financial (COF), What Is Behind The Latest Attention?",
           "source": "Simply Wall St.",
-          "date": "Nov 27, 2026",
+          "date": "Nov 30, 2026",
           "snippet": "Capital One Financial\u2019s payments and AI push comes into focus Capital One Financial (COF) is rolling out real-time payment capabilities built on public cloud infrastructure, using rails like FedNow and RTP to support faster transactions for corporate clients and business customers. The bank is also deploying artificial intelligence to tighten fraud detection while reducing false declines, a combination that could matter for investors watching how traditional lenders adapt their payments and..."
         }
       ]
     },
     "SCHD": {
-      "price": 35.6,
-      "change": 0.31,
-      "changePercent": 0.88,
-      "chg": 0.88,
+      "price": 35.65,
+      "change": 0.36,
+      "changePercent": 1.02,
+      "chg": 1.02,
       "history": [
+        34.37,
         34.66,
         34.81,
         34.9,
@@ -267,10 +268,10 @@
         35.27,
         35.58,
         35.6,
-        35.65,
-        35.6
+        35.65
       ],
       "sp": [
+        34.37,
         34.66,
         34.81,
         34.9,
@@ -287,8 +288,7 @@
         35.27,
         35.58,
         35.6,
-        35.65,
-        35.6
+        35.65
       ],
       "sd": [
         0,
@@ -313,25 +313,26 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "Own SCHD? These 6 Dividend Aristocrats Are Protecting Your Income for 2027",
+          "title": "4 Dividend Aristocrats Powering SCHD\u2019s Unstoppable Payouts",
           "source": "24/7 Wall St.",
-          "date": "Nov 27, 2026",
-          "snippet": "SCHD's dividend screens catch most trouble before it starts, yet one snack giant in the fund is stretching its payout thinner than the rest. Meanwhile, a famous 50-year streak holder sits outside the portfolio entirely."
+          "date": "Nov 30, 2026",
+          "snippet": "Four consumer brands share decades of dividend raises, yet their cash cushions look nothing alike. One payout leaves almost no room for error, and another giant is not even in SCHD's latest filing. Which dividend would you trust?"
         },
         {
-          "title": "If You Put $10,000 in the Schwab U.S. Dividend Equity ETF 10 Years Ago, Here\u2019s What You\u2019d Have Now",
-          "source": "Motley Fool",
-          "date": "Nov 27, 2026",
-          "snippet": "This popular dividend-focused ETF is demonstrating its value in 2026."
+          "title": "What a $1 Million Portfolio Pays Each Month at Three Different Levels of Risk",
+          "source": "24/7 Wall St.",
+          "date": "Nov 30, 2026",
+          "snippet": "Your first million is in the bank, but the monthly check depends on how much risk you accept. One portfolio pays more than twice as much as another, yet the smaller check may end up winning. Here is why."
         }
       ]
     },
     "KO": {
-      "price": 97.67,
-      "change": 0.08,
-      "changePercent": 0.08,
-      "chg": 0.08,
+      "price": 97.6,
+      "change": 0.01,
+      "changePercent": 0.01,
+      "chg": 0.01,
       "history": [
+        95.98,
         97.4,
         98.14,
         97.98,
@@ -348,10 +349,10 @@
         97.65,
         97.25,
         97.37,
-        97.6,
-        97.67
+        97.6
       ],
       "sp": [
+        95.98,
         97.4,
         98.14,
         97.98,
@@ -368,8 +369,7 @@
         97.65,
         97.25,
         97.37,
-        97.6,
-        97.67
+        97.6
       ],
       "sd": [
         0,
@@ -394,25 +394,26 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "Own SCHD? These 6 Dividend Aristocrats Are Protecting Your Income for 2027",
-          "source": "24/7 Wall St.",
-          "date": "Nov 27, 2026",
-          "snippet": "SCHD's dividend screens catch most trouble before it starts, yet one snack giant in the fund is stretching its payout thinner than the rest. Meanwhile, a famous 50-year streak holder sits outside the portfolio entirely."
+          "title": "Acorns CEO: Cash isn't safe. The real risk is not investing",
+          "source": "Yahoo Finance Video",
+          "date": "Nov 30, 2026",
+          "snippet": "Acorns CEO Noah Kerner explains to Yahoo Finance Executive Editor Brian Sozzi why holding cash is quietly costing you, and why he considers not investing as one of the biggest financial risks."
         },
         {
-          "title": "Coca-Cola (KO) Hands 75% Of Its African Bottler To A Bigger Franchise Partner",
-          "source": "Simply Wall St.",
-          "date": "Nov 27, 2026",
-          "snippet": "Coca-Cola (NYSE:KO) announced that Coca-Cola HBC will acquire a 75% stake in Coca-Cola Beverages Africa, creating a larger bottling group. The deal makes Coca-Cola HBC the second-largest Coca-Cola bottler globally by volume and geographic reach across Europe and Africa. Coca-Cola Beverages Africa operations will be consolidated under Coca-Cola HBC control, shifting how Coca-Cola serves several key African markets. The Coca-Cola HBC purchase of 75% of Coca-Cola Beverages Africa is only one..."
+          "title": "Acorns CEO: You should get to decide where your tax dollars go",
+          "source": "Yahoo Finance Video",
+          "date": "Nov 30, 2026",
+          "snippet": "Acorns CEO Noah Kerner explains his bold new startup, Accountable, to Yahoo Finance Executive Editor Brian Sozzi, which shows Americans exactly what their tax dollars fund and eventually lets them direct where that money goes."
         }
       ]
     },
     "MSFT": {
-      "price": 493.38,
-      "change": 3.45,
-      "changePercent": 0.7,
-      "chg": 0.7,
+      "price": 491.66,
+      "change": 1.73,
+      "changePercent": 0.35,
+      "chg": 0.35,
       "history": [
+        492.97,
         494.48,
         496.14,
         500.99,
@@ -429,10 +430,10 @@
         489.75,
         490.36,
         490.46,
-        491.66,
-        493.38
+        491.66
       ],
       "sp": [
+        492.97,
         494.48,
         496.14,
         500.99,
@@ -449,8 +450,7 @@
         489.75,
         490.36,
         490.46,
-        491.66,
-        493.38
+        491.66
       ],
       "sd": [
         0,
@@ -475,63 +475,63 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "Billionaire Chase Coleman\u2019s Tiger Global Raised Its Cerebras Stake 48% to $790 Million",
-          "source": "24/7 Wall St.",
-          "date": "Nov 27, 2026",
-          "snippet": "A famed hedge fund keeps buying a newly public AI chipmaker even as the stock sinks far below its debut high. Before retirement investors copy the move, one detail about how Tiger sized the bet matters more than the purchase itself."
+          "title": "IREN Sinks 50% in a Month, Nebius Down 47%, as Capital Markets Turn \u201cMore Selective\u201d",
+          "source": "TIKR",
+          "date": "Nov 30, 2026",
+          "snippet": "Key TakeawaysIREN stock has fallen 50. 4% in the past month, more than Nebius and CoreWeave, as funding fears hit AI cloud builders and its two anchor customers, Microsoft and Nvidia, got more careful."
         },
         {
-          "title": "5 Best Tech Stocks to Buy for 2027 According to Hedge Funds",
-          "source": "Insider Monkey",
-          "date": "Nov 27, 2026",
-          "snippet": "Tech stocks aren\u2019t lacking in growth stories for 2027. The problem is that smart money is increasingly selective about which companies it\u2019s willing to pay a premium for. AI is still the big story, but skepticism is growing about whether the money invested will deliver the promised returns. You could see that shift very clearly [\u2026]"
+          "title": "Prediction: Google\u2019s Next Rally Is Just Getting Started",
+          "source": "24/7 Wall St.",
+          "date": "Nov 30, 2026",
+          "snippet": "Alphabet's Cloud arm just doubled its revenue, yet the stock keeps sinking toward a 52-week low. One paper loss, a mounting capex bill, and a surprisingly cheap multiple explain why the market and our model disagree."
         }
       ]
     },
     "NVDA": {
-      "price": 150.62,
-      "change": 1.32,
-      "changePercent": 0.88,
-      "chg": 0.88,
+      "price": 149.35,
+      "change": 0.05,
+      "changePercent": 0.03,
+      "chg": 0.03,
       "history": [
+        165.18,
         152.46,
         151.47,
         153.83,
         153.48,
         153.23,
         152.79,
-        155.48,
+        155.47,
         143.28,
         142.11,
         143.77,
         147.46,
         148.08,
         148.18,
-        149.27,
+        149.29,
         146.97,
         148.77,
-        149.35,
-        150.62
+        149.35
       ],
       "sp": [
+        165.18,
         152.46,
         151.47,
         153.83,
         153.48,
         153.23,
         152.79,
-        155.48,
+        155.47,
         143.28,
         142.11,
         143.77,
         147.46,
         148.08,
         148.18,
-        149.27,
+        149.29,
         146.97,
         148.77,
-        149.35,
-        150.62
+        149.35
       ],
       "sd": [
         0,
@@ -556,25 +556,26 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "Stocks snap from a $6 trillion washout to a $3.5 trillion surge as Nvidia, Micron, and SpaceX bounce back",
-          "source": "Yahoo Finance",
-          "date": "Nov 27, 2026",
-          "snippet": "Wall Street is no longer running for the exits as chipmakers pull stocks off Wednesday's lows."
+          "title": "Nvidia's Jensen Huang to face questioning from DC lawmakers",
+          "source": "Yahoo Finance Video",
+          "date": "Nov 30, 2026",
+          "snippet": "Nvidia's (NVDA) reinstated CEO, Jensen Huang, will head to Washington, D.C., to face questioning from US lawmakers over national security concerns and chip export controls. This event coincides with Nvidia's 2026 GTC Washington, D.C. conference.\n\nThe 8:30 Hosts Pras Subramanian, Jake Conley, and Julie Hyman discuss this headline further."
         },
         {
-          "title": "Why this portfolio manager says investors should 'avoid the neoclouds'",
-          "source": "Yahoo Finance Video",
-          "date": "Nov 27, 2026",
-          "snippet": "Washington Crossing Advisors senior portfolio manager Chad Morganlander chats with Yahoo Finance Executive Editor Brian Sozzi about how investors should be approaching dip buying, the AI trade, and more."
+          "title": "Stock market today: Dow, S&P 500, Nasdaq futures rise as stocks look to build on last week's gains",
+          "source": "Yahoo Finance",
+          "date": "Nov 30, 2026",
+          "snippet": "Investor sentiment improved following the S&P 500's best week since April 2025."
         }
       ]
     },
     "UAL": {
-      "price": 108.13,
-      "change": 3.61,
-      "changePercent": 3.45,
-      "chg": 3.45,
+      "price": 107.97,
+      "change": 3.45,
+      "changePercent": 3.3,
+      "chg": 3.3,
       "history": [
+        108.76,
         106.39,
         106.22,
         107.46,
@@ -591,10 +592,10 @@
         104.5,
         106.46,
         107.36,
-        107.97,
-        108.13
+        107.97
       ],
       "sp": [
+        108.76,
         106.39,
         106.22,
         107.46,
@@ -611,8 +612,7 @@
         104.5,
         106.46,
         107.36,
-        107.97,
-        108.13
+        107.97
       ],
       "sd": [
         0,
@@ -637,25 +637,26 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "Viking, IBD Stock Of The Day, Is Cruising Toward Buy Points After Scraping Bottom",
-          "source": "Investor's Business Daily",
-          "date": "Nov 27, 2026",
-          "snippet": "Stock Of The Day: Low river levels hit Viking over the summer, but travel stocks are rebounding with easing oil prices."
+          "title": "Cathie Wood Just Bought $9 Million of SpaceX",
+          "source": "TIKR",
+          "date": "Nov 30, 2026",
+          "snippet": "Key TakeawaysCathie Wood\u2019s ARK Invest bought 70,601 SpaceX shares for its ARK Innovation ETF on Friday, about $9 million at Friday\u2019s close. SpaceX was already ARK\u2019s second-largest holding at Sept."
         },
         {
-          "title": "Can American Airlines Stock Jump 40%?",
-          "source": "Trefis",
-          "date": "Nov 27, 2026",
-          "snippet": "Today's big story: Anthropic Broke Its $83 IPO Price. What Did Facebook Do Next."
+          "title": "Shopify Says AI Shopping Agents Are Selling 3.3x More Than Last Black Friday",
+          "source": "24/7 Wall St.",
+          "date": "Nov 30, 2026",
+          "snippet": "Shopify's president says this is the first real Black Friday for AI shopping agents, and the stock jumped on it. But nobody has put a dollar figure on the channel, and the valuation already assumes Shopify wins it."
         }
       ]
     },
     "GOOGL": {
-      "price": 274.78,
-      "change": 1.68,
-      "changePercent": 0.62,
-      "chg": 0.62,
+      "price": 273.71,
+      "change": 0.61,
+      "changePercent": 0.22,
+      "chg": 0.22,
       "history": [
+        282.31,
         278.22,
         277.02,
         278.47,
@@ -669,13 +670,13 @@
         271.23,
         273.04,
         272.1,
-        272.98,
+        272.95,
         270.84,
         273.23,
-        273.71,
-        274.78
+        273.71
       ],
       "sp": [
+        282.31,
         278.22,
         277.02,
         278.47,
@@ -689,11 +690,10 @@
         271.23,
         273.04,
         272.1,
-        272.98,
+        272.95,
         270.84,
         273.23,
-        273.71,
-        274.78
+        273.71
       ],
       "sd": [
         0,
@@ -718,25 +718,26 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "5 Best Tech Stocks to Buy for 2027 According to Hedge Funds",
-          "source": "Insider Monkey",
-          "date": "Nov 27, 2026",
-          "snippet": "Tech stocks aren\u2019t lacking in growth stories for 2027. The problem is that smart money is increasingly selective about which companies it\u2019s willing to pay a premium for. AI is still the big story, but skepticism is growing about whether the money invested will deliver the promised returns. You could see that shift very clearly [\u2026]"
+          "title": "Anthropic delays next-generation AI model training by six weeks, citing safety",
+          "source": "Investing.com",
+          "date": "Nov 30, 2026",
+          "snippet": "Investing.com-- Anthropic is delaying training of its next-generation AI models by at least six weeks, pushing the schedule from November to January, as it prioritizes improvements to model security and alignment."
         },
         {
-          "title": "Jensen Huang Is Back. Nvidia\u2019s (NVDA) Bull Case Remains",
-          "source": "TipRanks",
-          "date": "Nov 27, 2026",
-          "snippet": "Jensen Huang is back at the helm, and Nvidia\u2019s (NVDA) bull case remains in play. Nvidia shares surged 31.5% on November 23 after news of Jensen Huang\u2019s reinstatement, underscoring how closely investor confidence in the company is tied to its co-founder. While near-term volatility is likely to persist, I remain decisively Bullish over the long term. Nvidia makes the chips, networking gear, and software powering the artificial intelligence (AI) boom, and its earnings story is strong enough to ride"
+          "title": "Stock Market Today: Tech Futures Rally But Nvidia Slides Ahead Of Jensen Huang Testimony (Live Coverage)",
+          "source": "Investor's Business Daily",
+          "date": "Nov 30, 2026",
+          "snippet": "Tech futures rally premarket Monday, but Nvidia stock tumbles ahead of Jensen Huang's congressional testimony."
         }
       ]
     },
     "CCL": {
-      "price": 28.07,
-      "change": 0.07,
-      "changePercent": 0.25,
-      "chg": 0.25,
+      "price": 28.01,
+      "change": 0.01,
+      "changePercent": 0.04,
+      "chg": 0.04,
       "history": [
+        27.92,
         27.53,
         27.61,
         28.04,
@@ -753,10 +754,10 @@
         27.99,
         27.92,
         28.08,
-        28.01,
-        28.07
+        28.01
       ],
       "sp": [
+        27.92,
         27.53,
         27.61,
         28.04,
@@ -773,8 +774,7 @@
         27.99,
         27.92,
         28.08,
-        28.01,
-        28.07
+        28.01
       ],
       "sd": [
         0,
@@ -799,25 +799,26 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "Should You Buy Carnival Stock For Its Rising Cash?",
+          "title": "Should You Buy Carnival For Its 8.3% Cash Yield?",
           "source": "Trefis",
-          "date": "Nov 27, 2026",
-          "snippet": "Today's big story: Anthropic Broke Its $83 IPO Price. What Did Facebook Do Next."
+          "date": "Nov 30, 2026",
+          "snippet": "Today's big story: Will The Nasdaq Jump Before Dec 31."
         },
         {
-          "title": "Viking, IBD Stock Of The Day, Is Cruising Toward Buy Points After Scraping Bottom",
-          "source": "Investor's Business Daily",
-          "date": "Nov 27, 2026",
-          "snippet": "Stock Of The Day: Low river levels hit Viking over the summer, but travel stocks are rebounding with easing oil prices."
+          "title": "Carnival's Comeback From Pandemic Debt Is Nearly Complete",
+          "source": "Motley Fool",
+          "date": "Nov 30, 2026",
+          "snippet": "Since the worst days of the COVID-19 pandemic, the cruise line operator has continued to improve its financial profile."
         }
       ]
     },
     "SCLX": {
-      "price": 0.91,
-      "change": 0.27,
-      "changePercent": 41.86,
-      "chg": 41.86,
+      "price": 0.85,
+      "change": 0.21,
+      "changePercent": 32.56,
+      "chg": 32.56,
       "history": [
+        0.61,
         0.61,
         0.58,
         0.59,
@@ -834,11 +835,11 @@
         0.65,
         0.71,
         0.75,
-        0.85,
-        0.91
+        0.85
       ],
       "sp": [
         0.61,
+        0.61,
         0.58,
         0.59,
         0.6,
@@ -854,8 +855,7 @@
         0.65,
         0.71,
         0.75,
-        0.85,
-        0.91
+        0.85
       ],
       "sd": [
         0,
@@ -882,13 +882,13 @@
         {
           "title": "Datavault AI Stock Jumps 31% Even as Its Bitcoin Sits Stuck at Biconomy",
           "source": "Unchained",
-          "date": "Nov 27, 2026",
+          "date": "Nov 30, 2026",
           "snippet": "Its restatement takes every reported bitcoin off the books, including 837 BTC Scilex agreed to buy in June. No definitive deal has been disclosed."
         },
         {
           "title": "Bitcoin Treasury Datavault AI Says It Can\u2019t Access Its BTC, Stock Tanks",
           "source": "decrypt",
-          "date": "Nov 27, 2026",
+          "date": "Nov 30, 2026",
           "snippet": "Datavault AI says it has been unable to withdraw its Bitcoin from Biconomy since June and will restate four financial reports tied to a $150 million Scilex deal."
         }
       ]
