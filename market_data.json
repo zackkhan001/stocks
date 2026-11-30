@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-11-30T21:07:55.590768+00:00",
-  "updated": "2026-11-30T21:07:55.590776+00:00",
+  "updatedAt": "2026-11-30T22:25:09.180588+00:00",
+  "updated": "2026-11-30T22:25:09.180596+00:00",
   "quotes": {
     "AAPL": {
       "price": 352.39,
@@ -165,10 +165,10 @@
       ]
     },
     "COF": {
-      "price": 183.86,
-      "change": -1.07,
-      "changePercent": -0.58,
-      "chg": -0.58,
+      "price": 183.89,
+      "change": -1.04,
+      "changePercent": -0.56,
+      "chg": -0.56,
       "history": [
         181.43,
         177.08,
@@ -187,7 +187,7 @@
         185.26,
         185.05,
         184.92,
-        183.86
+        183.89
       ],
       "sp": [
         181.43,
@@ -207,7 +207,7 @@
         185.26,
         185.05,
         184.92,
-        183.86
+        183.89
       ],
       "sd": [
         0,
@@ -246,10 +246,10 @@
       ]
     },
     "SCHD": {
-      "price": 35.42,
-      "change": -0.25,
-      "changePercent": -0.7,
-      "chg": -0.7,
+      "price": 35.43,
+      "change": -0.24,
+      "changePercent": -0.67,
+      "chg": -0.67,
       "history": [
         34.88,
         34.85,
@@ -268,7 +268,7 @@
         35.55,
         35.51,
         35.55,
-        35.42
+        35.43
       ],
       "sp": [
         34.88,
@@ -288,7 +288,7 @@
         35.55,
         35.51,
         35.55,
-        35.42
+        35.43
       ],
       "sd": [
         0,
@@ -313,24 +313,24 @@
       "anchorReturn": null,
       "headlines": [
         {
+          "title": "How a 66-Year-Old Widow Can Turn a $700,000 Life Insurance Payout Into Monthly Dividend Income",
+          "source": "24/7 Wall St.",
+          "date": "Nov 30, 2026",
+          "snippet": "A $700,000 check feels huge until it has to last 30 years on one Social Security income. The flashiest payout is rarely the safest, and a smaller monthly check may quietly win the long game."
+        },
+        {
           "title": "SCHD Just Became the Largest Dividend ETF. Here\u2019s Where $500 a Month Could Take You in 20 Years.",
           "source": "Motley Fool",
           "date": "Nov 30, 2026",
           "snippet": "Schwab U.S. Dividend Equity ETF has historically delivered strong total returns for investors."
-        },
-        {
-          "title": "Must You Sell SCHD To Take Your IRA Withdrawal?",
-          "source": "Trefis",
-          "date": "Nov 30, 2026",
-          "snippet": "Today's big story: Will The Nasdaq Jump Before Dec 31."
         }
       ]
     },
     "KO": {
-      "price": 95.98,
-      "change": -1.42,
-      "changePercent": -1.46,
-      "chg": -1.46,
+      "price": 95.97,
+      "change": -1.43,
+      "changePercent": -1.47,
+      "chg": -1.47,
       "history": [
         97.73,
         97.84,
@@ -349,7 +349,7 @@
         96.43,
         96.38,
         96.59,
-        95.98
+        95.97
       ],
       "sp": [
         97.73,
@@ -369,7 +369,7 @@
         96.43,
         96.38,
         96.59,
-        95.98
+        95.97
       ],
       "sd": [
         0,
@@ -475,16 +475,16 @@
       "anchorReturn": null,
       "headlines": [
         {
+          "title": "Is oversupply contributing to rising GPU prices, falling token costs?",
+          "source": "Yahoo Finance Video",
+          "date": "Nov 30, 2026",
+          "snippet": "Theory Ventures founder Tomasz Tunguz sits down with Deirdre Bosa for a conversation about why GPU rental prices are on the rise as AI token costs decrease, hinting that oversupply conditions are likely taking hold."
+        },
+        {
           "title": "Is Jensen Huang's week in Washington a clearing event?",
           "source": "Yahoo Finance Video",
           "date": "Nov 30, 2026",
           "snippet": "Market Hang previews Jensen Huang's testimony before Congress and debates whether a 6-12 month overhang on Nvidia opens the door for AMD, Amazon's chips, and Huawei."
-        },
-        {
-          "title": "Jensen Huang heads to Capitol Hill as Lisa Su stacks wins",
-          "source": "Yahoo Finance Video",
-          "date": "Nov 30, 2026",
-          "snippet": "Sozzi Unleashed host Brian Sozzi kicks off the last trading day of a brutal November with the Nasdaq on pace for its worst November since 2008, and lays out what to watch as Jensen Huang testifies before lawmakers this week, from the stock's reaction to Huang taking it on the chin."
         }
       ]
     },
@@ -494,14 +494,14 @@
       "changePercent": 1.25,
       "chg": 1.25,
       "history": [
-        155.48,
+        155.47,
         143.28,
         142.11,
         143.77,
         147.46,
         148.08,
         148.18,
-        149.27,
+        149.29,
         146.97,
         148.77,
         149.35,
@@ -514,14 +514,14 @@
         152.37
       ],
       "sp": [
-        155.48,
+        155.47,
         143.28,
         142.11,
         143.77,
         147.46,
         148.08,
         148.18,
-        149.27,
+        149.29,
         146.97,
         148.77,
         149.35,
@@ -556,16 +556,16 @@
       "anchorReturn": null,
       "headlines": [
         {
+          "title": "Memory chip stocks Micron, SK Hynix, and Sandisk extend gains ahead of Nvidia's Huang hearings",
+          "source": "Yahoo Finance",
+          "date": "Nov 30, 2026",
+          "snippet": "Chip stocks rallied as Nvidia shares climbed into green territory on Monday."
+        },
+        {
           "title": "Nvidia hosts GTC DC event as CEO Jensen Huang testifies across town",
           "source": "Yahoo Finance",
           "date": "Nov 30, 2026",
           "snippet": "Nvidia is hosting its GTC event without CEO Jensen Huang."
-        },
-        {
-          "title": "Is Jensen Huang's week in Washington a clearing event?",
-          "source": "Yahoo Finance Video",
-          "date": "Nov 30, 2026",
-          "snippet": "Market Hang previews Jensen Huang's testimony before Congress and debates whether a 6-12 month overhang on Nvidia opens the door for AMD, Amazon's chips, and Huawei."
         }
       ]
     },
@@ -643,10 +643,10 @@
           "snippet": "The average brokerage recommendation (ABR) for United (UAL) is equivalent to a Buy. The overly optimistic recommendations of Wall Street analysts make the effectiveness of this highly sought-after metric questionable. So, is it worth buying the stock?"
         },
         {
-          "title": "Shopify Says AI Shopping Agents Are Selling 3.3x More Than Last Black Friday",
-          "source": "24/7 Wall St.",
+          "title": "Cathie Wood Just Bought $9 Million of SpaceX",
+          "source": "TIKR",
           "date": "Nov 30, 2026",
-          "snippet": "Shopify's president says this is the first real Black Friday for AI shopping agents, and the stock jumped on it. But nobody has put a dollar figure on the channel, and the valuation already assumes Shopify wins it."
+          "snippet": "Key TakeawaysCathie Wood\u2019s ARK Invest bought 70,601 SpaceX shares for its ARK Innovation ETF on Friday, about $9 million at Friday\u2019s close. SpaceX was already ARK\u2019s second-largest holding at Sept."
         }
       ]
     },
@@ -663,7 +663,7 @@
         271.23,
         273.04,
         272.1,
-        272.98,
+        272.95,
         270.84,
         273.23,
         273.71,
@@ -683,7 +683,7 @@
         271.23,
         273.04,
         272.1,
-        272.98,
+        272.95,
         270.84,
         273.23,
         273.71,
@@ -724,10 +724,10 @@
           "snippet": "Google stock was outpacing the rest of the \"Magnificent Seven\" on Monday as tech stocks rebounded."
         },
         {
-          "title": "Wall Street ends up, led by rebounding Alphabet, other AI stocks",
-          "source": "Reuters",
+          "title": "Is oversupply contributing to rising GPU prices, falling token costs?",
+          "source": "Yahoo Finance Video",
           "date": "Nov 30, 2026",
-          "snippet": "By Noel Randewich and Avinash P Nov 30 (Reuters) - Wall Street closed higher\u00a0on Monday, with sharp gains in Alphabet as it and other AI stocks extended their recovery from a recent selloff."
+          "snippet": "Theory Ventures founder Tomasz Tunguz sits down with Deirdre Bosa for a conversation about why GPU rental prices are on the rise as AI token costs decrease, hinting that oversupply conditions are likely taking hold."
         }
       ]
     },
