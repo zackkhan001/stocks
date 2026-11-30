@@ -1,15 +1,13 @@
 {
-  "updatedAt": "2026-11-30T14:24:42.967346+00:00",
-  "updated": "2026-11-30T14:24:42.967354+00:00",
+  "updatedAt": "2026-11-30T15:43:00.288840+00:00",
+  "updated": "2026-11-30T15:43:00.288850+00:00",
   "quotes": {
     "AAPL": {
-      "price": 357.99,
-      "change": 2.41,
-      "changePercent": 0.68,
-      "chg": 0.68,
+      "price": 355.98,
+      "change": -2.56,
+      "changePercent": -0.71,
+      "chg": -0.71,
       "history": [
-        349.69,
-        351.43,
         351.58,
         352.9,
         353.22,
@@ -25,11 +23,11 @@
         355.45,
         358.42,
         356.93,
-        357.99
+        357.99,
+        356.14,
+        355.98
       ],
       "sp": [
-        349.69,
-        351.43,
         351.58,
         352.9,
         353.22,
@@ -45,7 +43,9 @@
         355.45,
         358.42,
         356.93,
-        357.99
+        357.99,
+        356.14,
+        355.98
       ],
       "sd": [
         0,
@@ -70,27 +70,25 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "Memory Costs Hand Apple 57% of U.S. Smartphone Shipments. That\u2019s a Problem for Qualcomm",
+          "title": "Micron Soars 7% as Memory Rebound Extends: KB Securities Says AI Demand Is \u201cStill Being Underestimated\u201d",
           "source": "TIKR",
           "date": "Nov 30, 2026",
-          "snippet": "Key TakeawaysApple\u2019s (AAPL:NASDAQ) share of U. S."
+          "snippet": "Key TakeawaysMicron rose 7% today as KB Securities argued that AI memory demand is still underestimated. KB expects AI memory to take 32% of the big memory makers\u2019 DRAM wafers in 2027, squeezing buyers like Apple and sending memory makers to ASML for tools."
         },
         {
-          "title": "Stock Market Today: Tech Futures Rally But Nvidia Slides Ahead Of Jensen Huang Testimony (Live Coverage)",
-          "source": "Investor's Business Daily",
+          "title": "Can Qualcomm Keep Paying More Than It Brings In?",
+          "source": "Trefis",
           "date": "Nov 30, 2026",
-          "snippet": "Tech futures rally premarket Monday, but Nvidia stock tumbles ahead of Jensen Huang's congressional testimony."
+          "snippet": "Today's big story: Will The Nasdaq Jump Before Dec 31."
         }
       ]
     },
     "CSCO": {
-      "price": 96.46,
-      "change": 2.26,
-      "changePercent": 2.4,
-      "chg": 2.4,
+      "price": 97.33,
+      "change": 0.29,
+      "changePercent": 0.3,
+      "chg": 0.3,
       "history": [
-        96.85,
-        93.72,
         93.04,
         93.2,
         94.18,
@@ -106,11 +104,11 @@
         94.18,
         95.84,
         96.29,
-        96.46
+        96.46,
+        97.37,
+        97.33
       ],
       "sp": [
-        96.85,
-        93.72,
         93.04,
         93.2,
         94.18,
@@ -126,7 +124,9 @@
         94.18,
         95.84,
         96.29,
-        96.46
+        96.46,
+        97.37,
+        97.33
       ],
       "sd": [
         0,
@@ -151,27 +151,25 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "The Dot-Com Bubble Burst 26 Years Ago. Here's What AI Investors Can Learn From It Today.",
-          "source": "Motley Fool",
+          "title": "Wall Street\u2019s AI Borrowing Binge Looks Like the Telecom Boom. Here\u2019s How That One Ended.",
+          "source": "24/7 Wall St.",
           "date": "Nov 30, 2026",
-          "snippet": "The internet lived up to the hype. Many internet stocks didn't."
+          "snippet": "AI borrowing has jumped fivefold since 2023, and the last time companies took on debt this fast to build ahead of demand, the lenders collected first. Which of today's spenders look most like the telecom casualties, and which have the cash to survive?"
         },
         {
-          "title": "Tom Lee Says 2027 Has The \u2018Best Odds Of A Double-Digit Gain\u2019 For S&P 500 Since 2023, Sees 20% Rally Next Year",
-          "source": "Stocktwits",
+          "title": "Can Ericsson's LG Uplus Partnership Drive AI Network Innovation?",
+          "source": "Zacks",
           "date": "Nov 30, 2026",
-          "snippet": "In an interview with CNBC, Tom Lee said the recent stock market pullback may be nearing its end and sees a potential rally into year-end."
+          "snippet": "ERIC's successful trial with LG Uplus advances Packet Fronthaul and network automation technologies to support AI-native networks and future 6G development."
         }
       ]
     },
     "COF": {
-      "price": 185.55,
-      "change": 3.03,
-      "changePercent": 1.66,
-      "chg": 1.66,
+      "price": 184.82,
+      "change": -0.11,
+      "changePercent": -0.06,
+      "chg": -0.06,
       "history": [
-        180.09,
-        181.24,
         181.88,
         182.66,
         182.77,
@@ -187,11 +185,11 @@
         182.62,
         185.47,
         186.08,
-        185.55
+        185.55,
+        184.49,
+        184.82
       ],
       "sp": [
-        180.09,
-        181.24,
         181.88,
         182.66,
         182.77,
@@ -207,7 +205,9 @@
         182.62,
         185.47,
         186.08,
-        185.55
+        185.55,
+        184.49,
+        184.82
       ],
       "sd": [
         0,
@@ -246,13 +246,11 @@
       ]
     },
     "SCHD": {
-      "price": 35.65,
-      "change": 0.36,
-      "changePercent": 1.02,
-      "chg": 1.02,
+      "price": 35.48,
+      "change": -0.19,
+      "changePercent": -0.53,
+      "chg": -0.53,
       "history": [
-        34.37,
-        34.66,
         34.81,
         34.9,
         34.95,
@@ -268,11 +266,11 @@
         35.27,
         35.58,
         35.6,
-        35.65
+        35.65,
+        35.46,
+        35.48
       ],
       "sp": [
-        34.37,
-        34.66,
         34.81,
         34.9,
         34.95,
@@ -288,7 +286,9 @@
         35.27,
         35.58,
         35.6,
-        35.65
+        35.65,
+        35.46,
+        35.48
       ],
       "sd": [
         0,
@@ -313,27 +313,25 @@
       "anchorReturn": null,
       "headlines": [
         {
+          "title": "Must You Sell SCHD To Take Your IRA Withdrawal?",
+          "source": "Trefis",
+          "date": "Nov 30, 2026",
+          "snippet": "Today's big story: Will The Nasdaq Jump Before Dec 31."
+        },
+        {
           "title": "4 Dividend Aristocrats Powering SCHD\u2019s Unstoppable Payouts",
           "source": "24/7 Wall St.",
           "date": "Nov 30, 2026",
           "snippet": "Four consumer brands share decades of dividend raises, yet their cash cushions look nothing alike. One payout leaves almost no room for error, and another giant is not even in SCHD's latest filing. Which dividend would you trust?"
-        },
-        {
-          "title": "What a $1 Million Portfolio Pays Each Month at Three Different Levels of Risk",
-          "source": "24/7 Wall St.",
-          "date": "Nov 30, 2026",
-          "snippet": "Your first million is in the bank, but the monthly check depends on how much risk you accept. One portfolio pays more than twice as much as another, yet the smaller check may end up winning. Here is why."
         }
       ]
     },
     "KO": {
-      "price": 97.6,
-      "change": 0.01,
-      "changePercent": 0.01,
-      "chg": 0.01,
+      "price": 96.26,
+      "change": -1.14,
+      "changePercent": -1.17,
+      "chg": -1.17,
       "history": [
-        95.98,
-        97.4,
         98.14,
         97.98,
         97.93,
@@ -349,11 +347,11 @@
         97.65,
         97.25,
         97.37,
-        97.6
+        97.6,
+        96.4,
+        96.26
       ],
       "sp": [
-        95.98,
-        97.4,
         98.14,
         97.98,
         97.93,
@@ -369,7 +367,9 @@
         97.65,
         97.25,
         97.37,
-        97.6
+        97.6,
+        96.4,
+        96.26
       ],
       "sd": [
         0,
@@ -408,13 +408,11 @@
       ]
     },
     "MSFT": {
-      "price": 491.66,
-      "change": 1.73,
-      "changePercent": 0.35,
-      "chg": 0.35,
+      "price": 494.63,
+      "change": 1.78,
+      "changePercent": 0.36,
+      "chg": 0.36,
       "history": [
-        492.97,
-        494.48,
         496.14,
         500.99,
         496.7,
@@ -430,11 +428,11 @@
         489.75,
         490.36,
         490.46,
-        491.66
+        491.66,
+        494.13,
+        494.63
       ],
       "sp": [
-        492.97,
-        494.48,
         496.14,
         500.99,
         496.7,
@@ -450,7 +448,9 @@
         489.75,
         490.36,
         490.46,
-        491.66
+        491.66,
+        494.13,
+        494.63
       ],
       "sd": [
         0,
@@ -475,27 +475,25 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "IREN Sinks 50% in a Month, Nebius Down 47%, as Capital Markets Turn \u201cMore Selective\u201d",
-          "source": "TIKR",
+          "title": "Amazon takes aim at Microsoft and Nvidia as its cloud conference kicks off",
+          "source": "Yahoo Finance",
           "date": "Nov 30, 2026",
-          "snippet": "Key TakeawaysIREN stock has fallen 50. 4% in the past month, more than Nebius and CoreWeave, as funding fears hit AI cloud builders and its two anchor customers, Microsoft and Nvidia, got more careful."
+          "snippet": "Amazon unveiled new office apps Monday to compete with Microsoft and Google as its annual cloud conference kicked off in Las Vegas."
         },
         {
-          "title": "Prediction: Google\u2019s Next Rally Is Just Getting Started",
-          "source": "24/7 Wall St.",
+          "title": "Cyber Monday and the fight inside the White House over Nvidia",
+          "source": "Yahoo Finance Video",
           "date": "Nov 30, 2026",
-          "snippet": "Alphabet's Cloud arm just doubled its revenue, yet the stock keeps sinking toward a 52-week low. One paper loss, a mounting capex bill, and a surprisingly cheap multiple explain why the market and our model disagree."
+          "snippet": "The 8:30 hosts Julie Hyman, Jake Conley, and Pras Subramanian discuss reports of a rift inside the White House over Jensen Huang's reinstatement, with Secretary of State Marco Rubio reportedly learning of it from Nvidia's press release, and the succession questions Huang will face in his testimony this week."
         }
       ]
     },
     "NVDA": {
-      "price": 149.35,
-      "change": 0.05,
-      "changePercent": 0.03,
-      "chg": 0.03,
+      "price": 148.71,
+      "change": -1.78,
+      "changePercent": -1.18,
+      "chg": -1.18,
       "history": [
-        165.18,
-        152.46,
         151.47,
         153.83,
         153.48,
@@ -511,11 +509,11 @@
         149.29,
         146.97,
         148.77,
-        149.35
+        149.35,
+        148.32,
+        148.71
       ],
       "sp": [
-        165.18,
-        152.46,
         151.47,
         153.83,
         153.48,
@@ -531,7 +529,9 @@
         149.29,
         146.97,
         148.77,
-        149.35
+        149.35,
+        148.32,
+        148.71
       ],
       "sd": [
         0,
@@ -556,27 +556,25 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "Nvidia's Jensen Huang to face questioning from DC lawmakers",
+          "title": "The AI chip war has become a tale of two CEOs",
           "source": "Yahoo Finance Video",
           "date": "Nov 30, 2026",
-          "snippet": "Nvidia's (NVDA) reinstated CEO, Jensen Huang, will head to Washington, D.C., to face questioning from US lawmakers over national security concerns and chip export controls. This event coincides with Nvidia's 2026 GTC Washington, D.C. conference.\n\nThe 8:30 Hosts Pras Subramanian, Jake Conley, and Julie Hyman discuss this headline further."
+          "snippet": "Yahoo Finance Executive Editor Brian Sozzi compares the diverging paths of the AI trade, as exemplified by the recent scandals surrounding Nvidia (NVDA) CEO Jensen Huang and the latest successes driving AMD (AMD) CEO Lisa Su."
         },
         {
-          "title": "Stock market today: Dow, S&P 500, Nasdaq futures rise as stocks look to build on last week's gains",
-          "source": "Yahoo Finance",
+          "title": "3 things to watch as Nvidia's Jensen Huang testifies before Congress",
+          "source": "Yahoo Finance Video",
           "date": "Nov 30, 2026",
-          "snippet": "Investor sentiment improved following the S&P 500's best week since April 2025."
+          "snippet": "Yahoo Finance Executive Editor Brian Sozzi takes a closer look at what Jensen Huang's upcoming congressional testimonies could mean for Nvidia (NVDA) stock's resilience. "
         }
       ]
     },
     "UAL": {
-      "price": 107.97,
-      "change": 3.45,
-      "changePercent": 3.3,
-      "chg": 3.3,
+      "price": 106.87,
+      "change": -1.22,
+      "changePercent": -1.13,
+      "chg": -1.13,
       "history": [
-        108.76,
-        106.39,
         106.22,
         107.46,
         107.49,
@@ -592,11 +590,11 @@
         104.5,
         106.46,
         107.36,
-        107.97
+        107.97,
+        106.36,
+        106.87
       ],
       "sp": [
-        108.76,
-        106.39,
         106.22,
         107.46,
         107.49,
@@ -612,7 +610,9 @@
         104.5,
         106.46,
         107.36,
-        107.97
+        107.97,
+        106.36,
+        106.87
       ],
       "sd": [
         0,
@@ -636,28 +636,26 @@
       ],
       "anchorReturn": null,
       "headlines": [
+        {
+          "title": "Brokers Suggest Investing in United (UAL): Read This Before Placing a Bet",
+          "source": "Zacks",
+          "date": "Nov 30, 2026",
+          "snippet": "The average brokerage recommendation (ABR) for United (UAL) is equivalent to a Buy. The overly optimistic recommendations of Wall Street analysts make the effectiveness of this highly sought-after metric questionable. So, is it worth buying the stock?"
+        },
         {
           "title": "Cathie Wood Just Bought $9 Million of SpaceX",
           "source": "TIKR",
           "date": "Nov 30, 2026",
           "snippet": "Key TakeawaysCathie Wood\u2019s ARK Invest bought 70,601 SpaceX shares for its ARK Innovation ETF on Friday, about $9 million at Friday\u2019s close. SpaceX was already ARK\u2019s second-largest holding at Sept."
-        },
-        {
-          "title": "Shopify Says AI Shopping Agents Are Selling 3.3x More Than Last Black Friday",
-          "source": "24/7 Wall St.",
-          "date": "Nov 30, 2026",
-          "snippet": "Shopify's president says this is the first real Black Friday for AI shopping agents, and the stock jumped on it. But nobody has put a dollar figure on the channel, and the valuation already assumes Shopify wins it."
         }
       ]
     },
     "GOOGL": {
-      "price": 273.71,
-      "change": 0.61,
-      "changePercent": 0.22,
-      "chg": 0.22,
+      "price": 286.87,
+      "change": 11.91,
+      "changePercent": 4.33,
+      "chg": 4.33,
       "history": [
-        282.31,
-        278.22,
         277.02,
         278.47,
         278.96,
@@ -673,11 +671,11 @@
         272.95,
         270.84,
         273.23,
-        273.71
+        273.71,
+        286.73,
+        286.87
       ],
       "sp": [
-        282.31,
-        278.22,
         277.02,
         278.47,
         278.96,
@@ -693,7 +691,9 @@
         272.95,
         270.84,
         273.23,
-        273.71
+        273.71,
+        286.73,
+        286.87
       ],
       "sd": [
         0,
@@ -718,27 +718,25 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "Anthropic delays next-generation AI model training by six weeks, citing safety",
-          "source": "Investing.com",
-          "date": "Nov 30, 2026",
-          "snippet": "Investing.com-- Anthropic is delaying training of its next-generation AI models by at least six weeks, pushing the schedule from November to January, as it prioritizes improvements to model security and alignment."
-        },
-        {
-          "title": "Stock Market Today: Tech Futures Rally But Nvidia Slides Ahead Of Jensen Huang Testimony (Live Coverage)",
+          "title": "Stock Market Today: Dow Up, Nvidia Dips Ahead Of Jensen Huang Testimony; Chip Stocks Pop (Live Coverage)",
           "source": "Investor's Business Daily",
           "date": "Nov 30, 2026",
-          "snippet": "Tech futures rally premarket Monday, but Nvidia stock tumbles ahead of Jensen Huang's congressional testimony."
+          "snippet": "Stock Market Today: The Dow Jones index rises Monday, but Nvidia slips ahead of Jensen Huang's congressional testimony. Chip plays pop."
+        },
+        {
+          "title": "Wall Street\u2019s AI Borrowing Binge Looks Like the Telecom Boom. Here\u2019s How That One Ended.",
+          "source": "24/7 Wall St.",
+          "date": "Nov 30, 2026",
+          "snippet": "AI borrowing has jumped fivefold since 2023, and the last time companies took on debt this fast to build ahead of demand, the lenders collected first. Which of today's spenders look most like the telecom casualties, and which have the cash to survive?"
         }
       ]
     },
     "CCL": {
-      "price": 28.01,
-      "change": 0.01,
-      "changePercent": 0.04,
-      "chg": 0.04,
+      "price": 28.33,
+      "change": 0.18,
+      "changePercent": 0.64,
+      "chg": 0.64,
       "history": [
-        27.92,
-        27.53,
         27.61,
         28.04,
         28.17,
@@ -754,11 +752,11 @@
         27.99,
         27.92,
         28.08,
-        28.01
+        28.01,
+        28.28,
+        28.33
       ],
       "sp": [
-        27.92,
-        27.53,
         27.61,
         28.04,
         28.17,
@@ -774,7 +772,9 @@
         27.99,
         27.92,
         28.08,
-        28.01
+        28.01,
+        28.28,
+        28.33
       ],
       "sd": [
         0,
@@ -813,13 +813,11 @@
       ]
     },
     "SCLX": {
-      "price": 0.85,
-      "change": 0.21,
-      "changePercent": 32.56,
-      "chg": 32.56,
+      "price": 0.96,
+      "change": 0.05,
+      "changePercent": 5.5,
+      "chg": 5.5,
       "history": [
-        0.61,
-        0.61,
         0.58,
         0.59,
         0.6,
@@ -835,11 +833,11 @@
         0.65,
         0.71,
         0.75,
-        0.85
+        0.85,
+        0.94,
+        0.96
       ],
       "sp": [
-        0.61,
-        0.61,
         0.58,
         0.59,
         0.6,
@@ -855,7 +853,9 @@
         0.65,
         0.71,
         0.75,
-        0.85
+        0.85,
+        0.94,
+        0.96
       ],
       "sd": [
         0,
