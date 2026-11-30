@@ -1,14 +1,13 @@
 {
-  "updatedAt": "2026-11-30T16:56:12.444735+00:00",
-  "updated": "2026-11-30T16:56:12.444744+00:00",
+  "updatedAt": "2026-11-30T17:59:06.399301+00:00",
+  "updated": "2026-11-30T17:59:06.399309+00:00",
   "quotes": {
     "AAPL": {
-      "price": 352.55,
-      "change": -5.99,
-      "changePercent": -1.67,
-      "chg": -1.67,
+      "price": 354.92,
+      "change": -3.62,
+      "changePercent": -1.01,
+      "chg": -1.01,
       "history": [
-        352.9,
         353.22,
         352.65,
         351.88,
@@ -25,10 +24,10 @@
         357.99,
         356.14,
         353.97,
-        352.55
+        353.24,
+        354.92
       ],
       "sp": [
-        352.9,
         353.22,
         352.65,
         351.88,
@@ -45,7 +44,8 @@
         357.99,
         356.14,
         353.97,
-        352.55
+        353.24,
+        354.92
       ],
       "sd": [
         0,
@@ -84,12 +84,11 @@
       ]
     },
     "CSCO": {
-      "price": 97.71,
-      "change": 0.67,
-      "changePercent": 0.69,
-      "chg": 0.69,
+      "price": 98.27,
+      "change": 1.23,
+      "changePercent": 1.27,
+      "chg": 1.27,
       "history": [
-        93.2,
         94.18,
         94.29,
         93.83,
@@ -106,10 +105,10 @@
         96.46,
         97.37,
         97.56,
-        97.71
+        97.8,
+        98.27
       ],
       "sp": [
-        93.2,
         94.18,
         94.29,
         93.83,
@@ -126,7 +125,8 @@
         96.46,
         97.37,
         97.56,
-        97.71
+        97.8,
+        98.27
       ],
       "sd": [
         0,
@@ -165,12 +165,11 @@
       ]
     },
     "COF": {
-      "price": 185.21,
-      "change": 0.28,
-      "changePercent": 0.15,
-      "chg": 0.15,
+      "price": 185.57,
+      "change": 0.64,
+      "changePercent": 0.35,
+      "chg": 0.35,
       "history": [
-        182.66,
         182.77,
         181.9,
         181.14,
@@ -187,10 +186,10 @@
         185.55,
         184.46,
         184.69,
-        185.21
+        185.18,
+        185.57
       ],
       "sp": [
-        182.66,
         182.77,
         181.9,
         181.14,
@@ -207,7 +206,8 @@
         185.55,
         184.46,
         184.69,
-        185.21
+        185.18,
+        185.57
       ],
       "sd": [
         0,
@@ -246,12 +246,11 @@
       ]
     },
     "SCHD": {
-      "price": 35.45,
-      "change": -0.22,
-      "changePercent": -0.62,
-      "chg": -0.62,
+      "price": 35.56,
+      "change": -0.11,
+      "changePercent": -0.31,
+      "chg": -0.31,
       "history": [
-        34.9,
         34.95,
         34.96,
         34.87,
@@ -268,10 +267,10 @@
         35.65,
         35.46,
         35.45,
-        35.45
+        35.44,
+        35.56
       ],
       "sp": [
-        34.9,
         34.95,
         34.96,
         34.87,
@@ -288,7 +287,8 @@
         35.65,
         35.46,
         35.45,
-        35.45
+        35.44,
+        35.56
       ],
       "sd": [
         0,
@@ -327,12 +327,11 @@
       ]
     },
     "KO": {
-      "price": 96.1,
-      "change": -1.3,
-      "changePercent": -1.33,
-      "chg": -1.33,
+      "price": 96.22,
+      "change": -1.18,
+      "changePercent": -1.21,
+      "chg": -1.21,
       "history": [
-        97.98,
         97.93,
         97.81,
         97.72,
@@ -349,10 +348,10 @@
         97.6,
         96.4,
         96.36,
-        96.1
+        95.93,
+        96.22
       ],
       "sp": [
-        97.98,
         97.93,
         97.81,
         97.72,
@@ -369,7 +368,8 @@
         97.6,
         96.4,
         96.36,
-        96.1
+        95.93,
+        96.22
       ],
       "sd": [
         0,
@@ -393,27 +393,26 @@
       ],
       "anchorReturn": null,
       "headlines": [
+        {
+          "title": "Jensen Huang heads to Capitol Hill as Lisa Su stacks wins",
+          "source": "Yahoo Finance Video",
+          "date": "Nov 30, 2026",
+          "snippet": "Sozzi Unleashed host Brian Sozzi kicks off the last trading day of a brutal November with the Nasdaq on pace for its worst November since 2008, and lays out what to watch as Jensen Huang testifies before lawmakers this week, from the stock's reaction to Huang taking it on the chin."
+        },
         {
           "title": "Acorns CEO: Cash isn't safe. The real risk is not investing",
           "source": "Yahoo Finance Video",
           "date": "Nov 30, 2026",
           "snippet": "Acorns CEO Noah Kerner explains to Yahoo Finance Executive Editor Brian Sozzi why holding cash is quietly costing you, and why he considers not investing as one of the biggest financial risks."
-        },
-        {
-          "title": "Acorns CEO: You should get to decide where your tax dollars go",
-          "source": "Yahoo Finance Video",
-          "date": "Nov 30, 2026",
-          "snippet": "Acorns CEO Noah Kerner explains his bold new startup, Accountable, to Yahoo Finance Executive Editor Brian Sozzi, which shows Americans exactly what their tax dollars fund and eventually lets them direct where that money goes."
         }
       ]
     },
     "MSFT": {
-      "price": 490.55,
-      "change": -2.3,
-      "changePercent": -0.47,
-      "chg": -0.47,
+      "price": 492.42,
+      "change": -0.43,
+      "changePercent": -0.09,
+      "chg": -0.09,
       "history": [
-        500.99,
         496.7,
         494.62,
         493.9,
@@ -430,10 +429,10 @@
         491.66,
         494.13,
         491.71,
-        490.55
+        490.79,
+        492.42
       ],
       "sp": [
-        500.99,
         496.7,
         494.62,
         493.9,
@@ -450,7 +449,8 @@
         491.66,
         494.13,
         491.71,
-        490.55
+        490.79,
+        492.42
       ],
       "sd": [
         0,
@@ -474,64 +474,64 @@
       ],
       "anchorReturn": null,
       "headlines": [
+        {
+          "title": "Jensen Huang heads to Capitol Hill as Lisa Su stacks wins",
+          "source": "Yahoo Finance Video",
+          "date": "Nov 30, 2026",
+          "snippet": "Sozzi Unleashed host Brian Sozzi kicks off the last trading day of a brutal November with the Nasdaq on pace for its worst November since 2008, and lays out what to watch as Jensen Huang testifies before lawmakers this week, from the stock's reaction to Huang taking it on the chin."
+        },
         {
           "title": "Amazon takes aim at Microsoft and Nvidia as its cloud conference kicks off",
           "source": "Yahoo Finance",
           "date": "Nov 30, 2026",
           "snippet": "Amazon unveiled new office apps Monday to compete with Microsoft and Google as its annual cloud conference kicked off in Las Vegas."
-        },
-        {
-          "title": "Cyber Monday and the fight inside the White House over Nvidia",
-          "source": "Yahoo Finance Video",
-          "date": "Nov 30, 2026",
-          "snippet": "The 8:30 hosts Julie Hyman, Jake Conley, and Pras Subramanian discuss reports of a rift inside the White House over Jensen Huang's reinstatement, with Secretary of State Marco Rubio reportedly learning of it from Nvidia's press release, and the succession questions Huang will face in his testimony this week."
         }
       ]
     },
     "NVDA": {
-      "price": 151.04,
-      "change": 0.55,
-      "changePercent": 0.37,
-      "chg": 0.37,
+      "price": 151.74,
+      "change": 1.25,
+      "changePercent": 0.83,
+      "chg": 0.83,
       "history": [
-        153.83,
         153.48,
         153.23,
         152.79,
-        155.48,
+        155.47,
         143.28,
         142.11,
         143.77,
         147.46,
         148.08,
         148.18,
-        149.27,
+        149.29,
         146.97,
         148.77,
         149.35,
         148.32,
         149.71,
-        151.04
+        152.01,
+        151.74
       ],
       "sp": [
-        153.83,
         153.48,
         153.23,
         152.79,
-        155.48,
+        155.47,
         143.28,
         142.11,
         143.77,
         147.46,
         148.08,
         148.18,
-        149.27,
+        149.29,
         146.97,
         148.77,
         149.35,
         148.32,
         149.71,
-        151.04
+        152.01,
+        151.74
       ],
       "sd": [
         0,
@@ -556,26 +556,25 @@
       "anchorReturn": null,
       "headlines": [
         {
+          "title": "Memory chip stocks Micron, SK Hynix, and Sandisk extend gains ahead of Nvidia's Huang hearings",
+          "source": "Yahoo Finance",
+          "date": "Nov 30, 2026",
+          "snippet": "Chip stocks rallied without the participation of Nvidia on Monday."
+        },
+        {
           "title": "What lawmakers say they'll ask Jensen Huang during his appearances this week",
           "source": "Yahoo Finance",
           "date": "Nov 30, 2026",
           "snippet": "Jensen Huang could face questions from over 100 lawmakers this week as he faces four congressional committees across two days of testimony."
-        },
-        {
-          "title": "Wall Street goes Cyber Monday shopping for chip stocks \u2014 just not Nvidia",
-          "source": "Yahoo Finance",
-          "date": "Nov 30, 2026",
-          "snippet": "A week after the S&P 500's best week since April 2025, bargain hunters went back to the chip aisle on the last day of November, scooping up memory makers and Broadcom and walking right past Nvidia."
         }
       ]
     },
     "UAL": {
-      "price": 107.7,
-      "change": -0.39,
-      "changePercent": -0.36,
-      "chg": -0.36,
+      "price": 108.3,
+      "change": 0.21,
+      "changePercent": 0.19,
+      "chg": 0.19,
       "history": [
-        107.46,
         107.49,
         107.54,
         107.07,
@@ -592,10 +591,10 @@
         107.97,
         106.36,
         106.87,
-        107.7
+        107.61,
+        108.3
       ],
       "sp": [
-        107.46,
         107.49,
         107.54,
         107.07,
@@ -612,7 +611,8 @@
         107.97,
         106.36,
         106.87,
-        107.7
+        107.61,
+        108.3
       ],
       "sd": [
         0,
@@ -651,12 +651,11 @@
       ]
     },
     "GOOGL": {
-      "price": 291.36,
-      "change": 16.4,
-      "changePercent": 5.96,
-      "chg": 5.96,
+      "price": 292.28,
+      "change": 17.32,
+      "changePercent": 6.3,
+      "chg": 6.3,
       "history": [
-        278.47,
         278.96,
         278.68,
         277.37,
@@ -667,16 +666,16 @@
         271.23,
         273.04,
         272.1,
-        272.98,
+        272.95,
         270.84,
         273.23,
         273.71,
         286.73,
         289.54,
-        291.36
+        291.38,
+        292.28
       ],
       "sp": [
-        278.47,
         278.96,
         278.68,
         277.37,
@@ -687,13 +686,14 @@
         271.23,
         273.04,
         272.1,
-        272.98,
+        272.95,
         270.84,
         273.23,
         273.71,
         286.73,
         289.54,
-        291.36
+        291.38,
+        292.28
       ],
       "sd": [
         0,
@@ -718,26 +718,25 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "Microsoft Has Grown Its Dividend Over 650% Since 2009. These 3 Tech Stocks Keep Paying More",
-          "source": "24/7 Wall St.",
+          "title": "Google stock jumps amid plan to make Search a 'personal knowledge agent'",
+          "source": "Yahoo Finance",
           "date": "Nov 30, 2026",
-          "snippet": "Their yields look too small to matter, yet three megacap tech giants quietly pour cash back to shareholders while AI spending threatens to squeeze the budget. Which one has the safest payout, and which one is stretching?"
+          "snippet": "Google stock was outpacing the rest of the \"Magnificent Seven\" on Monday as tech stocks rebounded."
         },
         {
-          "title": "Market Chatter: Google DeepMind Credits Recursive Self-Improvement for Recent AI Advances",
-          "source": "MT Newswires",
+          "title": "Alphabet Stocks Climb 2.57% as Musk Says Google Wants More SpaceX Compute",
+          "source": "GuruFocus.com",
           "date": "Nov 30, 2026",
-          "snippet": "Alphabet's (GOOG, GOOGL) Google DeepMind has attributed its recent advances in AI capabilities and f"
+          "snippet": "Google already pays SpaceX $920 million a month for roughly 110,000 Nvidia GPUs, and wants more capacity."
         }
       ]
     },
     "CCL": {
-      "price": 28.42,
-      "change": 0.27,
-      "changePercent": 0.96,
-      "chg": 0.96,
+      "price": 28.48,
+      "change": 0.33,
+      "changePercent": 1.17,
+      "chg": 1.17,
       "history": [
-        28.04,
         28.17,
         28.26,
         28.16,
@@ -754,10 +753,10 @@
         28.01,
         28.28,
         28.38,
-        28.42
+        28.35,
+        28.48
       ],
       "sp": [
-        28.04,
         28.17,
         28.26,
         28.16,
@@ -774,7 +773,8 @@
         28.01,
         28.28,
         28.38,
-        28.42
+        28.35,
+        28.48
       ],
       "sd": [
         0,
@@ -813,10 +813,10 @@
       ]
     },
     "SCLX": {
-      "price": 0.85,
-      "change": -0.06,
-      "changePercent": -6.6,
-      "chg": -6.6,
+      "price": 0.88,
+      "change": -0.03,
+      "changePercent": -3.3,
+      "chg": -3.3,
       "history": [
         0.59,
         0.6,
@@ -835,7 +835,7 @@
         0.85,
         0.94,
         0.83,
-        0.85
+        0.88
       ],
       "sp": [
         0.59,
@@ -855,7 +855,7 @@
         0.85,
         0.94,
         0.83,
-        0.85
+        0.88
       ],
       "sd": [
         0,
