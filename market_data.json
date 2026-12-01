@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-01T20:58:10.925022+00:00",
-  "updated": "2026-12-01T20:58:10.925030+00:00",
+  "updatedAt": "2026-12-01T22:41:08.284831+00:00",
+  "updated": "2026-12-01T22:41:08.284840+00:00",
   "quotes": {
     "AAPL": {
-      "price": 351.01,
-      "change": -2.99,
-      "changePercent": -0.84,
-      "chg": -0.84,
+      "price": 351.21,
+      "change": -2.79,
+      "changePercent": -0.79,
+      "chg": -0.79,
       "history": [
         355.45,
         358.42,
@@ -25,7 +25,7 @@
         349.92,
         351.06,
         350.88,
-        351.01
+        351.21
       ],
       "sp": [
         355.45,
@@ -45,7 +45,7 @@
         349.92,
         351.06,
         350.88,
-        351.01
+        351.21
       ],
       "sd": [
         0,
@@ -70,16 +70,16 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "Nvidia, Broadcom lead $500 billion rally as chips head for best start to December in nearly 30 years",
-          "source": "Yahoo Finance",
+          "title": "AI Will \u201cRoot Around the App Store,\u201d Predicts Leopold Aschenbrenner. That\u2019s a Risk for Apple Near All-Time Highs",
+          "source": "TIKR",
           "date": "Dec 01, 2026",
-          "snippet": "Chipmakers just had one of their strongest December openers on record, but history says the first day isn't the whole story."
+          "snippet": "Key TakeawaysLeopold Aschenbrenner\u2019s leaked investor letter argues that AI agents will bypass Apple\u2019s App Store and the fees Apple collects there. Agents probably won\u2019t pull people off the iPhone soon, but a smaller App Store cut would still hurt the stock."
         },
         {
-          "title": "Lionsgate, Stock Of The Day, Flirts With Breakout On Earnings, Movie Momentum",
-          "source": "Investor's Business Daily",
+          "title": "Apple vs. ASML Holding: Apple Generates More Than 10 Times ASML's Revenue. But Which Tech Giant Is Growing Faster?",
+          "source": "Motley Fool",
           "date": "Dec 01, 2026",
-          "snippet": "Lionsgate Studios' latest Hunger Games film is leading the box office after the summer hit \"Michael.\" LION stock is flirting with a breakout."
+          "snippet": "Apple's quarterly revenue has outpaced ASML Holding's across the last eight quarters, though the gap is narrowing as chipmaker orders recover."
         }
       ]
     },
@@ -151,7 +151,7 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "Stock Market Today: Dow Up As Amazon Unveils Open AI model; This Leisure Play Clears Entry (Live Coverage)",
+          "title": "Stock Market Today: Dow Up, Nvidia Pops As Jensen Huang Says This; AI Play Offers Entry",
           "source": "Investor's Business Daily",
           "date": "Dec 01, 2026",
           "snippet": "Stock Market Today: The Dow Jones index gains Tuesday. Nvidia rises as Jensen Huang speaks on Capitol Hill. Amazon makes an AI move."
@@ -165,10 +165,10 @@
       ]
     },
     "COF": {
-      "price": 182.68,
-      "change": -1.19,
-      "changePercent": -0.65,
-      "chg": -0.65,
+      "price": 182.55,
+      "change": -1.32,
+      "changePercent": -0.72,
+      "chg": -0.72,
       "history": [
         182.62,
         185.47,
@@ -187,7 +187,7 @@
         183.89,
         183.93,
         182.86,
-        182.68
+        182.55
       ],
       "sp": [
         182.62,
@@ -207,7 +207,7 @@
         183.89,
         183.93,
         182.86,
-        182.68
+        182.55
       ],
       "sd": [
         0,
@@ -246,10 +246,10 @@
       ]
     },
     "SCHD": {
-      "price": 35.33,
-      "change": -0.11,
-      "changePercent": -0.31,
-      "chg": -0.31,
+      "price": 35.34,
+      "change": -0.1,
+      "changePercent": -0.28,
+      "chg": -0.28,
       "history": [
         35.27,
         35.58,
@@ -268,7 +268,7 @@
         35.38,
         35.35,
         35.31,
-        35.33
+        35.34
       ],
       "sp": [
         35.27,
@@ -288,7 +288,7 @@
         35.38,
         35.35,
         35.31,
-        35.33
+        35.34
       ],
       "sd": [
         0,
@@ -313,16 +313,16 @@
       "anchorReturn": null,
       "headlines": [
         {
+          "title": "If You'd Invested $5,000 in SCHD 10 Years Ago, Here's What You'd Have in Passive Income",
+          "source": "Motley Fool",
+          "date": "Dec 01, 2026",
+          "snippet": "SCHD generated stable, income-driven gains over the past decade."
+        },
+        {
           "title": "Two 62-Year-Olds Will Retire With $800,000 Each. One Will Collect About $2,100 a Month and the Other More Than Twice That. Three Funds Explain the Gap",
           "source": "24/7 Wall St.",
           "date": "Dec 01, 2026",
           "snippet": "Same age, same $800,000, wildly different first deposits. The bigger check comes with hidden costs that quietly eat at growth, taxes, and purchasing power, and the smaller one has a surprising way of fighting back over time."
-        },
-        {
-          "title": "The iShares Dividend ETF That Has Outrun SCHD Without the Fan Club",
-          "source": "24/7 Wall St.",
-          "date": "Dec 01, 2026",
-          "snippet": "Most income investors never look past SCHD, yet a lesser-known iShares fund has quietly beaten it while charging less. Before you switch, find out what it owns, why almost nobody trades it, and the cash-flow catch that could cost retirees."
         }
       ]
     },
@@ -394,24 +394,24 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "Fund manager issues stark warning to investors fleeing AI stocks",
-          "source": "TheStreet",
-          "date": "Dec 01, 2026",
-          "snippet": "Argent Capital Management\u2019s Jed Ellerbroek sees a troubling trend on Wall Street and shares his favorite stocks to buy amid the market turmoil."
-        },
-        {
-          "title": "How to Generate $7,800 a Month in Safe Dividend Income Without Yield Traps",
+          "title": "Coke, Pepsi and Dr Pepper Are in Every Fridge, and $90,000 Across These 3 Soft Drink Giants Pays More Than $2,600 a Year",
           "source": "24/7 Wall St.",
           "date": "Dec 01, 2026",
-          "snippet": "A couple in their early 60s has $2.5 million and a monthly income target that a basket of blue-chip dividend payers cannot quite reach. Chasing 10% yields looks like the shortcut, but a smarter fix may keep the tax bill near zero."
+          "snippet": "One of these three soft drink giants pays nearly twice the yield of its rival, but its dividend leaves almost no cushion. Another faces a corporate split that could carve its payout in two. Which one tempts income investors most?"
+        },
+        {
+          "title": "If You'd Invested $5,000 in SCHD 10 Years Ago, Here's What You'd Have in Passive Income",
+          "source": "Motley Fool",
+          "date": "Dec 01, 2026",
+          "snippet": "SCHD generated stable, income-driven gains over the past decade."
         }
       ]
     },
     "MSFT": {
-      "price": 475.22,
-      "change": -11.98,
-      "changePercent": -2.46,
-      "chg": -2.46,
+      "price": 475.56,
+      "change": -11.64,
+      "changePercent": -2.39,
+      "chg": -2.39,
       "history": [
         489.75,
         490.36,
@@ -430,7 +430,7 @@
         475.57,
         476.95,
         476.64,
-        475.22
+        475.56
       ],
       "sp": [
         489.75,
@@ -450,7 +450,7 @@
         475.57,
         476.95,
         476.64,
-        475.22
+        475.56
       ],
       "sd": [
         0,
@@ -481,20 +481,20 @@
           "snippet": "With Jensen Huang on Capitol Hill answering for his ties to alleged Chinese asset Alice Wong, Barron's markets reporter Jacob Sonenshine joins Yahoo Finance's Pras Subramanian and the 8:30 team to lay out the real risks to Nvidia shareholders, why a basket of chip stocks beats betting the farm on one name, whether a Santa rally is coming after a rough November, and what it's actually like to ride in a Tesla Cybercab with no steering wheel."
         },
         {
-          "title": "Stock Market Today: Dow Up As Amazon Unveils Open AI model; This Leisure Play Clears Entry (Live Coverage)",
-          "source": "Investor's Business Daily",
+          "title": "Nvidia is playing nice with Washington: Microsoft shows the risk",
+          "source": "Yahoo Finance Video",
           "date": "Dec 01, 2026",
-          "snippet": "Stock Market Today: The Dow Jones index gains Tuesday. Nvidia rises as Jensen Huang speaks on Capitol Hill. Amazon makes an AI move."
+          "snippet": "While Jensen Huang apologizes to lawmakers on Capitol Hill, Nvidia is doing something it rarely does: playing nice. For the first time since 2009, Huang skipped the GTC stage, and the company used the spotlight to announce a partnership with Cerebras, a rival it has spent years trying to crush. Deirdre Bosa breaks down why a hyper-aggressive company suddenly on defense could be the real risk for investors, how Microsoft lost a decade after surviving its own Washington fight, and whether the Cerebras deal, with no financial terms, no benchmarks, and no purchase commitments, is real strategy or just optics."
         }
       ]
     },
     "NVDA": {
-      "price": 156.38,
-      "change": 3.83,
-      "changePercent": 2.51,
-      "chg": 2.51,
+      "price": 156.63,
+      "change": 4.08,
+      "changePercent": 2.67,
+      "chg": 2.67,
       "history": [
-        149.27,
+        149.29,
         146.97,
         148.77,
         149.35,
@@ -505,16 +505,16 @@
         150.79,
         150.1,
         152.37,
-        157.25,
+        157.24,
         157.62,
         157.25,
         156.65,
         156.94,
         157.06,
-        156.38
+        156.63
       ],
       "sp": [
-        149.27,
+        149.29,
         146.97,
         148.77,
         149.35,
@@ -525,13 +525,13 @@
         150.79,
         150.1,
         152.37,
-        157.25,
+        157.24,
         157.62,
         157.25,
         156.65,
         156.94,
         157.06,
-        156.38
+        156.63
       ],
       "sd": [
         0,
@@ -556,24 +556,24 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "Nvidia, Broadcom lead $500 billion rally as chips head for best start to December in nearly 30 years",
-          "source": "Yahoo Finance",
+          "title": "Nvidia can't have it both ways: Fmr. Trump official weighs in on Jensen Huang hearing",
+          "source": "Yahoo Finance Video",
           "date": "Dec 01, 2026",
-          "snippet": "Chipmakers just had one of their strongest December openers on record, but history says the first day isn't the whole story."
+          "snippet": "The Kissel Group CEO Mary Kissel joins Deirdre Bosa for a conversation about why Nvidia (NVDA) may not have had various measures in place to enforce export controls and indirect chip sales to China.\n\nKissel was the senior adviser to the Secretary of State under President Trump's first term."
         },
         {
-          "title": "The billionaire founder discount is real. Just ask Lululemon and Nvidia shareholders.",
-          "source": "Yahoo Finance",
+          "title": "Nvidia plays nice: A closer look at the Cerebras deal, Jensen Huang, & more",
+          "source": "Yahoo Finance Video",
           "date": "Dec 01, 2026",
-          "snippet": "Nvidia and Lululemon have one thing in common right now."
+          "snippet": "Deirdre Bosa takes a closer look at how Nvidia (NVDA) CEO Jensen Huang's approach to lawmakers and chip competitors is shifting now that he's under the microscope."
         }
       ]
     },
     "UAL": {
-      "price": 107.1,
-      "change": 0.31,
-      "changePercent": 0.29,
-      "chg": 0.29,
+      "price": 107.19,
+      "change": 0.4,
+      "changePercent": 0.37,
+      "chg": 0.37,
       "history": [
         104.5,
         106.46,
@@ -592,7 +592,7 @@
         107.22,
         105.37,
         106.1,
-        107.1
+        107.19
       ],
       "sp": [
         104.5,
@@ -612,7 +612,7 @@
         107.22,
         105.37,
         106.1,
-        107.1
+        107.19
       ],
       "sd": [
         0,
@@ -651,12 +651,12 @@
       ]
     },
     "GOOGL": {
-      "price": 300.24,
-      "change": 5.08,
-      "changePercent": 1.72,
-      "chg": 1.72,
+      "price": 299.96,
+      "change": 4.8,
+      "changePercent": 1.63,
+      "chg": 1.63,
       "history": [
-        272.98,
+        272.95,
         270.84,
         273.23,
         273.71,
@@ -673,10 +673,10 @@
         300.54,
         299.68,
         299.51,
-        300.24
+        299.96
       ],
       "sp": [
-        272.98,
+        272.95,
         270.84,
         273.23,
         273.71,
@@ -693,7 +693,7 @@
         300.54,
         299.68,
         299.51,
-        300.24
+        299.96
       ],
       "sd": [
         0,
@@ -724,10 +724,10 @@
           "snippet": "Alphabet stock has two key negatives going against it with one month left in 2026."
         },
         {
-          "title": "Amazon Stock (AMZN) Has a New Moat Taking Shape Beyond Black Friday",
-          "source": "TipRanks",
+          "title": "Nvidia is playing nice with Washington: Microsoft shows the risk",
+          "source": "Yahoo Finance Video",
           "date": "Dec 01, 2026",
-          "snippet": "Amazon (AMZN) stock has a new moat taking shape beyond Black Friday, with custom artificial intelligence (AI) chips strengthening its e-commerce and Amazon Web Services (AWS) business. The stock is up roughly 12.1% year-to-date and remains a Buy heading into the new year. Early data from Black Friday sales show record online spending and steady consumer demand, indicating a strong start to the holiday season. Beyond retail, investors are watching key developments in Amazon\u2019s new AI aspirations a"
+          "snippet": "While Jensen Huang apologizes to lawmakers on Capitol Hill, Nvidia is doing something it rarely does: playing nice. For the first time since 2009, Huang skipped the GTC stage, and the company used the spotlight to announce a partnership with Cerebras, a rival it has spent years trying to crush. Deirdre Bosa breaks down why a hyper-aggressive company suddenly on defense could be the real risk for investors, how Microsoft lost a decade after surviving its own Washington fight, and whether the Cerebras deal, with no financial terms, no benchmarks, and no purchase commitments, is real strategy or just optics."
         }
       ]
     },
@@ -813,10 +813,10 @@
       ]
     },
     "SCLX": {
-      "price": 1.62,
-      "change": 0.66,
-      "changePercent": 68.61,
-      "chg": 68.61,
+      "price": 1.6,
+      "change": 0.64,
+      "changePercent": 66.53,
+      "chg": 66.53,
       "history": [
         0.65,
         0.65,
@@ -835,7 +835,7 @@
         1.35,
         1.43,
         1.5,
-        1.62
+        1.6
       ],
       "sp": [
         0.65,
@@ -855,7 +855,7 @@
         1.35,
         1.43,
         1.5,
-        1.62
+        1.6
       ],
       "sd": [
         0,
