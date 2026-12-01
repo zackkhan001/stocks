@@ -1,15 +1,13 @@
 {
-  "updatedAt": "2026-12-01T14:59:39.071786+00:00",
-  "updated": "2026-12-01T14:59:39.071794+00:00",
+  "updatedAt": "2026-12-01T16:56:11.722677+00:00",
+  "updated": "2026-12-01T16:56:11.722686+00:00",
   "quotes": {
     "AAPL": {
-      "price": 350.37,
-      "change": -3.63,
-      "changePercent": -1.03,
-      "chg": -1.03,
+      "price": 350.87,
+      "change": -3.13,
+      "changePercent": -0.88,
+      "chg": -0.88,
       "history": [
-        346.37,
-        348.08,
         351.35,
         354.81,
         355.44,
@@ -25,11 +23,11 @@
         355.2,
         356.09,
         352.39,
-        350.37
+        350.17,
+        350.81,
+        350.87
       ],
       "sp": [
-        346.37,
-        348.08,
         351.35,
         354.81,
         355.44,
@@ -45,7 +43,9 @@
         355.2,
         356.09,
         352.39,
-        350.37
+        350.17,
+        350.81,
+        350.87
       ],
       "sd": [
         0,
@@ -70,27 +70,25 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "Stock Market Today: Dow Extends Gains As Nvidia Jumps Ahead Of Jensen Huang Hearing (Live Coverage)",
-          "source": "Investor's Business Daily",
+          "title": "Michael Burry bets against Apple, Coca-Cola, JPMorgan and Costco",
+          "source": "Proactive",
           "date": "Dec 01, 2026",
-          "snippet": "The Dow Jones index rises Tuesday, as Nvidia stock jumps ahead of Jensen Huang's congressional hearing."
+          "snippet": "Michael Burry, the investor who gained fame for predicting the 2008 housing market crash, has opened short positions against Apple Inc (NASDAQ:AAPL, XETRA:APC), Coca-Cola Enterprises (NYSE:CCE), JPMorgan Chase & Co (NYSE:JPM, XETRA:CMC) and Costco Wholesale Corporation (NASDAQ:COST,..."
         },
         {
-          "title": "TSMC Is Over 24% Off Its High. I'd Buy the Dip.",
-          "source": "Motley Fool",
+          "title": "The New Tariffs Spare Taiwan\u2019s Chips. What It Means for Taiwan Semiconductor and Apple Stock",
+          "source": "24/7 Wall St.",
           "date": "Dec 01, 2026",
-          "snippet": "The stock has slid, but market share and guidance are both pointing up."
+          "snippet": "Washington's new tariff list skips Taiwan's chips, yet one stock slid nearly 18% in a month while its biggest customer flirts with a record high. A single unannounced rate could decide which of the two pulls ahead."
         }
       ]
     },
     "CSCO": {
-      "price": 99.29,
-      "change": 1.16,
-      "changePercent": 1.18,
-      "chg": 1.18,
+      "price": 100.99,
+      "change": 2.86,
+      "changePercent": 2.91,
+      "chg": 2.91,
       "history": [
-        91.6,
-        91.5,
         92.62,
         93.46,
         94.12,
@@ -106,11 +104,11 @@
         98.14,
         98.07,
         98.06,
-        99.29
+        99.77,
+        100.98,
+        100.99
       ],
       "sp": [
-        91.6,
-        91.5,
         92.62,
         93.46,
         94.12,
@@ -126,7 +124,9 @@
         98.14,
         98.07,
         98.06,
-        99.29
+        99.77,
+        100.98,
+        100.99
       ],
       "sd": [
         0,
@@ -151,27 +151,25 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "ACN Stock Rises 25.6% in Three Months: Here's What You Should Know",
-          "source": "Zacks",
+          "title": "Stock Market Today: Dow Up, Nvidia Jumps As Jensen Huang Says This; Fintech Tests Entry (Live Coverage)",
+          "source": "Investor's Business Daily",
           "date": "Dec 01, 2026",
-          "snippet": "Accenture shares jump 25.6% in three months as AI-led transformation, large deal wins, expanding technology partnerships and acquisitions fuel growth."
+          "snippet": "Stock Market Today: The Dow Jones index rises Tuesday. Nvidia stock jumps as Jensen Huang testifies on Capitol Hill. Chip and energy plays pop."
         },
         {
-          "title": "Cisco launches Splunk SecOps security operations solution on AWS",
-          "source": "Verdict",
+          "title": "4 Debt-Free Tech Stocks Paying Reliable Passive Income Right Now",
+          "source": "24/7 Wall St.",
           "date": "Dec 01, 2026",
-          "snippet": "The security solution aims to support threat detection, investigation and response within AWS environments."
+          "snippet": "Traders bet the Fed will hike rates in December, and retirees living on dividends face a new test: who funds the payout when borrowing gets pricier? Four tech giants write their checks from cash flow alone, and rising rates may even help them."
         }
       ]
     },
     "COF": {
-      "price": 185.68,
-      "change": 1.81,
-      "changePercent": 0.98,
-      "chg": 0.98,
+      "price": 184.6,
+      "change": 0.73,
+      "changePercent": 0.4,
+      "chg": 0.4,
       "history": [
-        177.08,
-        178.72,
         180.46,
         182.64,
         183.0,
@@ -187,11 +185,11 @@
         185.05,
         184.92,
         183.89,
-        185.68
+        184.84,
+        184.39,
+        184.6
       ],
       "sp": [
-        177.08,
-        178.72,
         180.46,
         182.64,
         183.0,
@@ -207,7 +205,9 @@
         185.05,
         184.92,
         183.89,
-        185.68
+        184.84,
+        184.39,
+        184.6
       ],
       "sd": [
         0,
@@ -246,13 +246,11 @@
       ]
     },
     "SCHD": {
-      "price": 35.42,
-      "change": -0.02,
-      "changePercent": -0.06,
-      "chg": -0.06,
+      "price": 35.48,
+      "change": 0.04,
+      "changePercent": 0.11,
+      "chg": 0.11,
       "history": [
-        34.85,
-        34.92,
         35.17,
         35.38,
         35.4,
@@ -268,11 +266,11 @@
         35.51,
         35.55,
         35.43,
-        35.42
+        35.4,
+        35.46,
+        35.48
       ],
       "sp": [
-        34.85,
-        34.92,
         35.17,
         35.38,
         35.4,
@@ -288,7 +286,9 @@
         35.51,
         35.55,
         35.43,
-        35.42
+        35.4,
+        35.46,
+        35.48
       ],
       "sd": [
         0,
@@ -312,28 +312,26 @@
       ],
       "anchorReturn": null,
       "headlines": [
+        {
+          "title": "He Built a $4,800 Monthly Paycheck with SCHD, JEPQ, and O. Then April Arrived.",
+          "source": "24/7 Wall St.",
+          "date": "Dec 01, 2026",
+          "snippet": "Dan's three income funds paid like clockwork, but his brokerage never withheld a dime of tax. His accountant's April warning exposed a hidden difference in how each fund gets taxed, and a fix that starts with where he holds them."
+        },
         {
           "title": "Got $1,000? This Dividend ETF Hit a New High While the S&P 500 Slid Into a Correction.",
           "source": "Motley Fool",
           "date": "Dec 01, 2026",
           "snippet": "While the S&P 500 recently fell 10%, this big dividend fund kept climbing."
-        },
-        {
-          "title": "At a 4% Yield, $6,000 a Month Takes $1.8 Million. At 7%, It Takes $1.03 Million. Here\u2019s What the Shortcut Costs",
-          "source": "24/7 Wall St.",
-          "date": "Dec 01, 2026",
-          "snippet": "Chasing a 7% yield means saving $770,000 less, and that math feels like a gift. One small position in the portfolio quietly does most of the work, and five years of real results show what it did to the rest."
         }
       ]
     },
     "KO": {
-      "price": 94.93,
-      "change": -1.01,
-      "changePercent": -1.05,
-      "chg": -1.05,
+      "price": 94.6,
+      "change": -1.34,
+      "changePercent": -1.4,
+      "chg": -1.4,
       "history": [
-        97.84,
-        98.11,
         98.32,
         98.49,
         98.36,
@@ -349,11 +347,11 @@
         96.38,
         96.59,
         95.97,
-        94.93
+        94.66,
+        94.5,
+        94.6
       ],
       "sp": [
-        97.84,
-        98.11,
         98.32,
         98.49,
         98.36,
@@ -369,7 +367,9 @@
         96.38,
         96.59,
         95.97,
-        94.93
+        94.66,
+        94.5,
+        94.6
       ],
       "sd": [
         0,
@@ -394,27 +394,25 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "Stock Market Today: Dow Extends Gains As Nvidia Jumps Ahead Of Jensen Huang Hearing (Live Coverage)",
-          "source": "Investor's Business Daily",
+          "title": "Michael Burry bets against Apple, Coca-Cola, JPMorgan and Costco",
+          "source": "Proactive",
           "date": "Dec 01, 2026",
-          "snippet": "The Dow Jones index rises Tuesday, as Nvidia stock jumps ahead of Jensen Huang's congressional hearing."
+          "snippet": "Michael Burry, the investor who gained fame for predicting the 2008 housing market crash, has opened short positions against Apple Inc (NASDAQ:AAPL, XETRA:APC), Coca-Cola Enterprises (NYSE:CCE), JPMorgan Chase & Co (NYSE:JPM, XETRA:CMC) and Costco Wholesale Corporation (NASDAQ:COST,..."
         },
         {
-          "title": "At a 4% Yield, $6,000 a Month Takes $1.8 Million. At 7%, It Takes $1.03 Million. Here\u2019s What the Shortcut Costs",
+          "title": "Coca-Cola Is Knocking on $100. Here\u2019s What Wall Street Thinks Happens Next.",
           "source": "24/7 Wall St.",
           "date": "Dec 01, 2026",
-          "snippet": "Chasing a 7% yield means saving $770,000 less, and that math feels like a gift. One small position in the portfolio quietly does most of the work, and five years of real results show what it did to the rest."
+          "snippet": "Analysts keep raising estimates and Coca-Cola keeps beating them, yet Michael Burry is betting against the stock. Two checkpoints will decide whether the rally clears its 52-week high or stalls just short of a famous round number."
         }
       ]
     },
     "MSFT": {
-      "price": 481.88,
-      "change": -5.32,
-      "changePercent": -1.09,
-      "chg": -1.09,
+      "price": 474.6,
+      "change": -12.6,
+      "changePercent": -2.59,
+      "chg": -2.59,
       "history": [
-        479.16,
-        480.69,
         485.1,
         489.93,
         492.99,
@@ -430,11 +428,11 @@
         487.2,
         488.22,
         486.11,
-        481.88
+        478.09,
+        477.82,
+        474.6
       ],
       "sp": [
-        479.16,
-        480.69,
         485.1,
         489.93,
         492.99,
@@ -450,7 +448,9 @@
         487.2,
         488.22,
         486.11,
-        481.88
+        478.09,
+        477.82,
+        474.6
       ],
       "sd": [
         0,
@@ -475,27 +475,25 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "Robinhood, Coinbase Surge As Bitcoin Dodges Anthropic Bullet",
+          "title": "Stock Market Today: Dow Up, Nvidia Jumps As Jensen Huang Says This; Fintech Tests Entry (Live Coverage)",
           "source": "Investor's Business Daily",
           "date": "Dec 01, 2026",
-          "snippet": "Anthropic's cryptography breakthrough won't imperil cryptocurrencies."
+          "snippet": "Stock Market Today: The Dow Jones index rises Tuesday. Nvidia stock jumps as Jensen Huang testifies on Capitol Hill. Chip and energy plays pop."
         },
         {
-          "title": "Docusign Stock Rallies 40% in 6 Months: Key Takeaways for Investors",
-          "source": "Zacks",
+          "title": "The New Tariffs Spare Taiwan\u2019s Chips. What It Means for Taiwan Semiconductor and Apple Stock",
+          "source": "24/7 Wall St.",
           "date": "Dec 01, 2026",
-          "snippet": "DOCU's accelerating IAM adoption, AI-driven innovation, expanding enterprise customer base and robust profitability strengthen its long-term growth prospects."
+          "snippet": "Washington's new tariff list skips Taiwan's chips, yet one stock slid nearly 18% in a month while its biggest customer flirts with a record high. A single unannounced rate could decide which of the two pulls ahead."
         }
       ]
     },
     "NVDA": {
-      "price": 159.63,
-      "change": 7.08,
-      "changePercent": 4.64,
-      "chg": 4.64,
+      "price": 157.62,
+      "change": 5.07,
+      "changePercent": 3.32,
+      "chg": 3.32,
       "history": [
-        143.28,
-        142.11,
         143.77,
         147.46,
         148.08,
@@ -511,11 +509,11 @@
         150.79,
         150.1,
         152.37,
-        159.63
+        157.24,
+        157.62,
+        157.62
       ],
       "sp": [
-        143.28,
-        142.11,
         143.77,
         147.46,
         148.08,
@@ -531,7 +529,9 @@
         150.79,
         150.1,
         152.37,
-        159.63
+        157.24,
+        157.62,
+        157.62
       ],
       "sd": [
         0,
@@ -556,27 +556,25 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "Nvidia CEO Jensen Huang testifies as company's GTC event kicks off in DC",
+          "title": "Lawmakers say they want more detail from Huang as his Washington hearing gets underway",
+          "source": "Yahoo Finance",
+          "date": "Dec 01, 2026",
+          "snippet": "Jensen Huang is currently testifying before lawmakers, and both Republicans and Democrats have signaled they want significantly more detail from the Nvidia CEO than he offered in his opening statement."
+        },
+        {
+          "title": "Nvidia CEO testifies live updates: Jensen Huang testifies as company's GTC event kicks off in DC",
           "source": "Yahoo Finance",
           "date": "Dec 01, 2026",
           "snippet": "Nvidia CEO Jensen Huang testifies before Congress."
-        },
-        {
-          "title": "Nvidia stock leads tech sector higher as Congress questions Jensen Huang: AlphaCheck",
-          "source": "Yahoo Finance",
-          "date": "Dec 01, 2026",
-          "snippet": "Tech stocks rose on Tuesday, but the rest of the market was mixed."
         }
       ]
     },
     "UAL": {
-      "price": 106.6,
-      "change": -0.19,
-      "changePercent": -0.18,
-      "chg": -0.18,
+      "price": 106.98,
+      "change": 0.19,
+      "changePercent": 0.18,
+      "chg": 0.18,
       "history": [
-        102.16,
-        102.22,
         103.65,
         104.61,
         105.12,
@@ -592,11 +590,11 @@
         107.12,
         107.14,
         106.75,
-        106.6
+        106.3,
+        107.49,
+        106.98
       ],
       "sp": [
-        102.16,
-        102.22,
         103.65,
         104.61,
         105.12,
@@ -612,7 +610,9 @@
         107.12,
         107.14,
         106.75,
-        106.6
+        106.3,
+        107.49,
+        106.98
       ],
       "sd": [
         0,
@@ -636,28 +636,26 @@
       ],
       "anchorReturn": null,
       "headlines": [
+        {
+          "title": "Stanley Druckenmiller and 6 Other Big Funds Sold Delta Air Lines Last Quarter, While 7 Bought. Who\u2019s Right?",
+          "source": "TIKR",
+          "date": "Dec 01, 2026",
+          "snippet": "Key TakeawaysOf the 460 big funds that have filed 13Fs for the quarter ended Sept. 30, 7 bought Delta Air Lines and 7 sold, and Stanley Druckenmiller\u2019s Duquesne Family Office sold its whole stake."
+        },
         {
           "title": "GE Gains From Solid Traction in Commercial Engines Unit: Will It Last?",
           "source": "Zacks",
           "date": "Dec 01, 2026",
           "snippet": "GE's Commercial Engines & Services growth accelerates on surging LEAP engine demand, major airline orders and rising services revenues."
-        },
-        {
-          "title": "Oil Prices Suffer Brutal Drop Not Seen Since 2020",
-          "source": "GuruFocus.com",
-          "date": "Dec 01, 2026",
-          "snippet": "A dramatic reversal could reshape the energy market's outlook."
         }
       ]
     },
     "GOOGL": {
-      "price": 299.64,
-      "change": 4.48,
-      "changePercent": 1.52,
-      "chg": 1.52,
+      "price": 299.07,
+      "change": 3.91,
+      "changePercent": 1.32,
+      "chg": 1.32,
       "history": [
-        265.8,
-        265.23,
         269.3,
         271.23,
         273.04,
@@ -673,11 +671,11 @@
         292.52,
         292.12,
         294.78,
-        299.64
+        296.83,
+        297.52,
+        299.07
       ],
       "sp": [
-        265.8,
-        265.23,
         269.3,
         271.23,
         273.04,
@@ -693,7 +691,9 @@
         292.52,
         292.12,
         294.78,
-        299.64
+        296.83,
+        297.52,
+        299.07
       ],
       "sd": [
         0,
@@ -718,27 +718,25 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "Prediction: Alphabet Stock Could Be One of 2027\u2019s Biggest AI Winners",
-          "source": "24/7 Wall St.",
+          "title": "Google has an AI problem Wall Street can't ignore: Rising credit risk and falling profit estimates",
+          "source": "Yahoo Finance",
           "date": "Dec 01, 2026",
-          "snippet": "Google Cloud more than doubled its revenue, yet Alphabet shares are sliding and a surprise earnings miss snapped a long winning streak. What would it take for the stock to stage a comeback next year, and what could derail it?"
+          "snippet": "Alphabet stock has two key negatives going against it with one month left in 2026."
         },
         {
-          "title": "Alphabet Is About 12% Above the Price I\u2019d Pay. Here\u2019s Why I\u2019m Waiting for $250.",
-          "source": "Motley Fool",
+          "title": "Stock Market Today: Dow Up, Nvidia Jumps As Jensen Huang Says This; Fintech Tests Entry (Live Coverage)",
+          "source": "Investor's Business Daily",
           "date": "Dec 01, 2026",
-          "snippet": "Google Cloud more than doubled its revenue last quarter, but heavy spending and a huge stock sale have me holding out for a better price before adding again."
+          "snippet": "Stock Market Today: The Dow Jones index rises Tuesday. Nvidia stock jumps as Jensen Huang testifies on Capitol Hill. Chip and energy plays pop."
         }
       ]
     },
     "CCL": {
-      "price": 29.5,
-      "change": 0.86,
-      "changePercent": 3.0,
-      "chg": 3.0,
+      "price": 29.86,
+      "change": 1.22,
+      "changePercent": 4.26,
+      "chg": 4.26,
       "history": [
-        27.27,
-        27.37,
         27.76,
         28.14,
         28.22,
@@ -754,11 +752,11 @@
         28.52,
         28.49,
         28.62,
-        29.5
+        29.54,
+        29.98,
+        29.86
       ],
       "sp": [
-        27.27,
-        27.37,
         27.76,
         28.14,
         28.22,
@@ -774,7 +772,9 @@
         28.52,
         28.49,
         28.62,
-        29.5
+        29.54,
+        29.98,
+        29.86
       ],
       "sd": [
         0,
@@ -798,28 +798,26 @@
       ],
       "anchorReturn": null,
       "headlines": [
+        {
+          "title": "Can RCL's 100-Plus Destination Projects Expand Its Pricing Power?",
+          "source": "Zacks",
+          "date": "Dec 01, 2026",
+          "snippet": "Royal Caribbean's 100-plus destination projects and Asia-Pacific expansion could strengthen itinerary appeal as 2027 bookings advance at record rates."
+        },
         {
           "title": "Carnival (CCL) Beats Stock Market Upswing: What Investors Need to Know",
           "source": "Zacks",
           "date": "Dec 01, 2026",
           "snippet": "Carnival (CCL) reached $28.64 at the closing of the latest trading day, reflecting a +1.74% change compared to its last close."
-        },
-        {
-          "title": "Should You Buy Carnival For Its 8.3% Cash Yield?",
-          "source": "Trefis",
-          "date": "Dec 01, 2026",
-          "snippet": "Today's big story: Will The Nasdaq Jump Before Dec 31."
         }
       ]
     },
     "SCLX": {
-      "price": 1.01,
-      "change": 0.05,
-      "changePercent": 5.2,
-      "chg": 5.2,
+      "price": 1.24,
+      "change": 0.28,
+      "changePercent": 29.11,
+      "chg": 29.11,
       "history": [
-        0.6,
-        0.58,
         0.57,
         0.58,
         0.64,
@@ -835,11 +833,11 @@
         0.89,
         0.94,
         0.96,
-        1.01
+        1.08,
+        1.21,
+        1.24
       ],
       "sp": [
-        0.6,
-        0.58,
         0.57,
         0.58,
         0.64,
@@ -855,7 +853,9 @@
         0.89,
         0.94,
         0.96,
-        1.01
+        1.08,
+        1.21,
+        1.24
       ],
       "sd": [
         0,
