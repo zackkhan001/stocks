@@ -1,15 +1,13 @@
 {
-  "updatedAt": "2026-12-01T16:56:11.722677+00:00",
-  "updated": "2026-12-01T16:56:11.722686+00:00",
+  "updatedAt": "2026-12-01T18:51:04.063728+00:00",
+  "updated": "2026-12-01T18:51:04.063736+00:00",
   "quotes": {
     "AAPL": {
-      "price": 350.87,
-      "change": -3.13,
-      "changePercent": -0.88,
-      "chg": -0.88,
+      "price": 350.46,
+      "change": -3.54,
+      "changePercent": -1.0,
+      "chg": -1.0,
       "history": [
-        351.35,
-        354.81,
         355.44,
         354.35,
         355.45,
@@ -25,11 +23,11 @@
         352.39,
         350.17,
         350.81,
-        350.87
+        350.75,
+        349.92,
+        350.46
       ],
       "sp": [
-        351.35,
-        354.81,
         355.44,
         354.35,
         355.45,
@@ -45,7 +43,9 @@
         352.39,
         350.17,
         350.81,
-        350.87
+        350.75,
+        349.92,
+        350.46
       ],
       "sd": [
         0,
@@ -70,27 +70,25 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "Michael Burry bets against Apple, Coca-Cola, JPMorgan and Costco",
-          "source": "Proactive",
+          "title": "Apple Stocks Move Lower as OpenAI Lawsuit Expands to 481 Trade Secrets",
+          "source": "GuruFocus.com",
           "date": "Dec 01, 2026",
-          "snippet": "Michael Burry, the investor who gained fame for predicting the 2008 housing market crash, has opened short positions against Apple Inc (NASDAQ:AAPL, XETRA:APC), Coca-Cola Enterprises (NYSE:CCE), JPMorgan Chase & Co (NYSE:JPM, XETRA:CMC) and Costco Wholesale Corporation (NASDAQ:COST,..."
+          "snippet": "Apple's proposed amended complaint lifts the count of allegedly stolen trade secrets from 104 and targets OpenAI's hardware chief."
         },
         {
-          "title": "The New Tariffs Spare Taiwan\u2019s Chips. What It Means for Taiwan Semiconductor and Apple Stock",
-          "source": "24/7 Wall St.",
+          "title": "Rising AI App Adoption Drives High-Margin Services Growth for Apple (AAPL)",
+          "source": "Insider Monkey",
           "date": "Dec 01, 2026",
-          "snippet": "Washington's new tariff list skips Taiwan's chips, yet one stock slid nearly 18% in a month while its biggest customer flirts with a record high. A single unannounced rate could decide which of the two pulls ahead."
+          "snippet": "MayTech Global Investments, an investment management company, released its \u201cMayTech Global Growth Strategy\u201d third-quarter 2026 investor letter. The letter can be downloaded here. The Strategy returned 4.61% (net) in the quarter compared to a 1.68% return for the MSCI All Country World Index. YTD, the strategy returned 5.05% (net) compared to 13.37% for the index. [\u2026]"
         }
       ]
     },
     "CSCO": {
-      "price": 100.99,
-      "change": 2.86,
-      "changePercent": 2.91,
-      "chg": 2.91,
+      "price": 101.6,
+      "change": 3.47,
+      "changePercent": 3.54,
+      "chg": 3.54,
       "history": [
-        92.62,
-        93.46,
         94.12,
         94.09,
         94.18,
@@ -106,11 +104,11 @@
         98.06,
         99.77,
         100.98,
-        100.99
+        101.07,
+        101.12,
+        101.6
       ],
       "sp": [
-        92.62,
-        93.46,
         94.12,
         94.09,
         94.18,
@@ -126,7 +124,9 @@
         98.06,
         99.77,
         100.98,
-        100.99
+        101.07,
+        101.12,
+        101.6
       ],
       "sd": [
         0,
@@ -151,27 +151,25 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "Stock Market Today: Dow Up, Nvidia Jumps As Jensen Huang Says This; Fintech Tests Entry (Live Coverage)",
-          "source": "Investor's Business Daily",
+          "title": "Has Cisco's Story Changed Since You Bought It?",
+          "source": "Trefis",
           "date": "Dec 01, 2026",
-          "snippet": "Stock Market Today: The Dow Jones index rises Tuesday. Nvidia stock jumps as Jensen Huang testifies on Capitol Hill. Chip and energy plays pop."
+          "snippet": "Cisco Systems stock closed at about $98 on Monday, which is about 26 times what the company earned over the past year. The S&P 500, taken as one company, trades at about 22 times. When you pay more than the market, you want to know what kind of business you are buying. In the summer of 2025, Cisco's management was talking up its move toward software and recurring revenue. Today the talk is about an AI networking boom, and that shift has turned Cisco into a faster-growing, more hardware-driven co"
         },
         {
-          "title": "4 Debt-Free Tech Stocks Paying Reliable Passive Income Right Now",
+          "title": "Fundstrat\u2019s Tom Lee Says 2027 Could Bring a 20% Gain for the S&P 500",
           "source": "24/7 Wall St.",
           "date": "Dec 01, 2026",
-          "snippet": "Traders bet the Fed will hike rates in December, and retirees living on dividends face a new test: who funds the payout when borrowing gets pricier? Four tech giants write their checks from cash flow alone, and rising rates may even help them."
+          "snippet": "Tom Lee opened his CNBC interview by admitting his call sounds very, very strange, arriving after the worst November since 2008 and with the Fed leaning toward a hike. Does the math behind his bold forecast hold up?"
         }
       ]
     },
     "COF": {
-      "price": 184.6,
-      "change": 0.73,
-      "changePercent": 0.4,
-      "chg": 0.4,
+      "price": 184.28,
+      "change": 0.41,
+      "changePercent": 0.22,
+      "chg": 0.22,
       "history": [
-        180.46,
-        182.64,
         183.0,
         182.6,
         182.62,
@@ -187,11 +185,11 @@
         183.89,
         184.84,
         184.39,
-        184.6
+        183.95,
+        183.89,
+        184.28
       ],
       "sp": [
-        180.46,
-        182.64,
         183.0,
         182.6,
         182.62,
@@ -207,7 +205,9 @@
         183.89,
         184.84,
         184.39,
-        184.6
+        183.95,
+        183.89,
+        184.28
       ],
       "sd": [
         0,
@@ -231,28 +231,26 @@
       ],
       "anchorReturn": null,
       "headlines": [
+        {
+          "title": "EverBank-WaFd deal gets OCC nod",
+          "source": "Banking Dive",
+          "date": "Dec 01, 2026",
+          "snippet": "The agency signed off on the year\u2019s third-largest banking tie-up 47 days after receiving the application, furthering the rapid turnaround in deal approval under Trump-era regulators."
+        },
         {
           "title": "Could JPMorgan Actually Climb [20%]? Or Is Rothschild & Co Redburn Totally Wrong?",
           "source": "TIKR",
           "date": "Dec 01, 2026",
           "snippet": "Key TakeawaysRothschild & Co Redburn started coverage of JPMorgan Chase at Buy with a $390 target, 21% above the Nov. 27 close."
-        },
-        {
-          "title": "Capital One Financial Corporation (COF) is Officially the #20 Stock Among Hedge Funds",
-          "source": "Insider Monkey",
-          "date": "Dec 01, 2026",
-          "snippet": "We just published our quarterly rankings of the 30 Most Popular Stocks Among Hedge Funds and Capital One Financial Corporation (COF) ranks #20. Crushing the stock market consistently is the ultimate challenge in investing. While passive investing simply mirrors the broader market, settling for index funds guarantees average, middle-of-the-pack returns. Spotting generational businesses before Wall [\u2026]"
         }
       ]
     },
     "SCHD": {
-      "price": 35.48,
-      "change": 0.04,
-      "changePercent": 0.11,
-      "chg": 0.11,
+      "price": 35.38,
+      "change": -0.06,
+      "changePercent": -0.17,
+      "chg": -0.17,
       "history": [
-        35.17,
-        35.38,
         35.4,
         35.27,
         35.27,
@@ -268,11 +266,11 @@
         35.43,
         35.4,
         35.46,
-        35.48
+        35.43,
+        35.38,
+        35.38
       ],
       "sp": [
-        35.17,
-        35.38,
         35.4,
         35.27,
         35.27,
@@ -288,7 +286,9 @@
         35.43,
         35.4,
         35.46,
-        35.48
+        35.43,
+        35.38,
+        35.38
       ],
       "sd": [
         0,
@@ -313,27 +313,25 @@
       "anchorReturn": null,
       "headlines": [
         {
+          "title": "The iShares Dividend ETF That Has Outrun SCHD Without the Fan Club",
+          "source": "24/7 Wall St.",
+          "date": "Dec 01, 2026",
+          "snippet": "Most income investors never look past SCHD, yet a lesser-known iShares fund has quietly beaten it while charging less. Before you switch, find out what it owns, why almost nobody trades it, and the cash-flow catch that could cost retirees."
+        },
+        {
           "title": "He Built a $4,800 Monthly Paycheck with SCHD, JEPQ, and O. Then April Arrived.",
           "source": "24/7 Wall St.",
           "date": "Dec 01, 2026",
           "snippet": "Dan's three income funds paid like clockwork, but his brokerage never withheld a dime of tax. His accountant's April warning exposed a hidden difference in how each fund gets taxed, and a fix that starts with where he holds them."
-        },
-        {
-          "title": "Got $1,000? This Dividend ETF Hit a New High While the S&P 500 Slid Into a Correction.",
-          "source": "Motley Fool",
-          "date": "Dec 01, 2026",
-          "snippet": "While the S&P 500 recently fell 10%, this big dividend fund kept climbing."
         }
       ]
     },
     "KO": {
-      "price": 94.6,
-      "change": -1.34,
-      "changePercent": -1.4,
-      "chg": -1.4,
+      "price": 94.14,
+      "change": -1.8,
+      "changePercent": -1.88,
+      "chg": -1.88,
       "history": [
-        98.32,
-        98.49,
         98.36,
         98.1,
         97.65,
@@ -349,11 +347,11 @@
         95.97,
         94.66,
         94.5,
-        94.6
+        94.56,
+        94.15,
+        94.14
       ],
       "sp": [
-        98.32,
-        98.49,
         98.36,
         98.1,
         97.65,
@@ -369,7 +367,9 @@
         95.97,
         94.66,
         94.5,
-        94.6
+        94.56,
+        94.15,
+        94.14
       ],
       "sd": [
         0,
@@ -408,13 +408,11 @@
       ]
     },
     "MSFT": {
-      "price": 474.6,
-      "change": -12.6,
-      "changePercent": -2.59,
-      "chg": -2.59,
+      "price": 475.89,
+      "change": -11.31,
+      "changePercent": -2.32,
+      "chg": -2.32,
       "history": [
-        485.1,
-        489.93,
         492.99,
         489.54,
         489.75,
@@ -430,11 +428,11 @@
         486.11,
         478.09,
         477.82,
-        474.6
+        473.78,
+        475.57,
+        475.89
       ],
       "sp": [
-        485.1,
-        489.93,
         492.99,
         489.54,
         489.75,
@@ -450,7 +448,9 @@
         486.11,
         478.09,
         477.82,
-        474.6
+        473.78,
+        475.57,
+        475.89
       ],
       "sd": [
         0,
@@ -475,27 +475,25 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "Stock Market Today: Dow Up, Nvidia Jumps As Jensen Huang Says This; Fintech Tests Entry (Live Coverage)",
-          "source": "Investor's Business Daily",
+          "title": "Jensen Huang faces Congress. Should you still bet on Nvidia?",
+          "source": "Yahoo Finance Video",
           "date": "Dec 01, 2026",
-          "snippet": "Stock Market Today: The Dow Jones index rises Tuesday. Nvidia stock jumps as Jensen Huang testifies on Capitol Hill. Chip and energy plays pop."
+          "snippet": "With Jensen Huang on Capitol Hill answering for his ties to alleged Chinese asset Alice Wong, Barron's markets reporter Jacob Sonenshine joins Yahoo Finance's Pras Subramanian and the 8:30 team to lay out the real risks to Nvidia shareholders, why a basket of chip stocks beats betting the farm on one name, whether a Santa rally is coming after a rough November, and what it's actually like to ride in a Tesla Cybercab with no steering wheel."
         },
         {
-          "title": "The New Tariffs Spare Taiwan\u2019s Chips. What It Means for Taiwan Semiconductor and Apple Stock",
+          "title": "A $1,500 Monthly Dividend Paycheck Could Take $300,000 or $600,000",
           "source": "24/7 Wall St.",
           "date": "Dec 01, 2026",
-          "snippet": "Washington's new tariff list skips Taiwan's chips, yet one stock slid nearly 18% in a month while its biggest customer flirts with a record high. A single unannounced rate could decide which of the two pulls ahead."
+          "snippet": "Closing a $1,500 monthly Social Security gap sounds simple until yield enters the math. One six-stock portfolio, one risky dividend payer, and a pay calendar with uneven months show what retirees must plan for before they build."
         }
       ]
     },
     "NVDA": {
-      "price": 157.62,
-      "change": 5.07,
-      "changePercent": 3.32,
-      "chg": 3.32,
+      "price": 156.04,
+      "change": 3.49,
+      "changePercent": 2.29,
+      "chg": 2.29,
       "history": [
-        143.77,
-        147.46,
         148.08,
         148.18,
         149.29,
@@ -511,11 +509,11 @@
         152.37,
         157.24,
         157.62,
-        157.62
+        157.25,
+        156.65,
+        156.04
       ],
       "sp": [
-        143.77,
-        147.46,
         148.08,
         148.18,
         149.29,
@@ -531,7 +529,9 @@
         152.37,
         157.24,
         157.62,
-        157.62
+        157.25,
+        156.65,
+        156.04
       ],
       "sd": [
         0,
@@ -556,27 +556,25 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "Lawmakers say they want more detail from Huang as his Washington hearing gets underway",
-          "source": "Yahoo Finance",
-          "date": "Dec 01, 2026",
-          "snippet": "Jensen Huang is currently testifying before lawmakers, and both Republicans and Democrats have signaled they want significantly more detail from the Nvidia CEO than he offered in his opening statement."
-        },
-        {
-          "title": "Nvidia CEO testifies live updates: Jensen Huang testifies as company's GTC event kicks off in DC",
+          "title": "Nvidia CEO testifies live updates: Jensen Huang faces Congress as GTC event kicks off in D.C.",
           "source": "Yahoo Finance",
           "date": "Dec 01, 2026",
           "snippet": "Nvidia CEO Jensen Huang testifies before Congress."
+        },
+        {
+          "title": "Nvidia's governance issue is 'perfectly fixable' while overlooked by investors",
+          "source": "Yahoo Finance Video",
+          "date": "Dec 01, 2026",
+          "snippet": "Kelly Intelligence founder Kevin Kelly and his panel of experts weigh in on governance issues becoming more apparent at companies like Nvidia (NVDA) in the wake of recent scandals.\n\nToday's Market Hang panel consists of MarketWatch Editor-in-Chief Mark DeCambre, TMX Wall Street Horizon Head of Corporate Event Research Christine Short, Aptus Capital Advisors Head of Equity and Portfolio Manager David Wagner, and Plancorp Wealth Management Director Of Investment Strategy Callie Cox."
         }
       ]
     },
     "UAL": {
-      "price": 106.98,
-      "change": 0.19,
-      "changePercent": 0.18,
-      "chg": 0.18,
+      "price": 107.13,
+      "change": 0.34,
+      "changePercent": 0.32,
+      "chg": 0.32,
       "history": [
-        103.65,
-        104.61,
         105.12,
         104.7,
         104.5,
@@ -592,11 +590,11 @@
         106.75,
         106.3,
         107.49,
-        106.98
+        107.05,
+        107.22,
+        107.13
       ],
       "sp": [
-        103.65,
-        104.61,
         105.12,
         104.7,
         104.5,
@@ -612,7 +610,9 @@
         106.75,
         106.3,
         107.49,
-        106.98
+        107.05,
+        107.22,
+        107.13
       ],
       "sd": [
         0,
@@ -651,13 +651,11 @@
       ]
     },
     "GOOGL": {
-      "price": 299.07,
-      "change": 3.91,
-      "changePercent": 1.32,
-      "chg": 1.32,
+      "price": 300.71,
+      "change": 5.55,
+      "changePercent": 1.88,
+      "chg": 1.88,
       "history": [
-        269.3,
-        271.23,
         273.04,
         272.1,
         272.95,
@@ -673,11 +671,11 @@
         294.78,
         296.83,
         297.52,
-        299.07
+        299.46,
+        300.54,
+        300.71
       ],
       "sp": [
-        269.3,
-        271.23,
         273.04,
         272.1,
         272.95,
@@ -693,7 +691,9 @@
         294.78,
         296.83,
         297.52,
-        299.07
+        299.46,
+        300.54,
+        300.71
       ],
       "sd": [
         0,
@@ -724,21 +724,19 @@
           "snippet": "Alphabet stock has two key negatives going against it with one month left in 2026."
         },
         {
-          "title": "Stock Market Today: Dow Up, Nvidia Jumps As Jensen Huang Says This; Fintech Tests Entry (Live Coverage)",
-          "source": "Investor's Business Daily",
+          "title": "Why AMD Stock Is Up Today",
+          "source": "Motley Fool",
           "date": "Dec 01, 2026",
-          "snippet": "Stock Market Today: The Dow Jones index rises Tuesday. Nvidia stock jumps as Jensen Huang testifies on Capitol Hill. Chip and energy plays pop."
+          "snippet": "AMD stock jumped after Waymo picked its embedded processors for its robotaxis."
         }
       ]
     },
     "CCL": {
-      "price": 29.86,
-      "change": 1.22,
-      "changePercent": 4.26,
-      "chg": 4.26,
+      "price": 29.7,
+      "change": 1.06,
+      "changePercent": 3.7,
+      "chg": 3.7,
       "history": [
-        27.76,
-        28.14,
         28.22,
         28.05,
         27.99,
@@ -754,11 +752,11 @@
         28.62,
         29.54,
         29.98,
-        29.86
+        29.98,
+        29.84,
+        29.7
       ],
       "sp": [
-        27.76,
-        28.14,
         28.22,
         28.05,
         27.99,
@@ -774,7 +772,9 @@
         28.62,
         29.54,
         29.98,
-        29.86
+        29.98,
+        29.84,
+        29.7
       ],
       "sd": [
         0,
@@ -813,13 +813,11 @@
       ]
     },
     "SCLX": {
-      "price": 1.24,
-      "change": 0.28,
-      "changePercent": 29.11,
-      "chg": 29.11,
+      "price": 1.34,
+      "change": 0.38,
+      "changePercent": 39.5,
+      "chg": 39.5,
       "history": [
-        0.57,
-        0.58,
         0.64,
         0.62,
         0.65,
@@ -835,11 +833,11 @@
         0.96,
         1.08,
         1.21,
-        1.24
+        1.24,
+        1.35,
+        1.34
       ],
       "sp": [
-        0.57,
-        0.58,
         0.64,
         0.62,
         0.65,
@@ -855,7 +853,9 @@
         0.96,
         1.08,
         1.21,
-        1.24
+        1.24,
+        1.35,
+        1.34
       ],
       "sd": [
         0,
