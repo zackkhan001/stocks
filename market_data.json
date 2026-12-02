@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-02T21:37:15.192189+00:00",
-  "updated": "2026-12-02T21:37:15.192197+00:00",
+  "updatedAt": "2026-12-02T23:31:44.331879+00:00",
+  "updated": "2026-12-02T23:31:44.331888+00:00",
   "quotes": {
     "AAPL": {
       "price": 351.04,
@@ -475,16 +475,16 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "What Warren Buffett knew that Jensen Huang still doesn't",
+          "title": "Jensen Huang returns to offense ahead of his Senate testimony",
           "source": "Yahoo Finance Video",
           "date": "Dec 02, 2026",
-          "snippet": "Yahoo Finance Executive Editor Brian Sozzi remembers Warren Buffett and the advice he gave the Amex CEO during the pandemic. Charles Schwab chief investment strategist Liz Ann Sonders shares the Buffett quote that matters most in a market blurring investing and gambling, and reveals Nvidia has fallen to dead last in S&amp;P contribution this year."
+          "snippet": "Deirdre Bosa examines why Jensen Huang's unapologetic swagger is exactly what shareholders, the AI trade, and America's position in the race need, especially as Huawei and DeepSeek build a rival stack in China."
         },
         {
-          "title": "Warren Buffett dies at 96: What the greatest investor taught us",
-          "source": "Yahoo Finance Video",
+          "title": "Snowflake stock soars on solid Q3 revenue, expanded Microsoft deal",
+          "source": "Yahoo Finance",
           "date": "Dec 02, 2026",
-          "snippet": "Warren Buffett has died at 96, and the 8:30 team, joined by Yahoo Finance Executive Editor Brian Sozzi, remembers the man who turned $25 Berkshire shares into $850,000. Smead Capital CIO Bill Smead, a Berkshire shareholder for 34 years, shares the one Buffett mistake everyone gets wrong, why Buffett's death lands at the exact moment active investing is most hated, and what Greg Abel must now prove."
+          "snippet": "Snowflake shares popped in after hours trading Wednesday thanks to solid revenue and an expansion of its deal with Microsoft."
         }
       ]
     },
@@ -556,16 +556,16 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "Wall Street would rather own Uncrustables than Nvidia right now",
-          "source": "Yahoo Finance",
-          "date": "Dec 02, 2026",
-          "snippet": "Investors are paying more for Smucker's frozen sandwiches than for Nvidia's chips."
-        },
-        {
-          "title": "Berkshire could drop 99% and still beat the S&P: Buffett's lesson",
+          "title": "Jensen Huang returns to offense ahead of his Senate testimony",
           "source": "Yahoo Finance Video",
           "date": "Dec 02, 2026",
-          "snippet": "Warren Buffett's death has the Market Hang crew thinking about compounding, and one stat steals the show: Berkshire could fall 99% today and still beat the S&amp;P 500 since 1965. Today's Market Hang panel debates what that means for investors staring down Nvidia's China-smuggling admission."
+          "snippet": "Deirdre Bosa examines why Jensen Huang's unapologetic swagger is exactly what shareholders, the AI trade, and America's position in the race need, especially as Huawei and DeepSeek build a rival stack in China."
+        },
+        {
+          "title": "Rental prices for Nvidia H100 and B200 chips are spiking this year, data shows",
+          "source": "Yahoo Finance Video",
+          "date": "Dec 02, 2026",
+          "snippet": "Silicon Data head of research Steve Hou sits down with Deirdre Bosa to discuss the rising cost of AI compute, especially when it comes to Nvidia (NVDA) chips."
         }
       ]
     },
@@ -637,16 +637,16 @@
       "anchorReturn": null,
       "headlines": [
         {
+          "title": "Archer Aviation vs. Joby Aviation: Which Electric Aircraft Stock Is a Better Buy for 2027?",
+          "source": "Motley Fool",
+          "date": "Dec 02, 2026",
+          "snippet": "Archer's defense push and Joby's charter revenue take very different routes to the same air taxi market, but which one earns a place in a long-term portfolio?"
+        },
+        {
           "title": "Citi Names United Airlines a 'Top 2027 Pick' -- Sees 60% Upside Ahead",
           "source": "GuruFocus.com",
           "date": "Dec 02, 2026",
           "snippet": "United Airlines Stock Gets a Major Catalyst Watch Upgrade as Citi Eyes Record Earnings"
-        },
-        {
-          "title": "Stanley Druckenmiller and 6 Other Big Funds Sold Delta Air Lines Last Quarter, While 7 Bought. Who\u2019s Right?",
-          "source": "TIKR",
-          "date": "Dec 02, 2026",
-          "snippet": "Key TakeawaysOf the 460 big funds that have filed 13Fs for the quarter ended Sept. 30, 7 bought Delta Air Lines and 7 sold, and Stanley Druckenmiller\u2019s Duquesne Family Office sold its whole stake."
         }
       ]
     },
@@ -724,10 +724,10 @@
           "snippet": "Two months ago, Google looked stuck in AI. Then it shipped four Gemini 4 models, and on Nov. 29 developers on OpenRouter spent more on Google's models than Anthropic's. Host Ejaaz Ahamadeen breaks down Sergey Brin's return, Google's own TPU chips, why it rents compute to its rivals, and why he now ranks it number two."
         },
         {
-          "title": "US Equity Markets Mixed Amid Rising Government Bond Yields, Crude Oil Prices",
-          "source": "MT Newswires",
+          "title": "Google and Amazon want to move more American jobs abroad",
+          "source": "TheStreet",
           "date": "Dec 02, 2026",
-          "snippet": "US equity indexes were mixed Wednesday amid gains across all sectors, except communication services"
+          "snippet": "Executives call it a win for both sides. Many American workers may see it differently."
         }
       ]
     },
