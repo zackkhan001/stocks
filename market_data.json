@@ -1,15 +1,13 @@
 {
-  "updatedAt": "2026-12-02T15:12:36.848198+00:00",
-  "updated": "2026-12-02T15:12:36.848234+00:00",
+  "updatedAt": "2026-12-02T17:20:46.393351+00:00",
+  "updated": "2026-12-02T17:20:46.393360+00:00",
   "quotes": {
     "AAPL": {
-      "price": 351.41,
-      "change": 0.22,
-      "changePercent": 0.06,
-      "chg": 0.06,
+      "price": 350.85,
+      "change": -0.34,
+      "changePercent": -0.1,
+      "chg": -0.1,
       "history": [
-        358.42,
-        356.93,
         357.99,
         356.14,
         353.97,
@@ -25,11 +23,11 @@
         351.06,
         350.88,
         351.21,
-        351.41
+        351.43,
+        351.81,
+        350.85
       ],
       "sp": [
-        358.42,
-        356.93,
         357.99,
         356.14,
         353.97,
@@ -45,7 +43,9 @@
         351.06,
         350.88,
         351.21,
-        351.41
+        351.43,
+        351.81,
+        350.85
       ],
       "sd": [
         0,
@@ -70,27 +70,25 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "Apple chair and former CEO Tim Cook says Buffett was 'one of a kind'",
-          "source": "Yahoo Finance",
+          "title": "What Warren Buffett knew that Jensen Huang still doesn't",
+          "source": "Yahoo Finance Video",
           "date": "Dec 02, 2026",
-          "snippet": "Apple chair Tim Cook offers honors Warren Buffett."
+          "snippet": "Yahoo Finance Executive Editor Brian Sozzi remembers Warren Buffett and the advice he gave the Amex CEO during the pandemic. Charles Schwab chief investment strategist Liz Ann Sonders shares the Buffett quote that matters most in a market blurring investing and gambling, and reveals Nvidia has fallen to dead last in S&amp;P contribution this year."
         },
         {
-          "title": "His Brokerage Will Sell His Oldest Apple Shares First Unless He Changes One Setting. On a $50,000 Sale, That Setting Is the Difference Between a $41,000 Taxable Gain and a $6,000 One",
-          "source": "24/7 Wall St.",
+          "title": "Warren Buffett dies at 96: What the greatest investor taught us",
+          "source": "Yahoo Finance Video",
           "date": "Dec 02, 2026",
-          "snippet": "Decades of Apple purchases left him with dozens of tax lots, and his brokerage quietly decides which ones go first. One overlooked account setting could swing the tax bill on a single sale, but the fix comes with a catch."
+          "snippet": "Warren Buffett has died at 96, and the 8:30 team, joined by Yahoo Finance Executive Editor Brian Sozzi, remembers the man who turned $25 Berkshire shares into $850,000. Smead Capital CIO Bill Smead, a Berkshire shareholder for 34 years, shares the one Buffett mistake everyone gets wrong, why Buffett's death lands at the exact moment active investing is most hated, and what Greg Abel must now prove."
         }
       ]
     },
     "CSCO": {
-      "price": 101.21,
-      "change": -0.47,
-      "changePercent": -0.46,
-      "chg": -0.46,
+      "price": 101.49,
+      "change": -0.19,
+      "changePercent": -0.19,
+      "chg": -0.19,
       "history": [
-        95.84,
-        96.29,
         96.46,
         97.37,
         97.56,
@@ -106,11 +104,11 @@
         101.89,
         101.66,
         101.74,
-        101.21
+        101.1,
+        101.32,
+        101.49
       ],
       "sp": [
-        95.84,
-        96.29,
         96.46,
         97.37,
         97.56,
@@ -126,7 +124,9 @@
         101.89,
         101.66,
         101.74,
-        101.21
+        101.1,
+        101.32,
+        101.49
       ],
       "sd": [
         0,
@@ -165,13 +165,11 @@
       ]
     },
     "COF": {
-      "price": 186.11,
-      "change": 3.57,
-      "changePercent": 1.96,
-      "chg": 1.96,
+      "price": 184.56,
+      "change": 2.02,
+      "changePercent": 1.11,
+      "chg": 1.11,
       "history": [
-        185.47,
-        186.08,
         185.55,
         184.46,
         184.69,
@@ -187,11 +185,11 @@
         183.93,
         182.86,
         182.55,
-        186.11
+        185.61,
+        185.56,
+        184.56
       ],
       "sp": [
-        185.47,
-        186.08,
         185.55,
         184.46,
         184.69,
@@ -207,7 +205,9 @@
         183.93,
         182.86,
         182.55,
-        186.11
+        185.61,
+        185.56,
+        184.56
       ],
       "sd": [
         0,
@@ -231,28 +231,26 @@
       ],
       "anchorReturn": null,
       "headlines": [
+        {
+          "title": "Will ALLY's Aviation Finance Expansion Bolster Its Growth Prospects?",
+          "source": "Zacks",
+          "date": "Dec 02, 2026",
+          "snippet": "Ally Financial's planned aviation finance expansion aims to diversify lending, serve established aircraft lessors and tap rising aircraft and engine financing needs."
+        },
         {
           "title": "Mastercard Sees Healthy Q4 Spending, but Stronger Dollar Adds Revenue Headwind",
           "source": "MarketBeat",
           "date": "Dec 02, 2026",
           "snippet": "Mastercard (NYSE:MA) is seeing stable spending growth heading into the end of the year, although a stronger U.S. dollar is expected to create a larger foreign-exchange headwind for fourth-quarter revenue, an executive said at a UBS technology conference in Arizona. Devin Corr, Mastercard\u2019s executiv"
-        },
-        {
-          "title": "EverBank-WaFd deal gets OCC nod",
-          "source": "Banking Dive",
-          "date": "Dec 02, 2026",
-          "snippet": "The agency signed off on the year\u2019s third-largest banking tie-up 47 days after receiving the application, furthering the rapid turnaround in deal approval under Trump-era regulators."
         }
       ]
     },
     "SCHD": {
-      "price": 35.69,
-      "change": 0.36,
-      "changePercent": 1.02,
-      "chg": 1.02,
+      "price": 35.66,
+      "change": 0.33,
+      "changePercent": 0.93,
+      "chg": 0.93,
       "history": [
-        35.58,
-        35.6,
         35.65,
         35.46,
         35.45,
@@ -268,11 +266,11 @@
         35.35,
         35.31,
         35.34,
-        35.69
+        35.67,
+        35.74,
+        35.66
       ],
       "sp": [
-        35.58,
-        35.6,
         35.65,
         35.46,
         35.45,
@@ -288,7 +286,9 @@
         35.35,
         35.31,
         35.34,
-        35.69
+        35.67,
+        35.74,
+        35.66
       ],
       "sd": [
         0,
@@ -313,27 +313,25 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "Social Security Will Pay Her $2,400 a Month. Here\u2019s What a 66-Year-Old Will Need Invested to Reach $7,000",
+          "title": "SCHD\u2019s Yield Has Fallen Below 3.5%. Here\u2019s How Much More You Now Need Invested to Collect $5,000 a Month",
           "source": "24/7 Wall St.",
           "date": "Dec 02, 2026",
-          "snippet": "A $4,600 monthly shortfall sits between her Social Security check and the retirement she budgeted. Closing it takes a surprising amount of capital, and the yield she chooses can swing the price by more than $1 million."
+          "snippet": "A shrinking yield doesn't always mean your income is shrinking. SCHD's payout actually rose while something else quietly changed the math, and the real cost lands on new money, not the shares you already own."
         },
         {
-          "title": "Which ETFs Hold Coca Cola As Buffett\u2019s Berkshire Era Ends?",
-          "source": "Simply Wall St.",
+          "title": "Meet SCHD\u2019s Evil Twin: 2x Leverage, an 11% Yield and a 1.65% Fee",
+          "source": "24/7 Wall St.",
           "date": "Dec 02, 2026",
-          "snippet": "If you like Coca-Cola and want it in your portfolio, owning only that single stock means living with its specific issues alone. Simply Wall St points out that Coca-Cola carries a high level of debt, and it also faces pressure from more health conscious shoppers and possible rules on sugary drinks. Owning it inside a fund that also holds other businesses spreads those company specific swings across more holdings. That also tones down any Coca-Cola upside. The reported death of Warren Buffett..."
+          "snippet": "A retiree-friendly dividend giant meets a leveraged lookalike with a fat monthly payout and a hidden catch. Before chasing the bigger check, see who actually owns the stocks, who wins over five years, and what happens when markets turn ugly."
         }
       ]
     },
     "KO": {
-      "price": 95.08,
-      "change": 1.1,
-      "changePercent": 1.17,
-      "chg": 1.17,
+      "price": 95.32,
+      "change": 1.34,
+      "changePercent": 1.43,
+      "chg": 1.43,
       "history": [
-        97.25,
-        97.37,
         97.6,
         96.4,
         96.36,
@@ -349,11 +347,11 @@
         94.09,
         94.06,
         94.0,
-        95.08
+        95.3,
+        95.39,
+        95.32
       ],
       "sp": [
-        97.25,
-        97.37,
         97.6,
         96.4,
         96.36,
@@ -369,7 +367,9 @@
         94.09,
         94.06,
         94.0,
-        95.08
+        95.3,
+        95.39,
+        95.32
       ],
       "sd": [
         0,
@@ -394,27 +394,25 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "Warren Buffett Built a $158 Billion Fortune Following a Few Simple Rules. They Still Work Today.",
-          "source": "24/7 Wall St.",
+          "title": "What Warren Buffett knew that Jensen Huang still doesn't",
+          "source": "Yahoo Finance Video",
           "date": "Dec 02, 2026",
-          "snippet": "At 11, Warren Buffett sold his first stock too early and watched it soar fivefold. That cheap mistake shaped five principles anyone can use, no billions required, and Wall Street still struggles to follow them."
+          "snippet": "Yahoo Finance Executive Editor Brian Sozzi remembers Warren Buffett and the advice he gave the Amex CEO during the pandemic. Charles Schwab chief investment strategist Liz Ann Sonders shares the Buffett quote that matters most in a market blurring investing and gambling, and reveals Nvidia has fallen to dead last in S&amp;P contribution this year."
         },
         {
-          "title": "Warren Buffett Dies at 96. Greg Abel Is Already Preparing to Exit Kraft Heinz",
-          "source": "TIKR",
+          "title": "Warren Buffett dies at 96: What the greatest investor taught us",
+          "source": "Yahoo Finance Video",
           "date": "Dec 02, 2026",
-          "snippet": "Key TakeawaysWarren Buffett died on Tuesday at 96, 11 months after Greg Abel took over as Berkshire Hathaway\u2019s CEO. Berkshire\u2019s Kraft Heinz stake has been registered for resale since January, and selling it would be the right call."
+          "snippet": "Warren Buffett has died at 96, and the 8:30 team, joined by Yahoo Finance Executive Editor Brian Sozzi, remembers the man who turned $25 Berkshire shares into $850,000. Smead Capital CIO Bill Smead, a Berkshire shareholder for 34 years, shares the one Buffett mistake everyone gets wrong, why Buffett's death lands at the exact moment active investing is most hated, and what Greg Abel must now prove."
         }
       ]
     },
     "MSFT": {
-      "price": 474.25,
-      "change": -1.21,
-      "changePercent": -0.25,
-      "chg": -0.25,
+      "price": 473.4,
+      "change": -2.06,
+      "changePercent": -0.43,
+      "chg": -0.43,
       "history": [
-        490.36,
-        490.46,
         491.66,
         494.13,
         491.71,
@@ -430,11 +428,11 @@
         476.95,
         476.64,
         475.56,
-        474.25
+        471.77,
+        471.01,
+        473.4
       ],
       "sp": [
-        490.36,
-        490.46,
         491.66,
         494.13,
         491.71,
@@ -450,7 +448,9 @@
         476.95,
         476.64,
         475.56,
-        474.25
+        471.77,
+        471.01,
+        473.4
       ],
       "sd": [
         0,
@@ -475,27 +475,25 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "Microsoft CEO Satya Nadella honors Warren Buffett",
-          "source": "Yahoo Finance",
+          "title": "What Warren Buffett knew that Jensen Huang still doesn't",
+          "source": "Yahoo Finance Video",
           "date": "Dec 02, 2026",
-          "snippet": "Microsoft CEO Satya Nadella honors Warren Buffett."
+          "snippet": "Yahoo Finance Executive Editor Brian Sozzi remembers Warren Buffett and the advice he gave the Amex CEO during the pandemic. Charles Schwab chief investment strategist Liz Ann Sonders shares the Buffett quote that matters most in a market blurring investing and gambling, and reveals Nvidia has fallen to dead last in S&amp;P contribution this year."
         },
         {
-          "title": "MongoDB Earnings Beat But Stock Slides. Here's Why.",
-          "source": "Investor's Business Daily",
+          "title": "Warren Buffett dies at 96: What the greatest investor taught us",
+          "source": "Yahoo Finance Video",
           "date": "Dec 02, 2026",
-          "snippet": "MongoDB stock tumbled despite the database software company reporting fiscal third quarter results ahead of estimates."
+          "snippet": "Warren Buffett has died at 96, and the 8:30 team, joined by Yahoo Finance Executive Editor Brian Sozzi, remembers the man who turned $25 Berkshire shares into $850,000. Smead Capital CIO Bill Smead, a Berkshire shareholder for 34 years, shares the one Buffett mistake everyone gets wrong, why Buffett's death lands at the exact moment active investing is most hated, and what Greg Abel must now prove."
         }
       ]
     },
     "NVDA": {
-      "price": 151.45,
-      "change": -5.22,
-      "changePercent": -3.33,
-      "chg": -3.33,
+      "price": 151.44,
+      "change": -5.23,
+      "changePercent": -3.34,
+      "chg": -3.34,
       "history": [
-        146.97,
-        148.77,
         149.35,
         148.32,
         149.71,
@@ -511,11 +509,11 @@
         156.94,
         157.06,
         156.63,
-        151.45
+        149.68,
+        151.3,
+        151.44
       ],
       "sp": [
-        146.97,
-        148.77,
         149.35,
         148.32,
         149.71,
@@ -531,7 +529,9 @@
         156.94,
         157.06,
         156.63,
-        151.45
+        149.68,
+        151.3,
+        151.44
       ],
       "sd": [
         0,
@@ -556,27 +556,25 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "White House says Lutnick will appear in a 'rescheduled hearing' after he backed out of testimony next week",
-          "source": "Yahoo Finance",
+          "title": "Why Amazon could be a bigger threat to Nvidia than AMD or Google",
+          "source": "Yahoo Finance Video",
           "date": "Dec 02, 2026",
-          "snippet": "After a day of mixed signals, Commerce Secretary Howard Lutnick will testify before Congress about his role in the Nvidia scandal, though the timing is now uncertain."
+          "snippet": "Yahoo Finance Executive Editor Brian Sozzi takes a closer look at Amazon's (AMZN) blossoming AI chip business and whether it can become a legitimate competitor to Nvidia (NVDA)."
         },
         {
-          "title": "Nvidia leads chip stocks lower after a $2 trillion rebound as Washington scrutiny builds: AlphaCheck",
+          "title": "Amazon, Nvidia, and OpenAI can't stay out of each other's business: Chart",
           "source": "Yahoo Finance",
           "date": "Dec 02, 2026",
-          "snippet": "Chip stocks are giving back some of a $2 trillion rebound as Nvidia's Capitol Hill hearings continue."
+          "snippet": "Chipmakers are building AI models, cloud providers are designing chips, and chatbot makers are getting into gadgets. The same companies increasingly compete and do business with one another, sometimes in the same market."
         }
       ]
     },
     "UAL": {
-      "price": 107.37,
-      "change": 0.19,
-      "changePercent": 0.18,
-      "chg": 0.18,
+      "price": 107.22,
+      "change": 0.04,
+      "changePercent": 0.04,
+      "chg": 0.04,
       "history": [
-        106.46,
-        107.36,
         107.97,
         106.36,
         106.87,
@@ -592,11 +590,11 @@
         105.37,
         106.1,
         107.19,
-        107.37
+        105.92,
+        106.9,
+        107.22
       ],
       "sp": [
-        106.46,
-        107.36,
         107.97,
         106.36,
         106.87,
@@ -612,7 +610,9 @@
         105.37,
         106.1,
         107.19,
-        107.37
+        105.92,
+        106.9,
+        107.22
       ],
       "sd": [
         0,
@@ -651,13 +651,11 @@
       ]
     },
     "GOOGL": {
-      "price": 292.93,
-      "change": -7.05,
-      "changePercent": -2.35,
-      "chg": -2.35,
+      "price": 292.87,
+      "change": -7.11,
+      "changePercent": -2.37,
+      "chg": -2.37,
       "history": [
-        270.84,
-        273.23,
         273.71,
         286.73,
         289.54,
@@ -673,11 +671,11 @@
         299.68,
         299.51,
         299.96,
-        292.93
+        290.92,
+        292.48,
+        292.87
       ],
       "sp": [
-        270.84,
-        273.23,
         273.71,
         286.73,
         289.54,
@@ -693,7 +691,9 @@
         299.68,
         299.51,
         299.96,
-        292.93
+        290.92,
+        292.48,
+        292.87
       ],
       "sd": [
         0,
@@ -724,21 +724,19 @@
           "snippet": "Two months ago, Google looked stuck in AI. Then it shipped four Gemini 4 models, and on Nov. 29 developers on OpenRouter spent more on Google's models than Anthropic's. Host Ejaaz Ahamadeen breaks down Sergey Brin's return, Google's own TPU chips, why it rents compute to its rivals, and why he now ranks it number two."
         },
         {
-          "title": "What $1,000 in Bitcoin Since Buffett\u2019s Rat Poison Remark Is Worth Now",
-          "source": "24/7 Wall St.",
+          "title": "What Is Alphabet No Longer Telling You?",
+          "source": "Trefis",
           "date": "Dec 02, 2026",
-          "snippet": "In 2018, Warren Buffett called Bitcoin \"rat poison squared,\" and a $1,000 bet against him looked foolish for years. Then the peak arrived, and the story took a harder turn for anyone who never sold."
+          "snippet": "If you own Alphabet at about $300 a share, you are paying about 7.8 times the company's sales over the past year, against 3.2 times for the S&P 500. At that price you need to know what the company does with its money, and management's message on that has changed. In 2024 it talked about cutting costs. On its October call it talked about building capacity for AI, and the bill now shows up in the cash left over. What does that shift mean for what you own."
         }
       ]
     },
     "CCL": {
-      "price": 29.58,
-      "change": -0.3,
-      "changePercent": -1.0,
-      "chg": -1.0,
+      "price": 29.17,
+      "change": -0.71,
+      "changePercent": -2.38,
+      "chg": -2.38,
       "history": [
-        27.92,
-        28.08,
         28.01,
         28.28,
         28.38,
@@ -754,11 +752,11 @@
         29.74,
         29.75,
         29.88,
-        29.58
+        29.14,
+        29.36,
+        29.17
       ],
       "sp": [
-        27.92,
-        28.08,
         28.01,
         28.28,
         28.38,
@@ -774,7 +772,9 @@
         29.74,
         29.75,
         29.88,
-        29.58
+        29.14,
+        29.36,
+        29.17
       ],
       "sd": [
         0,
@@ -799,27 +799,25 @@
       "anchorReturn": null,
       "headlines": [
         {
+          "title": "Can Norwegian Cruise Turn 1.4M Island Visits Into 2027 Revenue Growth?",
+          "source": "Zacks",
+          "date": "Dec 02, 2026",
+          "snippet": "NCLH expects 1.4M Great Stirrup Cay visits in 2027 as expanded island attractions and stronger guest spending broaden revenue opportunities."
+        },
+        {
           "title": "Learn Why The Bull Case For Carnival (CCL) Could Change Following Earnings Outlook Raise",
           "source": "Simply Wall St.",
           "date": "Dec 02, 2026",
           "snippet": "Carnival Cruise Line has outlined a long-term expansion plan that includes new LNG-powered Ace Class ships, upgraded family and adults-only onboard zones, and larger exclusive Caribbean destination offerings across its Paradise Collection over the next decade. The company is pairing this capacity and destination build-out with stronger free cash flow and a higher full-year earnings outlook. At the same time, it is still working through high debt levels and added industry cruise capacity. The..."
-        },
-        {
-          "title": "Buy Carnival Stock For Its $3 Billion Cash Flow?",
-          "source": "Trefis",
-          "date": "Dec 02, 2026",
-          "snippet": "Carnival Corporation produced free cash flow over the past year equal to about 8% of its stock market value at Monday's close. The median S&P 500 company manages about 4%. Free cash flow is the cash left after running the ships and paying for new ones. Counted against Carnival's debt as well as its stock, the yield is still about 5%. A yield that high means either a business on sale or one the market expects to shrink, and Carnival's figures point to the first."
         }
       ]
     },
     "SCLX": {
-      "price": 1.69,
-      "change": 0.07,
-      "changePercent": 4.32,
-      "chg": 4.32,
+      "price": 1.56,
+      "change": -0.06,
+      "changePercent": -3.7,
+      "chg": -3.7,
       "history": [
-        0.65,
-        0.71,
         0.75,
         0.85,
         0.94,
@@ -835,11 +833,11 @@
         1.43,
         1.5,
         1.6,
-        1.69
+        1.62,
+        1.52,
+        1.56
       ],
       "sp": [
-        0.65,
-        0.71,
         0.75,
         0.85,
         0.94,
@@ -855,7 +853,9 @@
         1.43,
         1.5,
         1.6,
-        1.69
+        1.62,
+        1.52,
+        1.56
       ],
       "sd": [
         0,
