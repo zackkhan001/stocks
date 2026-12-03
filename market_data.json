@@ -1,15 +1,13 @@
 {
-  "updatedAt": "2026-12-03T19:26:08.032329+00:00",
-  "updated": "2026-12-03T19:26:08.032339+00:00",
+  "updatedAt": "2026-12-03T21:35:10.256032+00:00",
+  "updated": "2026-12-03T21:35:10.256040+00:00",
   "quotes": {
     "AAPL": {
-      "price": 346.07,
-      "change": -4.88,
-      "changePercent": -1.39,
-      "chg": -1.39,
+      "price": 346.77,
+      "change": -4.18,
+      "changePercent": -1.19,
+      "chg": -1.19,
       "history": [
-        350.81,
-        350.75,
         349.92,
         351.06,
         350.88,
@@ -25,11 +23,11 @@
         345.68,
         345.78,
         345.84,
-        346.07
+        346.15,
+        345.98,
+        346.77
       ],
       "sp": [
-        350.81,
-        350.75,
         349.92,
         351.06,
         350.88,
@@ -45,7 +43,9 @@
         345.68,
         345.78,
         345.84,
-        346.07
+        346.15,
+        345.98,
+        346.77
       ],
       "sd": [
         0,
@@ -84,13 +84,11 @@
       ]
     },
     "CSCO": {
-      "price": 110.26,
-      "change": 8.82,
-      "changePercent": 8.69,
-      "chg": 8.69,
+      "price": 109.08,
+      "change": 7.64,
+      "changePercent": 7.53,
+      "chg": 7.53,
       "history": [
-        100.98,
-        101.07,
         101.12,
         101.89,
         101.66,
@@ -106,11 +104,11 @@
         110.56,
         111.17,
         110.04,
-        110.26
+        109.92,
+        109.89,
+        109.08
       ],
       "sp": [
-        100.98,
-        101.07,
         101.12,
         101.89,
         101.66,
@@ -126,7 +124,9 @@
         110.56,
         111.17,
         110.04,
-        110.26
+        109.92,
+        109.89,
+        109.08
       ],
       "sd": [
         0,
@@ -165,13 +165,11 @@
       ]
     },
     "COF": {
-      "price": 179.56,
-      "change": -3.32,
-      "changePercent": -1.82,
-      "chg": -1.82,
+      "price": 179.49,
+      "change": -3.39,
+      "changePercent": -1.85,
+      "chg": -1.85,
       "history": [
-        184.39,
-        183.95,
         183.89,
         183.93,
         182.86,
@@ -187,11 +185,11 @@
         178.7,
         178.93,
         179.5,
-        179.56
+        179.65,
+        178.96,
+        179.49
       ],
       "sp": [
-        184.39,
-        183.95,
         183.89,
         183.93,
         182.86,
@@ -207,7 +205,9 @@
         178.7,
         178.93,
         179.5,
-        179.56
+        179.65,
+        178.96,
+        179.49
       ],
       "sd": [
         0,
@@ -246,13 +246,11 @@
       ]
     },
     "SCHD": {
-      "price": 35.51,
-      "change": -0.09,
-      "changePercent": -0.25,
-      "chg": -0.25,
+      "price": 35.58,
+      "change": -0.02,
+      "changePercent": -0.06,
+      "chg": -0.06,
       "history": [
-        35.46,
-        35.43,
         35.38,
         35.35,
         35.31,
@@ -268,11 +266,11 @@
         35.43,
         35.47,
         35.49,
-        35.51
+        35.51,
+        35.5,
+        35.58
       ],
       "sp": [
-        35.46,
-        35.43,
         35.38,
         35.35,
         35.31,
@@ -288,7 +286,9 @@
         35.43,
         35.47,
         35.49,
-        35.51
+        35.51,
+        35.5,
+        35.58
       ],
       "sd": [
         0,
@@ -313,27 +313,25 @@
       "anchorReturn": null,
       "headlines": [
         {
+          "title": "Every Dollar She Has Is in CDs. Here\u2019s What a 71-Year-Old\u2019s $750,000 Will Pay a Month in Dividend ETFs Instead",
+          "source": "24/7 Wall St.",
+          "date": "Dec 03, 2026",
+          "snippet": "A lower CD renewal rate can shrink a retiree's monthly check overnight. Swapping into dividend ETFs could lift her income, but each fund in the mix carries a catch that can quietly cost her later."
+        },
+        {
           "title": "Here's What $1,000 a Month From SCHD Costs Now",
           "source": "Motley Fool",
           "date": "Dec 03, 2026",
           "snippet": "The math is simple, but this year's rally has made the price tag much higher than it was in January."
-        },
-        {
-          "title": "Does Your SCHD Dividend Cover Your Required IRA Withdrawal?",
-          "source": "Trefis",
-          "date": "Dec 03, 2026",
-          "snippet": "If you hold the Schwab US Dividend Equity ETF (SCHD) in an IRA and you're 73 or older, this year's required withdrawal has to come out by December 31 (in the year you turn 73, the first one can wait until April 1 of next year). The good news is that the fund's dividends have already paid about three-quarters of it this year. The harder news is that the amount you must take out grows faster than the dividend as you age, so you'll want a plan for the rest."
         }
       ]
     },
     "KO": {
-      "price": 94.92,
-      "change": 0.34,
-      "changePercent": 0.36,
-      "chg": 0.36,
+      "price": 94.82,
+      "change": 0.24,
+      "changePercent": 0.25,
+      "chg": 0.25,
       "history": [
-        94.5,
-        94.56,
         94.15,
         94.09,
         94.06,
@@ -349,11 +347,11 @@
         94.74,
         94.43,
         94.79,
-        94.92
+        94.95,
+        94.85,
+        94.82
       ],
       "sp": [
-        94.5,
-        94.56,
         94.15,
         94.09,
         94.06,
@@ -369,7 +367,9 @@
         94.74,
         94.43,
         94.79,
-        94.92
+        94.95,
+        94.85,
+        94.82
       ],
       "sd": [
         0,
@@ -394,31 +394,29 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "Here's What $1,000 a Month From SCHD Costs Now",
+          "title": "What Will Greg Abel Do With Berkshire Hathaway's $377.4 Billion Cash Pile After Warren Buffett?",
           "source": "Motley Fool",
           "date": "Dec 03, 2026",
-          "snippet": "The math is simple, but this year's rally has made the price tag much higher than it was in January."
+          "snippet": "Berkshire's cash and Treasury bills are worth nearly double its stakes in four of its largest stock holdings combined."
         },
         {
-          "title": "Will Greg Abel Keep Berkshire Hathaway\u2019s Stakes in Apple, American Express, Coca-Cola, and Alphabet After Warren Buffett?",
-          "source": "Motley Fool",
+          "title": "Jim Cramer: Coca-Cola Is \u201cthe Only Safety Stock That\u2019s Still Safe\u201d",
+          "source": "24/7 Wall St.",
           "date": "Dec 03, 2026",
-          "snippet": "Greg Abel's first year as CEO suggests Berkshire's biggest stock bets aren't going anywhere."
+          "snippet": "Jim Cramer admires Coca-Cola's cash flows but refuses to buy the stock, and Michael Burry is betting against it. Why does a business this steady leave investors exposed, and what could finally hand Cramer his pullback?"
         }
       ]
     },
     "MSFT": {
-      "price": 467.16,
-      "change": -9.38,
-      "changePercent": -1.97,
-      "chg": -1.97,
+      "price": 467.07,
+      "change": -9.47,
+      "changePercent": -1.99,
+      "chg": -1.99,
       "history": [
-        477.82,
-        473.78,
         475.57,
         476.95,
         476.64,
-        475.58,
+        475.56,
         471.77,
         471.01,
         474.68,
@@ -430,15 +428,15 @@
         466.82,
         469.08,
         467.64,
-        467.16
+        466.98,
+        467.1,
+        467.07
       ],
       "sp": [
-        477.82,
-        473.78,
         475.57,
         476.95,
         476.64,
-        475.58,
+        475.56,
         471.77,
         471.01,
         474.68,
@@ -450,7 +448,9 @@
         466.82,
         469.08,
         467.64,
-        467.16
+        466.98,
+        467.1,
+        467.07
       ],
       "sd": [
         0,
@@ -489,13 +489,11 @@
       ]
     },
     "NVDA": {
-      "price": 149.77,
-      "change": -1.95,
-      "changePercent": -1.29,
-      "chg": -1.29,
+      "price": 150.47,
+      "change": -1.25,
+      "changePercent": -0.82,
+      "chg": -0.82,
       "history": [
-        157.62,
-        157.25,
         156.65,
         156.94,
         157.06,
@@ -511,11 +509,11 @@
         150.14,
         150.96,
         149.57,
-        149.77
+        149.25,
+        149.7,
+        150.47
       ],
       "sp": [
-        157.62,
-        157.25,
         156.65,
         156.94,
         157.06,
@@ -531,7 +529,9 @@
         150.14,
         150.96,
         149.57,
-        149.77
+        149.25,
+        149.7,
+        150.47
       ],
       "sd": [
         0,
@@ -556,31 +556,29 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "Nvidia CEO Jensen Huang faces bruising questions in chip smuggling testimony",
-          "source": "Yahoo Finance",
-          "date": "Dec 03, 2026",
-          "snippet": "Nvidia CEO Jensen Huang faced sharp questions from members of the Senate Banking Committee Thursday."
-        },
-        {
-          "title": "Senate committee votes to subpoena Commerce Sec. Howard Lutnick if he skips hearing",
+          "title": "What to make of Jensen Huang's admission on Chinese smuggling",
           "source": "Yahoo Finance Video",
           "date": "Dec 03, 2026",
-          "snippet": "Nvidia (NVDA) CEO Jensen Huang testified before the Senate Banking Committee on Thursday, defending the chipmaker's export compliance. Additionally, the committee voted to authorize a subpoena of US Secretary of Commerce Howard Lutnick if he does not appear for his scheduled hearing on Dec. 17."
+          "snippet": "Nvidia (NVDA) CEO Jensen Huang testified before the Senate Banking Committee on Thursday, defending the chipmaker's export compliance.\n\nDeirdre Bosa takes a closer look at Huang's public statement about computers loaded with Nvidia chips being smuggled into China."
+        },
+        {
+          "title": "Nvidia says CEO Huang's testimony shows commitment to 'promote national security'",
+          "source": "Yahoo Finance",
+          "date": "Dec 03, 2026",
+          "snippet": "Nvidia says CEO Jensen Huang showed his commitment to national security during the his testimony before the Senate Banking Committee."
         }
       ]
     },
     "UAL": {
-      "price": 108.64,
-      "change": 1.65,
-      "changePercent": 1.54,
-      "chg": 1.54,
+      "price": 108.92,
+      "change": 1.93,
+      "changePercent": 1.8,
+      "chg": 1.8,
       "history": [
-        107.49,
-        107.05,
         107.22,
         105.37,
         106.1,
-        107.15,
+        107.19,
         105.92,
         106.9,
         107.45,
@@ -592,15 +590,15 @@
         108.57,
         108.76,
         108.6,
-        108.64
+        108.53,
+        108.74,
+        108.92
       ],
       "sp": [
-        107.49,
-        107.05,
         107.22,
         105.37,
         106.1,
-        107.15,
+        107.19,
         105.92,
         106.9,
         107.45,
@@ -612,7 +610,9 @@
         108.57,
         108.76,
         108.6,
-        108.64
+        108.53,
+        108.74,
+        108.92
       ],
       "sd": [
         0,
@@ -651,13 +651,11 @@
       ]
     },
     "GOOGL": {
-      "price": 290.93,
-      "change": -0.7,
-      "changePercent": -0.24,
-      "chg": -0.24,
+      "price": 291.62,
+      "change": -0.01,
+      "changePercent": -0.0,
+      "chg": -0.0,
       "history": [
-        297.52,
-        299.46,
         300.54,
         299.68,
         299.51,
@@ -673,11 +671,11 @@
         290.79,
         291.39,
         290.8,
-        290.93
+        290.62,
+        291.08,
+        291.62
       ],
       "sp": [
-        297.52,
-        299.46,
         300.54,
         299.68,
         299.51,
@@ -693,7 +691,9 @@
         290.79,
         291.39,
         290.8,
-        290.93
+        290.62,
+        291.08,
+        291.62
       ],
       "sd": [
         0,
@@ -718,27 +718,25 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "Crypto billionaire presses Cloudflare CEO over mysterious government briefing",
-          "source": "TheStreet",
+          "title": "Alphabet: Stock to Avoid or Once-in-a-Decade Buying Opportunity?",
+          "source": "Motley Fool",
           "date": "Dec 03, 2026",
-          "snippet": "Cloudflare\u2019s CEO says he was briefed on something big, but won\u2019t say what."
+          "snippet": "Alphabet's stock isn't as cheap as it appears."
         },
         {
-          "title": "Meta Platforms (META) Nears Multibillion Dollar AI Chip Leasing Deals",
-          "source": "Simply Wall St.",
+          "title": "What Will Greg Abel Do With Berkshire Hathaway's $377.4 Billion Cash Pile After Warren Buffett?",
+          "source": "Motley Fool",
           "date": "Dec 03, 2026",
-          "snippet": "Meta Platforms (NasdaqGS:META) is close to signing multi billion dollar agreements to lease AI chip capacity from Crux AI and Google Cloud. The proposed deals would secure hundreds of megawatts of compute power dedicated to Meta's next generation AI workloads. Crux AI, a venture backed by Alphabet and Blackstone, would become a key infrastructure supplier alongside Google Cloud in these arrangements. The planned multi billion dollar AI chip leasing deals through Crux AI and Google Cloud only..."
+          "snippet": "Berkshire's cash and Treasury bills are worth nearly double its stakes in four of its largest stock holdings combined."
         }
       ]
     },
     "CCL": {
-      "price": 29.4,
-      "change": 0.2,
-      "changePercent": 0.68,
-      "chg": 0.68,
+      "price": 29.39,
+      "change": 0.19,
+      "changePercent": 0.65,
+      "chg": 0.65,
       "history": [
-        29.98,
-        29.98,
         29.84,
         29.74,
         29.75,
@@ -754,11 +752,11 @@
         29.33,
         29.41,
         29.39,
-        29.4
+        29.39,
+        29.44,
+        29.39
       ],
       "sp": [
-        29.98,
-        29.98,
         29.84,
         29.74,
         29.75,
@@ -774,7 +772,9 @@
         29.33,
         29.41,
         29.39,
-        29.4
+        29.39,
+        29.44,
+        29.39
       ],
       "sd": [
         0,
@@ -813,13 +813,11 @@
       ]
     },
     "SCLX": {
-      "price": 1.53,
-      "change": -0.07,
-      "changePercent": -4.37,
-      "chg": -4.37,
+      "price": 1.51,
+      "change": -0.09,
+      "changePercent": -5.62,
+      "chg": -5.62,
       "history": [
-        1.21,
-        1.24,
         1.35,
         1.43,
         1.5,
@@ -835,11 +833,11 @@
         1.48,
         1.52,
         1.49,
-        1.53
+        1.52,
+        1.54,
+        1.51
       ],
       "sp": [
-        1.21,
-        1.24,
         1.35,
         1.43,
         1.5,
@@ -855,7 +853,9 @@
         1.48,
         1.52,
         1.49,
-        1.53
+        1.52,
+        1.54,
+        1.51
       ],
       "sd": [
         0,
