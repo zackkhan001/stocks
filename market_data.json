@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-03T21:35:10.256032+00:00",
-  "updated": "2026-12-03T21:35:10.256040+00:00",
+  "updatedAt": "2026-12-03T23:21:10.963515+00:00",
+  "updated": "2026-12-03T23:21:10.963524+00:00",
   "quotes": {
     "AAPL": {
       "price": 346.77,
@@ -556,16 +556,16 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "What to make of Jensen Huang's admission on Chinese smuggling",
+          "title": "Nvidia admits its chips reach China: What that costs shareholders",
           "source": "Yahoo Finance Video",
           "date": "Dec 03, 2026",
-          "snippet": "Nvidia (NVDA) CEO Jensen Huang testified before the Senate Banking Committee on Thursday, defending the chipmaker's export compliance.\n\nDeirdre Bosa takes a closer look at Huang's public statement about computers loaded with Nvidia chips being smuggled into China."
+          "snippet": "Jensen Huang said something on Capitol Hill today that hits Nvidia's business directly: for the first time, he publicly admitted computers loaded with Nvidia chips are being smuggled into China. Deirdre Bosa explains why that admission means Washington is about to make tracking those chips Nvidia's job, and why the $10 billion in sales billed to Singapore in a single quarter, a line Nvidia quietly stopped reporting, is now the number to watch."
         },
         {
-          "title": "Nvidia says CEO Huang's testimony shows commitment to 'promote national security'",
-          "source": "Yahoo Finance",
+          "title": "Why Trump is backing away from being Jensen Huang's political shield",
+          "source": "Yahoo Finance Video",
           "date": "Dec 03, 2026",
-          "snippet": "Nvidia says CEO Jensen Huang showed his commitment to national security during the his testimony before the Senate Banking Committee."
+          "snippet": "Nvidia (NVDA) CEO Jensen Huang testified before the Senate Banking Committee on Thursday, defending the chipmaker's export compliance.\n\nRobust.AI and Geometric Intelligence founder Gary Marcus sits down with Deirdre Bosa to take a closer look at President Trump's tone shift when it comes to Huang."
         }
       ]
     },
@@ -637,16 +637,16 @@
       "anchorReturn": null,
       "headlines": [
         {
+          "title": "United Airlines (UAL) Outperforms Broader Market: What You Need to Know",
+          "source": "Zacks",
+          "date": "Dec 03, 2026",
+          "snippet": "The latest trading day saw United Airlines (UAL) settling at $108.93, representing a +1.81% change from its previous close."
+        },
+        {
           "title": "Delta Air Lines is coming back to Singapore (yes, really)",
           "source": "TheStreet",
           "date": "Dec 03, 2026",
           "snippet": "A new Delta route from Seattle to Singapore is set to launch in December 2026."
-        },
-        {
-          "title": "Archer Aviation vs. Joby Aviation: Which Electric Aircraft Stock Is a Better Buy for 2027?",
-          "source": "Motley Fool",
-          "date": "Dec 03, 2026",
-          "snippet": "Archer's defense push and Joby's charter revenue take very different routes to the same air taxi market, but which one earns a place in a long-term portfolio?"
         }
       ]
     },
@@ -718,16 +718,16 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "Alphabet: Stock to Avoid or Once-in-a-Decade Buying Opportunity?",
-          "source": "Motley Fool",
+          "title": "Google-recognized token rallies amid crypto's quantum crash",
+          "source": "TheStreet",
           "date": "Dec 03, 2026",
-          "snippet": "Alphabet's stock isn't as cheap as it appears."
+          "snippet": "Quantum fears are reshaping the crypto leaderboard."
         },
         {
-          "title": "What Will Greg Abel Do With Berkshire Hathaway's $377.4 Billion Cash Pile After Warren Buffett?",
-          "source": "Motley Fool",
+          "title": "Waymo Reportedly Eyes $140B Valuation In Employee Tender Talks Amid Rising Competition, Regulatory Scrutiny",
+          "source": "Stocktwits",
           "date": "Dec 03, 2026",
-          "snippet": "Berkshire's cash and Treasury bills are worth nearly double its stakes in four of its largest stock holdings combined."
+          "snippet": "Waymo is discussing an employee tender that would value the company at roughly $140 billion and raise about $500 million, Bloomberg reported."
         }
       ]
     },
