@@ -1,14 +1,13 @@
 {
-  "updatedAt": "2026-12-02T23:31:44.331879+00:00",
-  "updated": "2026-12-02T23:31:44.331888+00:00",
+  "updatedAt": "2026-12-03T15:18:41.828469+00:00",
+  "updated": "2026-12-03T15:18:41.828477+00:00",
   "quotes": {
     "AAPL": {
-      "price": 351.04,
-      "change": -0.15,
-      "changePercent": -0.04,
-      "chg": -0.04,
+      "price": 346.01,
+      "change": -4.94,
+      "changePercent": -1.41,
+      "chg": -1.41,
       "history": [
-        355.14,
         355.2,
         356.09,
         352.39,
@@ -25,10 +24,10 @@
         351.28,
         351.85,
         351.68,
-        351.04
+        351.04,
+        346.01
       ],
       "sp": [
-        355.14,
         355.2,
         356.09,
         352.39,
@@ -45,7 +44,8 @@
         351.28,
         351.85,
         351.68,
-        351.04
+        351.04,
+        346.01
       ],
       "sd": [
         0,
@@ -70,26 +70,25 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "Berkshire could drop 99% and still beat the S&P: Buffett's lesson",
+          "title": "Apple's new iPhone Duo is already showing cracking signs",
           "source": "Yahoo Finance Video",
-          "date": "Dec 02, 2026",
-          "snippet": "Warren Buffett's death has the Market Hang crew thinking about compounding, and one stat steals the show: Berkshire could fall 99% today and still beat the S&amp;P 500 since 1965. Today's Market Hang panel debates what that means for investors staring down Nvidia's China-smuggling admission."
+          "date": "Dec 03, 2026",
+          "snippet": "Apple's (AAPL) highly anticipated first foldable smartphone, the iPhone Duo, is facing a major setback just six weeks after its launch. Users are reporting cracks in the foldable display, with some facing waitlists for replacement devices.\n\n\"The 8:30\" hosts Julie Hyman, Pras Subramanian, and Jake Conley discuss the issue."
         },
         {
-          "title": "Warren Buffett's greatest lesson for bitcoin holders",
-          "source": "Yahoo Finance Video",
-          "date": "Dec 02, 2026",
-          "snippet": "Scott Melker pays tribute to Warren Buffett, the man who called bitcoin \"rat poison squared,\" and makes the case that his patience, conviction, and buy-it-and-hold-it-forever discipline are exactly what bitcoiners need right now. Melker runs the numbers and reads his favorite Buffett quotes before turning to the day's crypto chaos.\n\n\"The Daily Wolf with Scott Melker\" airs every day at 12:00 p.m. Tune in for your daily dose of all things crypto."
+          "title": "Apple\u2019s iPhone Duo Narrows Early Sales Gap With Samsung\u2019s Galaxy Z Fold8 Series",
+          "source": "InvestorsHub",
+          "date": "Dec 03, 2026",
+          "snippet": "Apple (NASDAQ:AAPL) is closing the gap with Samsung (USOTC:SSNHZ) in the foldable smartphone market, with its iPhone Duo coming within 2% of the combined sales of Samsung\u2019s Galaxy Z Fold8 and Z Fold8 Ultra during their respective first three weeks of availability. According to data from Counterpoint Research\u2019s Global Smartphone Weekly Tracker dated 1 December 2026, Apple\u2019s foldable smartphone overtook Samsung\u2019s two-model series in weekly sales during its third week on the market."
         }
       ]
     },
     "CSCO": {
-      "price": 101.46,
-      "change": -0.22,
-      "changePercent": -0.22,
-      "chg": -0.22,
+      "price": 107.97,
+      "change": 6.53,
+      "changePercent": 6.44,
+      "chg": 6.44,
       "history": [
-        98.11,
         98.14,
         98.07,
         98.06,
@@ -106,10 +105,10 @@
         101.82,
         101.77,
         101.64,
-        101.46
+        101.46,
+        107.97
       ],
       "sp": [
-        98.11,
         98.14,
         98.07,
         98.06,
@@ -126,7 +125,8 @@
         101.82,
         101.77,
         101.64,
-        101.46
+        101.46,
+        107.97
       ],
       "sd": [
         0,
@@ -151,26 +151,25 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "Berkshire could drop 99% and still beat the S&P: Buffett's lesson",
-          "source": "Yahoo Finance Video",
-          "date": "Dec 02, 2026",
-          "snippet": "Warren Buffett's death has the Market Hang crew thinking about compounding, and one stat steals the show: Berkshire could fall 99% today and still beat the S&amp;P 500 since 1965. Today's Market Hang panel debates what that means for investors staring down Nvidia's China-smuggling admission."
+          "title": "Buy 5 Big Data Behemoths to Strengthen Your Portfolio in December",
+          "source": "Zacks",
+          "date": "Dec 03, 2026",
+          "snippet": "CRM, CSCO, CRWD, TSM and MDB are five big data leaders that stand out as AI adoption, cybersecurity demand and cloud modernization drive growth."
         },
         {
-          "title": "Is Nvidia the AI stock still worth 'betting the farm' on?",
-          "source": "Yahoo Finance Video",
-          "date": "Dec 02, 2026",
-          "snippet": "Kelly Intelligence founder Kevin Kelly and his panel of experts weigh in on whether Nvidia (NVDA) is still the AI leader that investors have reliably looked toward.\n\nToday's Market Hang panel consists of Cetera Financial Group CIO Gene Goldman, Cambria Investment Management CIO Meb Faber, and Barron's reporter Jacob Sonenshine"
+          "title": "Armenia's chip sector is strong in design but thin on home-grown products, industry body says",
+          "source": "IntelliNews",
+          "date": "Dec 03, 2026",
+          "snippet": "IntelliNews summary: Synopsys Armenia had 1,340 employees in December 2025, against 114 at National Instruments, 83 at Cisco and 71 at Microchip. Only 26 students are enrolled in the IC Design Software MSc, the course closest to the industry's needs, out of 499 in related programmes."
         }
       ]
     },
     "COF": {
-      "price": 182.89,
-      "change": 0.35,
-      "changePercent": 0.19,
-      "chg": 0.19,
+      "price": 178.49,
+      "change": -4.39,
+      "changePercent": -2.4,
+      "chg": -2.4,
       "history": [
-        185.26,
         185.05,
         184.92,
         183.89,
@@ -187,10 +186,10 @@
         184.65,
         184.07,
         183.68,
-        182.89
+        182.89,
+        178.49
       ],
       "sp": [
-        185.26,
         185.05,
         184.92,
         183.89,
@@ -207,7 +206,8 @@
         184.65,
         184.07,
         183.68,
-        182.89
+        182.89,
+        178.49
       ],
       "sd": [
         0,
@@ -232,26 +232,25 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "Will ALLY's Aviation Finance Expansion Bolster Its Growth Prospects?",
-          "source": "Zacks",
-          "date": "Dec 02, 2026",
-          "snippet": "Ally Financial's planned aviation finance expansion aims to diversify lending, serve established aircraft lessors and tap rising aircraft and engine financing needs."
+          "title": "Own Capital One? Its Bad-Loan Set-Asides Are Shrinking",
+          "source": "Trefis",
+          "date": "Dec 03, 2026",
+          "snippet": "Shares of Capital One Financial have dropped about 13% over the past month, while a fund of financial-sector stocks barely moved, down about 0.6%. If you own the stock, the natural worry is that its credit card loans are going bad. Capital One's own results don't show that so far. The money it sets aside for bad loans has been shrinking, and the share of card balances it writes off has fallen. There is one early warning in those results, though, and the next report will show whether it was more"
         },
         {
-          "title": "Mastercard Sees Healthy Q4 Spending, but Stronger Dollar Adds Revenue Headwind",
-          "source": "MarketBeat",
-          "date": "Dec 02, 2026",
-          "snippet": "Mastercard (NYSE:MA) is seeing stable spending growth heading into the end of the year, although a stronger U.S. dollar is expected to create a larger foreign-exchange headwind for fourth-quarter revenue, an executive said at a UBS technology conference in Arizona. Devin Corr, Mastercard\u2019s executiv"
+          "title": "Top Fintech Stocks Poised to Ride the AI and Digital Innovation Wave",
+          "source": "Zacks",
+          "date": "Dec 03, 2026",
+          "snippet": "Fintech innovation is accelerating as AI, digital payments and smarter lending reshape financial services, with COF, PGY and INTU tapping new growth prospects."
         }
       ]
     },
     "SCHD": {
-      "price": 35.6,
-      "change": 0.27,
-      "changePercent": 0.76,
-      "chg": 0.76,
+      "price": 35.32,
+      "change": -0.28,
+      "changePercent": -0.79,
+      "chg": -0.79,
       "history": [
-        35.55,
         35.51,
         35.55,
         35.43,
@@ -268,10 +267,10 @@
         35.67,
         35.65,
         35.66,
-        35.6
+        35.6,
+        35.32
       ],
       "sp": [
-        35.55,
         35.51,
         35.55,
         35.43,
@@ -288,7 +287,8 @@
         35.67,
         35.65,
         35.66,
-        35.6
+        35.6,
+        35.32
       ],
       "sd": [
         0,
@@ -315,24 +315,23 @@
         {
           "title": "Does Your SCHD Dividend Cover Your Required IRA Withdrawal?",
           "source": "Trefis",
-          "date": "Dec 02, 2026",
+          "date": "Dec 03, 2026",
           "snippet": "If you hold the Schwab US Dividend Equity ETF (SCHD) in an IRA and you're 73 or older, this year's required withdrawal has to come out by December 31 (in the year you turn 73, the first one can wait until April 1 of next year). The good news is that the fund's dividends have already paid about three-quarters of it this year. The harder news is that the amount you must take out grows faster than the dividend as you age, so you'll want a plan for the rest."
         },
         {
           "title": "SCHD\u2019s Yield Has Fallen Below 3.5%. Here\u2019s How Much More You Now Need Invested to Collect $5,000 a Month",
           "source": "24/7 Wall St.",
-          "date": "Dec 02, 2026",
+          "date": "Dec 03, 2026",
           "snippet": "A shrinking yield doesn't always mean your income is shrinking. SCHD's payout actually rose while something else quietly changed the math, and the real cost lands on new money, not the shares you already own."
         }
       ]
     },
     "KO": {
-      "price": 94.59,
-      "change": 0.61,
-      "changePercent": 0.65,
-      "chg": 0.65,
+      "price": 94.74,
+      "change": 0.16,
+      "changePercent": 0.17,
+      "chg": 0.17,
       "history": [
-        96.43,
         96.38,
         96.59,
         95.97,
@@ -349,10 +348,10 @@
         95.5,
         95.18,
         94.76,
-        94.59
+        94.59,
+        94.74
       ],
       "sp": [
-        96.43,
         96.38,
         96.59,
         95.97,
@@ -369,7 +368,8 @@
         95.5,
         95.18,
         94.76,
-        94.59
+        94.59,
+        94.74
       ],
       "sd": [
         0,
@@ -394,26 +394,25 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "Coca-Cola partners with movie giant Regal Cinemas, a second jab at PepsiCo",
-          "source": "Yahoo Finance",
-          "date": "Dec 02, 2026",
-          "snippet": "Next time you head to the movies, Diet Coke may be the new go-to."
+          "title": "Under Warren Buffett, Berkshire Hathaway Crushed the S&P 500 by 132x",
+          "source": "Benzinga",
+          "date": "Dec 03, 2026",
+          "snippet": "Quick Read A hypothetical $10,000 invested in Berkshire Hathaway at the end of 1964 would have grown to about $610 million by the end of 2025, versus $4.6 million in the S&P 500. Berkshire\u2019s five largest U.S. stock holdings are..."
         },
         {
-          "title": "What Warren Buffett knew that Jensen Huang still doesn't",
-          "source": "Yahoo Finance Video",
-          "date": "Dec 02, 2026",
-          "snippet": "Yahoo Finance Executive Editor Brian Sozzi remembers Warren Buffett and the advice he gave the Amex CEO during the pandemic. Charles Schwab chief investment strategist Liz Ann Sonders shares the Buffett quote that matters most in a market blurring investing and gambling, and reveals Nvidia has fallen to dead last in S&amp;P contribution this year."
+          "title": "5 Of Buffett's 14 Famous Buys Beat The Market",
+          "source": "Trefis",
+          "date": "Dec 03, 2026",
+          "snippet": "Today's big story: Buy, Sell Or Hold Nvidia Stock At $152."
         }
       ]
     },
     "MSFT": {
-      "price": 476.73,
-      "change": 1.27,
-      "changePercent": 0.27,
-      "chg": 0.27,
+      "price": 467.76,
+      "change": -8.78,
+      "changePercent": -1.84,
+      "chg": -1.84,
       "history": [
-        489.61,
         487.2,
         488.22,
         486.11,
@@ -423,17 +422,17 @@
         475.57,
         476.95,
         476.64,
-        475.56,
+        475.58,
         471.77,
         471.01,
         474.68,
         473.73,
         475.16,
         477.93,
-        476.73
+        476.73,
+        467.76
       ],
       "sp": [
-        489.61,
         487.2,
         488.22,
         486.11,
@@ -443,14 +442,15 @@
         475.57,
         476.95,
         476.64,
-        475.56,
+        475.58,
         471.77,
         471.01,
         474.68,
         473.73,
         475.16,
         477.93,
-        476.73
+        476.73,
+        467.76
       ],
       "sd": [
         0,
@@ -475,30 +475,29 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "Jensen Huang returns to offense ahead of his Senate testimony",
-          "source": "Yahoo Finance Video",
-          "date": "Dec 02, 2026",
-          "snippet": "Deirdre Bosa examines why Jensen Huang's unapologetic swagger is exactly what shareholders, the AI trade, and America's position in the race need, especially as Huawei and DeepSeek build a rival stack in China."
-        },
-        {
           "title": "Snowflake stock soars on solid Q3 revenue, expanded Microsoft deal",
           "source": "Yahoo Finance",
-          "date": "Dec 02, 2026",
+          "date": "Dec 03, 2026",
           "snippet": "Snowflake shares popped in after hours trading Wednesday thanks to solid revenue and an expansion of its deal with Microsoft."
+        },
+        {
+          "title": "Quantinuum Soars 11% as Big Tech Backs Post-Quantum Push After NSA Warns of \u201cA Significant Threat\u201d",
+          "source": "TIKR",
+          "date": "Dec 03, 2026",
+          "snippet": "Key TakeawaysQuantinuum shares jumped 11% after the NSA urged a faster move to post-quantum encryption and eight tech giants backed the call. D-Wave, Rigetti, IBM and Infleqtion rose with it."
         }
       ]
     },
     "NVDA": {
-      "price": 151.83,
-      "change": -4.84,
-      "changePercent": -3.09,
-      "chg": -3.09,
+      "price": 149.16,
+      "change": -2.56,
+      "changePercent": -1.69,
+      "chg": -1.69,
       "history": [
-        151.16,
         150.79,
         150.1,
         152.37,
-        157.24,
+        157.25,
         157.62,
         157.25,
         156.65,
@@ -511,14 +510,14 @@
         152.68,
         153.14,
         152.45,
-        151.83
+        151.83,
+        149.16
       ],
       "sp": [
-        151.16,
         150.79,
         150.1,
         152.37,
-        157.24,
+        157.25,
         157.62,
         157.25,
         156.65,
@@ -531,7 +530,8 @@
         152.68,
         153.14,
         152.45,
-        151.83
+        151.83,
+        149.16
       ],
       "sd": [
         0,
@@ -556,26 +556,25 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "Jensen Huang returns to offense ahead of his Senate testimony",
-          "source": "Yahoo Finance Video",
-          "date": "Dec 02, 2026",
-          "snippet": "Deirdre Bosa examines why Jensen Huang's unapologetic swagger is exactly what shareholders, the AI trade, and America's position in the race need, especially as Huawei and DeepSeek build a rival stack in China."
+          "title": "Nvidia CEO testimony live: Jensen Huang appears before Senate Banking Committee",
+          "source": "Yahoo Finance",
+          "date": "Dec 03, 2026",
+          "snippet": "Nvidia CEO Jensen Huang testifies before the Senate Banking Committee Thursday."
         },
         {
-          "title": "Rental prices for Nvidia H100 and B200 chips are spiking this year, data shows",
-          "source": "Yahoo Finance Video",
-          "date": "Dec 02, 2026",
-          "snippet": "Silicon Data head of research Steve Hou sits down with Deirdre Bosa to discuss the rising cost of AI compute, especially when it comes to Nvidia (NVDA) chips."
+          "title": "Nvidia stock falls as Jensen Huang appears before Congress, rest of chip sector rises",
+          "source": "Yahoo Finance",
+          "date": "Dec 03, 2026",
+          "snippet": "Nvidia stock fell 3% ahead of CEO Jensen Huang questioning on Capitol Hill."
         }
       ]
     },
     "UAL": {
-      "price": 107.02,
-      "change": -0.16,
-      "changePercent": -0.15,
-      "chg": -0.15,
+      "price": 108.12,
+      "change": 1.13,
+      "changePercent": 1.06,
+      "chg": 1.06,
       "history": [
-        107.76,
         107.12,
         107.14,
         106.75,
@@ -585,17 +584,17 @@
         107.22,
         105.37,
         106.1,
-        107.19,
+        107.15,
         105.92,
         106.9,
         107.45,
         107.6,
         106.99,
         107.25,
-        107.02
+        107.02,
+        108.12
       ],
       "sp": [
-        107.76,
         107.12,
         107.14,
         106.75,
@@ -605,14 +604,15 @@
         107.22,
         105.37,
         106.1,
-        107.19,
+        107.15,
         105.92,
         106.9,
         107.45,
         107.6,
         106.99,
         107.25,
-        107.02
+        107.02,
+        108.12
       ],
       "sd": [
         0,
@@ -639,24 +639,23 @@
         {
           "title": "Archer Aviation vs. Joby Aviation: Which Electric Aircraft Stock Is a Better Buy for 2027?",
           "source": "Motley Fool",
-          "date": "Dec 02, 2026",
+          "date": "Dec 03, 2026",
           "snippet": "Archer's defense push and Joby's charter revenue take very different routes to the same air taxi market, but which one earns a place in a long-term portfolio?"
         },
         {
           "title": "Citi Names United Airlines a 'Top 2027 Pick' -- Sees 60% Upside Ahead",
           "source": "GuruFocus.com",
-          "date": "Dec 02, 2026",
+          "date": "Dec 03, 2026",
           "snippet": "United Airlines Stock Gets a Major Catalyst Watch Upgrade as Citi Eyes Record Earnings"
         }
       ]
     },
     "GOOGL": {
-      "price": 291.76,
-      "change": -8.22,
-      "changePercent": -2.74,
-      "chg": -2.74,
+      "price": 290.87,
+      "change": -0.76,
+      "changePercent": -0.26,
+      "chg": -0.26,
       "history": [
-        292.07,
         292.52,
         292.12,
         294.78,
@@ -673,10 +672,10 @@
         293.02,
         292.22,
         291.91,
-        291.76
+        291.76,
+        290.87
       ],
       "sp": [
-        292.07,
         292.52,
         292.12,
         294.78,
@@ -693,7 +692,8 @@
         293.02,
         292.22,
         291.91,
-        291.76
+        291.76,
+        290.87
       ],
       "sd": [
         0,
@@ -718,26 +718,25 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "How Google went from an AI slump to number two",
-          "source": "Yahoo Finance Video",
-          "date": "Dec 02, 2026",
-          "snippet": "Two months ago, Google looked stuck in AI. Then it shipped four Gemini 4 models, and on Nov. 29 developers on OpenRouter spent more on Google's models than Anthropic's. Host Ejaaz Ahamadeen breaks down Sergey Brin's return, Google's own TPU chips, why it rents compute to its rivals, and why he now ranks it number two."
+          "title": "Altcoins Crash As Alarms Raised About Crypto Security",
+          "source": "CryptoProwl",
+          "date": "Dec 03, 2026",
+          "snippet": "Prices for cryptocurrencies are crashing across the board on Dec. 3 as the U.S. government and technology firms rai..."
         },
         {
-          "title": "Google and Amazon want to move more American jobs abroad",
-          "source": "TheStreet",
-          "date": "Dec 02, 2026",
-          "snippet": "Executives call it a win for both sides. Many American workers may see it differently."
+          "title": "Quantinuum Soars 11% as Big Tech Backs Post-Quantum Push After NSA Warns of \u201cA Significant Threat\u201d",
+          "source": "TIKR",
+          "date": "Dec 03, 2026",
+          "snippet": "Key TakeawaysQuantinuum shares jumped 11% after the NSA urged a faster move to post-quantum encryption and eight tech giants backed the call. D-Wave, Rigetti, IBM and Infleqtion rose with it."
         }
       ]
     },
     "CCL": {
-      "price": 29.22,
-      "change": -0.66,
-      "changePercent": -2.21,
-      "chg": -2.21,
+      "price": 29.25,
+      "change": 0.05,
+      "changePercent": 0.17,
+      "chg": 0.17,
       "history": [
-        28.44,
         28.52,
         28.49,
         28.62,
@@ -754,10 +753,10 @@
         29.3,
         29.2,
         29.2,
-        29.22
+        29.22,
+        29.25
       ],
       "sp": [
-        28.44,
         28.52,
         28.49,
         28.62,
@@ -774,7 +773,8 @@
         29.3,
         29.2,
         29.2,
-        29.22
+        29.22,
+        29.25
       ],
       "sd": [
         0,
@@ -801,24 +801,23 @@
         {
           "title": "Still Waiting For Carnival Stock To Come Back?",
           "source": "Trefis",
-          "date": "Dec 02, 2026",
+          "date": "Dec 03, 2026",
           "snippet": "Carnival Corporation stock set its high in January 2018, and at Tuesday's close it was still about 58% below that level. Many holders still treat that old price as where the stock belongs, the level it should reach again before they decide anything. So what would it actually take to get back there."
         },
         {
           "title": "Can Norwegian Cruise Turn 1.4M Island Visits Into 2027 Revenue Growth?",
           "source": "Zacks",
-          "date": "Dec 02, 2026",
+          "date": "Dec 03, 2026",
           "snippet": "NCLH expects 1.4M Great Stirrup Cay visits in 2027 as expanded island attractions and stronger guest spending broaden revenue opportunities."
         }
       ]
     },
     "SCLX": {
-      "price": 1.62,
-      "change": -0.0,
-      "changePercent": -0.0,
-      "chg": -0.0,
+      "price": 1.59,
+      "change": -0.01,
+      "changePercent": -0.62,
+      "chg": -0.62,
       "history": [
-        0.88,
         0.89,
         0.94,
         0.96,
@@ -835,10 +834,10 @@
         1.55,
         1.55,
         1.63,
-        1.62
+        1.62,
+        1.59
       ],
       "sp": [
-        0.88,
         0.89,
         0.94,
         0.96,
@@ -855,7 +854,8 @@
         1.55,
         1.55,
         1.63,
-        1.62
+        1.62,
+        1.59
       ],
       "sd": [
         0,
@@ -882,13 +882,13 @@
         {
           "title": "Datavault AI Stock Jumps 31% Even as Its Bitcoin Sits Stuck at Biconomy",
           "source": "Unchained",
-          "date": "Dec 02, 2026",
+          "date": "Dec 03, 2026",
           "snippet": "Its restatement takes every reported bitcoin off the books, including 837 BTC Scilex agreed to buy in June. No definitive deal has been disclosed."
         },
         {
           "title": "Bitcoin Treasury Datavault AI Says It Can\u2019t Access Its BTC, Stock Tanks",
           "source": "decrypt",
-          "date": "Dec 02, 2026",
+          "date": "Dec 03, 2026",
           "snippet": "Datavault AI says it has been unable to withdraw its Bitcoin from Biconomy since June and will restate four financial reports tied to a $150 million Scilex deal."
         }
       ]
