@@ -1,15 +1,13 @@
 {
-  "updatedAt": "2026-12-03T15:18:41.828469+00:00",
-  "updated": "2026-12-03T15:18:41.828477+00:00",
+  "updatedAt": "2026-12-03T17:26:16.940124+00:00",
+  "updated": "2026-12-03T17:26:16.940132+00:00",
   "quotes": {
     "AAPL": {
-      "price": 346.01,
-      "change": -4.94,
-      "changePercent": -1.41,
-      "chg": -1.41,
+      "price": 345.83,
+      "change": -5.12,
+      "changePercent": -1.46,
+      "chg": -1.46,
       "history": [
-        355.2,
-        356.09,
         352.39,
         350.17,
         350.81,
@@ -25,11 +23,11 @@
         351.85,
         351.68,
         351.04,
-        346.01
+        346.16,
+        345.68,
+        345.83
       ],
       "sp": [
-        355.2,
-        356.09,
         352.39,
         350.17,
         350.81,
@@ -45,7 +43,9 @@
         351.85,
         351.68,
         351.04,
-        346.01
+        346.16,
+        345.68,
+        345.83
       ],
       "sd": [
         0,
@@ -69,28 +69,26 @@
       ],
       "anchorReturn": null,
       "headlines": [
+        {
+          "title": "Jensen faces the Senate as an AI encryption scare rocks bitcoin",
+          "source": "Yahoo Finance Video",
+          "date": "Dec 03, 2026",
+          "snippet": "Hours before Jensen Huang's first public, televised grilling in front of the Senate Banking Committee, the 8:30 team breaks down what Nvidia's general counsel revealed that Huang \"didn't recall\", and why one congressman said there's no criminal smoking gun but calls Nvidia's conduct \"wholly anti-American.\""
+        },
         {
           "title": "Apple's new iPhone Duo is already showing cracking signs",
           "source": "Yahoo Finance Video",
           "date": "Dec 03, 2026",
           "snippet": "Apple's (AAPL) highly anticipated first foldable smartphone, the iPhone Duo, is facing a major setback just six weeks after its launch. Users are reporting cracks in the foldable display, with some facing waitlists for replacement devices.\n\n\"The 8:30\" hosts Julie Hyman, Pras Subramanian, and Jake Conley discuss the issue."
-        },
-        {
-          "title": "Apple\u2019s iPhone Duo Narrows Early Sales Gap With Samsung\u2019s Galaxy Z Fold8 Series",
-          "source": "InvestorsHub",
-          "date": "Dec 03, 2026",
-          "snippet": "Apple (NASDAQ:AAPL) is closing the gap with Samsung (USOTC:SSNHZ) in the foldable smartphone market, with its iPhone Duo coming within 2% of the combined sales of Samsung\u2019s Galaxy Z Fold8 and Z Fold8 Ultra during their respective first three weeks of availability. According to data from Counterpoint Research\u2019s Global Smartphone Weekly Tracker dated 1 December 2026, Apple\u2019s foldable smartphone overtook Samsung\u2019s two-model series in weekly sales during its third week on the market."
         }
       ]
     },
     "CSCO": {
-      "price": 107.97,
-      "change": 6.53,
-      "changePercent": 6.44,
-      "chg": 6.44,
+      "price": 111.02,
+      "change": 9.58,
+      "changePercent": 9.44,
+      "chg": 9.44,
       "history": [
-        98.14,
-        98.07,
         98.06,
         99.77,
         100.98,
@@ -106,11 +104,11 @@
         101.77,
         101.64,
         101.46,
-        107.97
+        108.44,
+        110.56,
+        111.02
       ],
       "sp": [
-        98.14,
-        98.07,
         98.06,
         99.77,
         100.98,
@@ -126,7 +124,9 @@
         101.77,
         101.64,
         101.46,
-        107.97
+        108.44,
+        110.56,
+        111.02
       ],
       "sd": [
         0,
@@ -151,27 +151,25 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "Buy 5 Big Data Behemoths to Strengthen Your Portfolio in December",
-          "source": "Zacks",
+          "title": "The Strategy Trimmed Cisco Systems (CSCO) on Strength",
+          "source": "Insider Monkey",
           "date": "Dec 03, 2026",
-          "snippet": "CRM, CSCO, CRWD, TSM and MDB are five big data leaders that stand out as AI adoption, cybersecurity demand and cloud modernization drive growth."
+          "snippet": "The London Company, an investment management company, released its third-quarter 2026 investor letter for its \u201cThe London Company Income Equity Strategy\u201d. The copy of the letter can be downloaded here. U.S. equities posted mixed results in the third quarter. The Russell 3000 returned 1.4%, while many individual stocks\u2014particularly Small Caps\u2014declined. The Fed raised rates by [\u2026]"
         },
         {
-          "title": "Armenia's chip sector is strong in design but thin on home-grown products, industry body says",
-          "source": "IntelliNews",
+          "title": "Marvell\u2019s CEO Says There\u2019s \u201cNo Longer a Market for Dedicated UAL Switches.\u201d That\u2019s a Warning for Astera Labs",
+          "source": "TIKR",
           "date": "Dec 03, 2026",
-          "snippet": "IntelliNews summary: Synopsys Armenia had 1,340 employees in December 2025, against 114 at National Instruments, 83 at Cisco and 71 at Microchip. Only 26 students are enrolled in the IC Design Software MSc, the course closest to the industry's needs, out of 499 in related programmes."
+          "snippet": "Key TakeawaysMarvell CEO Matt Murphy said there\u2019s no longer a market for dedicated UALink switches, days after Astera Labs jumped 18% in a week on Amazon\u2019s Trainium plans. If AI racks settle on Ethernet, Astera loses the higher-value switch it tied to 2027 launches, and sellers like Marvell and Cisco stand to win."
         }
       ]
     },
     "COF": {
-      "price": 178.49,
-      "change": -4.39,
-      "changePercent": -2.4,
-      "chg": -2.4,
+      "price": 178.96,
+      "change": -3.92,
+      "changePercent": -2.14,
+      "chg": -2.14,
       "history": [
-        185.05,
-        184.92,
         183.89,
         184.84,
         184.39,
@@ -187,11 +185,11 @@
         184.07,
         183.68,
         182.89,
-        178.49
+        178.54,
+        178.7,
+        178.96
       ],
       "sp": [
-        185.05,
-        184.92,
         183.89,
         184.84,
         184.39,
@@ -207,7 +205,9 @@
         184.07,
         183.68,
         182.89,
-        178.49
+        178.54,
+        178.7,
+        178.96
       ],
       "sd": [
         0,
@@ -246,13 +246,11 @@
       ]
     },
     "SCHD": {
-      "price": 35.32,
-      "change": -0.28,
-      "changePercent": -0.79,
-      "chg": -0.79,
+      "price": 35.47,
+      "change": -0.13,
+      "changePercent": -0.37,
+      "chg": -0.37,
       "history": [
-        35.51,
-        35.55,
         35.43,
         35.4,
         35.46,
@@ -268,11 +266,11 @@
         35.65,
         35.66,
         35.6,
-        35.32
+        35.41,
+        35.43,
+        35.47
       ],
       "sp": [
-        35.51,
-        35.55,
         35.43,
         35.4,
         35.46,
@@ -288,7 +286,9 @@
         35.65,
         35.66,
         35.6,
-        35.32
+        35.41,
+        35.43,
+        35.47
       ],
       "sd": [
         0,
@@ -327,13 +327,11 @@
       ]
     },
     "KO": {
-      "price": 94.74,
-      "change": 0.16,
-      "changePercent": 0.17,
-      "chg": 0.17,
+      "price": 94.41,
+      "change": -0.17,
+      "changePercent": -0.18,
+      "chg": -0.18,
       "history": [
-        96.38,
-        96.59,
         95.97,
         94.66,
         94.5,
@@ -349,11 +347,11 @@
         95.18,
         94.76,
         94.59,
-        94.74
+        94.87,
+        94.74,
+        94.41
       ],
       "sp": [
-        96.38,
-        96.59,
         95.97,
         94.66,
         94.5,
@@ -369,7 +367,9 @@
         95.18,
         94.76,
         94.59,
-        94.74
+        94.87,
+        94.74,
+        94.41
       ],
       "sd": [
         0,
@@ -394,27 +394,25 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "Under Warren Buffett, Berkshire Hathaway Crushed the S&P 500 by 132x",
-          "source": "Benzinga",
+          "title": "Michael Burry Is Betting Against Warren Buffett\u2019s Favorite Stocks. It\u2019s No Longer Just the AI Bubble He\u2019s Targeting.",
+          "source": "24/7 Wall St.",
           "date": "Dec 03, 2026",
-          "snippet": "Quick Read A hypothetical $10,000 invested in Berkshire Hathaway at the end of 1964 would have grown to about $610 million by the end of 2025, versus $4.6 million in the S&P 500. Berkshire\u2019s five largest U.S. stock holdings are..."
+          "snippet": "Michael Burry just shorted ten household names, and two of them anchor Berkshire Hathaway's portfolio. His reasoning draws on how 'safe' stocks fared in past crashes, and it may change how you think about defensive investing."
         },
         {
-          "title": "5 Of Buffett's 14 Famous Buys Beat The Market",
-          "source": "Trefis",
+          "title": "Jim Cramer Just Weighed In on Warren Buffett\u2019s 5 Biggest Stock Bets. He Likes This One Better Than All of Them.",
+          "source": "24/7 Wall St.",
           "date": "Dec 03, 2026",
-          "snippet": "Today's big story: Buy, Sell Or Hold Nvidia Stock At $152."
+          "snippet": "Apple, Coca-Cola, and Alphabet all sit in Buffett's portfolio, yet Jim Cramer says none of them is the smartest way to follow the Oracle of Omaha. One overlooked alternative offers a hidden advantage the big five can't match."
         }
       ]
     },
     "MSFT": {
-      "price": 467.76,
-      "change": -8.78,
-      "changePercent": -1.84,
-      "chg": -1.84,
+      "price": 469.39,
+      "change": -7.15,
+      "changePercent": -1.5,
+      "chg": -1.5,
       "history": [
-        487.2,
-        488.22,
         486.11,
         478.09,
         477.82,
@@ -422,7 +420,7 @@
         475.57,
         476.95,
         476.64,
-        475.58,
+        475.56,
         471.77,
         471.01,
         474.68,
@@ -430,11 +428,11 @@
         475.16,
         477.93,
         476.73,
-        467.76
+        466.74,
+        466.82,
+        469.39
       ],
       "sp": [
-        487.2,
-        488.22,
         486.11,
         478.09,
         477.82,
@@ -442,7 +440,7 @@
         475.57,
         476.95,
         476.64,
-        475.58,
+        475.56,
         471.77,
         471.01,
         474.68,
@@ -450,7 +448,9 @@
         475.16,
         477.93,
         476.73,
-        467.76
+        466.74,
+        466.82,
+        469.39
       ],
       "sd": [
         0,
@@ -474,30 +474,28 @@
       ],
       "anchorReturn": null,
       "headlines": [
+        {
+          "title": "Jensen faces the Senate as an AI encryption scare rocks bitcoin",
+          "source": "Yahoo Finance Video",
+          "date": "Dec 03, 2026",
+          "snippet": "Hours before Jensen Huang's first public, televised grilling in front of the Senate Banking Committee, the 8:30 team breaks down what Nvidia's general counsel revealed that Huang \"didn't recall\", and why one congressman said there's no criminal smoking gun but calls Nvidia's conduct \"wholly anti-American.\""
+        },
         {
           "title": "Snowflake stock soars on solid Q3 revenue, expanded Microsoft deal",
           "source": "Yahoo Finance",
           "date": "Dec 03, 2026",
           "snippet": "Snowflake shares popped in after hours trading Wednesday thanks to solid revenue and an expansion of its deal with Microsoft."
-        },
-        {
-          "title": "Quantinuum Soars 11% as Big Tech Backs Post-Quantum Push After NSA Warns of \u201cA Significant Threat\u201d",
-          "source": "TIKR",
-          "date": "Dec 03, 2026",
-          "snippet": "Key TakeawaysQuantinuum shares jumped 11% after the NSA urged a faster move to post-quantum encryption and eight tech giants backed the call. D-Wave, Rigetti, IBM and Infleqtion rose with it."
         }
       ]
     },
     "NVDA": {
-      "price": 149.16,
-      "change": -2.56,
-      "changePercent": -1.69,
-      "chg": -1.69,
+      "price": 151.28,
+      "change": -0.44,
+      "changePercent": -0.29,
+      "chg": -0.29,
       "history": [
-        150.79,
-        150.1,
         152.37,
-        157.25,
+        157.24,
         157.62,
         157.25,
         156.65,
@@ -511,13 +509,13 @@
         153.14,
         152.45,
         151.83,
-        149.16
+        148.54,
+        150.14,
+        151.28
       ],
       "sp": [
-        150.79,
-        150.1,
         152.37,
-        157.25,
+        157.24,
         157.62,
         157.25,
         156.65,
@@ -531,7 +529,9 @@
         153.14,
         152.45,
         151.83,
-        149.16
+        148.54,
+        150.14,
+        151.28
       ],
       "sd": [
         0,
@@ -556,13 +556,13 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "Nvidia CEO testimony live: Jensen Huang appears before Senate Banking Committee",
-          "source": "Yahoo Finance",
+          "title": "Jensen Huang saw 'no red flags' with Alice Huang or Megaspeed: Senate hearing",
+          "source": "Yahoo Finance Video",
           "date": "Dec 03, 2026",
-          "snippet": "Nvidia CEO Jensen Huang testifies before the Senate Banking Committee Thursday."
+          "snippet": "Nvidia (NVDA) CEO Jensen Huang testifies before the Senate Banking Committee on Thursday, defending the chipmaker's export compliance.In his opening statement, Huang stated that \"America's national security comes first\" amid scrutiny over alleged AI chip smuggling to China and his past affair with an executive suspected of ties to Chinese intelligence."
         },
         {
-          "title": "Nvidia stock falls as Jensen Huang appears before Congress, rest of chip sector rises",
+          "title": "Nvidia stock trims losses as Jensen Huang appears before Congress, rest of chip sector rallies",
           "source": "Yahoo Finance",
           "date": "Dec 03, 2026",
           "snippet": "Nvidia stock fell 3% ahead of CEO Jensen Huang questioning on Capitol Hill."
@@ -570,13 +570,11 @@
       ]
     },
     "UAL": {
-      "price": 108.12,
-      "change": 1.13,
-      "changePercent": 1.06,
-      "chg": 1.06,
+      "price": 108.98,
+      "change": 1.99,
+      "changePercent": 1.86,
+      "chg": 1.86,
       "history": [
-        107.12,
-        107.14,
         106.75,
         106.3,
         107.49,
@@ -584,7 +582,7 @@
         107.22,
         105.37,
         106.1,
-        107.15,
+        107.19,
         105.92,
         106.9,
         107.45,
@@ -592,11 +590,11 @@
         106.99,
         107.25,
         107.02,
-        108.12
+        108.62,
+        108.57,
+        108.98
       ],
       "sp": [
-        107.12,
-        107.14,
         106.75,
         106.3,
         107.49,
@@ -604,7 +602,7 @@
         107.22,
         105.37,
         106.1,
-        107.15,
+        107.19,
         105.92,
         106.9,
         107.45,
@@ -612,7 +610,9 @@
         106.99,
         107.25,
         107.02,
-        108.12
+        108.62,
+        108.57,
+        108.98
       ],
       "sd": [
         0,
@@ -636,28 +636,26 @@
       ],
       "anchorReturn": null,
       "headlines": [
+        {
+          "title": "Delta Air Lines is coming back to Singapore (yes, really)",
+          "source": "TheStreet",
+          "date": "Dec 03, 2026",
+          "snippet": "A new Delta route from Seattle to Singapore is set to launch in December 2026."
+        },
         {
           "title": "Archer Aviation vs. Joby Aviation: Which Electric Aircraft Stock Is a Better Buy for 2027?",
           "source": "Motley Fool",
           "date": "Dec 03, 2026",
           "snippet": "Archer's defense push and Joby's charter revenue take very different routes to the same air taxi market, but which one earns a place in a long-term portfolio?"
-        },
-        {
-          "title": "Citi Names United Airlines a 'Top 2027 Pick' -- Sees 60% Upside Ahead",
-          "source": "GuruFocus.com",
-          "date": "Dec 03, 2026",
-          "snippet": "United Airlines Stock Gets a Major Catalyst Watch Upgrade as Citi Eyes Record Earnings"
         }
       ]
     },
     "GOOGL": {
-      "price": 290.87,
-      "change": -0.76,
-      "changePercent": -0.26,
-      "chg": -0.26,
+      "price": 291.62,
+      "change": -0.01,
+      "changePercent": -0.0,
+      "chg": -0.0,
       "history": [
-        292.52,
-        292.12,
         294.78,
         296.83,
         297.52,
@@ -673,11 +671,11 @@
         292.22,
         291.91,
         291.76,
-        290.87
+        290.57,
+        290.79,
+        291.62
       ],
       "sp": [
-        292.52,
-        292.12,
         294.78,
         296.83,
         297.52,
@@ -693,7 +691,9 @@
         292.22,
         291.91,
         291.76,
-        290.87
+        290.57,
+        290.79,
+        291.62
       ],
       "sd": [
         0,
@@ -718,27 +718,25 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "Altcoins Crash As Alarms Raised About Crypto Security",
-          "source": "CryptoProwl",
+          "title": "Alphabet (GOOGL): Initiating 6.25% Convertible Preferred for Yield and Equity Upside",
+          "source": "Insider Monkey",
           "date": "Dec 03, 2026",
-          "snippet": "Prices for cryptocurrencies are crashing across the board on Dec. 3 as the U.S. government and technology firms rai..."
+          "snippet": "The London Company, an investment management company, released its third-quarter 2026 investor letter for its \u201cThe London Company Income Equity Strategy\u201d. The copy of the letter can be downloaded here. U.S. equities posted mixed results in the third quarter. The Russell 3000 returned 1.4%, while many individual stocks\u2014particularly Small Caps\u2014declined. The Fed raised rates by [\u2026]"
         },
         {
-          "title": "Quantinuum Soars 11% as Big Tech Backs Post-Quantum Push After NSA Warns of \u201cA Significant Threat\u201d",
-          "source": "TIKR",
+          "title": "Google\u2019s $17B Georgia Data Center Meets a Moratorium Push",
+          "source": "CRE Daily",
           "date": "Dec 03, 2026",
-          "snippet": "Key TakeawaysQuantinuum shares jumped 11% after the NSA urged a faster move to post-quantum encryption and eight tech giants backed the call. D-Wave, Rigetti, IBM and Infleqtion rose with it."
+          "snippet": "Google plans a $17 billion data center campus near Augusta as Georgia's incoming governor proposes a temporary halt on new projects."
         }
       ]
     },
     "CCL": {
-      "price": 29.25,
-      "change": 0.05,
-      "changePercent": 0.17,
-      "chg": 0.17,
+      "price": 29.42,
+      "change": 0.22,
+      "changePercent": 0.75,
+      "chg": 0.75,
       "history": [
-        28.52,
-        28.49,
         28.62,
         29.54,
         29.98,
@@ -754,11 +752,11 @@
         29.2,
         29.2,
         29.22,
-        29.25
+        29.27,
+        29.33,
+        29.42
       ],
       "sp": [
-        28.52,
-        28.49,
         28.62,
         29.54,
         29.98,
@@ -774,7 +772,9 @@
         29.2,
         29.2,
         29.22,
-        29.25
+        29.27,
+        29.33,
+        29.42
       ],
       "sd": [
         0,
@@ -813,13 +813,11 @@
       ]
     },
     "SCLX": {
-      "price": 1.59,
-      "change": -0.01,
-      "changePercent": -0.62,
-      "chg": -0.62,
+      "price": 1.5,
+      "change": -0.1,
+      "changePercent": -6.25,
+      "chg": -6.25,
       "history": [
-        0.89,
-        0.94,
         0.96,
         1.08,
         1.21,
@@ -835,11 +833,11 @@
         1.55,
         1.63,
         1.62,
-        1.59
+        1.54,
+        1.48,
+        1.5
       ],
       "sp": [
-        0.89,
-        0.94,
         0.96,
         1.08,
         1.21,
@@ -855,7 +853,9 @@
         1.55,
         1.63,
         1.62,
-        1.59
+        1.54,
+        1.48,
+        1.5
       ],
       "sd": [
         0,
