@@ -1,15 +1,13 @@
 {
-  "updatedAt": "2026-12-03T17:26:16.940124+00:00",
-  "updated": "2026-12-03T17:26:16.940132+00:00",
+  "updatedAt": "2026-12-03T19:26:08.032329+00:00",
+  "updated": "2026-12-03T19:26:08.032339+00:00",
   "quotes": {
     "AAPL": {
-      "price": 345.83,
-      "change": -5.12,
-      "changePercent": -1.46,
-      "chg": -1.46,
+      "price": 346.07,
+      "change": -4.88,
+      "changePercent": -1.39,
+      "chg": -1.39,
       "history": [
-        352.39,
-        350.17,
         350.81,
         350.75,
         349.92,
@@ -25,11 +23,11 @@
         351.04,
         346.16,
         345.68,
-        345.83
+        345.78,
+        345.84,
+        346.07
       ],
       "sp": [
-        352.39,
-        350.17,
         350.81,
         350.75,
         349.92,
@@ -45,7 +43,9 @@
         351.04,
         346.16,
         345.68,
-        345.83
+        345.78,
+        345.84,
+        346.07
       ],
       "sd": [
         0,
@@ -69,28 +69,26 @@
       ],
       "anchorReturn": null,
       "headlines": [
+        {
+          "title": "Meta considers smartphone and 'constellation' of other AI devices",
+          "source": "Yahoo Finance",
+          "date": "Dec 03, 2026",
+          "snippet": "Meta is open to developing a smartphone-like device."
+        },
         {
           "title": "Jensen faces the Senate as an AI encryption scare rocks bitcoin",
           "source": "Yahoo Finance Video",
           "date": "Dec 03, 2026",
           "snippet": "Hours before Jensen Huang's first public, televised grilling in front of the Senate Banking Committee, the 8:30 team breaks down what Nvidia's general counsel revealed that Huang \"didn't recall\", and why one congressman said there's no criminal smoking gun but calls Nvidia's conduct \"wholly anti-American.\""
-        },
-        {
-          "title": "Apple's new iPhone Duo is already showing cracking signs",
-          "source": "Yahoo Finance Video",
-          "date": "Dec 03, 2026",
-          "snippet": "Apple's (AAPL) highly anticipated first foldable smartphone, the iPhone Duo, is facing a major setback just six weeks after its launch. Users are reporting cracks in the foldable display, with some facing waitlists for replacement devices.\n\n\"The 8:30\" hosts Julie Hyman, Pras Subramanian, and Jake Conley discuss the issue."
         }
       ]
     },
     "CSCO": {
-      "price": 111.02,
-      "change": 9.58,
-      "changePercent": 9.44,
-      "chg": 9.44,
+      "price": 110.26,
+      "change": 8.82,
+      "changePercent": 8.69,
+      "chg": 8.69,
       "history": [
-        98.06,
-        99.77,
         100.98,
         101.07,
         101.12,
@@ -106,11 +104,11 @@
         101.46,
         108.44,
         110.56,
-        111.02
+        111.17,
+        110.04,
+        110.26
       ],
       "sp": [
-        98.06,
-        99.77,
         100.98,
         101.07,
         101.12,
@@ -126,7 +124,9 @@
         101.46,
         108.44,
         110.56,
-        111.02
+        111.17,
+        110.04,
+        110.26
       ],
       "sd": [
         0,
@@ -151,27 +151,25 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "The Strategy Trimmed Cisco Systems (CSCO) on Strength",
-          "source": "Insider Monkey",
+          "title": "A Few Tech Stocks Are Winning in the Encryption Warning Aftermath",
+          "source": "Barrons.com",
           "date": "Dec 03, 2026",
-          "snippet": "The London Company, an investment management company, released its third-quarter 2026 investor letter for its \u201cThe London Company Income Equity Strategy\u201d. The copy of the letter can be downloaded here. U.S. equities posted mixed results in the third quarter. The Russell 3000 returned 1.4%, while many individual stocks\u2014particularly Small Caps\u2014declined. The Fed raised rates by [\u2026]"
+          "snippet": "It's a stock picker's market and investors are on the hunt for winners after U.S. government warnings about encryption risks."
         },
         {
-          "title": "Marvell\u2019s CEO Says There\u2019s \u201cNo Longer a Market for Dedicated UAL Switches.\u201d That\u2019s a Warning for Astera Labs",
-          "source": "TIKR",
+          "title": "Bitcoin Dives, Cybersecurity Stocks Jump As AI Sparks Rush To Encryption Upgrades",
+          "source": "Investor's Business Daily",
           "date": "Dec 03, 2026",
-          "snippet": "Key TakeawaysMarvell CEO Matt Murphy said there\u2019s no longer a market for dedicated UALink switches, days after Astera Labs jumped 18% in a week on Amazon\u2019s Trainium plans. If AI racks settle on Ethernet, Astera loses the higher-value switch it tied to 2027 launches, and sellers like Marvell and Cisco stand to win."
+          "snippet": "Tech giants and the U.S. government told organizations to move faster on post-quantum cryptography standards amid rapid improvements in artificial intelligence."
         }
       ]
     },
     "COF": {
-      "price": 178.96,
-      "change": -3.92,
-      "changePercent": -2.14,
-      "chg": -2.14,
+      "price": 179.56,
+      "change": -3.32,
+      "changePercent": -1.82,
+      "chg": -1.82,
       "history": [
-        183.89,
-        184.84,
         184.39,
         183.95,
         183.89,
@@ -187,11 +185,11 @@
         182.89,
         178.54,
         178.7,
-        178.96
+        178.93,
+        179.5,
+        179.56
       ],
       "sp": [
-        183.89,
-        184.84,
         184.39,
         183.95,
         183.89,
@@ -207,7 +205,9 @@
         182.89,
         178.54,
         178.7,
-        178.96
+        178.93,
+        179.5,
+        179.56
       ],
       "sd": [
         0,
@@ -246,13 +246,11 @@
       ]
     },
     "SCHD": {
-      "price": 35.47,
-      "change": -0.13,
-      "changePercent": -0.37,
-      "chg": -0.37,
+      "price": 35.51,
+      "change": -0.09,
+      "changePercent": -0.25,
+      "chg": -0.25,
       "history": [
-        35.43,
-        35.4,
         35.46,
         35.43,
         35.38,
@@ -268,11 +266,11 @@
         35.6,
         35.41,
         35.43,
-        35.47
+        35.47,
+        35.49,
+        35.51
       ],
       "sp": [
-        35.43,
-        35.4,
         35.46,
         35.43,
         35.38,
@@ -288,7 +286,9 @@
         35.6,
         35.41,
         35.43,
-        35.47
+        35.47,
+        35.49,
+        35.51
       ],
       "sd": [
         0,
@@ -312,28 +312,26 @@
       ],
       "anchorReturn": null,
       "headlines": [
+        {
+          "title": "Here's What $1,000 a Month From SCHD Costs Now",
+          "source": "Motley Fool",
+          "date": "Dec 03, 2026",
+          "snippet": "The math is simple, but this year's rally has made the price tag much higher than it was in January."
+        },
         {
           "title": "Does Your SCHD Dividend Cover Your Required IRA Withdrawal?",
           "source": "Trefis",
           "date": "Dec 03, 2026",
           "snippet": "If you hold the Schwab US Dividend Equity ETF (SCHD) in an IRA and you're 73 or older, this year's required withdrawal has to come out by December 31 (in the year you turn 73, the first one can wait until April 1 of next year). The good news is that the fund's dividends have already paid about three-quarters of it this year. The harder news is that the amount you must take out grows faster than the dividend as you age, so you'll want a plan for the rest."
-        },
-        {
-          "title": "SCHD\u2019s Yield Has Fallen Below 3.5%. Here\u2019s How Much More You Now Need Invested to Collect $5,000 a Month",
-          "source": "24/7 Wall St.",
-          "date": "Dec 03, 2026",
-          "snippet": "A shrinking yield doesn't always mean your income is shrinking. SCHD's payout actually rose while something else quietly changed the math, and the real cost lands on new money, not the shares you already own."
         }
       ]
     },
     "KO": {
-      "price": 94.41,
-      "change": -0.17,
-      "changePercent": -0.18,
-      "chg": -0.18,
+      "price": 94.92,
+      "change": 0.34,
+      "changePercent": 0.36,
+      "chg": 0.36,
       "history": [
-        95.97,
-        94.66,
         94.5,
         94.56,
         94.15,
@@ -349,11 +347,11 @@
         94.59,
         94.87,
         94.74,
-        94.41
+        94.43,
+        94.79,
+        94.92
       ],
       "sp": [
-        95.97,
-        94.66,
         94.5,
         94.56,
         94.15,
@@ -369,7 +367,9 @@
         94.59,
         94.87,
         94.74,
-        94.41
+        94.43,
+        94.79,
+        94.92
       ],
       "sd": [
         0,
@@ -394,33 +394,31 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "Michael Burry Is Betting Against Warren Buffett\u2019s Favorite Stocks. It\u2019s No Longer Just the AI Bubble He\u2019s Targeting.",
-          "source": "24/7 Wall St.",
+          "title": "Here's What $1,000 a Month From SCHD Costs Now",
+          "source": "Motley Fool",
           "date": "Dec 03, 2026",
-          "snippet": "Michael Burry just shorted ten household names, and two of them anchor Berkshire Hathaway's portfolio. His reasoning draws on how 'safe' stocks fared in past crashes, and it may change how you think about defensive investing."
+          "snippet": "The math is simple, but this year's rally has made the price tag much higher than it was in January."
         },
         {
-          "title": "Jim Cramer Just Weighed In on Warren Buffett\u2019s 5 Biggest Stock Bets. He Likes This One Better Than All of Them.",
-          "source": "24/7 Wall St.",
+          "title": "Will Greg Abel Keep Berkshire Hathaway\u2019s Stakes in Apple, American Express, Coca-Cola, and Alphabet After Warren Buffett?",
+          "source": "Motley Fool",
           "date": "Dec 03, 2026",
-          "snippet": "Apple, Coca-Cola, and Alphabet all sit in Buffett's portfolio, yet Jim Cramer says none of them is the smartest way to follow the Oracle of Omaha. One overlooked alternative offers a hidden advantage the big five can't match."
+          "snippet": "Greg Abel's first year as CEO suggests Berkshire's biggest stock bets aren't going anywhere."
         }
       ]
     },
     "MSFT": {
-      "price": 469.39,
-      "change": -7.15,
-      "changePercent": -1.5,
-      "chg": -1.5,
+      "price": 467.16,
+      "change": -9.38,
+      "changePercent": -1.97,
+      "chg": -1.97,
       "history": [
-        486.11,
-        478.09,
         477.82,
         473.78,
         475.57,
         476.95,
         476.64,
-        475.56,
+        475.58,
         471.77,
         471.01,
         474.68,
@@ -430,17 +428,17 @@
         476.73,
         466.74,
         466.82,
-        469.39
+        469.08,
+        467.64,
+        467.16
       ],
       "sp": [
-        486.11,
-        478.09,
         477.82,
         473.78,
         475.57,
         476.95,
         476.64,
-        475.56,
+        475.58,
         471.77,
         471.01,
         474.68,
@@ -450,7 +448,9 @@
         476.73,
         466.74,
         466.82,
-        469.39
+        469.08,
+        467.64,
+        467.16
       ],
       "sd": [
         0,
@@ -489,13 +489,11 @@
       ]
     },
     "NVDA": {
-      "price": 151.28,
-      "change": -0.44,
-      "changePercent": -0.29,
-      "chg": -0.29,
+      "price": 149.77,
+      "change": -1.95,
+      "changePercent": -1.29,
+      "chg": -1.29,
       "history": [
-        152.37,
-        157.24,
         157.62,
         157.25,
         156.65,
@@ -511,11 +509,11 @@
         151.83,
         148.54,
         150.14,
-        151.28
+        150.96,
+        149.57,
+        149.77
       ],
       "sp": [
-        152.37,
-        157.24,
         157.62,
         157.25,
         156.65,
@@ -531,7 +529,9 @@
         151.83,
         148.54,
         150.14,
-        151.28
+        150.96,
+        149.57,
+        149.77
       ],
       "sd": [
         0,
@@ -556,33 +556,31 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "Jensen Huang saw 'no red flags' with Alice Huang or Megaspeed: Senate hearing",
-          "source": "Yahoo Finance Video",
-          "date": "Dec 03, 2026",
-          "snippet": "Nvidia (NVDA) CEO Jensen Huang testifies before the Senate Banking Committee on Thursday, defending the chipmaker's export compliance.In his opening statement, Huang stated that \"America's national security comes first\" amid scrutiny over alleged AI chip smuggling to China and his past affair with an executive suspected of ties to Chinese intelligence."
-        },
-        {
-          "title": "Nvidia stock trims losses as Jensen Huang appears before Congress, rest of chip sector rallies",
+          "title": "Nvidia CEO Jensen Huang faces bruising questions in chip smuggling testimony",
           "source": "Yahoo Finance",
           "date": "Dec 03, 2026",
-          "snippet": "Nvidia stock fell 3% ahead of CEO Jensen Huang questioning on Capitol Hill."
+          "snippet": "Nvidia CEO Jensen Huang faced sharp questions from members of the Senate Banking Committee Thursday."
+        },
+        {
+          "title": "Senate committee votes to subpoena Commerce Sec. Howard Lutnick if he skips hearing",
+          "source": "Yahoo Finance Video",
+          "date": "Dec 03, 2026",
+          "snippet": "Nvidia (NVDA) CEO Jensen Huang testified before the Senate Banking Committee on Thursday, defending the chipmaker's export compliance. Additionally, the committee voted to authorize a subpoena of US Secretary of Commerce Howard Lutnick if he does not appear for his scheduled hearing on Dec. 17."
         }
       ]
     },
     "UAL": {
-      "price": 108.98,
-      "change": 1.99,
-      "changePercent": 1.86,
-      "chg": 1.86,
+      "price": 108.64,
+      "change": 1.65,
+      "changePercent": 1.54,
+      "chg": 1.54,
       "history": [
-        106.75,
-        106.3,
         107.49,
         107.05,
         107.22,
         105.37,
         106.1,
-        107.19,
+        107.15,
         105.92,
         106.9,
         107.45,
@@ -592,17 +590,17 @@
         107.02,
         108.62,
         108.57,
-        108.98
+        108.76,
+        108.6,
+        108.64
       ],
       "sp": [
-        106.75,
-        106.3,
         107.49,
         107.05,
         107.22,
         105.37,
         106.1,
-        107.19,
+        107.15,
         105.92,
         106.9,
         107.45,
@@ -612,7 +610,9 @@
         107.02,
         108.62,
         108.57,
-        108.98
+        108.76,
+        108.6,
+        108.64
       ],
       "sd": [
         0,
@@ -651,13 +651,11 @@
       ]
     },
     "GOOGL": {
-      "price": 291.62,
-      "change": -0.01,
-      "changePercent": -0.0,
-      "chg": -0.0,
+      "price": 290.93,
+      "change": -0.7,
+      "changePercent": -0.24,
+      "chg": -0.24,
       "history": [
-        294.78,
-        296.83,
         297.52,
         299.46,
         300.54,
@@ -673,11 +671,11 @@
         291.76,
         290.57,
         290.79,
-        291.62
+        291.39,
+        290.8,
+        290.93
       ],
       "sp": [
-        294.78,
-        296.83,
         297.52,
         299.46,
         300.54,
@@ -693,7 +691,9 @@
         291.76,
         290.57,
         290.79,
-        291.62
+        291.39,
+        290.8,
+        290.93
       ],
       "sd": [
         0,
@@ -718,27 +718,25 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "Alphabet (GOOGL): Initiating 6.25% Convertible Preferred for Yield and Equity Upside",
-          "source": "Insider Monkey",
+          "title": "Crypto billionaire presses Cloudflare CEO over mysterious government briefing",
+          "source": "TheStreet",
           "date": "Dec 03, 2026",
-          "snippet": "The London Company, an investment management company, released its third-quarter 2026 investor letter for its \u201cThe London Company Income Equity Strategy\u201d. The copy of the letter can be downloaded here. U.S. equities posted mixed results in the third quarter. The Russell 3000 returned 1.4%, while many individual stocks\u2014particularly Small Caps\u2014declined. The Fed raised rates by [\u2026]"
+          "snippet": "Cloudflare\u2019s CEO says he was briefed on something big, but won\u2019t say what."
         },
         {
-          "title": "Google\u2019s $17B Georgia Data Center Meets a Moratorium Push",
-          "source": "CRE Daily",
+          "title": "Meta Platforms (META) Nears Multibillion Dollar AI Chip Leasing Deals",
+          "source": "Simply Wall St.",
           "date": "Dec 03, 2026",
-          "snippet": "Google plans a $17 billion data center campus near Augusta as Georgia's incoming governor proposes a temporary halt on new projects."
+          "snippet": "Meta Platforms (NasdaqGS:META) is close to signing multi billion dollar agreements to lease AI chip capacity from Crux AI and Google Cloud. The proposed deals would secure hundreds of megawatts of compute power dedicated to Meta's next generation AI workloads. Crux AI, a venture backed by Alphabet and Blackstone, would become a key infrastructure supplier alongside Google Cloud in these arrangements. The planned multi billion dollar AI chip leasing deals through Crux AI and Google Cloud only..."
         }
       ]
     },
     "CCL": {
-      "price": 29.42,
-      "change": 0.22,
-      "changePercent": 0.75,
-      "chg": 0.75,
+      "price": 29.4,
+      "change": 0.2,
+      "changePercent": 0.68,
+      "chg": 0.68,
       "history": [
-        28.62,
-        29.54,
         29.98,
         29.98,
         29.84,
@@ -754,11 +752,11 @@
         29.22,
         29.27,
         29.33,
-        29.42
+        29.41,
+        29.39,
+        29.4
       ],
       "sp": [
-        28.62,
-        29.54,
         29.98,
         29.98,
         29.84,
@@ -774,7 +772,9 @@
         29.22,
         29.27,
         29.33,
-        29.42
+        29.41,
+        29.39,
+        29.4
       ],
       "sd": [
         0,
@@ -798,28 +798,26 @@
       ],
       "anchorReturn": null,
       "headlines": [
+        {
+          "title": "3 Reasons to Buy Carnival Stock in December",
+          "source": "Motley Fool",
+          "date": "Dec 03, 2026",
+          "snippet": "Record bookings, tighter costs, and a sturdier balance sheet make a case worth weighing before the cruise giant's next report."
+        },
         {
           "title": "Still Waiting For Carnival Stock To Come Back?",
           "source": "Trefis",
           "date": "Dec 03, 2026",
           "snippet": "Carnival Corporation stock set its high in January 2018, and at Tuesday's close it was still about 58% below that level. Many holders still treat that old price as where the stock belongs, the level it should reach again before they decide anything. So what would it actually take to get back there."
-        },
-        {
-          "title": "Can Norwegian Cruise Turn 1.4M Island Visits Into 2027 Revenue Growth?",
-          "source": "Zacks",
-          "date": "Dec 03, 2026",
-          "snippet": "NCLH expects 1.4M Great Stirrup Cay visits in 2027 as expanded island attractions and stronger guest spending broaden revenue opportunities."
         }
       ]
     },
     "SCLX": {
-      "price": 1.5,
-      "change": -0.1,
-      "changePercent": -6.25,
-      "chg": -6.25,
+      "price": 1.53,
+      "change": -0.07,
+      "changePercent": -4.37,
+      "chg": -4.37,
       "history": [
-        0.96,
-        1.08,
         1.21,
         1.24,
         1.35,
@@ -835,11 +833,11 @@
         1.62,
         1.54,
         1.48,
-        1.5
+        1.52,
+        1.49,
+        1.53
       ],
       "sp": [
-        0.96,
-        1.08,
         1.21,
         1.24,
         1.35,
@@ -855,7 +853,9 @@
         1.62,
         1.54,
         1.48,
-        1.5
+        1.52,
+        1.49,
+        1.53
       ],
       "sd": [
         0,
