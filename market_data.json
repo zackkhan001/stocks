@@ -1,15 +1,13 @@
 {
-  "updatedAt": "2026-12-04T15:27:29.069630+00:00",
-  "updated": "2026-12-04T15:27:29.069638+00:00",
+  "updatedAt": "2026-12-04T16:37:15.013825+00:00",
+  "updated": "2026-12-04T16:37:15.013834+00:00",
   "quotes": {
     "AAPL": {
-      "price": 347.65,
-      "change": 0.8,
-      "changePercent": 0.23,
-      "chg": 0.23,
+      "price": 347.44,
+      "change": 0.59,
+      "changePercent": 0.17,
+      "chg": 0.17,
       "history": [
-        351.06,
-        350.88,
         351.21,
         351.43,
         351.81,
@@ -25,11 +23,11 @@
         346.15,
         345.98,
         346.77,
-        347.65
+        347.57,
+        347.47,
+        347.44
       ],
       "sp": [
-        351.06,
-        350.88,
         351.21,
         351.43,
         351.81,
@@ -45,7 +43,9 @@
         346.15,
         345.98,
         346.77,
-        347.65
+        347.57,
+        347.47,
+        347.44
       ],
       "sd": [
         0,
@@ -70,27 +70,25 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "Kraken launches U.S.-regulated single-stock perpetual futures on Kraken Pro",
-          "source": "Investing.com",
+          "title": "Microsoft Raised Its Dividend Nearly 8%. These 3 Tech Stocks Keep Paying More",
+          "source": "24/7 Wall St.",
           "date": "Dec 04, 2026",
-          "snippet": "Investing.com -- Kraken launched U.S.-regulated single-stock perpetual futures on Kraken Pro on Friday, extending crypto-style derivatives mechanics to individual American equities. Available immediately to select clients and rolling out to all U.S. users on December 7, the contracts allow retail and active traders to take leveraged long or short positions without expiration dates."
+          "snippet": "Each of these dividend payers spends well under half its free cash flow on payouts, yet each faces a threat that could shrink future raises. Which risk worries income investors most: shrinking phone sales, AI eating consulting, or runaway data center spending?"
         },
         {
-          "title": "2 Stocks to Watch From the Prospering Computer Industry",
-          "source": "Zacks",
+          "title": "3 Funds With Software Exposure For Washingtons Quantum Scramble",
+          "source": "Simply Wall St.",
           "date": "Dec 04, 2026",
-          "snippet": "The Computer - Micro Computers industry participants like DELL and AAPL are benefiting from the strong demand for enterprise devices amid stiff macroeconomic challenges globally."
+          "snippet": "XSW allocates almost 89% of its portfolio to software, while XLK keeps most of its assets in semiconductors and hardware, even though both funds sound broadly tech focused. That difference matters more now that cybersecurity companies are tied to a costly quantum encryption push sparked by the NSA. This dynamic only benefits investors if clients spend with listed vendors rather than building tools in house. If you want to explore that theme, three ETFs on the roster are XSW, XLK and..."
         }
       ]
     },
     "CSCO": {
-      "price": 108.69,
-      "change": -0.37,
-      "changePercent": -0.34,
-      "chg": -0.34,
+      "price": 109.24,
+      "change": 0.18,
+      "changePercent": 0.17,
+      "chg": 0.17,
       "history": [
-        101.89,
-        101.66,
         101.74,
         101.1,
         101.32,
@@ -104,13 +102,13 @@
         111.17,
         110.04,
         109.92,
-        109.88,
+        109.89,
         109.08,
-        108.69
+        108.88,
+        109.32,
+        109.24
       ],
       "sp": [
-        101.89,
-        101.66,
         101.74,
         101.1,
         101.32,
@@ -124,9 +122,11 @@
         111.17,
         110.04,
         109.92,
-        109.88,
+        109.89,
         109.08,
-        108.69
+        108.88,
+        109.32,
+        109.24
       ],
       "sd": [
         0,
@@ -170,8 +170,6 @@
       "changePercent": -0.57,
       "chg": -0.57,
       "history": [
-        183.93,
-        182.86,
         182.55,
         185.61,
         185.56,
@@ -187,11 +185,11 @@
         179.65,
         178.96,
         179.49,
+        178.29,
+        178.41,
         178.43
       ],
       "sp": [
-        183.93,
-        182.86,
         182.55,
         185.61,
         185.56,
@@ -207,6 +205,8 @@
         179.65,
         178.96,
         179.49,
+        178.29,
+        178.41,
         178.43
       ],
       "sd": [
@@ -246,13 +246,11 @@
       ]
     },
     "SCHD": {
-      "price": 35.99,
-      "change": 0.4,
-      "changePercent": 1.12,
-      "chg": 1.12,
+      "price": 35.81,
+      "change": 0.22,
+      "changePercent": 0.62,
+      "chg": 0.62,
       "history": [
-        35.35,
-        35.31,
         35.34,
         35.67,
         35.74,
@@ -268,11 +266,11 @@
         35.51,
         35.5,
         35.58,
-        35.99
+        35.97,
+        35.83,
+        35.81
       ],
       "sp": [
-        35.35,
-        35.31,
         35.34,
         35.67,
         35.74,
@@ -288,7 +286,9 @@
         35.51,
         35.5,
         35.58,
-        35.99
+        35.97,
+        35.83,
+        35.81
       ],
       "sd": [
         0,
@@ -327,13 +327,11 @@
       ]
     },
     "KO": {
-      "price": 95.83,
-      "change": 0.98,
-      "changePercent": 1.03,
-      "chg": 1.03,
+      "price": 95.18,
+      "change": 0.33,
+      "changePercent": 0.35,
+      "chg": 0.35,
       "history": [
-        94.09,
-        94.06,
         94.0,
         95.3,
         95.39,
@@ -349,11 +347,11 @@
         94.95,
         94.85,
         94.82,
-        95.83
+        95.92,
+        95.23,
+        95.18
       ],
       "sp": [
-        94.09,
-        94.06,
         94.0,
         95.3,
         95.39,
@@ -369,7 +367,9 @@
         94.95,
         94.85,
         94.82,
-        95.83
+        95.92,
+        95.23,
+        95.18
       ],
       "sd": [
         0,
@@ -408,14 +408,12 @@
       ]
     },
     "MSFT": {
-      "price": 452.03,
-      "change": -15.08,
-      "changePercent": -3.23,
-      "chg": -3.23,
+      "price": 452.76,
+      "change": -14.35,
+      "changePercent": -3.07,
+      "chg": -3.07,
       "history": [
-        476.95,
-        476.64,
-        475.58,
+        475.56,
         471.77,
         471.01,
         474.68,
@@ -429,13 +427,13 @@
         467.64,
         466.98,
         467.1,
-        467.14,
-        452.03
+        467.07,
+        452.43,
+        452.92,
+        452.76
       ],
       "sp": [
-        476.95,
-        476.64,
-        475.58,
+        475.56,
         471.77,
         471.01,
         474.68,
@@ -449,8 +447,10 @@
         467.64,
         466.98,
         467.1,
-        467.14,
-        452.03
+        467.07,
+        452.43,
+        452.92,
+        452.76
       ],
       "sd": [
         0,
@@ -474,28 +474,26 @@
       ],
       "anchorReturn": null,
       "headlines": [
+        {
+          "title": "The US lost 6,000 jobs in November: The Fed will hike anyway",
+          "source": "Yahoo Finance Video",
+          "date": "Dec 04, 2026",
+          "snippet": "Jobs Day delivered a shock: the economy shed 6,000 jobs in November against a 90,000 forecast, with 78,000 more revised away from prior months. The 8:30 panel gets live reaction from JPMorgan Asset Management's Kelsey Berro and RSM chief economist Joe Brusuelas on why a negative print still won't stop next week's rate hike, whether the Fed is behind the curve, and why workers' share of the economy just fell below 50% for the first time since 1929."
+        },
         {
           "title": "Bill Gates warns Congress that AI will start to erase jobs soon",
           "source": "Yahoo Finance Video",
           "date": "Dec 04, 2026",
           "snippet": "In a letter to Congress, Microsoft (MSFT) co-founder Bill Gates warned that AI could start to begin erasing human jobs very soon.\n\nYahoo Finance Executive Editor Brian Sozzi outlines Gates' own action plan for humans to stay ahead of artificial intelligence."
-        },
-        {
-          "title": "Bill Gates warns Congress AI will soon beat people at most tasks and erase many jobs for good",
-          "source": "Yahoo Finance",
-          "date": "Dec 04, 2026",
-          "snippet": "Microsoft co-founder Bill Gates joined the growing list of tech heavyweights warning about artificial intelligence this week."
         }
       ]
     },
     "NVDA": {
-      "price": 137.05,
-      "change": -13.52,
-      "changePercent": -8.98,
-      "chg": -8.98,
+      "price": 138.82,
+      "change": -11.75,
+      "changePercent": -7.8,
+      "chg": -7.8,
       "history": [
-        156.94,
-        157.06,
         156.63,
         149.68,
         151.3,
@@ -511,11 +509,11 @@
         149.25,
         149.7,
         150.47,
-        137.05
+        137.51,
+        138.45,
+        138.82
       ],
       "sp": [
-        156.94,
-        157.06,
         156.63,
         149.68,
         151.3,
@@ -531,7 +529,9 @@
         149.25,
         149.7,
         150.47,
-        137.05
+        137.51,
+        138.45,
+        138.82
       ],
       "sd": [
         0,
@@ -556,28 +556,26 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "What Huang's testimony revealed about Nvidia's succession planning",
+          "title": "Why Goldman's tone on Nvidia just shifted after Jensen's hearing",
           "source": "Yahoo Finance Video",
           "date": "Dec 04, 2026",
-          "snippet": "The 8:30 hosts, Julie Hyman, Pras Subramanian, and Jake Conley, recap the US Senate Banking Committee hearing in which Nvidia (NVDA) CEO Jensen Huang faced bipartisan pressure over chip diversion to China, his relationship with Alice Wong, and succession planning."
+          "snippet": "Yahoo Finance Executive Editor Brian Sozzi breaks down the ugly jobs report, why Goldman's tone on Nvidia just shifted, the three dates every Nvidia holder needs on their calendar, Bill Gates' 3 a.m. warning to Congress about AI and jobs, and Dirty Jobs creator Mike Rowe on why America may not have enough skilled workers to build the AI boom."
         },
         {
-          "title": "Nvidia stock drops amid renewed AI trade jitters",
+          "title": "Trump says Huang should remain at Nvidia, but his full-throated defense is softening",
           "source": "Yahoo Finance",
           "date": "Dec 04, 2026",
-          "snippet": "Nvidia stock fell more than 7% Friday."
+          "snippet": "President Trump offered a mixed defense of Nvidia CEO Jensen Huang on Friday morning, though he continued to push for Huang to remain at the helm of the company and get back to normal business."
         }
       ]
     },
     "UAL": {
-      "price": 108.43,
-      "change": -0.52,
-      "changePercent": -0.48,
-      "chg": -0.48,
+      "price": 107.89,
+      "change": -1.06,
+      "changePercent": -0.97,
+      "chg": -0.97,
       "history": [
-        105.37,
-        106.1,
-        107.15,
+        107.19,
         105.92,
         106.9,
         107.45,
@@ -592,12 +590,12 @@
         108.53,
         108.74,
         108.92,
-        108.43
+        108.33,
+        108.15,
+        107.89
       ],
       "sp": [
-        105.37,
-        106.1,
-        107.15,
+        107.19,
         105.92,
         106.9,
         107.45,
@@ -612,7 +610,9 @@
         108.53,
         108.74,
         108.92,
-        108.43
+        108.33,
+        108.15,
+        107.89
       ],
       "sd": [
         0,
@@ -651,13 +651,11 @@
       ]
     },
     "GOOGL": {
-      "price": 287.1,
-      "change": -4.61,
-      "changePercent": -1.58,
-      "chg": -1.58,
+      "price": 288.26,
+      "change": -3.45,
+      "changePercent": -1.18,
+      "chg": -1.18,
       "history": [
-        299.68,
-        299.51,
         299.96,
         290.92,
         292.48,
@@ -673,11 +671,11 @@
         290.62,
         291.08,
         291.62,
-        287.1
+        286.54,
+        287.58,
+        288.26
       ],
       "sp": [
-        299.68,
-        299.51,
         299.96,
         290.92,
         292.48,
@@ -693,7 +691,9 @@
         290.62,
         291.08,
         291.62,
-        287.1
+        286.54,
+        287.58,
+        288.26
       ],
       "sd": [
         0,
@@ -724,21 +724,19 @@
           "snippet": "Jobs Day delivered a shock: the economy shed 6,000 jobs in November against a 90,000 forecast, with 78,000 more revised away from prior months. The 8:30 panel gets live reaction from JPMorgan Asset Management's Kelsey Berro and RSM chief economist Joe Brusuelas on why a negative print still won't stop next week's rate hike, whether the Fed is behind the curve, and why workers' share of the economy just fell below 50% for the first time since 1929."
         },
         {
-          "title": "The Trade Desk Soars 7% as YouTube Weighs Opening Its Ad Inventory to Outside Platforms",
-          "source": "TIKR",
+          "title": "Fund manager reveals surprising investment to pair with AI stocks",
+          "source": "TheStreet",
           "date": "Dec 04, 2026",
-          "snippet": "Key TakeawaysThe Trade Desk shares jumped 7% after reports that Alphabet\u2019s YouTube may let outside platforms sell its ads. YouTube would be The Trade Desk\u2019s biggest new source of premium video."
+          "snippet": "Northwestern Mutual\u2019s Matt Stucky reveals where he sees opportunities beyond Big Tech and how he\u2019d put $10,000 to work."
         }
       ]
     },
     "CCL": {
-      "price": 29.28,
-      "change": -0.12,
-      "changePercent": -0.41,
-      "chg": -0.41,
+      "price": 29.17,
+      "change": -0.23,
+      "changePercent": -0.78,
+      "chg": -0.78,
       "history": [
-        29.74,
-        29.75,
         29.88,
         29.14,
         29.36,
@@ -754,11 +752,11 @@
         29.39,
         29.44,
         29.39,
-        29.28
+        29.26,
+        29.2,
+        29.17
       ],
       "sp": [
-        29.74,
-        29.75,
         29.88,
         29.14,
         29.36,
@@ -774,7 +772,9 @@
         29.39,
         29.44,
         29.39,
-        29.28
+        29.26,
+        29.2,
+        29.17
       ],
       "sd": [
         0,
@@ -813,13 +813,11 @@
       ]
     },
     "SCLX": {
-      "price": 1.59,
-      "change": 0.07,
-      "changePercent": 4.61,
-      "chg": 4.61,
+      "price": 1.51,
+      "change": -0.01,
+      "changePercent": -0.66,
+      "chg": -0.66,
       "history": [
-        1.43,
-        1.5,
         1.6,
         1.62,
         1.52,
@@ -835,11 +833,11 @@
         1.52,
         1.54,
         1.51,
-        1.59
+        1.5,
+        1.49,
+        1.51
       ],
       "sp": [
-        1.43,
-        1.5,
         1.6,
         1.62,
         1.52,
@@ -855,7 +853,9 @@
         1.52,
         1.54,
         1.51,
-        1.59
+        1.5,
+        1.49,
+        1.51
       ],
       "sd": [
         0,
