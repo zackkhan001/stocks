@@ -1,14 +1,13 @@
 {
-  "updatedAt": "2026-12-04T14:10:09.256716+00:00",
-  "updated": "2026-12-04T14:10:09.256725+00:00",
+  "updatedAt": "2026-12-04T15:27:29.069630+00:00",
+  "updated": "2026-12-04T15:27:29.069638+00:00",
   "quotes": {
     "AAPL": {
-      "price": 346.77,
-      "change": -4.18,
-      "changePercent": -1.19,
-      "chg": -1.19,
+      "price": 347.65,
+      "change": 0.8,
+      "changePercent": 0.23,
+      "chg": 0.23,
       "history": [
-        349.92,
         351.06,
         350.88,
         351.21,
@@ -25,10 +24,10 @@
         345.84,
         346.15,
         345.98,
-        346.77
+        346.77,
+        347.65
       ],
       "sp": [
-        349.92,
         351.06,
         350.88,
         351.21,
@@ -45,7 +44,8 @@
         345.84,
         346.15,
         345.98,
-        346.77
+        346.77,
+        347.65
       ],
       "sd": [
         0,
@@ -70,26 +70,25 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "These 3 Cybersecurity Stocks Could Be the Biggest Winners of the Encryption Scare",
-          "source": "Motley Fool",
+          "title": "Kraken launches U.S.-regulated single-stock perpetual futures on Kraken Pro",
+          "source": "Investing.com",
           "date": "Dec 04, 2026",
-          "snippet": "Companies won\u2019t buy quantum computers to fix the problem. They\u2019ll buy security."
+          "snippet": "Investing.com -- Kraken launched U.S.-regulated single-stock perpetual futures on Kraken Pro on Friday, extending crypto-style derivatives mechanics to individual American equities. Available immediately to select clients and rolling out to all U.S. users on December 7, the contracts allow retail and active traders to take leveraged long or short positions without expiration dates."
         },
         {
-          "title": "General Electric (GE) Stock Is Facing A Michael Burry Short Bet",
-          "source": "Simply Wall St.",
+          "title": "2 Stocks to Watch From the Prospering Computer Industry",
+          "source": "Zacks",
           "date": "Dec 04, 2026",
-          "snippet": "Michael Burry's hedge fund has reportedly opened a bearish position against General Electric's GE Aerospace unit (NYSE:GE). The short bet also targets Apple, Coca-Cola, JPMorgan, and Costco, grouping GE Aerospace with other large-cap leaders. The move highlights Burry's skepticism toward several major US companies at a time of debate over valuations and market direction. Burry's short against GE Aerospace is only one side of the story, and investors will want to weigh other factors around..."
+          "snippet": "The Computer - Micro Computers industry participants like DELL and AAPL are benefiting from the strong demand for enterprise devices amid stiff macroeconomic challenges globally."
         }
       ]
     },
     "CSCO": {
-      "price": 109.08,
-      "change": 7.64,
-      "changePercent": 7.53,
-      "chg": 7.53,
+      "price": 108.69,
+      "change": -0.37,
+      "changePercent": -0.34,
+      "chg": -0.34,
       "history": [
-        101.12,
         101.89,
         101.66,
         101.74,
@@ -105,11 +104,11 @@
         111.17,
         110.04,
         109.92,
-        109.89,
-        109.08
+        109.88,
+        109.08,
+        108.69
       ],
       "sp": [
-        101.12,
         101.89,
         101.66,
         101.74,
@@ -125,8 +124,9 @@
         111.17,
         110.04,
         109.92,
-        109.89,
-        109.08
+        109.88,
+        109.08,
+        108.69
       ],
       "sd": [
         0,
@@ -151,26 +151,25 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "If You Invested $1000 in Cisco Systems a Decade Ago, This is How Much It'd Be Worth Now",
+          "title": "ALAB Jumps 21% in a Month: Should You Buy, Sell or Hold the Stock?",
           "source": "Zacks",
           "date": "Dec 04, 2026",
-          "snippet": "Investing in certain stocks can pay off in the long run, especially if you hold on for a decade or more."
+          "snippet": "Astera Labs surges 21.2% in a month on strong AI demand and expanding product adoption, but premium valuation and rising expenses cloud its near-term upside potential."
         },
         {
-          "title": "Is Space Data Centres Altering The Investment Case For Thales Stock (ENXTPA:HO)?",
-          "source": "Simply Wall St.",
+          "title": "Cisco Systems (CSCO) Just Overtook the 50-Day Moving Average",
+          "source": "Zacks",
           "date": "Dec 04, 2026",
-          "snippet": "Cisco and Thales Alenia Space previously announced a collaboration to build secure, resilient and energy efficient orbital data centres and AI capable space computing infrastructure for Europe, designed to work closely with terrestrial networks and targeted for full operations in the early 2030s. The project pushes Thales further into space based digital infrastructure, linking its space engineering, defence electronics and cybersecurity capabilities to long term demand for secure computing..."
+          "snippet": "Good things could be on the horizon when a stock surpasses the 50-Day simple moving average. How should investors react?"
         }
       ]
     },
     "COF": {
-      "price": 179.49,
-      "change": -3.39,
-      "changePercent": -1.85,
-      "chg": -1.85,
+      "price": 178.43,
+      "change": -1.03,
+      "changePercent": -0.57,
+      "chg": -0.57,
       "history": [
-        183.89,
         183.93,
         182.86,
         182.55,
@@ -187,10 +186,10 @@
         179.5,
         179.65,
         178.96,
-        179.49
+        179.49,
+        178.43
       ],
       "sp": [
-        183.89,
         183.93,
         182.86,
         182.55,
@@ -207,7 +206,8 @@
         179.5,
         179.65,
         178.96,
-        179.49
+        179.49,
+        178.43
       ],
       "sd": [
         0,
@@ -246,12 +246,11 @@
       ]
     },
     "SCHD": {
-      "price": 35.58,
-      "change": -0.02,
-      "changePercent": -0.06,
-      "chg": -0.06,
+      "price": 35.99,
+      "change": 0.4,
+      "changePercent": 1.12,
+      "chg": 1.12,
       "history": [
-        35.38,
         35.35,
         35.31,
         35.34,
@@ -268,10 +267,10 @@
         35.49,
         35.51,
         35.5,
-        35.58
+        35.58,
+        35.99
       ],
       "sp": [
-        35.38,
         35.35,
         35.31,
         35.34,
@@ -288,7 +287,8 @@
         35.49,
         35.51,
         35.5,
-        35.58
+        35.58,
+        35.99
       ],
       "sd": [
         0,
@@ -327,12 +327,11 @@
       ]
     },
     "KO": {
-      "price": 94.82,
-      "change": 0.24,
-      "changePercent": 0.25,
-      "chg": 0.25,
+      "price": 95.83,
+      "change": 0.98,
+      "changePercent": 1.03,
+      "chg": 1.03,
       "history": [
-        94.15,
         94.09,
         94.06,
         94.0,
@@ -349,10 +348,10 @@
         94.79,
         94.95,
         94.85,
-        94.82
+        94.82,
+        95.83
       ],
       "sp": [
-        94.15,
         94.09,
         94.06,
         94.0,
@@ -369,7 +368,8 @@
         94.79,
         94.95,
         94.85,
-        94.82
+        94.82,
+        95.83
       ],
       "sd": [
         0,
@@ -393,30 +393,29 @@
       ],
       "anchorReturn": null,
       "headlines": [
+        {
+          "title": "Rivian and Ford upgraded, Coca-Cola downgraded: Wall Street's top analyst calls",
+          "source": "The Fly",
+          "date": "Dec 04, 2026",
+          "snippet": "Rivian and Ford upgraded, Coca-Cola downgraded: Wall Street's top analyst calls"
+        },
         {
           "title": "What Will Decide Coca-Cola Stock Over The Next Six Months?",
           "source": "Trefis",
           "date": "Dec 04, 2026",
           "snippet": "For questions about this article or underlying research, email help@trefis.com."
-        },
-        {
-          "title": "General Electric (GE) Stock Is Facing A Michael Burry Short Bet",
-          "source": "Simply Wall St.",
-          "date": "Dec 04, 2026",
-          "snippet": "Michael Burry's hedge fund has reportedly opened a bearish position against General Electric's GE Aerospace unit (NYSE:GE). The short bet also targets Apple, Coca-Cola, JPMorgan, and Costco, grouping GE Aerospace with other large-cap leaders. The move highlights Burry's skepticism toward several major US companies at a time of debate over valuations and market direction. Burry's short against GE Aerospace is only one side of the story, and investors will want to weigh other factors around..."
         }
       ]
     },
     "MSFT": {
-      "price": 467.07,
-      "change": -9.47,
-      "changePercent": -1.99,
-      "chg": -1.99,
+      "price": 452.03,
+      "change": -15.08,
+      "changePercent": -3.23,
+      "chg": -3.23,
       "history": [
-        475.57,
         476.95,
         476.64,
-        475.56,
+        475.58,
         471.77,
         471.01,
         474.68,
@@ -430,13 +429,13 @@
         467.64,
         466.98,
         467.1,
-        467.07
+        467.14,
+        452.03
       ],
       "sp": [
-        475.57,
         476.95,
         476.64,
-        475.56,
+        475.58,
         471.77,
         471.01,
         474.68,
@@ -450,7 +449,8 @@
         467.64,
         466.98,
         467.1,
-        467.07
+        467.14,
+        452.03
       ],
       "sd": [
         0,
@@ -474,27 +474,26 @@
       ],
       "anchorReturn": null,
       "headlines": [
+        {
+          "title": "Bill Gates warns Congress that AI will start to erase jobs soon",
+          "source": "Yahoo Finance Video",
+          "date": "Dec 04, 2026",
+          "snippet": "In a letter to Congress, Microsoft (MSFT) co-founder Bill Gates warned that AI could start to begin erasing human jobs very soon.\n\nYahoo Finance Executive Editor Brian Sozzi outlines Gates' own action plan for humans to stay ahead of artificial intelligence."
+        },
         {
           "title": "Bill Gates warns Congress AI will soon beat people at most tasks and erase many jobs for good",
           "source": "Yahoo Finance",
           "date": "Dec 04, 2026",
           "snippet": "Microsoft co-founder Bill Gates joined the growing list of tech heavyweights warning about artificial intelligence this week."
-        },
-        {
-          "title": "Stock market today: Dow, S&P 500, Nasdaq mixed as OpenAI report revives AI fears, soft jobs report surprises",
-          "source": "Yahoo Finance",
-          "date": "Dec 04, 2026",
-          "snippet": "Fears over artificial intelligence flared following an OpenAI (OPAI.PVT) report, while investors awaited November jobs data."
         }
       ]
     },
     "NVDA": {
-      "price": 150.47,
-      "change": -1.25,
-      "changePercent": -0.82,
-      "chg": -0.82,
+      "price": 137.05,
+      "change": -13.52,
+      "changePercent": -8.98,
+      "chg": -8.98,
       "history": [
-        156.65,
         156.94,
         157.06,
         156.63,
@@ -511,10 +510,10 @@
         149.57,
         149.25,
         149.7,
-        150.47
+        150.47,
+        137.05
       ],
       "sp": [
-        156.65,
         156.94,
         157.06,
         156.63,
@@ -531,7 +530,8 @@
         149.57,
         149.25,
         149.7,
-        150.47
+        150.47,
+        137.05
       ],
       "sd": [
         0,
@@ -556,29 +556,28 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "OpenAI revenue worries rattle AI trade, chip and neocloud stocks tumble",
-          "source": "Yahoo Finance",
+          "title": "What Huang's testimony revealed about Nvidia's succession planning",
+          "source": "Yahoo Finance Video",
           "date": "Dec 04, 2026",
-          "snippet": "Chip stocks tumbled along with the rest of the AI trade over worries about OpenAI's revenue."
+          "snippet": "The 8:30 hosts, Julie Hyman, Pras Subramanian, and Jake Conley, recap the US Senate Banking Committee hearing in which Nvidia (NVDA) CEO Jensen Huang faced bipartisan pressure over chip diversion to China, his relationship with Alice Wong, and succession planning."
         },
         {
-          "title": "Goldman loves Nvidia. But don't expect the stock to beat its peers anytime soon.",
+          "title": "Nvidia stock drops amid renewed AI trade jitters",
           "source": "Yahoo Finance",
           "date": "Dec 04, 2026",
-          "snippet": "Nvidia's stock gets some support, sort of."
+          "snippet": "Nvidia stock fell more than 7% Friday."
         }
       ]
     },
     "UAL": {
-      "price": 108.92,
-      "change": 1.93,
-      "changePercent": 1.8,
-      "chg": 1.8,
+      "price": 108.43,
+      "change": -0.52,
+      "changePercent": -0.48,
+      "chg": -0.48,
       "history": [
-        107.22,
         105.37,
         106.1,
-        107.19,
+        107.15,
         105.92,
         106.9,
         107.45,
@@ -592,13 +591,13 @@
         108.6,
         108.53,
         108.74,
-        108.92
+        108.92,
+        108.43
       ],
       "sp": [
-        107.22,
         105.37,
         106.1,
-        107.19,
+        107.15,
         105.92,
         106.9,
         107.45,
@@ -612,7 +611,8 @@
         108.6,
         108.53,
         108.74,
-        108.92
+        108.92,
+        108.43
       ],
       "sd": [
         0,
@@ -636,27 +636,26 @@
       ],
       "anchorReturn": null,
       "headlines": [
+        {
+          "title": "Here's Why Investors Should Give United Airlines Stock a Miss Now",
+          "source": "Zacks",
+          "date": "Dec 04, 2026",
+          "snippet": "UAL faces mounting fuel and labor costs as earnings estimates tumble. Can capacity constraints add to the pressure on profitability?"
+        },
         {
           "title": "3 Airline Stocks That Could Benefit Most From Lower Oil Prices",
           "source": "Simply Wall St.",
           "date": "Dec 04, 2026",
           "snippet": "Oil markets are caught between forecasts of future oversupply and near term price support from shipping risks, and that tug of war is creating an unusual moment for investors. If fuel trends become less of a swing factor, companies that rely heavily on energy could see their cost base feel more predictable, while others may lose pricing power. This article walks through three airlines from the Global Oil-Importing Airlines and Passenger Travel Beneficiaries screener that are closely tied to..."
-        },
-        {
-          "title": "United Airlines (UAL) Outperforms Broader Market: What You Need to Know",
-          "source": "Zacks",
-          "date": "Dec 04, 2026",
-          "snippet": "The latest trading day saw United Airlines (UAL) settling at $108.93, representing a +1.81% change from its previous close."
         }
       ]
     },
     "GOOGL": {
-      "price": 291.62,
-      "change": -0.01,
-      "changePercent": -0.0,
-      "chg": -0.0,
+      "price": 287.1,
+      "change": -4.61,
+      "changePercent": -1.58,
+      "chg": -1.58,
       "history": [
-        300.54,
         299.68,
         299.51,
         299.96,
@@ -673,10 +672,10 @@
         290.8,
         290.62,
         291.08,
-        291.62
+        291.62,
+        287.1
       ],
       "sp": [
-        300.54,
         299.68,
         299.51,
         299.96,
@@ -693,7 +692,8 @@
         290.8,
         290.62,
         291.08,
-        291.62
+        291.62,
+        287.1
       ],
       "sd": [
         0,
@@ -718,26 +718,25 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "Trade Desk jumps 8% as YouTube considers opening ad inventory to third parties",
-          "source": "Investing.com",
+          "title": "The US lost 6,000 jobs in November: The Fed will hike anyway",
+          "source": "Yahoo Finance Video",
           "date": "Dec 04, 2026",
-          "snippet": "Investing.com -- Trade Desk (NASDAQ: TTD) shares jumped 8% on Friday after reports that YouTube is considering allowing third-party advertising platforms to sell its inventory, a potential breakthrough for the independent ad-tech company."
+          "snippet": "Jobs Day delivered a shock: the economy shed 6,000 jobs in November against a 90,000 forecast, with 78,000 more revised away from prior months. The 8:30 panel gets live reaction from JPMorgan Asset Management's Kelsey Berro and RSM chief economist Joe Brusuelas on why a negative print still won't stop next week's rate hike, whether the Fed is behind the curve, and why workers' share of the economy just fell below 50% for the first time since 1929."
         },
         {
-          "title": "Alphabet Stock Is 29% Off Its High as Waymo Eyes a $140 Billion Valuation",
-          "source": "24/7 Wall St.",
+          "title": "The Trade Desk Soars 7% as YouTube Weighs Opening Its Ad Inventory to Outside Platforms",
+          "source": "TIKR",
           "date": "Dec 04, 2026",
-          "snippet": "Two heavyweight investors are circling Waymo while its parent's shares sink far below their peak. Why does a booming robotaxi business barely move Alphabet's stock, and what would actually change the picture for shareholders?"
+          "snippet": "Key TakeawaysThe Trade Desk shares jumped 7% after reports that Alphabet\u2019s YouTube may let outside platforms sell its ads. YouTube would be The Trade Desk\u2019s biggest new source of premium video."
         }
       ]
     },
     "CCL": {
-      "price": 29.39,
-      "change": 0.19,
-      "changePercent": 0.65,
-      "chg": 0.65,
+      "price": 29.28,
+      "change": -0.12,
+      "changePercent": -0.41,
+      "chg": -0.41,
       "history": [
-        29.84,
         29.74,
         29.75,
         29.88,
@@ -754,10 +753,10 @@
         29.39,
         29.39,
         29.44,
-        29.39
+        29.39,
+        29.28
       ],
       "sp": [
-        29.84,
         29.74,
         29.75,
         29.88,
@@ -774,7 +773,8 @@
         29.39,
         29.39,
         29.44,
-        29.39
+        29.39,
+        29.28
       ],
       "sd": [
         0,
@@ -813,12 +813,11 @@
       ]
     },
     "SCLX": {
-      "price": 1.51,
-      "change": -0.09,
-      "changePercent": -5.62,
-      "chg": -5.62,
+      "price": 1.59,
+      "change": 0.07,
+      "changePercent": 4.61,
+      "chg": 4.61,
       "history": [
-        1.35,
         1.43,
         1.5,
         1.6,
@@ -835,10 +834,10 @@
         1.49,
         1.52,
         1.54,
-        1.51
+        1.51,
+        1.59
       ],
       "sp": [
-        1.35,
         1.43,
         1.5,
         1.6,
@@ -855,7 +854,8 @@
         1.49,
         1.52,
         1.54,
-        1.51
+        1.51,
+        1.59
       ],
       "sd": [
         0,
