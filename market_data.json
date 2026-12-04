@@ -1,14 +1,13 @@
 {
-  "updatedAt": "2026-12-04T19:46:23.442816+00:00",
-  "updated": "2026-12-04T19:46:23.442825+00:00",
+  "updatedAt": "2026-12-04T20:44:51.643868+00:00",
+  "updated": "2026-12-04T20:44:51.643876+00:00",
   "quotes": {
     "AAPL": {
-      "price": 345.99,
-      "change": -0.86,
-      "changePercent": -0.25,
-      "chg": -0.25,
+      "price": 345.07,
+      "change": -1.78,
+      "changePercent": -0.51,
+      "chg": -0.51,
       "history": [
-        351.47,
         351.28,
         351.85,
         351.68,
@@ -25,10 +24,10 @@
         347.87,
         346.28,
         345.77,
-        345.99
+        344.58,
+        345.07
       ],
       "sp": [
-        351.47,
         351.28,
         351.85,
         351.68,
@@ -45,7 +44,8 @@
         347.87,
         346.28,
         345.77,
-        345.99
+        344.58,
+        345.07
       ],
       "sd": [
         0,
@@ -76,20 +76,19 @@
           "snippet": "The Market Hang panel turns to Nvidia, where Tengler pulled a buy order and invokes the \"cockroach theory\" on Jensen Huang, why Amazon, Microsoft and Apple are the \"adults in the room,\" whether this is 1999 again, a spirited fight over AI schools and charter schools, and each manager's one big takeaway for 2027."
         },
         {
-          "title": "Could Meta Take On the iPhone? Its CTO Says He\u2019d Consider a Phone-Like Device",
-          "source": "24/7 Wall St.",
+          "title": "Warren Buffett's Greatest Lesson to Investors Powered His Biggest-Ever Win -- and Still Rings True Today",
+          "source": "Motley Fool",
           "date": "Dec 04, 2026",
-          "snippet": "Meta's CTO just admitted he'd consider building a phone, and the company already has a failed Facebook handset in its past. What would it take to challenge Apple, and what could it cost shareholders?"
+          "snippet": "Following the Oracle of Omaha\u2019s passing at 96, the capital-efficiency rule behind Berkshire Hathaway\u2019s huge Apple bet still rings true in today's AI-driven market."
         }
       ]
     },
     "CSCO": {
-      "price": 108.72,
-      "change": -0.34,
-      "changePercent": -0.31,
-      "chg": -0.31,
+      "price": 108.97,
+      "change": -0.09,
+      "changePercent": -0.08,
+      "chg": -0.08,
       "history": [
-        101.61,
         101.82,
         101.77,
         101.64,
@@ -99,17 +98,17 @@
         111.17,
         110.04,
         109.92,
-        109.88,
+        109.89,
         109.08,
         108.88,
         109.32,
         109.17,
         108.44,
         108.82,
-        108.72
+        108.31,
+        108.97
       ],
       "sp": [
-        101.61,
         101.82,
         101.77,
         101.64,
@@ -119,14 +118,15 @@
         111.17,
         110.04,
         109.92,
-        109.88,
+        109.89,
         109.08,
         108.88,
         109.32,
         109.17,
         108.44,
         108.82,
-        108.72
+        108.31,
+        108.97
       ],
       "sd": [
         0,
@@ -151,26 +151,25 @@
       "anchorReturn": null,
       "headlines": [
         {
+          "title": "Cisco & 2 Momentum Stocks to Buy Now for Strong 2027 Upside",
+          "source": "Zacks",
+          "date": "Dec 04, 2026",
+          "snippet": "Cisco Systems, Millicom and Woodward emerge as top Driehaus momentum picks, backed by positive price trends and projected earnings growth."
+        },
+        {
           "title": "4 Rock-Solid Tech Stocks Paying Safe, Reliable Dividends",
           "source": "24/7 Wall St.",
           "date": "Dec 04, 2026",
           "snippet": "Retirees want income they can live on without selling shares, but tech dividends look tiny next to the risks. Four household names pass the safety test, yet each hides one catch worth knowing before you buy."
-        },
-        {
-          "title": "Why Cisco (CSCO) Might be Well Poised for a Surge",
-          "source": "Zacks",
-          "date": "Dec 04, 2026",
-          "snippet": "Cisco Systems (CSCO) shares have started gaining and might continue moving higher in the near term, as indicated by solid earnings estimate revisions."
         }
       ]
     },
     "COF": {
-      "price": 177.17,
-      "change": -2.29,
-      "changePercent": -1.28,
-      "chg": -1.28,
+      "price": 177.28,
+      "change": -2.18,
+      "changePercent": -1.21,
+      "chg": -1.21,
       "history": [
-        184.76,
         184.65,
         184.07,
         183.68,
@@ -187,10 +186,10 @@
         177.95,
         176.96,
         177.22,
-        177.17
+        176.04,
+        177.28
       ],
       "sp": [
-        184.76,
         184.65,
         184.07,
         183.68,
@@ -207,7 +206,8 @@
         177.95,
         176.96,
         177.22,
-        177.17
+        176.04,
+        177.28
       ],
       "sd": [
         0,
@@ -246,12 +246,11 @@
       ]
     },
     "SCHD": {
-      "price": 35.72,
-      "change": 0.13,
-      "changePercent": 0.37,
-      "chg": 0.37,
+      "price": 35.76,
+      "change": 0.17,
+      "changePercent": 0.48,
+      "chg": 0.48,
       "history": [
-        35.67,
         35.67,
         35.65,
         35.66,
@@ -268,11 +267,11 @@
         35.83,
         35.76,
         35.72,
-        35.72
+        35.72,
+        35.76
       ],
       "sp": [
         35.67,
-        35.67,
         35.65,
         35.66,
         35.6,
@@ -288,7 +287,8 @@
         35.83,
         35.76,
         35.72,
-        35.72
+        35.72,
+        35.76
       ],
       "sd": [
         0,
@@ -312,27 +312,26 @@
       ],
       "anchorReturn": null,
       "headlines": [
+        {
+          "title": "Up 29.5%, Here's What It Would Take for SCHD to Crush the S&P 500 Again in 2027",
+          "source": "Motley Fool",
+          "date": "Dec 04, 2026",
+          "snippet": "The dividend ETF's 2026 run says a lot about which kinds of stocks are in favor."
+        },
         {
           "title": "The \u201cDogs\u201d Dividend ETF That Pays More Than SCHD",
           "source": "24/7 Wall St.",
           "date": "Dec 04, 2026",
           "snippet": "A little-known fund borrows the Dogs of the Dow playbook and spreads it across every sector, chasing more income than a $122 billion favorite. But a few trade-offs could quietly eat into the payoff."
-        },
-        {
-          "title": "Schwab's Dividend ETF Is Up About 30% in 2026. History Says What Followed Its Other Best Years.",
-          "source": "Motley Fool",
-          "date": "Dec 04, 2026",
-          "snippet": "Its three past 20%-plus years each led to a much smaller one, and this year's run doesn't look like any of them."
         }
       ]
     },
     "KO": {
-      "price": 95.11,
-      "change": 0.26,
-      "changePercent": 0.27,
-      "chg": 0.27,
+      "price": 95.57,
+      "change": 0.72,
+      "changePercent": 0.76,
+      "chg": 0.76,
       "history": [
-        95.35,
         95.5,
         95.18,
         94.76,
@@ -349,10 +348,10 @@
         95.29,
         95.15,
         95.1,
-        95.11
+        95.37,
+        95.57
       ],
       "sp": [
-        95.35,
         95.5,
         95.18,
         94.76,
@@ -369,7 +368,8 @@
         95.29,
         95.15,
         95.1,
-        95.11
+        95.37,
+        95.57
       ],
       "sd": [
         0,
@@ -394,26 +394,25 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "Rivian and Ford upgraded, Coca-Cola downgraded: Wall Street's top analyst calls",
-          "source": "The Fly",
+          "title": "With the 10-Year Treasury Above 5%, $1.2 Million Offers About $60,840 a Year. Here\u2019s Why Dividend Stocks Still Deserve a Look",
+          "source": "24/7 Wall St.",
           "date": "Dec 04, 2026",
-          "snippet": "Rivian and Ford upgraded, Coca-Cola downgraded: Wall Street's top analyst calls"
+          "snippet": "A fixed Treasury coupon looks unbeatable until inflation starts chewing on it for a decade. Six household-name stocks pay far less today, yet one math problem on a retiree's timeline could flip the whole comparison."
         },
         {
-          "title": "What Will Decide Coca-Cola Stock Over The Next Six Months?",
-          "source": "Trefis",
+          "title": "\u2018If You Gave Me All the Crypto in the World for Free, I Wouldn\u2019t Take It\u2019: Ramsey Replays Buffett\u2019s Line as Bitcoin Crashes 12%",
+          "source": "24/7 Wall St.",
           "date": "Dec 04, 2026",
-          "snippet": "For questions about this article or underlying research, email help@trefis.com."
+          "snippet": "Buffett spent decades running one simple test on every investment, and Bitcoin fails it at any price. Apply the same check to Coca-Cola, Apple, and your own portfolio to see how much of your return depends on a stranger paying more."
         }
       ]
     },
     "MSFT": {
-      "price": 450.52,
-      "change": -16.59,
-      "changePercent": -3.55,
-      "chg": -3.55,
+      "price": 448.45,
+      "change": -18.66,
+      "changePercent": -3.99,
+      "chg": -3.99,
       "history": [
-        474.68,
         473.73,
         475.16,
         477.93,
@@ -424,16 +423,16 @@
         467.64,
         466.98,
         467.1,
-        467.14,
+        467.07,
         452.43,
         452.92,
         451.64,
         449.32,
         450.49,
-        450.52
+        447.1,
+        448.45
       ],
       "sp": [
-        474.68,
         473.73,
         475.16,
         477.93,
@@ -444,13 +443,14 @@
         467.64,
         466.98,
         467.1,
-        467.14,
+        467.07,
         452.43,
         452.92,
         451.64,
         449.32,
         450.49,
-        450.52
+        447.1,
+        448.45
       ],
       "sd": [
         0,
@@ -489,12 +489,11 @@
       ]
     },
     "NVDA": {
-      "price": 139.39,
-      "change": -11.18,
-      "changePercent": -7.43,
-      "chg": -7.43,
+      "price": 137.74,
+      "change": -12.83,
+      "changePercent": -8.52,
+      "chg": -8.52,
       "history": [
-        151.74,
         152.68,
         153.14,
         152.45,
@@ -511,10 +510,10 @@
         138.84,
         139.03,
         139.08,
-        139.39
+        137.54,
+        137.74
       ],
       "sp": [
-        151.74,
         152.68,
         153.14,
         152.45,
@@ -531,7 +530,8 @@
         138.84,
         139.03,
         139.08,
-        139.39
+        137.54,
+        137.74
       ],
       "sd": [
         0,
@@ -575,7 +575,6 @@
       "changePercent": -1.29,
       "chg": -1.29,
       "history": [
-        107.45,
         107.6,
         106.99,
         107.25,
@@ -592,10 +591,10 @@
         108.39,
         108.0,
         107.66,
+        107.52,
         107.54
       ],
       "sp": [
-        107.45,
         107.6,
         106.99,
         107.25,
@@ -612,6 +611,7 @@
         108.39,
         108.0,
         107.66,
+        107.52,
         107.54
       ],
       "sd": [
@@ -651,12 +651,11 @@
       ]
     },
     "GOOGL": {
-      "price": 286.03,
-      "change": -5.68,
-      "changePercent": -1.95,
-      "chg": -1.95,
+      "price": 284.71,
+      "change": -7.0,
+      "changePercent": -2.4,
+      "chg": -2.4,
       "history": [
-        293.18,
         293.02,
         292.22,
         291.91,
@@ -673,10 +672,10 @@
         287.86,
         284.93,
         286.03,
-        286.03
+        283.71,
+        284.71
       ],
       "sp": [
-        293.18,
         293.02,
         292.22,
         291.91,
@@ -693,7 +692,8 @@
         287.86,
         284.93,
         286.03,
-        286.03
+        283.71,
+        284.71
       ],
       "sd": [
         0,
@@ -724,20 +724,19 @@
           "snippet": "Jobs Day delivered a shock: the economy shed 6,000 jobs in November against a 90,000 forecast, with 78,000 more revised away from prior months. The 8:30 panel gets live reaction from JPMorgan Asset Management's Kelsey Berro and RSM chief economist Joe Brusuelas on why a negative print still won't stop next week's rate hike, whether the Fed is behind the curve, and why workers' share of the economy just fell below 50% for the first time since 1929."
         },
         {
-          "title": "Alphabet Stocks Edge Lower as Google Pushes TPUs Through More Partners",
+          "title": "Google's Waymo eyes a staggering $140 billion milestone",
           "source": "GuruFocus.com",
           "date": "Dec 04, 2026",
-          "snippet": "Google sells its AI chips through Oracle and Crux AI and expects more partners, a model that cushioned Alphabet during Friday's chip rout."
+          "snippet": "Waymo's proposed share sale signals an 11% valuation increase."
         }
       ]
     },
     "CCL": {
-      "price": 29.11,
-      "change": -0.29,
-      "changePercent": -0.99,
-      "chg": -0.99,
+      "price": 29.1,
+      "change": -0.3,
+      "changePercent": -1.02,
+      "chg": -1.02,
       "history": [
-        29.16,
         29.3,
         29.2,
         29.2,
@@ -754,10 +753,10 @@
         29.24,
         29.18,
         29.14,
-        29.11
+        29.03,
+        29.1
       ],
       "sp": [
-        29.16,
         29.3,
         29.2,
         29.2,
@@ -774,7 +773,8 @@
         29.24,
         29.18,
         29.14,
-        29.11
+        29.03,
+        29.1
       ],
       "sd": [
         0,
@@ -818,7 +818,6 @@
       "changePercent": -3.29,
       "chg": -3.29,
       "history": [
-        1.54,
         1.55,
         1.55,
         1.63,
@@ -835,10 +834,10 @@
         1.6,
         1.52,
         1.46,
+        1.48,
         1.47
       ],
       "sp": [
-        1.54,
         1.55,
         1.55,
         1.63,
@@ -855,6 +854,7 @@
         1.6,
         1.52,
         1.46,
+        1.48,
         1.47
       ],
       "sd": [
