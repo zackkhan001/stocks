@@ -1,14 +1,13 @@
 {
-  "updatedAt": "2026-12-04T18:36:29.012861+00:00",
-  "updated": "2026-12-04T18:36:29.012871+00:00",
+  "updatedAt": "2026-12-04T19:46:23.442816+00:00",
+  "updated": "2026-12-04T19:46:23.442825+00:00",
   "quotes": {
     "AAPL": {
-      "price": 346.15,
-      "change": -0.7,
-      "changePercent": -0.2,
-      "chg": -0.2,
+      "price": 345.99,
+      "change": -0.86,
+      "changePercent": -0.25,
+      "chg": -0.25,
       "history": [
-        351.81,
         351.47,
         351.28,
         351.85,
@@ -25,10 +24,10 @@
         347.47,
         347.87,
         346.28,
-        346.15
+        345.77,
+        345.99
       ],
       "sp": [
-        351.81,
         351.47,
         351.28,
         351.85,
@@ -45,7 +44,8 @@
         347.47,
         347.87,
         346.28,
-        346.15
+        345.77,
+        345.99
       ],
       "sd": [
         0,
@@ -70,26 +70,25 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "Trump accused Taiwan of 'stealing' US chip business \u2014 now he's breaking ground on Taiwanese giant TSMC's $265B bet",
-          "source": "Moneywise",
+          "title": "Three money managers who won't touch crypto, and one who will",
+          "source": "Yahoo Finance Video",
           "date": "Dec 04, 2026",
-          "snippet": "The president has pressured the island to spread out its chipmaking."
+          "snippet": "The Market Hang panel turns to Nvidia, where Tengler pulled a buy order and invokes the \"cockroach theory\" on Jensen Huang, why Amazon, Microsoft and Apple are the \"adults in the room,\" whether this is 1999 again, a spirited fight over AI schools and charter schools, and each manager's one big takeaway for 2027."
         },
         {
-          "title": "This Fidelity Value ETF Counts Nvidia, Apple and Microsoft as Its Top Three Holdings and Trades at About 17 Times Earnings",
+          "title": "Could Meta Take On the iPhone? Its CTO Says He\u2019d Consider a Phone-Like Device",
           "source": "24/7 Wall St.",
           "date": "Dec 04, 2026",
-          "snippet": "Most people expect a value fund to be full of banks and oil producers. This one leans on the market's biggest tech names yet still undercuts the S&P 500 on price, and the tradeoffs are easy to miss."
+          "snippet": "Meta's CTO just admitted he'd consider building a phone, and the company already has a failed Facebook handset in its past. What would it take to challenge Apple, and what could it cost shareholders?"
         }
       ]
     },
     "CSCO": {
-      "price": 108.38,
-      "change": -0.68,
-      "changePercent": -0.62,
-      "chg": -0.62,
+      "price": 108.72,
+      "change": -0.34,
+      "changePercent": -0.31,
+      "chg": -0.31,
       "history": [
-        101.32,
         101.61,
         101.82,
         101.77,
@@ -100,16 +99,16 @@
         111.17,
         110.04,
         109.92,
-        109.89,
+        109.88,
         109.08,
         108.88,
         109.32,
         109.17,
         108.44,
-        108.38
+        108.82,
+        108.72
       ],
       "sp": [
-        101.32,
         101.61,
         101.82,
         101.77,
@@ -120,13 +119,14 @@
         111.17,
         110.04,
         109.92,
-        109.89,
+        109.88,
         109.08,
         108.88,
         109.32,
         109.17,
         108.44,
-        108.38
+        108.82,
+        108.72
       ],
       "sd": [
         0,
@@ -165,12 +165,11 @@
       ]
     },
     "COF": {
-      "price": 177.07,
-      "change": -2.39,
-      "changePercent": -1.33,
-      "chg": -1.33,
+      "price": 177.17,
+      "change": -2.29,
+      "changePercent": -1.28,
+      "chg": -1.28,
       "history": [
-        185.56,
         184.76,
         184.65,
         184.07,
@@ -187,10 +186,10 @@
         178.41,
         177.95,
         176.96,
-        177.07
+        177.22,
+        177.17
       ],
       "sp": [
-        185.56,
         184.76,
         184.65,
         184.07,
@@ -207,7 +206,8 @@
         178.41,
         177.95,
         176.96,
-        177.07
+        177.22,
+        177.17
       ],
       "sd": [
         0,
@@ -246,12 +246,11 @@
       ]
     },
     "SCHD": {
-      "price": 35.74,
-      "change": 0.15,
-      "changePercent": 0.42,
-      "chg": 0.42,
+      "price": 35.72,
+      "change": 0.13,
+      "changePercent": 0.37,
+      "chg": 0.37,
       "history": [
-        35.74,
         35.67,
         35.67,
         35.65,
@@ -268,10 +267,10 @@
         35.83,
         35.83,
         35.76,
-        35.74
+        35.72,
+        35.72
       ],
       "sp": [
-        35.74,
         35.67,
         35.67,
         35.65,
@@ -288,7 +287,8 @@
         35.83,
         35.83,
         35.76,
-        35.74
+        35.72,
+        35.72
       ],
       "sd": [
         0,
@@ -327,12 +327,11 @@
       ]
     },
     "KO": {
-      "price": 95.08,
-      "change": 0.23,
-      "changePercent": 0.24,
-      "chg": 0.24,
+      "price": 95.11,
+      "change": 0.26,
+      "changePercent": 0.27,
+      "chg": 0.27,
       "history": [
-        95.39,
         95.35,
         95.5,
         95.18,
@@ -349,10 +348,10 @@
         95.23,
         95.29,
         95.15,
-        95.08
+        95.1,
+        95.11
       ],
       "sp": [
-        95.39,
         95.35,
         95.5,
         95.18,
@@ -369,7 +368,8 @@
         95.23,
         95.29,
         95.15,
-        95.08
+        95.1,
+        95.11
       ],
       "sd": [
         0,
@@ -408,12 +408,11 @@
       ]
     },
     "MSFT": {
-      "price": 448.35,
-      "change": -18.76,
-      "changePercent": -4.02,
-      "chg": -4.02,
+      "price": 450.52,
+      "change": -16.59,
+      "changePercent": -3.55,
+      "chg": -3.55,
       "history": [
-        471.01,
         474.68,
         473.73,
         475.16,
@@ -425,15 +424,15 @@
         467.64,
         466.98,
         467.1,
-        467.07,
+        467.14,
         452.43,
         452.92,
         451.64,
         449.32,
-        448.35
+        450.49,
+        450.52
       ],
       "sp": [
-        471.01,
         474.68,
         473.73,
         475.16,
@@ -445,12 +444,13 @@
         467.64,
         466.98,
         467.1,
-        467.07,
+        467.14,
         452.43,
         452.92,
         451.64,
         449.32,
-        448.35
+        450.49,
+        450.52
       ],
       "sd": [
         0,
@@ -474,27 +474,26 @@
       ],
       "anchorReturn": null,
       "headlines": [
+        {
+          "title": "Three money managers who won't touch crypto, and one who will",
+          "source": "Yahoo Finance Video",
+          "date": "Dec 04, 2026",
+          "snippet": "The Market Hang panel turns to Nvidia, where Tengler pulled a buy order and invokes the \"cockroach theory\" on Jensen Huang, why Amazon, Microsoft and Apple are the \"adults in the room,\" whether this is 1999 again, a spirited fight over AI schools and charter schools, and each manager's one big takeaway for 2027."
+        },
         {
           "title": "The US lost 6,000 jobs in November: The Fed will hike anyway",
           "source": "Yahoo Finance Video",
           "date": "Dec 04, 2026",
           "snippet": "Jobs Day delivered a shock: the economy shed 6,000 jobs in November against a 90,000 forecast, with 78,000 more revised away from prior months. The 8:30 panel gets live reaction from JPMorgan Asset Management's Kelsey Berro and RSM chief economist Joe Brusuelas on why a negative print still won't stop next week's rate hike, whether the Fed is behind the curve, and why workers' share of the economy just fell below 50% for the first time since 1929."
-        },
-        {
-          "title": "Bill Gates warns Congress that AI will start to erase jobs soon",
-          "source": "Yahoo Finance Video",
-          "date": "Dec 04, 2026",
-          "snippet": "In a letter to Congress, Microsoft (MSFT) co-founder Bill Gates warned that AI could start to begin erasing human jobs very soon.\n\nYahoo Finance Executive Editor Brian Sozzi outlines Gates' own action plan for humans to stay ahead of artificial intelligence."
         }
       ]
     },
     "NVDA": {
-      "price": 139.09,
-      "change": -11.48,
-      "changePercent": -7.62,
-      "chg": -7.62,
+      "price": 139.39,
+      "change": -11.18,
+      "changePercent": -7.43,
+      "chg": -7.43,
       "history": [
-        151.3,
         151.74,
         152.68,
         153.14,
@@ -511,10 +510,10 @@
         138.45,
         138.84,
         139.03,
-        139.09
+        139.08,
+        139.39
       ],
       "sp": [
-        151.3,
         151.74,
         152.68,
         153.14,
@@ -531,7 +530,8 @@
         138.45,
         138.84,
         139.03,
-        139.09
+        139.08,
+        139.39
       ],
       "sd": [
         0,
@@ -556,26 +556,25 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "Nvidia CEO Jensen Huang's rockstar swagger evaporated during brutal Senate hearing",
-          "source": "Yahoo Finance",
+          "title": "Three money managers who won't touch crypto, and one who will",
+          "source": "Yahoo Finance Video",
           "date": "Dec 04, 2026",
-          "snippet": "Nvidia's Jensen Huang lost his trademark swagger under scrutiny from lawmakers Thursday."
+          "snippet": "The Market Hang panel turns to Nvidia, where Tengler pulled a buy order and invokes the \"cockroach theory\" on Jensen Huang, why Amazon, Microsoft and Apple are the \"adults in the room,\" whether this is 1999 again, a spirited fight over AI schools and charter schools, and each manager's one big takeaway for 2027."
         },
         {
-          "title": "Nvidia is 2026's worst chip stock as Micron races ahead",
-          "source": "Yahoo Finance",
+          "title": "Why Jensen Huang will always be a 'lingering threat' to Nvidia",
+          "source": "Yahoo Finance Video",
           "date": "Dec 04, 2026",
-          "snippet": "Micron's memory boom and Nvidia's Washington troubles have flipped the chip trade."
+          "snippet": "Kevin Kelly and his panel of experts weigh in on what Jensen Huang's presence means for Nvidia (NVDA) going forward, especially in light of this week's congressional testimonies.Today's panel includes Plancorp Wealth Management chief investment officer Peter Lazaroff, Laffer Tengler Investments CEO and CIO Nancy Tengler, Annandale Capital founder and chairman George Seay, and Yahoo Finance anchor Julie Hyman."
         }
       ]
     },
     "UAL": {
-      "price": 108.0,
-      "change": -0.95,
-      "changePercent": -0.87,
-      "chg": -0.87,
+      "price": 107.54,
+      "change": -1.41,
+      "changePercent": -1.29,
+      "chg": -1.29,
       "history": [
-        106.9,
         107.45,
         107.6,
         106.99,
@@ -592,10 +591,10 @@
         108.15,
         108.39,
         108.0,
-        108.0
+        107.66,
+        107.54
       ],
       "sp": [
-        106.9,
         107.45,
         107.6,
         106.99,
@@ -612,7 +611,8 @@
         108.15,
         108.39,
         108.0,
-        108.0
+        107.66,
+        107.54
       ],
       "sd": [
         0,
@@ -651,12 +651,11 @@
       ]
     },
     "GOOGL": {
-      "price": 285.08,
-      "change": -6.63,
-      "changePercent": -2.27,
-      "chg": -2.27,
+      "price": 286.03,
+      "change": -5.68,
+      "changePercent": -1.95,
+      "chg": -1.95,
       "history": [
-        292.48,
         293.18,
         293.02,
         292.22,
@@ -673,10 +672,10 @@
         287.58,
         287.86,
         284.93,
-        285.08
+        286.03,
+        286.03
       ],
       "sp": [
-        292.48,
         293.18,
         293.02,
         292.22,
@@ -693,7 +692,8 @@
         287.58,
         287.86,
         284.93,
-        285.08
+        286.03,
+        286.03
       ],
       "sd": [
         0,
@@ -724,20 +724,19 @@
           "snippet": "Jobs Day delivered a shock: the economy shed 6,000 jobs in November against a 90,000 forecast, with 78,000 more revised away from prior months. The 8:30 panel gets live reaction from JPMorgan Asset Management's Kelsey Berro and RSM chief economist Joe Brusuelas on why a negative print still won't stop next week's rate hike, whether the Fed is behind the curve, and why workers' share of the economy just fell below 50% for the first time since 1929."
         },
         {
-          "title": "Could Satoshi\u2019s Bitcoin Become the Market\u2019s Biggest Supply Shock? What Happens to BTC if the Estimated 1.1 Million Coins Are Stolen?",
-          "source": "24/7 Wall St.",
+          "title": "Alphabet Stocks Edge Lower as Google Pushes TPUs Through More Partners",
+          "source": "GuruFocus.com",
           "date": "Dec 04, 2026",
-          "snippet": "Bitcoin is sliding on fears that a quantum thief could empty Satoshi's wallets, yet nothing has moved. If those dormant coins ever hit the market, how would today's underwater buyers fare against history's biggest sell order?"
+          "snippet": "Google sells its AI chips through Oracle and Crux AI and expects more partners, a model that cushioned Alphabet during Friday's chip rout."
         }
       ]
     },
     "CCL": {
-      "price": 29.23,
-      "change": -0.17,
-      "changePercent": -0.58,
-      "chg": -0.58,
+      "price": 29.11,
+      "change": -0.29,
+      "changePercent": -0.99,
+      "chg": -0.99,
       "history": [
-        29.36,
         29.16,
         29.3,
         29.2,
@@ -753,11 +752,11 @@
         29.26,
         29.2,
         29.24,
-        29.17,
-        29.23
+        29.18,
+        29.14,
+        29.11
       ],
       "sp": [
-        29.36,
         29.16,
         29.3,
         29.2,
@@ -773,8 +772,9 @@
         29.26,
         29.2,
         29.24,
-        29.17,
-        29.23
+        29.18,
+        29.14,
+        29.11
       ],
       "sd": [
         0,
@@ -813,13 +813,11 @@
       ]
     },
     "SCLX": {
-      "price": 1.52,
-      "change": 0.0,
-      "changePercent": 0.0,
-      "chg": 0.0,
+      "price": 1.47,
+      "change": -0.05,
+      "changePercent": -3.29,
+      "chg": -3.29,
       "history": [
-        1.62,
-        1.52,
         1.54,
         1.55,
         1.55,
@@ -835,11 +833,11 @@
         1.5,
         1.49,
         1.6,
-        1.52
+        1.52,
+        1.46,
+        1.47
       ],
       "sp": [
-        1.62,
-        1.52,
         1.54,
         1.55,
         1.55,
@@ -855,7 +853,9 @@
         1.5,
         1.49,
         1.6,
-        1.52
+        1.52,
+        1.46,
+        1.47
       ],
       "sd": [
         0,
