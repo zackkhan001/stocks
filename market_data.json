@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-04T20:44:51.643868+00:00",
-  "updated": "2026-12-04T20:44:51.643876+00:00",
+  "updatedAt": "2026-12-04T21:45:51.787757+00:00",
+  "updated": "2026-12-04T21:45:51.787765+00:00",
   "quotes": {
     "AAPL": {
-      "price": 345.07,
-      "change": -1.78,
-      "changePercent": -0.51,
-      "chg": -0.51,
+      "price": 345.69,
+      "change": -1.16,
+      "changePercent": -0.33,
+      "chg": -0.33,
       "history": [
         351.28,
         351.85,
@@ -25,7 +25,7 @@
         346.28,
         345.77,
         344.58,
-        345.07
+        345.69
       ],
       "sp": [
         351.28,
@@ -45,7 +45,7 @@
         346.28,
         345.77,
         344.58,
-        345.07
+        345.69
       ],
       "sd": [
         0,
@@ -84,10 +84,10 @@
       ]
     },
     "CSCO": {
-      "price": 108.97,
-      "change": -0.09,
-      "changePercent": -0.08,
-      "chg": -0.08,
+      "price": 109.48,
+      "change": 0.42,
+      "changePercent": 0.39,
+      "chg": 0.39,
       "history": [
         101.82,
         101.77,
@@ -106,7 +106,7 @@
         108.44,
         108.82,
         108.31,
-        108.97
+        109.48
       ],
       "sp": [
         101.82,
@@ -126,7 +126,7 @@
         108.44,
         108.82,
         108.31,
-        108.97
+        109.48
       ],
       "sd": [
         0,
@@ -151,24 +151,24 @@
       "anchorReturn": null,
       "headlines": [
         {
+          "title": "Learn Why The Bull Case For Cisco Stock Could Change Following Earnings Estimate Upgrades",
+          "source": "Simply Wall St.",
+          "date": "Dec 04, 2026",
+          "snippet": "Cisco Systems and Amazon Web Services recently launched Splunk SecOps on AWS in beta, along with Quali Stack Automation becoming orderable through Cisco, adding AI driven security operations and full stack deployment automation to Cisco's portfolio. The combination of autonomous AI security agents, open source self defending infrastructure with OpenAI, and blueprint based AI infrastructure deployment points to Cisco focusing heavily on AI centric networking and security use cases across its..."
+        },
+        {
           "title": "Cisco & 2 Momentum Stocks to Buy Now for Strong 2027 Upside",
           "source": "Zacks",
           "date": "Dec 04, 2026",
           "snippet": "Cisco Systems, Millicom and Woodward emerge as top Driehaus momentum picks, backed by positive price trends and projected earnings growth."
-        },
-        {
-          "title": "4 Rock-Solid Tech Stocks Paying Safe, Reliable Dividends",
-          "source": "24/7 Wall St.",
-          "date": "Dec 04, 2026",
-          "snippet": "Retirees want income they can live on without selling shares, but tech dividends look tiny next to the risks. Four household names pass the safety test, yet each hides one catch worth knowing before you buy."
         }
       ]
     },
     "COF": {
-      "price": 177.28,
-      "change": -2.18,
-      "changePercent": -1.21,
-      "chg": -1.21,
+      "price": 177.08,
+      "change": -2.38,
+      "changePercent": -1.33,
+      "chg": -1.33,
       "history": [
         184.65,
         184.07,
@@ -187,7 +187,7 @@
         176.96,
         177.22,
         176.04,
-        177.28
+        177.08
       ],
       "sp": [
         184.65,
@@ -207,7 +207,7 @@
         176.96,
         177.22,
         176.04,
-        177.28
+        177.08
       ],
       "sd": [
         0,
@@ -246,10 +246,10 @@
       ]
     },
     "SCHD": {
-      "price": 35.76,
-      "change": 0.17,
-      "changePercent": 0.48,
-      "chg": 0.48,
+      "price": 35.71,
+      "change": 0.12,
+      "changePercent": 0.34,
+      "chg": 0.34,
       "history": [
         35.67,
         35.65,
@@ -268,7 +268,7 @@
         35.76,
         35.72,
         35.72,
-        35.76
+        35.71
       ],
       "sp": [
         35.67,
@@ -288,7 +288,7 @@
         35.76,
         35.72,
         35.72,
-        35.76
+        35.71
       ],
       "sd": [
         0,
@@ -313,24 +313,24 @@
       "anchorReturn": null,
       "headlines": [
         {
+          "title": "SCHD's Dividend Has Stalled. What Could $1,000 Become in 10 Years if Growth Stays Slow?",
+          "source": "Motley Fool",
+          "date": "Dec 04, 2026",
+          "snippet": "A simple yield-plus-growth check shows how much the slowdown could matter over a decade."
+        },
+        {
           "title": "Up 29.5%, Here's What It Would Take for SCHD to Crush the S&P 500 Again in 2027",
           "source": "Motley Fool",
           "date": "Dec 04, 2026",
           "snippet": "The dividend ETF's 2026 run says a lot about which kinds of stocks are in favor."
-        },
-        {
-          "title": "The \u201cDogs\u201d Dividend ETF That Pays More Than SCHD",
-          "source": "24/7 Wall St.",
-          "date": "Dec 04, 2026",
-          "snippet": "A little-known fund borrows the Dogs of the Dow playbook and spreads it across every sector, chasing more income than a $122 billion favorite. But a few trade-offs could quietly eat into the payoff."
         }
       ]
     },
     "KO": {
-      "price": 95.57,
-      "change": 0.72,
-      "changePercent": 0.76,
-      "chg": 0.76,
+      "price": 95.7,
+      "change": 0.85,
+      "changePercent": 0.9,
+      "chg": 0.9,
       "history": [
         95.5,
         95.18,
@@ -349,7 +349,7 @@
         95.15,
         95.1,
         95.37,
-        95.57
+        95.7
       ],
       "sp": [
         95.5,
@@ -369,7 +369,7 @@
         95.15,
         95.1,
         95.37,
-        95.57
+        95.7
       ],
       "sd": [
         0,
@@ -408,10 +408,10 @@
       ]
     },
     "MSFT": {
-      "price": 448.45,
-      "change": -18.66,
-      "changePercent": -3.99,
-      "chg": -3.99,
+      "price": 450.02,
+      "change": -17.09,
+      "changePercent": -3.66,
+      "chg": -3.66,
       "history": [
         473.73,
         475.16,
@@ -430,7 +430,7 @@
         449.32,
         450.49,
         447.1,
-        448.45
+        450.02
       ],
       "sp": [
         473.73,
@@ -450,7 +450,7 @@
         449.32,
         450.49,
         447.1,
-        448.45
+        450.02
       ],
       "sd": [
         0,
@@ -489,10 +489,10 @@
       ]
     },
     "NVDA": {
-      "price": 137.74,
-      "change": -12.83,
-      "changePercent": -8.52,
-      "chg": -8.52,
+      "price": 138.63,
+      "change": -11.94,
+      "changePercent": -7.93,
+      "chg": -7.93,
       "history": [
         152.68,
         153.14,
@@ -511,7 +511,7 @@
         139.03,
         139.08,
         137.54,
-        137.74
+        138.63
       ],
       "sp": [
         152.68,
@@ -531,7 +531,7 @@
         139.03,
         139.08,
         137.54,
-        137.74
+        138.63
       ],
       "sd": [
         0,
@@ -556,24 +556,24 @@
       "anchorReturn": null,
       "headlines": [
         {
+          "title": "Nvidia is 2026's worst chip stock as Micron races ahead",
+          "source": "Yahoo Finance",
+          "date": "Dec 04, 2026",
+          "snippet": "Micron's memory boom and Nvidia's Washington troubles have flipped the chip trade."
+        },
+        {
           "title": "Three money managers who won't touch crypto, and one who will",
           "source": "Yahoo Finance Video",
           "date": "Dec 04, 2026",
           "snippet": "The Market Hang panel turns to Nvidia, where Tengler pulled a buy order and invokes the \"cockroach theory\" on Jensen Huang, why Amazon, Microsoft and Apple are the \"adults in the room,\" whether this is 1999 again, a spirited fight over AI schools and charter schools, and each manager's one big takeaway for 2027."
-        },
-        {
-          "title": "Why Jensen Huang will always be a 'lingering threat' to Nvidia",
-          "source": "Yahoo Finance Video",
-          "date": "Dec 04, 2026",
-          "snippet": "Kevin Kelly and his panel of experts weigh in on what Jensen Huang's presence means for Nvidia (NVDA) going forward, especially in light of this week's congressional testimonies.Today's panel includes Plancorp Wealth Management chief investment officer Peter Lazaroff, Laffer Tengler Investments CEO and CIO Nancy Tengler, Annandale Capital founder and chairman George Seay, and Yahoo Finance anchor Julie Hyman."
         }
       ]
     },
     "UAL": {
-      "price": 107.54,
-      "change": -1.41,
-      "changePercent": -1.29,
-      "chg": -1.29,
+      "price": 106.99,
+      "change": -1.96,
+      "changePercent": -1.8,
+      "chg": -1.8,
       "history": [
         107.6,
         106.99,
@@ -592,7 +592,7 @@
         108.0,
         107.66,
         107.52,
-        107.54
+        106.99
       ],
       "sp": [
         107.6,
@@ -612,7 +612,7 @@
         108.0,
         107.66,
         107.52,
-        107.54
+        106.99
       ],
       "sd": [
         0,
@@ -651,10 +651,10 @@
       ]
     },
     "GOOGL": {
-      "price": 284.71,
-      "change": -7.0,
-      "changePercent": -2.4,
-      "chg": -2.4,
+      "price": 285.29,
+      "change": -6.42,
+      "changePercent": -2.2,
+      "chg": -2.2,
       "history": [
         293.02,
         292.22,
@@ -673,7 +673,7 @@
         284.93,
         286.03,
         283.71,
-        284.71
+        285.29
       ],
       "sp": [
         293.02,
@@ -693,7 +693,7 @@
         284.93,
         286.03,
         283.71,
-        284.71
+        285.29
       ],
       "sd": [
         0,
@@ -724,18 +724,18 @@
           "snippet": "Jobs Day delivered a shock: the economy shed 6,000 jobs in November against a 90,000 forecast, with 78,000 more revised away from prior months. The 8:30 panel gets live reaction from JPMorgan Asset Management's Kelsey Berro and RSM chief economist Joe Brusuelas on why a negative print still won't stop next week's rate hike, whether the Fed is behind the curve, and why workers' share of the economy just fell below 50% for the first time since 1929."
         },
         {
-          "title": "Google's Waymo eyes a staggering $140 billion milestone",
-          "source": "GuruFocus.com",
+          "title": "Microsoft\u2019s (MSFT) Cloud Momentum Appears Priced In for 2027",
+          "source": "TipRanks",
           "date": "Dec 04, 2026",
-          "snippet": "Waymo's proposed share sale signals an 11% valuation increase."
+          "snippet": "Microsoft\u2019s (MSFT) strong cloud momentum appears adequately priced heading into 2027. Shares of the software and cloud services giant have recovered from their early-2026 lows, which were driven by fears of artificial intelligence (AI) disruption. Microsoft\u2019s strong cloud growth and Azure performance have now persuaded investors that the company will navigate the AI transition well, even if legacy Windows sales continue to come under pressure. However, Microsoft has still underperformed the Nasd"
         }
       ]
     },
     "CCL": {
-      "price": 29.1,
-      "change": -0.3,
-      "changePercent": -1.02,
-      "chg": -1.02,
+      "price": 29.0,
+      "change": -0.4,
+      "changePercent": -1.36,
+      "chg": -1.36,
       "history": [
         29.3,
         29.2,
@@ -754,7 +754,7 @@
         29.18,
         29.14,
         29.03,
-        29.1
+        29.0
       ],
       "sp": [
         29.3,
@@ -774,7 +774,7 @@
         29.18,
         29.14,
         29.03,
-        29.1
+        29.0
       ],
       "sd": [
         0,
@@ -813,10 +813,10 @@
       ]
     },
     "SCLX": {
-      "price": 1.47,
-      "change": -0.05,
-      "changePercent": -3.29,
-      "chg": -3.29,
+      "price": 1.45,
+      "change": -0.07,
+      "changePercent": -4.61,
+      "chg": -4.61,
       "history": [
         1.55,
         1.55,
@@ -835,7 +835,7 @@
         1.52,
         1.46,
         1.48,
-        1.47
+        1.45
       ],
       "sp": [
         1.55,
@@ -855,7 +855,7 @@
         1.52,
         1.46,
         1.48,
-        1.47
+        1.45
       ],
       "sd": [
         0,
