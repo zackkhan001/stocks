@@ -1,14 +1,13 @@
 {
-  "updatedAt": "2026-12-04T17:37:27.396830+00:00",
-  "updated": "2026-12-04T17:37:27.396856+00:00",
+  "updatedAt": "2026-12-04T18:36:29.012861+00:00",
+  "updated": "2026-12-04T18:36:29.012871+00:00",
   "quotes": {
     "AAPL": {
-      "price": 347.39,
-      "change": 0.54,
-      "changePercent": 0.16,
-      "chg": 0.16,
+      "price": 346.15,
+      "change": -0.7,
+      "changePercent": -0.2,
+      "chg": -0.2,
       "history": [
-        351.43,
         351.81,
         351.47,
         351.28,
@@ -25,10 +24,10 @@
         347.57,
         347.47,
         347.87,
-        347.39
+        346.28,
+        346.15
       ],
       "sp": [
-        351.43,
         351.81,
         351.47,
         351.28,
@@ -45,7 +44,8 @@
         347.57,
         347.47,
         347.87,
-        347.39
+        346.28,
+        346.15
       ],
       "sd": [
         0,
@@ -70,26 +70,25 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "Why Is Apple the Only $5 Trillion Company on the Planet?",
-          "source": "Motley Fool",
+          "title": "Trump accused Taiwan of 'stealing' US chip business \u2014 now he's breaking ground on Taiwanese giant TSMC's $265B bet",
+          "source": "Moneywise",
           "date": "Dec 04, 2026",
-          "snippet": "Nvidia's sales doubled while Apple's grew 12%, yet Apple now wears the crown. Here is what investors appear to be paying for."
+          "snippet": "The president has pressured the island to spread out its chipmaking."
         },
         {
-          "title": "4 Rock-Solid Tech Stocks Paying Safe, Reliable Dividends",
+          "title": "This Fidelity Value ETF Counts Nvidia, Apple and Microsoft as Its Top Three Holdings and Trades at About 17 Times Earnings",
           "source": "24/7 Wall St.",
           "date": "Dec 04, 2026",
-          "snippet": "Retirees want income they can live on without selling shares, but tech dividends look tiny next to the risks. Four household names pass the safety test, yet each hides one catch worth knowing before you buy."
+          "snippet": "Most people expect a value fund to be full of banks and oil producers. This one leans on the market's biggest tech names yet still undercuts the S&P 500 on price, and the tradeoffs are easy to miss."
         }
       ]
     },
     "CSCO": {
-      "price": 108.92,
-      "change": -0.14,
-      "changePercent": -0.13,
-      "chg": -0.13,
+      "price": 108.38,
+      "change": -0.68,
+      "changePercent": -0.62,
+      "chg": -0.62,
       "history": [
-        101.1,
         101.32,
         101.61,
         101.82,
@@ -101,15 +100,15 @@
         111.17,
         110.04,
         109.92,
-        109.88,
+        109.89,
         109.08,
         108.88,
         109.32,
         109.17,
-        108.92
+        108.44,
+        108.38
       ],
       "sp": [
-        101.1,
         101.32,
         101.61,
         101.82,
@@ -121,12 +120,13 @@
         111.17,
         110.04,
         109.92,
-        109.88,
+        109.89,
         109.08,
         108.88,
         109.32,
         109.17,
-        108.92
+        108.44,
+        108.38
       ],
       "sd": [
         0,
@@ -165,12 +165,11 @@
       ]
     },
     "COF": {
-      "price": 177.59,
-      "change": -1.87,
-      "changePercent": -1.04,
-      "chg": -1.04,
+      "price": 177.07,
+      "change": -2.39,
+      "changePercent": -1.33,
+      "chg": -1.33,
       "history": [
-        185.61,
         185.56,
         184.76,
         184.65,
@@ -187,10 +186,10 @@
         178.29,
         178.41,
         177.95,
-        177.59
+        176.96,
+        177.07
       ],
       "sp": [
-        185.61,
         185.56,
         184.76,
         184.65,
@@ -207,7 +206,8 @@
         178.29,
         178.41,
         177.95,
-        177.59
+        176.96,
+        177.07
       ],
       "sd": [
         0,
@@ -246,12 +246,11 @@
       ]
     },
     "SCHD": {
-      "price": 35.78,
-      "change": 0.19,
-      "changePercent": 0.53,
-      "chg": 0.53,
+      "price": 35.74,
+      "change": 0.15,
+      "changePercent": 0.42,
+      "chg": 0.42,
       "history": [
-        35.67,
         35.74,
         35.67,
         35.67,
@@ -267,11 +266,11 @@
         35.58,
         35.97,
         35.83,
-        35.82,
-        35.78
+        35.83,
+        35.76,
+        35.74
       ],
       "sp": [
-        35.67,
         35.74,
         35.67,
         35.67,
@@ -287,8 +286,9 @@
         35.58,
         35.97,
         35.83,
-        35.82,
-        35.78
+        35.83,
+        35.76,
+        35.74
       ],
       "sd": [
         0,
@@ -327,12 +327,11 @@
       ]
     },
     "KO": {
-      "price": 95.22,
-      "change": 0.37,
-      "changePercent": 0.39,
-      "chg": 0.39,
+      "price": 95.08,
+      "change": 0.23,
+      "changePercent": 0.24,
+      "chg": 0.24,
       "history": [
-        95.3,
         95.39,
         95.35,
         95.5,
@@ -349,10 +348,10 @@
         95.92,
         95.23,
         95.29,
-        95.22
+        95.15,
+        95.08
       ],
       "sp": [
-        95.3,
         95.39,
         95.35,
         95.5,
@@ -369,7 +368,8 @@
         95.92,
         95.23,
         95.29,
-        95.22
+        95.15,
+        95.08
       ],
       "sd": [
         0,
@@ -408,12 +408,11 @@
       ]
     },
     "MSFT": {
-      "price": 451.0,
-      "change": -16.11,
-      "changePercent": -3.45,
-      "chg": -3.45,
+      "price": 448.35,
+      "change": -18.76,
+      "changePercent": -4.02,
+      "chg": -4.02,
       "history": [
-        471.77,
         471.01,
         474.68,
         473.73,
@@ -426,14 +425,14 @@
         467.64,
         466.98,
         467.1,
-        467.14,
+        467.07,
         452.43,
         452.92,
         451.64,
-        451.0
+        449.32,
+        448.35
       ],
       "sp": [
-        471.77,
         471.01,
         474.68,
         473.73,
@@ -446,11 +445,12 @@
         467.64,
         466.98,
         467.1,
-        467.14,
+        467.07,
         452.43,
         452.92,
         451.64,
-        451.0
+        449.32,
+        448.35
       ],
       "sd": [
         0,
@@ -489,12 +489,11 @@
       ]
     },
     "NVDA": {
-      "price": 138.34,
-      "change": -12.23,
-      "changePercent": -8.12,
-      "chg": -8.12,
+      "price": 139.09,
+      "change": -11.48,
+      "changePercent": -7.62,
+      "chg": -7.62,
       "history": [
-        149.68,
         151.3,
         151.74,
         152.68,
@@ -511,10 +510,10 @@
         137.51,
         138.45,
         138.84,
-        138.34
+        139.03,
+        139.09
       ],
       "sp": [
-        149.68,
         151.3,
         151.74,
         152.68,
@@ -531,7 +530,8 @@
         137.51,
         138.45,
         138.84,
-        138.34
+        139.03,
+        139.09
       ],
       "sd": [
         0,
@@ -556,26 +556,25 @@
       "anchorReturn": null,
       "headlines": [
         {
+          "title": "Nvidia CEO Jensen Huang's rockstar swagger evaporated during brutal Senate hearing",
+          "source": "Yahoo Finance",
+          "date": "Dec 04, 2026",
+          "snippet": "Nvidia's Jensen Huang lost his trademark swagger under scrutiny from lawmakers Thursday."
+        },
+        {
           "title": "Nvidia is 2026's worst chip stock as Micron races ahead",
           "source": "Yahoo Finance",
           "date": "Dec 04, 2026",
           "snippet": "Micron's memory boom and Nvidia's Washington troubles have flipped the chip trade."
-        },
-        {
-          "title": "Mike Rowe: America's AI boom may not have enough people to actually build it",
-          "source": "Yahoo Finance",
-          "date": "Dec 04, 2026",
-          "snippet": "Mike Rowe with a blunt take on the state of the US labor market."
         }
       ]
     },
     "UAL": {
-      "price": 108.38,
-      "change": -0.57,
-      "changePercent": -0.52,
-      "chg": -0.52,
+      "price": 108.0,
+      "change": -0.95,
+      "changePercent": -0.87,
+      "chg": -0.87,
       "history": [
-        105.92,
         106.9,
         107.45,
         107.6,
@@ -592,10 +591,10 @@
         108.33,
         108.15,
         108.39,
-        108.38
+        108.0,
+        108.0
       ],
       "sp": [
-        105.92,
         106.9,
         107.45,
         107.6,
@@ -612,7 +611,8 @@
         108.33,
         108.15,
         108.39,
-        108.38
+        108.0,
+        108.0
       ],
       "sd": [
         0,
@@ -651,12 +651,11 @@
       ]
     },
     "GOOGL": {
-      "price": 287.19,
-      "change": -4.52,
-      "changePercent": -1.55,
-      "chg": -1.55,
+      "price": 285.08,
+      "change": -6.63,
+      "changePercent": -2.27,
+      "chg": -2.27,
       "history": [
-        290.92,
         292.48,
         293.18,
         293.02,
@@ -673,10 +672,10 @@
         286.54,
         287.58,
         287.86,
-        287.19
+        284.93,
+        285.08
       ],
       "sp": [
-        290.92,
         292.48,
         293.18,
         293.02,
@@ -693,7 +692,8 @@
         286.54,
         287.58,
         287.86,
-        287.19
+        284.93,
+        285.08
       ],
       "sd": [
         0,
@@ -724,20 +724,19 @@
           "snippet": "Jobs Day delivered a shock: the economy shed 6,000 jobs in November against a 90,000 forecast, with 78,000 more revised away from prior months. The 8:30 panel gets live reaction from JPMorgan Asset Management's Kelsey Berro and RSM chief economist Joe Brusuelas on why a negative print still won't stop next week's rate hike, whether the Fed is behind the curve, and why workers' share of the economy just fell below 50% for the first time since 1929."
         },
         {
-          "title": "King Charles worked with Silicon Valley on 10 AI guardrails days after the UK's PM warned of a 'dangerous tipping point'",
-          "source": "Moneywise",
+          "title": "Could Satoshi\u2019s Bitcoin Become the Market\u2019s Biggest Supply Shock? What Happens to BTC if the Estimated 1.1 Million Coins Are Stolen?",
+          "source": "24/7 Wall St.",
           "date": "Dec 04, 2026",
-          "snippet": "The 78-year-old monarch developed the principles with Nvidia, OpenAI, Google DeepMind and Anthropic."
+          "snippet": "Bitcoin is sliding on fears that a quantum thief could empty Satoshi's wallets, yet nothing has moved. If those dormant coins ever hit the market, how would today's underwater buyers fare against history's biggest sell order?"
         }
       ]
     },
     "CCL": {
-      "price": 29.2,
-      "change": -0.2,
-      "changePercent": -0.68,
-      "chg": -0.68,
+      "price": 29.23,
+      "change": -0.17,
+      "changePercent": -0.58,
+      "chg": -0.58,
       "history": [
-        29.14,
         29.36,
         29.16,
         29.3,
@@ -754,10 +753,10 @@
         29.26,
         29.2,
         29.24,
-        29.2
+        29.17,
+        29.23
       ],
       "sp": [
-        29.14,
         29.36,
         29.16,
         29.3,
@@ -774,7 +773,8 @@
         29.26,
         29.2,
         29.24,
-        29.2
+        29.17,
+        29.23
       ],
       "sd": [
         0,
@@ -813,10 +813,10 @@
       ]
     },
     "SCLX": {
-      "price": 1.59,
-      "change": 0.07,
-      "changePercent": 4.61,
-      "chg": 4.61,
+      "price": 1.52,
+      "change": 0.0,
+      "changePercent": 0.0,
+      "chg": 0.0,
       "history": [
         1.62,
         1.52,
@@ -835,7 +835,7 @@
         1.5,
         1.49,
         1.6,
-        1.59
+        1.52
       ],
       "sp": [
         1.62,
@@ -855,7 +855,7 @@
         1.5,
         1.49,
         1.6,
-        1.59
+        1.52
       ],
       "sd": [
         0,
