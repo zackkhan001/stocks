@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-07T20:40:08.497139+00:00",
-  "updated": "2026-12-07T20:40:08.497147+00:00",
+  "updatedAt": "2026-12-07T21:40:12.118255+00:00",
+  "updated": "2026-12-07T21:40:12.118263+00:00",
   "quotes": {
     "AAPL": {
-      "price": 348.36,
-      "change": 2.49,
-      "changePercent": 0.72,
-      "chg": 0.72,
+      "price": 349.46,
+      "change": 3.59,
+      "changePercent": 1.04,
+      "chg": 1.04,
       "history": [
         345.84,
         346.15,
@@ -25,7 +25,7 @@
         347.49,
         348.04,
         348.27,
-        348.36
+        349.46
       ],
       "sp": [
         345.84,
@@ -45,7 +45,7 @@
         347.49,
         348.04,
         348.27,
-        348.36
+        349.46
       ],
       "sd": [
         0,
@@ -84,14 +84,14 @@
       ]
     },
     "CSCO": {
-      "price": 110.63,
-      "change": 1.17,
-      "changePercent": 1.07,
-      "chg": 1.07,
+      "price": 110.67,
+      "change": 1.21,
+      "changePercent": 1.11,
+      "chg": 1.11,
       "history": [
         110.04,
         109.92,
-        109.89,
+        109.88,
         109.08,
         108.88,
         109.32,
@@ -106,12 +106,12 @@
         111.85,
         110.81,
         110.64,
-        110.63
+        110.67
       ],
       "sp": [
         110.04,
         109.92,
-        109.89,
+        109.88,
         109.08,
         108.88,
         109.32,
@@ -126,7 +126,7 @@
         111.85,
         110.81,
         110.64,
-        110.63
+        110.67
       ],
       "sd": [
         0,
@@ -151,24 +151,24 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "Cisco Systems (CSCO) And Its AI Security Push Following The AWS Launch Valuation Question",
-          "source": "Simply Wall St.",
+          "title": "Cybersecurity vs quantum computing: which sector offers better value",
+          "source": "Investing.com",
           "date": "Dec 07, 2026",
-          "snippet": "Cisco Systems (CSCO) has drawn fresh attention after unveiling Splunk SecOps on AWS with Amazon Web Services, a security operations product built on Amazon Bedrock and aimed at AI era threat defense. The recent AI-focused announcements come on the heels of a strong share price run, with Cisco Systems posting a 7 day share price return of 11.55% and a year to date share price return of 43.95%. Multi year total shareholder returns above 100% suggest that momentum has been building rather than..."
+          "snippet": "Investing.com -- Cybersecurity offers better value. Neither sector is cheap, though. Cyber has real earnings and cash flow behind its multiples. Quantum is priced on promise. Fair-value models flag most names here as overvalued, so this is \"less stretched\", not \"bargain\"."
         },
         {
-          "title": "Stock Market Today: Dow Falls, Nasdaq Dives As Value Runs Ahead Of Growth; Best Buy Tests Entry (Live Coverage)",
-          "source": "Investor's Business Daily",
+          "title": "What Will Decide Cisco Stock Over The Coming Six Months?",
+          "source": "Trefis",
           "date": "Dec 07, 2026",
-          "snippet": "Stock Market Today: The Dow slid Monday after Elon Musk's Tesla and SpaceX ended merger talks. Value stocks ran farther ahead of growth plays."
+          "snippet": "For questions about this article or underlying research, email help@trefis.com."
         }
       ]
     },
     "COF": {
-      "price": 177.64,
-      "change": 0.55,
-      "changePercent": 0.31,
-      "chg": 0.31,
+      "price": 177.74,
+      "change": 0.65,
+      "changePercent": 0.37,
+      "chg": 0.37,
       "history": [
         179.5,
         179.65,
@@ -187,7 +187,7 @@
         177.84,
         177.03,
         177.29,
-        177.64
+        177.74
       ],
       "sp": [
         179.5,
@@ -207,7 +207,7 @@
         177.84,
         177.03,
         177.29,
-        177.64
+        177.74
       ],
       "sd": [
         0,
@@ -231,25 +231,25 @@
       ],
       "anchorReturn": null,
       "headlines": [
+        {
+          "title": "Top Stock Reports for SpaceX, Salesforce & Eaton",
+          "source": "Zacks",
+          "date": "Dec 07, 2026",
+          "snippet": "SpaceX, Salesforce and Eaton feature in today's top stock reports as Starlink expansion, AI adoption and electrification drive growth amid financial risks."
+        },
         {
           "title": "Mastercard clutches Cap One cards",
           "source": "Payments Dive",
           "date": "Dec 07, 2026",
           "snippet": "The card network wants to retain as much Capital One card business as possible, but the bank has other options now that it owns the Discover network."
-        },
-        {
-          "title": "SoFi\u2019s Core Personal Loan Yields 12.8%. Trump Wants Card Rates Capped at 10%",
-          "source": "TIKR",
-          "date": "Dec 07, 2026",
-          "snippet": "Key TakeawaysPresident Trump says he\u2019d work with Democrats on a 10% cap on credit card rates, below the 12. 8% weighted average coupon on SoFi\u2019s personal loans at the end of September."
         }
       ]
     },
     "SCHD": {
-      "price": 35.48,
-      "change": -0.23,
-      "changePercent": -0.64,
-      "chg": -0.64,
+      "price": 35.47,
+      "change": -0.24,
+      "changePercent": -0.67,
+      "chg": -0.67,
       "history": [
         35.49,
         35.51,
@@ -268,7 +268,7 @@
         35.56,
         35.5,
         35.47,
-        35.48
+        35.47
       ],
       "sp": [
         35.49,
@@ -288,7 +288,7 @@
         35.56,
         35.5,
         35.47,
-        35.48
+        35.47
       ],
       "sd": [
         0,
@@ -327,10 +327,10 @@
       ]
     },
     "KO": {
-      "price": 96.46,
-      "change": 0.74,
-      "changePercent": 0.77,
-      "chg": 0.77,
+      "price": 96.35,
+      "change": 0.63,
+      "changePercent": 0.66,
+      "chg": 0.66,
       "history": [
         94.79,
         94.95,
@@ -349,7 +349,7 @@
         96.46,
         96.38,
         96.29,
-        96.46
+        96.35
       ],
       "sp": [
         94.79,
@@ -369,7 +369,7 @@
         96.46,
         96.38,
         96.29,
-        96.46
+        96.35
       ],
       "sd": [
         0,
@@ -400,23 +400,23 @@
           "snippet": "Apple as the safehaven trade."
         },
         {
-          "title": "PepsiCo (PEP) Stock May Look Reasonable On Its Lost Cinema Deal",
-          "source": "Simply Wall St.",
+          "title": "The Best Stock to Invest $1,000 in Right Now",
+          "source": "Motley Fool",
           "date": "Dec 07, 2026",
-          "snippet": "PepsiCo has seen its share price drift lower in recent years, which now puts a spotlight on whether the current valuation still lines up with what the business earns. With new competitive pressure emerging in key channels, the question is how much of the stock price is backed by its earnings power versus brand loyalty and market position. The share price has declined 8.0% over the past 3 years, which raises the question of whether the market is reassessing what PepsiCo's earnings are..."
+          "snippet": "Coca-Cola is still an easy stock to buy, hold, and forget in this messy market."
         }
       ]
     },
     "MSFT": {
-      "price": 457.46,
-      "change": 7.46,
-      "changePercent": 1.66,
-      "chg": 1.66,
+      "price": 458.72,
+      "change": 8.72,
+      "changePercent": 1.94,
+      "chg": 1.94,
       "history": [
         467.64,
         466.98,
         467.1,
-        467.07,
+        467.14,
         452.43,
         452.92,
         451.64,
@@ -430,13 +430,13 @@
         452.1,
         452.08,
         455.45,
-        457.46
+        458.72
       ],
       "sp": [
         467.64,
         466.98,
         467.1,
-        467.07,
+        467.14,
         452.43,
         452.92,
         451.64,
@@ -450,7 +450,7 @@
         452.1,
         452.08,
         455.45,
-        457.46
+        458.72
       ],
       "sd": [
         0,
@@ -489,10 +489,10 @@
       ]
     },
     "NVDA": {
-      "price": 129.96,
-      "change": -8.85,
-      "changePercent": -6.38,
-      "chg": -6.38,
+      "price": 130.82,
+      "change": -7.99,
+      "changePercent": -5.76,
+      "chg": -5.76,
       "history": [
         149.57,
         149.25,
@@ -507,11 +507,11 @@
         138.63,
         130.24,
         130.08,
-        130.24,
+        130.23,
         129.73,
         129.25,
         130.02,
-        129.96
+        130.82
       ],
       "sp": [
         149.57,
@@ -527,11 +527,11 @@
         138.63,
         130.24,
         130.08,
-        130.24,
+        130.23,
         129.73,
         129.25,
         130.02,
-        129.96
+        130.82
       ],
       "sd": [
         0,
@@ -556,24 +556,24 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "Where investors should be looking for opportunity beyond AI",
+          "title": "Why Cerebras is partnering with Nvidia",
           "source": "Yahoo Finance Video",
           "date": "Dec 07, 2026",
-          "snippet": "Host and Founders ETFs Portfolio Manager Michael Monaghan and his panel of experts weigh in on investing opportunities beyond AI.Today's panel includes Mario Tufano, CS McKee Senior Portfolio Manager; Erin Gibbs, Slatestone Wealth Chief Equity Strategist; Paisley Nardini, Tema ETFs Chief Investment Strategist; and Yahoo Finance's Julie Hyman.\n\n"
+          "snippet": "Cerebras (CBRS) CEO Andrew Feldman joins Deirdre Bosa Live to discuss why they are partnering with Nvidia (NVDA) and AMD (AMD)."
         },
         {
-          "title": "Jensen Huang's odds of exiting Nvidia again are nearly a coin flip as a key Nvidia filing deadline looms",
+          "title": "Nvidia's 'secret agreement,' shareholder lawsuit send stock lower",
           "source": "Yahoo Finance",
           "date": "Dec 07, 2026",
-          "snippet": "Nvidia's stock has erased its comeback rally as bettors price a real chance Huang leaves again."
+          "snippet": "Nvidia stock faced additional headwinds on Monday."
         }
       ]
     },
     "UAL": {
-      "price": 102.04,
-      "change": -4.92,
-      "changePercent": -4.6,
-      "chg": -4.6,
+      "price": 101.99,
+      "change": -4.97,
+      "changePercent": -4.65,
+      "chg": -4.65,
       "history": [
         108.6,
         108.53,
@@ -585,14 +585,14 @@
         108.0,
         107.66,
         107.52,
-        106.99,
+        106.98,
         104.73,
         104.39,
         103.5,
         103.36,
         103.02,
         102.17,
-        102.04
+        101.99
       ],
       "sp": [
         108.6,
@@ -605,14 +605,14 @@
         108.0,
         107.66,
         107.52,
-        106.99,
+        106.98,
         104.73,
         104.39,
         103.5,
         103.36,
         103.02,
         102.17,
-        102.04
+        101.99
       ],
       "sd": [
         0,
@@ -651,10 +651,10 @@
       ]
     },
     "GOOGL": {
-      "price": 288.17,
-      "change": 2.78,
-      "changePercent": 0.97,
-      "chg": 0.97,
+      "price": 287.77,
+      "change": 2.38,
+      "changePercent": 0.83,
+      "chg": 0.83,
       "history": [
         290.8,
         290.62,
@@ -665,7 +665,7 @@
         287.86,
         284.93,
         286.03,
-        283.71,
+        283.7,
         285.29,
         289.82,
         288.79,
@@ -673,7 +673,7 @@
         289.0,
         288.27,
         287.83,
-        288.17
+        287.77
       ],
       "sp": [
         290.8,
@@ -685,7 +685,7 @@
         287.86,
         284.93,
         286.03,
-        283.71,
+        283.7,
         285.29,
         289.82,
         288.79,
@@ -693,7 +693,7 @@
         289.0,
         288.27,
         287.83,
-        288.17
+        287.77
       ],
       "sd": [
         0,
@@ -718,24 +718,24 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "JPMorgan: 'The AI supercycle remains intact' despite the sell-off in AI stocks",
-          "source": "Yahoo Finance",
+          "title": "Amazon\u2019s (AMZN) AI Business Could Earn More Than Wall Street Expects",
+          "source": "TipRanks",
           "date": "Dec 07, 2026",
-          "snippet": "Wall Street has buried the AI trade, but JPMorgan's research team thinks investors are missing the bigger picture."
+          "snippet": "Amazon (AMZN) could earn more from artificial intelligence (AI) than Wall Street expects, even from customers who never move their most sensitive work to its cloud. \u201cWith Trainium demand so strong, customers continue encouraging us to make it available outside of AWS,\u201d CEO Andy Jassy told investors on the company\u2019s Q3 earnings call, adding that Amazon intends to roll that out in late 2027. The retail and cloud giant has confirmed it is already testing Trainium systems inside third-party data cen"
         },
         {
-          "title": "Wall Street drops as AI growth worries mount, Tesla tumbles",
-          "source": "Reuters",
+          "title": "Another data center is coming to Georgia. How many are in the state?",
+          "source": "USA TODAY",
           "date": "Dec 07, 2026",
-          "snippet": "By Sin\u00e9ad Carew and Purvi Agarwal Dec 7 (Reuters) - Wall Street's main indexes fell on Monday to their lowest levels since late November, with AI-related stocks under pressure, while Tesla tumbled and"
+          "snippet": "Google announced another data center project in Georgia, expanding their presence in the state. How many data centers call Georgia home?"
         }
       ]
     },
     "CCL": {
-      "price": 28.38,
-      "change": -0.64,
-      "changePercent": -2.21,
-      "chg": -2.21,
+      "price": 28.43,
+      "change": -0.59,
+      "changePercent": -2.03,
+      "chg": -2.03,
       "history": [
         29.39,
         29.39,
@@ -754,7 +754,7 @@
         28.29,
         28.32,
         28.35,
-        28.38
+        28.43
       ],
       "sp": [
         29.39,
@@ -774,7 +774,7 @@
         28.29,
         28.32,
         28.35,
-        28.38
+        28.43
       ],
       "sd": [
         0,
@@ -813,10 +813,10 @@
       ]
     },
     "SCLX": {
-      "price": 1.32,
-      "change": -0.13,
-      "changePercent": -8.97,
-      "chg": -8.97,
+      "price": 1.31,
+      "change": -0.14,
+      "changePercent": -9.66,
+      "chg": -9.66,
       "history": [
         1.49,
         1.52,
@@ -835,7 +835,7 @@
         1.29,
         1.32,
         1.32,
-        1.32
+        1.31
       ],
       "sp": [
         1.49,
@@ -855,7 +855,7 @@
         1.29,
         1.32,
         1.32,
-        1.32
+        1.31
       ],
       "sd": [
         0,
