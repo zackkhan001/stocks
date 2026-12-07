@@ -1,15 +1,13 @@
 {
-  "updatedAt": "2026-12-07T19:08:39.161956+00:00",
-  "updated": "2026-12-07T19:08:39.161964+00:00",
+  "updatedAt": "2026-12-07T20:40:08.497139+00:00",
+  "updated": "2026-12-07T20:40:08.497147+00:00",
   "quotes": {
     "AAPL": {
-      "price": 347.68,
-      "change": 1.81,
-      "changePercent": 0.52,
-      "chg": 0.52,
+      "price": 348.36,
+      "change": 2.49,
+      "changePercent": 0.72,
+      "chg": 0.72,
       "history": [
-        345.68,
-        345.78,
         345.84,
         346.15,
         345.98,
@@ -25,11 +23,11 @@
         347.03,
         346.2,
         347.49,
-        347.68
+        348.04,
+        348.27,
+        348.36
       ],
       "sp": [
-        345.68,
-        345.78,
         345.84,
         346.15,
         345.98,
@@ -45,7 +43,9 @@
         347.03,
         346.2,
         347.49,
-        347.68
+        348.04,
+        348.27,
+        348.36
       ],
       "sd": [
         0,
@@ -84,16 +84,14 @@
       ]
     },
     "CSCO": {
-      "price": 111.07,
-      "change": 1.61,
-      "changePercent": 1.47,
-      "chg": 1.47,
+      "price": 110.63,
+      "change": 1.17,
+      "changePercent": 1.07,
+      "chg": 1.07,
       "history": [
-        110.56,
-        111.17,
         110.04,
         109.92,
-        109.88,
+        109.89,
         109.08,
         108.88,
         109.32,
@@ -106,14 +104,14 @@
         112.69,
         112.49,
         111.85,
-        111.07
+        110.81,
+        110.64,
+        110.63
       ],
       "sp": [
-        110.56,
-        111.17,
         110.04,
         109.92,
-        109.88,
+        109.89,
         109.08,
         108.88,
         109.32,
@@ -126,7 +124,9 @@
         112.69,
         112.49,
         111.85,
-        111.07
+        110.81,
+        110.64,
+        110.63
       ],
       "sd": [
         0,
@@ -151,27 +151,25 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "Cisco Has Raised Its Dividend 62% Since 2017. Here\u2019s What $1,000 Invested Then Would Be Worth Today",
-          "source": "24/7 Wall St.",
+          "title": "Cisco Systems (CSCO) And Its AI Security Push Following The AWS Launch Valuation Question",
+          "source": "Simply Wall St.",
           "date": "Dec 07, 2026",
-          "snippet": "Wall Street long filed Cisco under boring, yet AI networking demand is rewriting that story. A decade of reinvested dividends tells a surprising tale, but the ride included a brutal 2022 and a catch that income seekers should weigh first."
+          "snippet": "Cisco Systems (CSCO) has drawn fresh attention after unveiling Splunk SecOps on AWS with Amazon Web Services, a security operations product built on Amazon Bedrock and aimed at AI era threat defense. The recent AI-focused announcements come on the heels of a strong share price run, with Cisco Systems posting a 7 day share price return of 11.55% and a year to date share price return of 43.95%. Multi year total shareholder returns above 100% suggest that momentum has been building rather than..."
         },
         {
-          "title": "Own Fortinet? Your Stake May Now Be Much Bigger",
-          "source": "Trefis",
+          "title": "Stock Market Today: Dow Falls, Nasdaq Dives As Value Runs Ahead Of Growth; Best Buy Tests Entry (Live Coverage)",
+          "source": "Investor's Business Daily",
           "date": "Dec 07, 2026",
-          "snippet": "If you own Fortinet, Friday's jump of more than 8% capped nine straight days of gains worth about 43%. The last two days of that push came from a rally in cybersecurity stocks after a government warning about encryption, so the question for an owner is whether a jump like that tends to stick. Fortinet's own history says past jumps this size have usually held for a few months. Over a full year they held a little less reliably, so this is a good moment to check how big a part of your savings the s"
+          "snippet": "Stock Market Today: The Dow slid Monday after Elon Musk's Tesla and SpaceX ended merger talks. Value stocks ran farther ahead of growth plays."
         }
       ]
     },
     "COF": {
-      "price": 177.74,
-      "change": 0.65,
-      "changePercent": 0.37,
-      "chg": 0.37,
+      "price": 177.64,
+      "change": 0.55,
+      "changePercent": 0.31,
+      "chg": 0.31,
       "history": [
-        178.7,
-        178.93,
         179.5,
         179.65,
         178.96,
@@ -187,11 +185,11 @@
         177.6,
         177.48,
         177.84,
-        177.74
+        177.03,
+        177.29,
+        177.64
       ],
       "sp": [
-        178.7,
-        178.93,
         179.5,
         179.65,
         178.96,
@@ -207,7 +205,9 @@
         177.6,
         177.48,
         177.84,
-        177.74
+        177.03,
+        177.29,
+        177.64
       ],
       "sd": [
         0,
@@ -246,13 +246,11 @@
       ]
     },
     "SCHD": {
-      "price": 35.55,
-      "change": -0.16,
-      "changePercent": -0.45,
-      "chg": -0.45,
+      "price": 35.48,
+      "change": -0.23,
+      "changePercent": -0.64,
+      "chg": -0.64,
       "history": [
-        35.43,
-        35.47,
         35.49,
         35.51,
         35.5,
@@ -268,11 +266,11 @@
         35.52,
         35.51,
         35.56,
-        35.55
+        35.5,
+        35.47,
+        35.48
       ],
       "sp": [
-        35.43,
-        35.47,
         35.49,
         35.51,
         35.5,
@@ -288,7 +286,9 @@
         35.52,
         35.51,
         35.56,
-        35.55
+        35.5,
+        35.47,
+        35.48
       ],
       "sd": [
         0,
@@ -313,27 +313,25 @@
       "anchorReturn": null,
       "headlines": [
         {
+          "title": "SCHD Yields 2.95%, but Its Payout Grew Just 2% Over the Past Year",
+          "source": "Motley Fool",
+          "date": "Dec 07, 2026",
+          "snippet": "How much income this popular dividend ETF pays a decade from now depends far more on its raises than on today's yield."
+        },
+        {
           "title": "What $100,000 Pays Every Month in SCHD, JEPI, JEPQ, and O, Ranked",
           "source": "24/7 Wall St.",
           "date": "Dec 07, 2026",
           "snippet": "Put $100,000 into the four most-discussed income tickers and the monthly deposits look wildly different. But the biggest payer may be quietly costing you more than the smallest one, and taxes only start the story."
-        },
-        {
-          "title": "The 1 Dividend ETF I'm Buying in 2027 and Holding for Decades",
-          "source": "Motley Fool",
-          "date": "Dec 07, 2026",
-          "snippet": "SCHD's big 2026 run hasn't changed my plan to keep adding to it, and I know the price I'd like to pay."
         }
       ]
     },
     "KO": {
-      "price": 96.25,
-      "change": 0.53,
-      "changePercent": 0.55,
-      "chg": 0.55,
+      "price": 96.46,
+      "change": 0.74,
+      "changePercent": 0.77,
+      "chg": 0.77,
       "history": [
-        94.74,
-        94.43,
         94.79,
         94.95,
         94.85,
@@ -349,11 +347,11 @@
         96.18,
         96.31,
         96.46,
-        96.25
+        96.38,
+        96.29,
+        96.46
       ],
       "sp": [
-        94.74,
-        94.43,
         94.79,
         94.95,
         94.85,
@@ -369,7 +367,9 @@
         96.18,
         96.31,
         96.46,
-        96.25
+        96.38,
+        96.29,
+        96.46
       ],
       "sd": [
         0,
@@ -400,25 +400,23 @@
           "snippet": "Apple as the safehaven trade."
         },
         {
-          "title": "Coca-Cola, Procter & Gamble, and Colgate-Palmolive All Hit 52-Week Highs in November. Here's the Price I'd Pay for Each Right Now.",
-          "source": "Motley Fool",
+          "title": "PepsiCo (PEP) Stock May Look Reasonable On Its Lost Cinema Deal",
+          "source": "Simply Wall St.",
           "date": "Dec 07, 2026",
-          "snippet": "Three of the most dependable dividend stocks are at or near their highs, which could lead to disappointing returns from here."
+          "snippet": "PepsiCo has seen its share price drift lower in recent years, which now puts a spotlight on whether the current valuation still lines up with what the business earns. With new competitive pressure emerging in key channels, the question is how much of the stock price is backed by its earnings power versus brand loyalty and market position. The share price has declined 8.0% over the past 3 years, which raises the question of whether the market is reassessing what PepsiCo's earnings are..."
         }
       ]
     },
     "MSFT": {
-      "price": 452.54,
-      "change": 2.54,
-      "changePercent": 0.56,
-      "chg": 0.56,
+      "price": 457.46,
+      "change": 7.46,
+      "changePercent": 1.66,
+      "chg": 1.66,
       "history": [
-        466.82,
-        469.08,
         467.64,
         466.98,
         467.1,
-        467.14,
+        467.07,
         452.43,
         452.92,
         451.64,
@@ -430,15 +428,15 @@
         453.91,
         451.34,
         452.1,
-        452.54
+        452.08,
+        455.45,
+        457.46
       ],
       "sp": [
-        466.82,
-        469.08,
         467.64,
         466.98,
         467.1,
-        467.14,
+        467.07,
         452.43,
         452.92,
         451.64,
@@ -450,7 +448,9 @@
         453.91,
         451.34,
         452.1,
-        452.54
+        452.08,
+        455.45,
+        457.46
       ],
       "sd": [
         0,
@@ -489,13 +489,11 @@
       ]
     },
     "NVDA": {
-      "price": 129.83,
-      "change": -8.98,
-      "changePercent": -6.47,
-      "chg": -6.47,
+      "price": 129.96,
+      "change": -8.85,
+      "changePercent": -6.38,
+      "chg": -6.38,
       "history": [
-        150.14,
-        150.96,
         149.57,
         149.25,
         149.7,
@@ -509,13 +507,13 @@
         138.63,
         130.24,
         130.08,
-        130.23,
+        130.24,
         129.73,
-        129.83
+        129.25,
+        130.02,
+        129.96
       ],
       "sp": [
-        150.14,
-        150.96,
         149.57,
         149.25,
         149.7,
@@ -529,9 +527,11 @@
         138.63,
         130.24,
         130.08,
-        130.23,
+        130.24,
         129.73,
-        129.83
+        129.25,
+        130.02,
+        129.96
       ],
       "sd": [
         0,
@@ -570,13 +570,11 @@
       ]
     },
     "UAL": {
-      "price": 103.18,
-      "change": -3.78,
-      "changePercent": -3.53,
-      "chg": -3.53,
+      "price": 102.04,
+      "change": -4.92,
+      "changePercent": -4.6,
+      "chg": -4.6,
       "history": [
-        108.57,
-        108.76,
         108.6,
         108.53,
         108.74,
@@ -587,16 +585,16 @@
         108.0,
         107.66,
         107.52,
-        106.98,
+        106.99,
         104.73,
         104.39,
         103.5,
         103.36,
-        103.18
+        103.02,
+        102.17,
+        102.04
       ],
       "sp": [
-        108.57,
-        108.76,
         108.6,
         108.53,
         108.74,
@@ -607,12 +605,14 @@
         108.0,
         107.66,
         107.52,
-        106.98,
+        106.99,
         104.73,
         104.39,
         103.5,
         103.36,
-        103.18
+        103.02,
+        102.17,
+        102.04
       ],
       "sd": [
         0,
@@ -651,13 +651,11 @@
       ]
     },
     "GOOGL": {
-      "price": 288.81,
-      "change": 3.42,
-      "changePercent": 1.2,
-      "chg": 1.2,
+      "price": 288.17,
+      "change": 2.78,
+      "changePercent": 0.97,
+      "chg": 0.97,
       "history": [
-        290.79,
-        291.39,
         290.8,
         290.62,
         291.08,
@@ -667,17 +665,17 @@
         287.86,
         284.93,
         286.03,
-        283.7,
+        283.71,
         285.29,
         289.82,
         288.79,
         288.68,
         289.0,
-        288.81
+        288.27,
+        287.83,
+        288.17
       ],
       "sp": [
-        290.79,
-        291.39,
         290.8,
         290.62,
         291.08,
@@ -687,13 +685,15 @@
         287.86,
         284.93,
         286.03,
-        283.7,
+        283.71,
         285.29,
         289.82,
         288.79,
         288.68,
         289.0,
-        288.81
+        288.27,
+        287.83,
+        288.17
       ],
       "sd": [
         0,
@@ -718,27 +718,25 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "Alphabet Stocks Rise 1.39% as YouTube Cuts Royalties on Fully AI-Made Music",
-          "source": "GuruFocus.com",
+          "title": "JPMorgan: 'The AI supercycle remains intact' despite the sell-off in AI stocks",
+          "source": "Yahoo Finance",
           "date": "Dec 07, 2026",
-          "snippet": "YouTube removes fully AI-generated songs from its subscription royalty pool and launches a voice-clone detector backed by major labels."
+          "snippet": "Wall Street has buried the AI trade, but JPMorgan's research team thinks investors are missing the bigger picture."
         },
         {
-          "title": "Wing and DoorDash ramp up as drone delivery goes mainstream",
-          "source": "TechCrunch",
+          "title": "Wall Street drops as AI growth worries mount, Tesla tumbles",
+          "source": "Reuters",
           "date": "Dec 07, 2026",
-          "snippet": "Alphabet-owned Wing and DoorDash are expanding their drone delivery partnership once again \u2014 this time announcing plans to launch in 50 communities across 10 major U.S. metropolitan areas in 2027."
+          "snippet": "By Sin\u00e9ad Carew and Purvi Agarwal Dec 7 (Reuters) - Wall Street's main indexes fell on Monday to their lowest levels since late November, with AI-related stocks under pressure, while Tesla tumbled and"
         }
       ]
     },
     "CCL": {
-      "price": 28.34,
-      "change": -0.68,
-      "changePercent": -2.34,
-      "chg": -2.34,
+      "price": 28.38,
+      "change": -0.64,
+      "changePercent": -2.21,
+      "chg": -2.21,
       "history": [
-        29.33,
-        29.41,
         29.39,
         29.39,
         29.44,
@@ -754,11 +752,11 @@
         28.26,
         28.31,
         28.29,
-        28.34
+        28.32,
+        28.35,
+        28.38
       ],
       "sp": [
-        29.33,
-        29.41,
         29.39,
         29.39,
         29.44,
@@ -774,7 +772,9 @@
         28.26,
         28.31,
         28.29,
-        28.34
+        28.32,
+        28.35,
+        28.38
       ],
       "sd": [
         0,
@@ -818,8 +818,6 @@
       "changePercent": -8.97,
       "chg": -8.97,
       "history": [
-        1.48,
-        1.52,
         1.49,
         1.52,
         1.54,
@@ -835,11 +833,11 @@
         1.33,
         1.29,
         1.29,
+        1.32,
+        1.32,
         1.32
       ],
       "sp": [
-        1.48,
-        1.52,
         1.49,
         1.52,
         1.54,
@@ -855,6 +853,8 @@
         1.33,
         1.29,
         1.29,
+        1.32,
+        1.32,
         1.32
       ],
       "sd": [
