@@ -1,14 +1,13 @@
 {
-  "updatedAt": "2026-12-07T16:57:24.277158+00:00",
-  "updated": "2026-12-07T16:57:24.277165+00:00",
+  "updatedAt": "2026-12-07T17:59:47.973097+00:00",
+  "updated": "2026-12-07T17:59:47.973106+00:00",
   "quotes": {
     "AAPL": {
-      "price": 346.61,
-      "change": 0.74,
-      "changePercent": 0.21,
-      "chg": 0.21,
+      "price": 346.22,
+      "change": 0.35,
+      "changePercent": 0.1,
+      "chg": 0.1,
       "history": [
-        351.04,
         346.16,
         345.68,
         345.78,
@@ -25,10 +24,10 @@
         345.69,
         348.78,
         347.03,
-        346.61
+        346.2,
+        346.22
       ],
       "sp": [
-        351.04,
         346.16,
         345.68,
         345.78,
@@ -45,7 +44,8 @@
         345.69,
         348.78,
         347.03,
-        346.61
+        346.2,
+        346.22
       ],
       "sd": [
         0,
@@ -84,12 +84,11 @@
       ]
     },
     "CSCO": {
-      "price": 112.71,
-      "change": 3.25,
-      "changePercent": 2.97,
-      "chg": 2.97,
+      "price": 111.98,
+      "change": 2.52,
+      "changePercent": 2.3,
+      "chg": 2.3,
       "history": [
-        101.46,
         108.44,
         110.56,
         111.17,
@@ -106,10 +105,10 @@
         109.48,
         113.64,
         112.69,
-        112.71
+        112.49,
+        111.98
       ],
       "sp": [
-        101.46,
         108.44,
         110.56,
         111.17,
@@ -126,7 +125,8 @@
         109.48,
         113.64,
         112.69,
-        112.71
+        112.49,
+        111.98
       ],
       "sd": [
         0,
@@ -151,10 +151,10 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "Stock Market Today: Dow Dips Amid Tesla Merger Drama; Chips Slide As Nvidia Dives On This Issue (Live Coverage)",
+          "title": "Stock Market Today: Dow Dips Amid Tesla Merger Drama; Rate Hike Seen Despite This Trump Call (Live Coverage)",
           "source": "Investor's Business Daily",
           "date": "Dec 07, 2026",
-          "snippet": "Stock Market Today: The Dow slipped and the Nasdaq fell Monday after Elon Musk's Tesla and SpaceX ended merger talks. Chip plays skid."
+          "snippet": "The Dow slipped Monday after Elon Musk's Tesla and SpaceX ended merger talks. President Trump spoke out on interest rates."
         },
         {
           "title": "Southern Company Expands Renewable Portfolio With Texas Solar Project",
@@ -165,12 +165,11 @@
       ]
     },
     "COF": {
-      "price": 177.79,
-      "change": 0.7,
-      "changePercent": 0.4,
-      "chg": 0.4,
+      "price": 177.47,
+      "change": 0.38,
+      "changePercent": 0.21,
+      "chg": 0.21,
       "history": [
-        182.89,
         178.54,
         178.7,
         178.93,
@@ -187,10 +186,10 @@
         177.08,
         177.23,
         177.6,
-        177.79
+        177.48,
+        177.47
       ],
       "sp": [
-        182.89,
         178.54,
         178.7,
         178.93,
@@ -207,7 +206,8 @@
         177.08,
         177.23,
         177.6,
-        177.79
+        177.48,
+        177.47
       ],
       "sd": [
         0,
@@ -232,26 +232,25 @@
       "anchorReturn": null,
       "headlines": [
         {
+          "title": "Mastercard clutches Cap One cards",
+          "source": "Payments Dive",
+          "date": "Dec 07, 2026",
+          "snippet": "The card network wants to retain as much Capital One card business as possible, but the bank has other options now that it owns the Discover network."
+        },
+        {
           "title": "SoFi\u2019s Core Personal Loan Yields 12.8%. Trump Wants Card Rates Capped at 10%",
           "source": "TIKR",
           "date": "Dec 07, 2026",
           "snippet": "Key TakeawaysPresident Trump says he\u2019d work with Democrats on a 10% cap on credit card rates, below the 12. 8% weighted average coupon on SoFi\u2019s personal loans at the end of September."
-        },
-        {
-          "title": "Billionaire Leon Cooperman Added 82% More Ashland and 49% More Capital One in a $3.2 Billion Portfolio",
-          "source": "24/7 Wall St.",
-          "date": "Dec 07, 2026",
-          "snippet": "Leon Cooperman bought heavily into two very different stories last quarter: one company now has a buyer waiting with cash, while the other keeps sliding despite improving credit. Which bet leaves retirement income investors more exposed?"
         }
       ]
     },
     "SCHD": {
-      "price": 35.58,
-      "change": -0.13,
-      "changePercent": -0.36,
-      "chg": -0.36,
+      "price": 35.5,
+      "change": -0.21,
+      "changePercent": -0.59,
+      "chg": -0.59,
       "history": [
-        35.6,
         35.41,
         35.43,
         35.47,
@@ -268,10 +267,10 @@
         35.71,
         35.72,
         35.52,
-        35.58
+        35.51,
+        35.5
       ],
       "sp": [
-        35.6,
         35.41,
         35.43,
         35.47,
@@ -288,7 +287,8 @@
         35.71,
         35.72,
         35.52,
-        35.58
+        35.51,
+        35.5
       ],
       "sd": [
         0,
@@ -327,12 +327,11 @@
       ]
     },
     "KO": {
-      "price": 96.21,
-      "change": 0.49,
-      "changePercent": 0.51,
-      "chg": 0.51,
+      "price": 96.44,
+      "change": 0.72,
+      "changePercent": 0.75,
+      "chg": 0.75,
       "history": [
-        94.59,
         94.87,
         94.74,
         94.43,
@@ -349,10 +348,10 @@
         95.7,
         96.5,
         96.18,
-        96.21
+        96.31,
+        96.44
       ],
       "sp": [
-        94.59,
         94.87,
         94.74,
         94.43,
@@ -369,7 +368,8 @@
         95.7,
         96.5,
         96.18,
-        96.21
+        96.31,
+        96.44
       ],
       "sd": [
         0,
@@ -400,20 +400,19 @@
           "snippet": "Apple as the safehaven trade."
         },
         {
-          "title": "4 Consumer Staples Dividend Stocks That Belong in a Retirement Portfolio",
+          "title": "$800,000 in Dividend Stocks, REITs or Bond Funds Can Pay the Same Each Month. After Taxes, the Paychecks Look Very Different",
           "source": "24/7 Wall St.",
           "date": "Dec 07, 2026",
-          "snippet": "Retirees need paychecks that survive recessions, and one of these four staples stocks has a payout cushion thinner than the rest. Which ones cover their dividends with cash to spare, and where does the risk hide?"
+          "snippet": "Three portfolios throw off the same $40,000 a year, yet one retired couple keeps far more of it than the other two leave behind. The difference hides in how the IRS labels each deposit, and where you hold it."
         }
       ]
     },
     "MSFT": {
-      "price": 452.88,
-      "change": 2.88,
-      "changePercent": 0.64,
-      "chg": 0.64,
+      "price": 450.6,
+      "change": 0.6,
+      "changePercent": 0.13,
+      "chg": 0.13,
       "history": [
-        476.73,
         466.74,
         466.82,
         469.08,
@@ -430,10 +429,10 @@
         450.02,
         456.27,
         453.91,
-        452.88
+        451.34,
+        450.6
       ],
       "sp": [
-        476.73,
         466.74,
         466.82,
         469.08,
@@ -450,7 +449,8 @@
         450.02,
         456.27,
         453.91,
-        452.88
+        451.34,
+        450.6
       ],
       "sd": [
         0,
@@ -489,12 +489,11 @@
       ]
     },
     "NVDA": {
-      "price": 131.32,
-      "change": -7.49,
-      "changePercent": -5.4,
-      "chg": -5.4,
+      "price": 129.43,
+      "change": -9.38,
+      "changePercent": -6.76,
+      "chg": -6.76,
       "history": [
-        151.83,
         148.54,
         150.14,
         150.96,
@@ -511,10 +510,10 @@
         138.63,
         130.24,
         130.08,
-        131.32
+        130.23,
+        129.43
       ],
       "sp": [
-        151.83,
         148.54,
         150.14,
         150.96,
@@ -531,7 +530,8 @@
         138.63,
         130.24,
         130.08,
-        131.32
+        130.23,
+        129.43
       ],
       "sd": [
         0,
@@ -555,27 +555,26 @@
       ],
       "anchorReturn": null,
       "headlines": [
+        {
+          "title": "Jensen Huang's odds of exiting Nvidia again are nearly a coin flip as a key Nvidia filing deadline looms",
+          "source": "Yahoo Finance",
+          "date": "Dec 07, 2026",
+          "snippet": "Nvidia's stock has erased its comeback rally as bettors price a real chance Huang leaves again."
+        },
         {
           "title": "Former Intel CEO Brian Krzanich has a message for Nvidia's Jensen Huang after his own scandal",
           "source": "Yahoo Finance",
           "date": "Dec 07, 2026",
           "snippet": "Some helpful advice to Jensen Huang from a top tech exec that has been there."
-        },
-        {
-          "title": "CoreWeave, Nebius, and Iren stocks sink as analyst cuts neocloud spending forecast",
-          "source": "Yahoo Finance",
-          "date": "Dec 07, 2026",
-          "snippet": "Neocloud stocks fell on Monday as the AI trade remained under pressure."
         }
       ]
     },
     "UAL": {
-      "price": 103.94,
-      "change": -3.02,
-      "changePercent": -2.82,
-      "chg": -2.82,
+      "price": 103.12,
+      "change": -3.84,
+      "changePercent": -3.59,
+      "chg": -3.59,
       "history": [
-        107.02,
         108.62,
         108.57,
         108.76,
@@ -592,10 +591,10 @@
         106.98,
         104.73,
         104.39,
-        103.94
+        103.5,
+        103.12
       ],
       "sp": [
-        107.02,
         108.62,
         108.57,
         108.76,
@@ -612,7 +611,8 @@
         106.98,
         104.73,
         104.39,
-        103.94
+        103.5,
+        103.12
       ],
       "sd": [
         0,
@@ -636,27 +636,26 @@
       ],
       "anchorReturn": null,
       "headlines": [
+        {
+          "title": "Is American Airlines Stock Cheap Enough Yet?",
+          "source": "Trefis",
+          "date": "Dec 07, 2026",
+          "snippet": "If you have waited for a better price on American Airlines, you have one. It closed Friday at about $12, roughly a third below its highest close of the past year, set on July 1. The harder question is whether you would be early, because fuel costs have eaten into the airline's strong sales growth, and the next clear read on that comes with its report expected in January 2027."
+        },
         {
           "title": "UAL Brings Holiday Cheer to Children With Fantasy Flights",
           "source": "Zacks",
           "date": "Dec 07, 2026",
           "snippet": "Unites Airlines spreads holiday cheer through its annual Fantasy Flights initiative across 19 cities, strengthening community ties with support from over 1,600 volunteers."
-        },
-        {
-          "title": "A Government Shutdown Could Hit Dec. 11, the Same Week as the Fed Decision and CPI",
-          "source": "24/7 Wall St.",
-          "date": "Dec 07, 2026",
-          "snippet": "A rate hike, a CPI report, and a funding deadline all land within 72 hours, yet only one of them threatens airline earnings directly. Find out why the same shutdown could barely touch SPY while it squeezes JETS."
         }
       ]
     },
     "GOOGL": {
-      "price": 289.8,
-      "change": 4.41,
-      "changePercent": 1.55,
-      "chg": 1.55,
+      "price": 288.65,
+      "change": 3.26,
+      "changePercent": 1.14,
+      "chg": 1.14,
       "history": [
-        291.76,
         290.57,
         290.79,
         291.39,
@@ -673,10 +672,10 @@
         285.29,
         289.82,
         288.79,
-        289.8
+        288.68,
+        288.65
       ],
       "sp": [
-        291.76,
         290.57,
         290.79,
         291.39,
@@ -693,7 +692,8 @@
         285.29,
         289.82,
         288.79,
-        289.8
+        288.68,
+        288.65
       ],
       "sd": [
         0,
@@ -718,26 +718,25 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "\u2018\u20ac1.2 trillion of economic potential\u2019: Meet the most powerful woman in European tech",
-          "source": "Euronews",
-          "date": "Dec 07, 2026",
-          "snippet": "\u201cWe have to actually make the investments in AI to actually get the benefits of AI,\u201d the president of Google EMEA told The Big Question, pressing the need for regulation to promote the technology industry, not hinder it.View on euronews"
-        },
-        {
-          "title": "This Competitive Advantage Could Make the Stock a Long-Term Winner",
+          "title": "Taiwan Semiconductor vs. Broadcom: One Bottleneck Separates Foundry Scale From Custom AI Chips",
           "source": "24/7 Wall St.",
           "date": "Dec 07, 2026",
-          "snippet": "Microsoft shares keep sliding even after a blowout quarter and surging cloud growth. One quiet advantage in how its AI pieces connect may explain why our model still sees a big gap between price and value."
+          "snippet": "Both chip stocks sank on Friday, yet only one of them controls the supply every AI designer must beg for. Broadcom builds the custom brains for Google and Meta, but it still needs someone else to make them."
+        },
+        {
+          "title": "Apple vs. Alphabet: Billionaires Are Buying One and Selling the Other Ahead of 2027",
+          "source": "Motley Fool",
+          "date": "Dec 07, 2026",
+          "snippet": "One mega-tech AI stock has started to attract capital as selling in the other continues."
         }
       ]
     },
     "CCL": {
-      "price": 28.37,
-      "change": -0.65,
-      "changePercent": -2.24,
-      "chg": -2.24,
+      "price": 28.25,
+      "change": -0.77,
+      "changePercent": -2.65,
+      "chg": -2.65,
       "history": [
-        29.22,
         29.27,
         29.33,
         29.41,
@@ -754,10 +753,10 @@
         29.0,
         28.39,
         28.26,
-        28.37
+        28.31,
+        28.25
       ],
       "sp": [
-        29.22,
         29.27,
         29.33,
         29.41,
@@ -774,7 +773,8 @@
         29.0,
         28.39,
         28.26,
-        28.37
+        28.31,
+        28.25
       ],
       "sd": [
         0,
@@ -798,27 +798,26 @@
       ],
       "anchorReturn": null,
       "headlines": [
+        {
+          "title": "Can RCL's 35% Multiyear Yield Gain Narrow the Land-Based Pricing Gap?",
+          "source": "Zacks",
+          "date": "Dec 07, 2026",
+          "snippet": "Royal Caribbean sees further pricing runway as cruise yields remain below land-based inflation, supported by record bookings and strong value."
+        },
         {
           "title": "Can Carnival's 34% Europe Mix Strengthen Fiscal 2027 Profitability?",
           "source": "Zacks",
           "date": "Dec 07, 2026",
           "snippet": "CCL's 34% Europe deployment can support fiscal 2027 profitability as record pricing and broader seasonality likely enhance fleet economics."
-        },
-        {
-          "title": "3 Reasons to Buy Carnival Stock in December",
-          "source": "Motley Fool",
-          "date": "Dec 07, 2026",
-          "snippet": "Record bookings, tighter costs, and a sturdier balance sheet make a case worth weighing before the cruise giant's next report."
         }
       ]
     },
     "SCLX": {
-      "price": 1.29,
-      "change": -0.16,
-      "changePercent": -11.03,
-      "chg": -11.03,
+      "price": 1.3,
+      "change": -0.15,
+      "changePercent": -10.34,
+      "chg": -10.34,
       "history": [
-        1.62,
         1.54,
         1.48,
         1.52,
@@ -835,10 +834,10 @@
         1.45,
         1.48,
         1.33,
-        1.29
+        1.29,
+        1.3
       ],
       "sp": [
-        1.62,
         1.54,
         1.48,
         1.52,
@@ -855,7 +854,8 @@
         1.45,
         1.48,
         1.33,
-        1.29
+        1.29,
+        1.3
       ],
       "sd": [
         0,
