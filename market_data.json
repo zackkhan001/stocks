@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-07T21:40:12.118255+00:00",
-  "updated": "2026-12-07T21:40:12.118263+00:00",
+  "updatedAt": "2026-12-07T22:42:54.774933+00:00",
+  "updated": "2026-12-07T22:42:54.774941+00:00",
   "quotes": {
     "AAPL": {
       "price": 349.46,
@@ -91,7 +91,7 @@
       "history": [
         110.04,
         109.92,
-        109.88,
+        109.89,
         109.08,
         108.88,
         109.32,
@@ -111,7 +111,7 @@
       "sp": [
         110.04,
         109.92,
-        109.88,
+        109.89,
         109.08,
         108.88,
         109.32,
@@ -151,16 +151,16 @@
       "anchorReturn": null,
       "headlines": [
         {
+          "title": "Why Cisco isn't worried about AI infrastructure spending: CEO explains",
+          "source": "Yahoo Finance Video",
+          "date": "Dec 07, 2026",
+          "snippet": "Cisco (CSCO) CEO Chuck Robbins sits down with Deirdre Bosa to share his thoughts on the neoclouds and whether capital is a worrisome bottleneck for the AI industry."
+        },
+        {
           "title": "Cybersecurity vs quantum computing: which sector offers better value",
           "source": "Investing.com",
           "date": "Dec 07, 2026",
           "snippet": "Investing.com -- Cybersecurity offers better value. Neither sector is cheap, though. Cyber has real earnings and cash flow behind its multiples. Quantum is priced on promise. Fair-value models flag most names here as overvalued, so this is \"less stretched\", not \"bargain\"."
-        },
-        {
-          "title": "What Will Decide Cisco Stock Over The Coming Six Months?",
-          "source": "Trefis",
-          "date": "Dec 07, 2026",
-          "snippet": "For questions about this article or underlying research, email help@trefis.com."
         }
       ]
     },
@@ -400,10 +400,10 @@
           "snippet": "Apple as the safehaven trade."
         },
         {
-          "title": "The Best Stock to Invest $1,000 in Right Now",
-          "source": "Motley Fool",
+          "title": "In 1919 a Banker in a Florida Tobacco Town Urged Farmers and Widows to Put Their Money in Coca-Cola at $40 a Share. The Families Wrote It Into Their Wills, and by 1996 the Town Held $375 Million of It",
+          "source": "24/7 Wall St.",
           "date": "Dec 07, 2026",
-          "snippet": "Coca-Cola is still an easy stock to buy, hold, and forget in this messy market."
+          "snippet": "Quincy, Florida, bought Coca-Cola at $40 a share in 1919 and handed it down in its wills. One of those shares is now 9,216 shares paying about $19,500 a year."
         }
       ]
     },
@@ -416,7 +416,7 @@
         467.64,
         466.98,
         467.1,
-        467.14,
+        467.07,
         452.43,
         452.92,
         451.64,
@@ -436,7 +436,7 @@
         467.64,
         466.98,
         467.1,
-        467.14,
+        467.07,
         452.43,
         452.92,
         451.64,
@@ -489,10 +489,10 @@
       ]
     },
     "NVDA": {
-      "price": 130.82,
-      "change": -7.99,
-      "changePercent": -5.76,
-      "chg": -5.76,
+      "price": 130.83,
+      "change": -7.98,
+      "changePercent": -5.75,
+      "chg": -5.75,
       "history": [
         149.57,
         149.25,
@@ -507,11 +507,11 @@
         138.63,
         130.24,
         130.08,
-        130.23,
+        130.24,
         129.73,
         129.25,
         130.02,
-        130.82
+        130.83
       ],
       "sp": [
         149.57,
@@ -527,11 +527,11 @@
         138.63,
         130.24,
         130.08,
-        130.23,
+        130.24,
         129.73,
         129.25,
         130.02,
-        130.82
+        130.83
       ],
       "sd": [
         0,
@@ -556,16 +556,16 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "Why Cerebras is partnering with Nvidia",
+          "title": "What Vance's call for stronger export controls could mean for open source AI",
           "source": "Yahoo Finance Video",
           "date": "Dec 07, 2026",
-          "snippet": "Cerebras (CBRS) CEO Andrew Feldman joins Deirdre Bosa Live to discuss why they are partnering with Nvidia (NVDA) and AMD (AMD)."
+          "snippet": "US Vice President JD Vance has called on Congress to establish stronger export controls around AI semiconductor chips in response to Nvidia (NVDA) CEO Jensen Huang's series of testimonies last week.\n\nIn the Loop Host Ejaaz Ahamadeen sits down with Deirdre Bosa to discuss what this signals about possible shifting tides in how the government views AI development."
         },
         {
-          "title": "Nvidia's 'secret agreement,' shareholder lawsuit send stock lower",
-          "source": "Yahoo Finance",
+          "title": "Wall Street is getting pickier about the AI build-out. Here's how.",
+          "source": "Yahoo Finance Video",
           "date": "Dec 07, 2026",
-          "snippet": "Nvidia stock faced additional headwinds on Monday."
+          "snippet": "CoreWeave (CRWV), Oracle (ORCL), Nebius (NBIS), and IREN (IREN) stocks are selling off on Monday as the AI build-out enters a more expensive \u2014 and selective \u2014 phase. Deirdre Bosa takes a closer look."
         }
       ]
     },
@@ -585,7 +585,7 @@
         108.0,
         107.66,
         107.52,
-        106.98,
+        106.99,
         104.73,
         104.39,
         103.5,
@@ -605,7 +605,7 @@
         108.0,
         107.66,
         107.52,
-        106.98,
+        106.99,
         104.73,
         104.39,
         103.5,
@@ -651,8 +651,8 @@
       ]
     },
     "GOOGL": {
-      "price": 287.77,
-      "change": 2.38,
+      "price": 287.76,
+      "change": 2.37,
       "changePercent": 0.83,
       "chg": 0.83,
       "history": [
@@ -665,7 +665,7 @@
         287.86,
         284.93,
         286.03,
-        283.7,
+        283.71,
         285.29,
         289.82,
         288.79,
@@ -673,7 +673,7 @@
         289.0,
         288.27,
         287.83,
-        287.77
+        287.76
       ],
       "sp": [
         290.8,
@@ -685,7 +685,7 @@
         287.86,
         284.93,
         286.03,
-        283.7,
+        283.71,
         285.29,
         289.82,
         288.79,
@@ -693,7 +693,7 @@
         289.0,
         288.27,
         287.83,
-        287.77
+        287.76
       ],
       "sd": [
         0,
@@ -718,16 +718,16 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "Amazon\u2019s (AMZN) AI Business Could Earn More Than Wall Street Expects",
-          "source": "TipRanks",
+          "title": "Wall Street is sorting the AI trade by who can pay for it",
+          "source": "Yahoo Finance Video",
           "date": "Dec 07, 2026",
-          "snippet": "Amazon (AMZN) could earn more from artificial intelligence (AI) than Wall Street expects, even from customers who never move their most sensitive work to its cloud. \u201cWith Trainium demand so strong, customers continue encouraging us to make it available outside of AWS,\u201d CEO Andy Jassy told investors on the company\u2019s Q3 earnings call, adding that Amazon intends to roll that out in late 2027. The retail and cloud giant has confirmed it is already testing Trainium systems inside third-party data cen"
+          "snippet": "Microsoft, Amazon, Google and Meta held up today while CoreWeave, Oracle, Nebius and IREN sold off. Deirdre Bosa explains why that split is about to get wider. With the Fed set to hike again this week, the neoclouds that borrow billions to buy Nvidia chips before they have customers are getting squeezed: Bloomberg Intelligence just cut its 2027-2030 neocloud spending forecast by 40%, CoreWeave's bonds were yielding around 18% versus 5% for Treasuries, and the company chose to dilute shareholders with a $3 billion stock sale instead."
         },
         {
-          "title": "Another data center is coming to Georgia. How many are in the state?",
-          "source": "USA TODAY",
+          "title": "Why Cisco isn't worried about AI infrastructure spending: CEO explains",
+          "source": "Yahoo Finance Video",
           "date": "Dec 07, 2026",
-          "snippet": "Google announced another data center project in Georgia, expanding their presence in the state. How many data centers call Georgia home?"
+          "snippet": "Cisco (CSCO) CEO Chuck Robbins sits down with Deirdre Bosa to share his thoughts on the neoclouds and whether capital is a worrisome bottleneck for the AI industry."
         }
       ]
     },
