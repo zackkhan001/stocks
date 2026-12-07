@@ -1,15 +1,13 @@
 {
-  "updatedAt": "2026-12-07T14:24:15.345508+00:00",
-  "updated": "2026-12-07T14:24:15.345516+00:00",
+  "updatedAt": "2026-12-07T15:44:36.585063+00:00",
+  "updated": "2026-12-07T15:44:36.585072+00:00",
   "quotes": {
     "AAPL": {
-      "price": 345.69,
-      "change": -1.16,
-      "changePercent": -0.33,
-      "chg": -0.33,
+      "price": 347.88,
+      "change": 2.01,
+      "changePercent": 0.58,
+      "chg": 0.58,
       "history": [
-        351.28,
-        351.85,
         351.68,
         351.04,
         346.16,
@@ -25,11 +23,11 @@
         346.28,
         345.77,
         344.58,
-        345.69
+        345.69,
+        348.78,
+        347.88
       ],
       "sp": [
-        351.28,
-        351.85,
         351.68,
         351.04,
         346.16,
@@ -45,7 +43,9 @@
         346.28,
         345.77,
         344.58,
-        345.69
+        345.69,
+        348.78,
+        347.88
       ],
       "sd": [
         0,
@@ -69,28 +69,26 @@
       ],
       "anchorReturn": null,
       "headlines": [
+        {
+          "title": "Apple is considering an App Store for AI agents: Report",
+          "source": "Yahoo Finance",
+          "date": "Dec 07, 2026",
+          "snippet": "Apple is weighing another way to profit from AI without having to lead the field with an App Store for AI agents."
+        },
         {
           "title": "Is Apple the new Coca-Cola? Wall Street analyst gives tech stock a surprising new label.",
           "source": "Yahoo Finance",
           "date": "Dec 07, 2026",
           "snippet": "Apple as the safehaven trade."
-        },
-        {
-          "title": "Why John Morgan spends $700M a year on advertising his law firm",
-          "source": "Yahoo Finance Video",
-          "date": "Dec 07, 2026",
-          "snippet": "He's the face on every billboard, and now he spends more than $700 million a year on ads, second only to Apple in billboard buys. Morgan &amp; Morgan founder John Morgan sits down with Yahoo Finance Executive Editor Brian Sozzi to tell the story of how a $100,000 bank loan and a brother's injury turned into 7,000 employees, 1,200 lawyers, and $40 billion in recoveries."
         }
       ]
     },
     "CSCO": {
-      "price": 109.48,
-      "change": 0.42,
-      "changePercent": 0.39,
-      "chg": 0.39,
+      "price": 112.63,
+      "change": 3.17,
+      "changePercent": 2.9,
+      "chg": 2.9,
       "history": [
-        101.82,
-        101.77,
         101.64,
         101.46,
         108.44,
@@ -106,11 +104,11 @@
         108.44,
         108.82,
         108.31,
-        109.48
+        109.48,
+        113.64,
+        112.63
       ],
       "sp": [
-        101.82,
-        101.77,
         101.64,
         101.46,
         108.44,
@@ -126,7 +124,9 @@
         108.44,
         108.82,
         108.31,
-        109.48
+        109.48,
+        113.64,
+        112.63
       ],
       "sd": [
         0,
@@ -151,27 +151,25 @@
       "anchorReturn": null,
       "headlines": [
         {
+          "title": "Own Nvidia Stock? History Is On Your Side",
+          "source": "Trefis",
+          "date": "Dec 07, 2026",
+          "snippet": "If you own Nvidia, Friday was another hard day. The stock fell nearly 8% after the company delayed its quarterly report, and it now sits about 42% below its October record. The giants we track are on your side: since 2012, each of their falls this deep got back to its old high within three years, and the cash their businesses brought in was higher two years on. Not every giant did: PayPal, Boeing, Disney and Nike, each worth more than $100 billion at its record, are still below it. For Nvidia, t"
+        },
+        {
           "title": "Ciena Stock Ahead of Q4 Earnings: Should You Buy, Hold or Sell?",
           "source": "Zacks",
           "date": "Dec 07, 2026",
           "snippet": "CIEN heads into Q4 earnings with strong AI-driven optical demand and a growing backlog, but supply constraints and a premium valuation warrant caution."
-        },
-        {
-          "title": "Zacks.com featured highlights include Cisco, Millicom and Woodward",
-          "source": "Zacks",
-          "date": "Dec 07, 2026",
-          "snippet": "Cisco, Millicom and Woodward have been highlighted in this Screen of The Week article."
         }
       ]
     },
     "COF": {
-      "price": 177.08,
-      "change": -2.38,
-      "changePercent": -1.33,
-      "chg": -1.33,
+      "price": 177.19,
+      "change": 0.1,
+      "changePercent": 0.06,
+      "chg": 0.06,
       "history": [
-        184.65,
-        184.07,
         183.68,
         182.89,
         178.54,
@@ -187,11 +185,11 @@
         176.96,
         177.22,
         176.04,
-        177.08
+        177.08,
+        177.23,
+        177.19
       ],
       "sp": [
-        184.65,
-        184.07,
         183.68,
         182.89,
         178.54,
@@ -207,7 +205,9 @@
         176.96,
         177.22,
         176.04,
-        177.08
+        177.08,
+        177.23,
+        177.19
       ],
       "sd": [
         0,
@@ -246,13 +246,11 @@
       ]
     },
     "SCHD": {
-      "price": 35.71,
-      "change": 0.12,
-      "changePercent": 0.34,
-      "chg": 0.34,
+      "price": 35.65,
+      "change": -0.06,
+      "changePercent": -0.17,
+      "chg": -0.17,
       "history": [
-        35.67,
-        35.65,
         35.66,
         35.6,
         35.41,
@@ -268,11 +266,11 @@
         35.76,
         35.72,
         35.72,
-        35.71
+        35.71,
+        35.72,
+        35.65
       ],
       "sp": [
-        35.67,
-        35.65,
         35.66,
         35.6,
         35.41,
@@ -288,7 +286,9 @@
         35.76,
         35.72,
         35.72,
-        35.71
+        35.71,
+        35.72,
+        35.65
       ],
       "sd": [
         0,
@@ -313,27 +313,25 @@
       "anchorReturn": null,
       "headlines": [
         {
+          "title": "The 1 Dividend ETF I'm Buying in 2027 and Holding for Decades",
+          "source": "Motley Fool",
+          "date": "Dec 07, 2026",
+          "snippet": "SCHD's big 2026 run hasn't changed my plan to keep adding to it, and I know the price I'd like to pay."
+        },
+        {
           "title": "The Best 3 ETFs to Buy for 2027 That Don't Lean on AI Stocks",
           "source": "Motley Fool",
           "date": "Dec 07, 2026",
           "snippet": "Two of these funds own none of the S&P 500's 10 biggest stocks."
-        },
-        {
-          "title": "The $1 Million Paycheck Test: SCHD Alone Averages Less Than $3,000 a Month. Add Two Funds and It Clears $5,500",
-          "source": "24/7 Wall St.",
-          "date": "Dec 07, 2026",
-          "snippet": "A million dollars in a top dividend ETF should cover the bills, yet the deposits tell a different story. Two surprising additions change the math, but each one carries a trade-off that could cost you later."
         }
       ]
     },
     "KO": {
-      "price": 95.7,
-      "change": 0.85,
-      "changePercent": 0.9,
-      "chg": 0.9,
+      "price": 96.37,
+      "change": 0.65,
+      "changePercent": 0.68,
+      "chg": 0.68,
       "history": [
-        95.5,
-        95.18,
         94.76,
         94.59,
         94.87,
@@ -349,11 +347,11 @@
         95.15,
         95.1,
         95.37,
-        95.7
+        95.7,
+        96.5,
+        96.37
       ],
       "sp": [
-        95.5,
-        95.18,
         94.76,
         94.59,
         94.87,
@@ -369,7 +367,9 @@
         95.15,
         95.1,
         95.37,
-        95.7
+        95.7,
+        96.5,
+        96.37
       ],
       "sd": [
         0,
@@ -400,21 +400,19 @@
           "snippet": "Apple as the safehaven trade."
         },
         {
-          "title": "8 Standout Stocks Warren Buffett Wants His Successor, Greg Abel, to Hold \"Indefinitely\"",
+          "title": "Coca-Cola Is Up 36%, Making It One of the Best-Performing Dow Jones Stocks This Year. Is There More Room to Run?",
           "source": "Motley Fool",
           "date": "Dec 07, 2026",
-          "snippet": "Although Berkshire Hathaway\u2019s longtime leader passed away on Dec. 1, his investing principles live on through Greg Abel."
+          "snippet": "The business's fundamentals and stock valuation provide insight into the investment opportunity."
         }
       ]
     },
     "MSFT": {
-      "price": 450.02,
-      "change": -17.09,
-      "changePercent": -3.66,
-      "chg": -3.66,
+      "price": 453.88,
+      "change": 3.88,
+      "changePercent": 0.86,
+      "chg": 0.86,
       "history": [
-        473.73,
-        475.16,
         477.93,
         476.73,
         466.74,
@@ -430,11 +428,11 @@
         449.32,
         450.49,
         447.1,
-        450.02
+        450.02,
+        456.27,
+        453.88
       ],
       "sp": [
-        473.73,
-        475.16,
         477.93,
         476.73,
         466.74,
@@ -450,7 +448,9 @@
         449.32,
         450.49,
         447.1,
-        450.02
+        450.02,
+        456.27,
+        453.88
       ],
       "sd": [
         0,
@@ -474,28 +474,26 @@
       ],
       "anchorReturn": null,
       "headlines": [
+        {
+          "title": "Why OpenAI's growth rate is becoming Microsoft's problem",
+          "source": "Yahoo Finance Video",
+          "date": "Dec 07, 2026",
+          "snippet": "Yahoo Finance Executive Editor Brian Sozzi examines how OpenAI's (OPAI.PVT) revenue slowdown is weighing on Microsoft (MSFT) stock, highlighting the tech giant's exposure to OpenAI through its roughly 24% ownership stake."
+        },
         {
           "title": "Microsoft stock is getting crushed. OpenAI's slowdown may be to blame",
           "source": "Yahoo Finance",
           "date": "Dec 07, 2026",
           "snippet": "MSFT shares weaken in large because of OpenAI."
-        },
-        {
-          "title": "VTI Owns the Whole Market, but Your Money Mostly Goes to the Same Few Giants",
-          "source": "24/7 Wall St.",
-          "date": "Dec 07, 2026",
-          "snippet": "A fund with 3,516 stocks sounds like the ultimate safety net. But when the market's biggest names stumbled recently, those thousands of extra holdings barely helped, and retirees should know why before they rely on it."
         }
       ]
     },
     "NVDA": {
-      "price": 138.63,
-      "change": -11.94,
-      "changePercent": -7.93,
-      "chg": -7.93,
+      "price": 130.92,
+      "change": -7.89,
+      "changePercent": -5.68,
+      "chg": -5.68,
       "history": [
-        152.68,
-        153.14,
         152.45,
         151.83,
         148.54,
@@ -511,11 +509,11 @@
         139.03,
         139.08,
         137.54,
-        138.63
+        138.63,
+        130.24,
+        130.92
       ],
       "sp": [
-        152.68,
-        153.14,
         152.45,
         151.83,
         148.54,
@@ -531,7 +529,9 @@
         139.03,
         139.08,
         137.54,
-        138.63
+        138.63,
+        130.24,
+        130.92
       ],
       "sd": [
         0,
@@ -556,27 +556,25 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "Nvidia leads chip stocks lower as Micron gets a downgrade",
-          "source": "Yahoo Finance",
+          "title": "Why Wall Street might have a celebrity CEO problem",
+          "source": "Yahoo Finance Video",
           "date": "Dec 07, 2026",
-          "snippet": "Nvidia stock led the chip sector lower on Monday, while Micron also sank on the heels of a downgrade."
+          "snippet": "Yahoo Finance Executive Editor Brian Sozzi takes a closer look at Nvidia's (NVDA) and Tesla's (TSLA) corporate governance issues. "
         },
         {
-          "title": "23/5 trading's first night: Nvidia's overnight traders won back nearly $80 billion",
-          "source": "Yahoo Finance",
+          "title": "Citi slashes Nvidia price target by 20%: What to know",
+          "source": "Yahoo Finance Video",
           "date": "Dec 07, 2026",
-          "snippet": "Wall Street's new overnight session got a real workout from Nvidia's late-filing news."
+          "snippet": "Nvidia stock (NVDA) is getting dragged lower Monday morning after the AI chipmaker delayed its 10-Q filing with the US Securities and Exchange Commission (SEC).\n\nYahoo Finance Executive Editor Brian Sozzi reacts to Citi's decision to cut its price target on Nvidia over governance worries stemming from CEO Jensen Huang's recent scandals."
         }
       ]
     },
     "UAL": {
-      "price": 106.99,
-      "change": -1.96,
-      "changePercent": -1.8,
-      "chg": -1.8,
+      "price": 104.55,
+      "change": -2.41,
+      "changePercent": -2.25,
+      "chg": -2.25,
       "history": [
-        107.6,
-        106.99,
         107.25,
         107.02,
         108.62,
@@ -592,11 +590,11 @@
         108.0,
         107.66,
         107.52,
-        106.99
+        106.99,
+        104.73,
+        104.55
       ],
       "sp": [
-        107.6,
-        106.99,
         107.25,
         107.02,
         108.62,
@@ -612,7 +610,9 @@
         108.0,
         107.66,
         107.52,
-        106.99
+        106.99,
+        104.73,
+        104.55
       ],
       "sd": [
         0,
@@ -651,13 +651,11 @@
       ]
     },
     "GOOGL": {
-      "price": 285.29,
-      "change": -6.42,
-      "changePercent": -2.2,
-      "chg": -2.2,
+      "price": 289.54,
+      "change": 4.15,
+      "changePercent": 1.45,
+      "chg": 1.45,
       "history": [
-        293.02,
-        292.22,
         291.91,
         291.76,
         290.57,
@@ -673,11 +671,11 @@
         284.93,
         286.03,
         283.71,
-        285.29
+        285.29,
+        289.82,
+        289.54
       ],
       "sp": [
-        293.02,
-        292.22,
         291.91,
         291.76,
         290.57,
@@ -693,7 +691,9 @@
         284.93,
         286.03,
         283.71,
-        285.29
+        285.29,
+        289.82,
+        289.54
       ],
       "sd": [
         0,
@@ -718,27 +718,25 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "The 2 paths to getting equal priced, accessible AI models",
-          "source": "Yahoo Finance Video",
+          "title": "Bitcoin's $1.6 trillion rout shows how its two greatest strengths became its biggest weaknesses",
+          "source": "Yahoo Finance",
           "date": "Dec 07, 2026",
-          "snippet": "In the Loop Host Ejaaz Ahamadeen explains the two scenarios which may create equally priced and accessible AI models for consumers, explaining why a pause on AI advancements may only benefit larger AI labs."
+          "snippet": "No one can order bitcoin's fix, and few can check its math, which is how a quantum scare turned into a fire sale."
         },
         {
-          "title": "Prediction: 2028 Could Be a Huge Year for This Magnificent 7 Stock",
-          "source": "24/7 Wall St.",
+          "title": "DoorDash Soars 5% on Expanded Wing Drone Deal: \u201cAutonomous Delivery Is Here\u201d",
+          "source": "TIKR",
           "date": "Dec 07, 2026",
-          "snippet": "Andy Jassy just attached a bold number to AWS for two straight years, and a $578 billion backlog suggests he may see something investors don't. Yet soaring capex and thinner AI margins could still spoil the story."
+          "snippet": "Key TakeawaysDoorDash stock jumped 5% after it and Alphabet\u2019s Wing expanded drone delivery to 10 more US metros. The drones are small for now, but they sharpen DoorDash\u2019s speed edge over Uber and could carry groceries once its Instacart deal closes."
         }
       ]
     },
     "CCL": {
-      "price": 29.0,
-      "change": -0.4,
-      "changePercent": -1.36,
-      "chg": -1.36,
+      "price": 28.26,
+      "change": -0.76,
+      "changePercent": -2.62,
+      "chg": -2.62,
       "history": [
-        29.3,
-        29.2,
         29.2,
         29.22,
         29.27,
@@ -754,11 +752,11 @@
         29.18,
         29.14,
         29.03,
-        29.0
+        29.0,
+        28.39,
+        28.26
       ],
       "sp": [
-        29.3,
-        29.2,
         29.2,
         29.22,
         29.27,
@@ -774,7 +772,9 @@
         29.18,
         29.14,
         29.03,
-        29.0
+        29.0,
+        28.39,
+        28.26
       ],
       "sd": [
         0,
@@ -813,13 +813,11 @@
       ]
     },
     "SCLX": {
-      "price": 1.45,
-      "change": -0.07,
-      "changePercent": -4.61,
-      "chg": -4.61,
+      "price": 1.42,
+      "change": -0.03,
+      "changePercent": -2.07,
+      "chg": -2.07,
       "history": [
-        1.55,
-        1.55,
         1.63,
         1.62,
         1.54,
@@ -835,11 +833,11 @@
         1.52,
         1.46,
         1.48,
-        1.45
+        1.45,
+        1.48,
+        1.42
       ],
       "sp": [
-        1.55,
-        1.55,
         1.63,
         1.62,
         1.54,
@@ -855,7 +853,9 @@
         1.52,
         1.46,
         1.48,
-        1.45
+        1.45,
+        1.48,
+        1.42
       ],
       "sd": [
         0,
