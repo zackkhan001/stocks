@@ -1,14 +1,13 @@
 {
-  "updatedAt": "2026-12-07T17:59:47.973097+00:00",
-  "updated": "2026-12-07T17:59:47.973106+00:00",
+  "updatedAt": "2026-12-07T19:08:39.161956+00:00",
+  "updated": "2026-12-07T19:08:39.161964+00:00",
   "quotes": {
     "AAPL": {
-      "price": 346.22,
-      "change": 0.35,
-      "changePercent": 0.1,
-      "chg": 0.1,
+      "price": 347.68,
+      "change": 1.81,
+      "changePercent": 0.52,
+      "chg": 0.52,
       "history": [
-        346.16,
         345.68,
         345.78,
         345.84,
@@ -25,10 +24,10 @@
         348.78,
         347.03,
         346.2,
-        346.22
+        347.49,
+        347.68
       ],
       "sp": [
-        346.16,
         345.68,
         345.78,
         345.84,
@@ -45,7 +44,8 @@
         348.78,
         347.03,
         346.2,
-        346.22
+        347.49,
+        347.68
       ],
       "sd": [
         0,
@@ -84,12 +84,11 @@
       ]
     },
     "CSCO": {
-      "price": 111.98,
-      "change": 2.52,
-      "changePercent": 2.3,
-      "chg": 2.3,
+      "price": 111.07,
+      "change": 1.61,
+      "changePercent": 1.47,
+      "chg": 1.47,
       "history": [
-        108.44,
         110.56,
         111.17,
         110.04,
@@ -106,10 +105,10 @@
         113.64,
         112.69,
         112.49,
-        111.98
+        111.85,
+        111.07
       ],
       "sp": [
-        108.44,
         110.56,
         111.17,
         110.04,
@@ -126,7 +125,8 @@
         113.64,
         112.69,
         112.49,
-        111.98
+        111.85,
+        111.07
       ],
       "sd": [
         0,
@@ -151,26 +151,25 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "Stock Market Today: Dow Dips Amid Tesla Merger Drama; Rate Hike Seen Despite This Trump Call (Live Coverage)",
-          "source": "Investor's Business Daily",
+          "title": "Cisco Has Raised Its Dividend 62% Since 2017. Here\u2019s What $1,000 Invested Then Would Be Worth Today",
+          "source": "24/7 Wall St.",
           "date": "Dec 07, 2026",
-          "snippet": "The Dow slipped Monday after Elon Musk's Tesla and SpaceX ended merger talks. President Trump spoke out on interest rates."
+          "snippet": "Wall Street long filed Cisco under boring, yet AI networking demand is rewriting that story. A decade of reinvested dividends tells a surprising tale, but the ride included a brutal 2022 and a catch that income seekers should weigh first."
         },
         {
-          "title": "Southern Company Expands Renewable Portfolio With Texas Solar Project",
-          "source": "Zacks",
+          "title": "Own Fortinet? Your Stake May Now Be Much Bigger",
+          "source": "Trefis",
           "date": "Dec 07, 2026",
-          "snippet": "SO expands its renewable energy footprint with its largest solar facility in Texas, backed by customer agreements that enhance long-term revenue visibility."
+          "snippet": "If you own Fortinet, Friday's jump of more than 8% capped nine straight days of gains worth about 43%. The last two days of that push came from a rally in cybersecurity stocks after a government warning about encryption, so the question for an owner is whether a jump like that tends to stick. Fortinet's own history says past jumps this size have usually held for a few months. Over a full year they held a little less reliably, so this is a good moment to check how big a part of your savings the s"
         }
       ]
     },
     "COF": {
-      "price": 177.47,
-      "change": 0.38,
-      "changePercent": 0.21,
-      "chg": 0.21,
+      "price": 177.74,
+      "change": 0.65,
+      "changePercent": 0.37,
+      "chg": 0.37,
       "history": [
-        178.54,
         178.7,
         178.93,
         179.5,
@@ -187,10 +186,10 @@
         177.23,
         177.6,
         177.48,
-        177.47
+        177.84,
+        177.74
       ],
       "sp": [
-        178.54,
         178.7,
         178.93,
         179.5,
@@ -207,7 +206,8 @@
         177.23,
         177.6,
         177.48,
-        177.47
+        177.84,
+        177.74
       ],
       "sd": [
         0,
@@ -246,12 +246,11 @@
       ]
     },
     "SCHD": {
-      "price": 35.5,
-      "change": -0.21,
-      "changePercent": -0.59,
-      "chg": -0.59,
+      "price": 35.55,
+      "change": -0.16,
+      "changePercent": -0.45,
+      "chg": -0.45,
       "history": [
-        35.41,
         35.43,
         35.47,
         35.49,
@@ -268,10 +267,10 @@
         35.72,
         35.52,
         35.51,
-        35.5
+        35.56,
+        35.55
       ],
       "sp": [
-        35.41,
         35.43,
         35.47,
         35.49,
@@ -288,7 +287,8 @@
         35.72,
         35.52,
         35.51,
-        35.5
+        35.56,
+        35.55
       ],
       "sd": [
         0,
@@ -313,26 +313,25 @@
       "anchorReturn": null,
       "headlines": [
         {
+          "title": "What $100,000 Pays Every Month in SCHD, JEPI, JEPQ, and O, Ranked",
+          "source": "24/7 Wall St.",
+          "date": "Dec 07, 2026",
+          "snippet": "Put $100,000 into the four most-discussed income tickers and the monthly deposits look wildly different. But the biggest payer may be quietly costing you more than the smallest one, and taxes only start the story."
+        },
+        {
           "title": "The 1 Dividend ETF I'm Buying in 2027 and Holding for Decades",
           "source": "Motley Fool",
           "date": "Dec 07, 2026",
           "snippet": "SCHD's big 2026 run hasn't changed my plan to keep adding to it, and I know the price I'd like to pay."
-        },
-        {
-          "title": "The Best 3 ETFs to Buy for 2027 That Don't Lean on AI Stocks",
-          "source": "Motley Fool",
-          "date": "Dec 07, 2026",
-          "snippet": "Two of these funds own none of the S&P 500's 10 biggest stocks."
         }
       ]
     },
     "KO": {
-      "price": 96.44,
-      "change": 0.72,
-      "changePercent": 0.75,
-      "chg": 0.75,
+      "price": 96.25,
+      "change": 0.53,
+      "changePercent": 0.55,
+      "chg": 0.55,
       "history": [
-        94.87,
         94.74,
         94.43,
         94.79,
@@ -349,10 +348,10 @@
         96.5,
         96.18,
         96.31,
-        96.44
+        96.46,
+        96.25
       ],
       "sp": [
-        94.87,
         94.74,
         94.43,
         94.79,
@@ -369,7 +368,8 @@
         96.5,
         96.18,
         96.31,
-        96.44
+        96.46,
+        96.25
       ],
       "sd": [
         0,
@@ -400,20 +400,19 @@
           "snippet": "Apple as the safehaven trade."
         },
         {
-          "title": "$800,000 in Dividend Stocks, REITs or Bond Funds Can Pay the Same Each Month. After Taxes, the Paychecks Look Very Different",
-          "source": "24/7 Wall St.",
+          "title": "Coca-Cola, Procter & Gamble, and Colgate-Palmolive All Hit 52-Week Highs in November. Here's the Price I'd Pay for Each Right Now.",
+          "source": "Motley Fool",
           "date": "Dec 07, 2026",
-          "snippet": "Three portfolios throw off the same $40,000 a year, yet one retired couple keeps far more of it than the other two leave behind. The difference hides in how the IRS labels each deposit, and where you hold it."
+          "snippet": "Three of the most dependable dividend stocks are at or near their highs, which could lead to disappointing returns from here."
         }
       ]
     },
     "MSFT": {
-      "price": 450.6,
-      "change": 0.6,
-      "changePercent": 0.13,
-      "chg": 0.13,
+      "price": 452.54,
+      "change": 2.54,
+      "changePercent": 0.56,
+      "chg": 0.56,
       "history": [
-        466.74,
         466.82,
         469.08,
         467.64,
@@ -430,10 +429,10 @@
         456.27,
         453.91,
         451.34,
-        450.6
+        452.1,
+        452.54
       ],
       "sp": [
-        466.74,
         466.82,
         469.08,
         467.64,
@@ -450,7 +449,8 @@
         456.27,
         453.91,
         451.34,
-        450.6
+        452.1,
+        452.54
       ],
       "sd": [
         0,
@@ -489,12 +489,11 @@
       ]
     },
     "NVDA": {
-      "price": 129.43,
-      "change": -9.38,
-      "changePercent": -6.76,
-      "chg": -6.76,
+      "price": 129.83,
+      "change": -8.98,
+      "changePercent": -6.47,
+      "chg": -6.47,
       "history": [
-        148.54,
         150.14,
         150.96,
         149.57,
@@ -511,10 +510,10 @@
         130.24,
         130.08,
         130.23,
-        129.43
+        129.73,
+        129.83
       ],
       "sp": [
-        148.54,
         150.14,
         150.96,
         149.57,
@@ -531,7 +530,8 @@
         130.24,
         130.08,
         130.23,
-        129.43
+        129.73,
+        129.83
       ],
       "sd": [
         0,
@@ -556,26 +556,25 @@
       "anchorReturn": null,
       "headlines": [
         {
+          "title": "Where investors should be looking for opportunity beyond AI",
+          "source": "Yahoo Finance Video",
+          "date": "Dec 07, 2026",
+          "snippet": "Host and Founders ETFs Portfolio Manager Michael Monaghan and his panel of experts weigh in on investing opportunities beyond AI.Today's panel includes Mario Tufano, CS McKee Senior Portfolio Manager; Erin Gibbs, Slatestone Wealth Chief Equity Strategist; Paisley Nardini, Tema ETFs Chief Investment Strategist; and Yahoo Finance's Julie Hyman.\n\n"
+        },
+        {
           "title": "Jensen Huang's odds of exiting Nvidia again are nearly a coin flip as a key Nvidia filing deadline looms",
           "source": "Yahoo Finance",
           "date": "Dec 07, 2026",
           "snippet": "Nvidia's stock has erased its comeback rally as bettors price a real chance Huang leaves again."
-        },
-        {
-          "title": "Former Intel CEO Brian Krzanich has a message for Nvidia's Jensen Huang after his own scandal",
-          "source": "Yahoo Finance",
-          "date": "Dec 07, 2026",
-          "snippet": "Some helpful advice to Jensen Huang from a top tech exec that has been there."
         }
       ]
     },
     "UAL": {
-      "price": 103.12,
-      "change": -3.84,
-      "changePercent": -3.59,
-      "chg": -3.59,
+      "price": 103.18,
+      "change": -3.78,
+      "changePercent": -3.53,
+      "chg": -3.53,
       "history": [
-        108.62,
         108.57,
         108.76,
         108.6,
@@ -592,10 +591,10 @@
         104.73,
         104.39,
         103.5,
-        103.12
+        103.36,
+        103.18
       ],
       "sp": [
-        108.62,
         108.57,
         108.76,
         108.6,
@@ -612,7 +611,8 @@
         104.73,
         104.39,
         103.5,
-        103.12
+        103.36,
+        103.18
       ],
       "sd": [
         0,
@@ -651,12 +651,11 @@
       ]
     },
     "GOOGL": {
-      "price": 288.65,
-      "change": 3.26,
-      "changePercent": 1.14,
-      "chg": 1.14,
+      "price": 288.81,
+      "change": 3.42,
+      "changePercent": 1.2,
+      "chg": 1.2,
       "history": [
-        290.57,
         290.79,
         291.39,
         290.8,
@@ -673,10 +672,10 @@
         289.82,
         288.79,
         288.68,
-        288.65
+        289.0,
+        288.81
       ],
       "sp": [
-        290.57,
         290.79,
         291.39,
         290.8,
@@ -693,7 +692,8 @@
         289.82,
         288.79,
         288.68,
-        288.65
+        289.0,
+        288.81
       ],
       "sd": [
         0,
@@ -718,26 +718,25 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "Taiwan Semiconductor vs. Broadcom: One Bottleneck Separates Foundry Scale From Custom AI Chips",
-          "source": "24/7 Wall St.",
+          "title": "Alphabet Stocks Rise 1.39% as YouTube Cuts Royalties on Fully AI-Made Music",
+          "source": "GuruFocus.com",
           "date": "Dec 07, 2026",
-          "snippet": "Both chip stocks sank on Friday, yet only one of them controls the supply every AI designer must beg for. Broadcom builds the custom brains for Google and Meta, but it still needs someone else to make them."
+          "snippet": "YouTube removes fully AI-generated songs from its subscription royalty pool and launches a voice-clone detector backed by major labels."
         },
         {
-          "title": "Apple vs. Alphabet: Billionaires Are Buying One and Selling the Other Ahead of 2027",
-          "source": "Motley Fool",
+          "title": "Wing and DoorDash ramp up as drone delivery goes mainstream",
+          "source": "TechCrunch",
           "date": "Dec 07, 2026",
-          "snippet": "One mega-tech AI stock has started to attract capital as selling in the other continues."
+          "snippet": "Alphabet-owned Wing and DoorDash are expanding their drone delivery partnership once again \u2014 this time announcing plans to launch in 50 communities across 10 major U.S. metropolitan areas in 2027."
         }
       ]
     },
     "CCL": {
-      "price": 28.25,
-      "change": -0.77,
-      "changePercent": -2.65,
-      "chg": -2.65,
+      "price": 28.34,
+      "change": -0.68,
+      "changePercent": -2.34,
+      "chg": -2.34,
       "history": [
-        29.27,
         29.33,
         29.41,
         29.39,
@@ -754,10 +753,10 @@
         28.39,
         28.26,
         28.31,
-        28.25
+        28.29,
+        28.34
       ],
       "sp": [
-        29.27,
         29.33,
         29.41,
         29.39,
@@ -774,7 +773,8 @@
         28.39,
         28.26,
         28.31,
-        28.25
+        28.29,
+        28.34
       ],
       "sd": [
         0,
@@ -813,12 +813,11 @@
       ]
     },
     "SCLX": {
-      "price": 1.3,
-      "change": -0.15,
-      "changePercent": -10.34,
-      "chg": -10.34,
+      "price": 1.32,
+      "change": -0.13,
+      "changePercent": -8.97,
+      "chg": -8.97,
       "history": [
-        1.54,
         1.48,
         1.52,
         1.49,
@@ -835,10 +834,10 @@
         1.48,
         1.33,
         1.29,
-        1.3
+        1.29,
+        1.32
       ],
       "sp": [
-        1.54,
         1.48,
         1.52,
         1.49,
@@ -855,7 +854,8 @@
         1.48,
         1.33,
         1.29,
-        1.3
+        1.29,
+        1.32
       ],
       "sd": [
         0,
