@@ -1,14 +1,13 @@
 {
-  "updatedAt": "2026-12-07T15:44:36.585063+00:00",
-  "updated": "2026-12-07T15:44:36.585072+00:00",
+  "updatedAt": "2026-12-07T16:57:24.277158+00:00",
+  "updated": "2026-12-07T16:57:24.277165+00:00",
   "quotes": {
     "AAPL": {
-      "price": 347.88,
-      "change": 2.01,
-      "changePercent": 0.58,
-      "chg": 0.58,
+      "price": 346.61,
+      "change": 0.74,
+      "changePercent": 0.21,
+      "chg": 0.21,
       "history": [
-        351.68,
         351.04,
         346.16,
         345.68,
@@ -25,10 +24,10 @@
         344.58,
         345.69,
         348.78,
-        347.88
+        347.03,
+        346.61
       ],
       "sp": [
-        351.68,
         351.04,
         346.16,
         345.68,
@@ -45,7 +44,8 @@
         344.58,
         345.69,
         348.78,
-        347.88
+        347.03,
+        346.61
       ],
       "sd": [
         0,
@@ -84,19 +84,18 @@
       ]
     },
     "CSCO": {
-      "price": 112.63,
-      "change": 3.17,
-      "changePercent": 2.9,
-      "chg": 2.9,
+      "price": 112.71,
+      "change": 3.25,
+      "changePercent": 2.97,
+      "chg": 2.97,
       "history": [
-        101.64,
         101.46,
         108.44,
         110.56,
         111.17,
         110.04,
         109.92,
-        109.89,
+        109.88,
         109.08,
         108.88,
         109.32,
@@ -106,17 +105,17 @@
         108.31,
         109.48,
         113.64,
-        112.63
+        112.69,
+        112.71
       ],
       "sp": [
-        101.64,
         101.46,
         108.44,
         110.56,
         111.17,
         110.04,
         109.92,
-        109.89,
+        109.88,
         109.08,
         108.88,
         109.32,
@@ -126,7 +125,8 @@
         108.31,
         109.48,
         113.64,
-        112.63
+        112.69,
+        112.71
       ],
       "sd": [
         0,
@@ -151,26 +151,25 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "Own Nvidia Stock? History Is On Your Side",
-          "source": "Trefis",
+          "title": "Stock Market Today: Dow Dips Amid Tesla Merger Drama; Chips Slide As Nvidia Dives On This Issue (Live Coverage)",
+          "source": "Investor's Business Daily",
           "date": "Dec 07, 2026",
-          "snippet": "If you own Nvidia, Friday was another hard day. The stock fell nearly 8% after the company delayed its quarterly report, and it now sits about 42% below its October record. The giants we track are on your side: since 2012, each of their falls this deep got back to its old high within three years, and the cash their businesses brought in was higher two years on. Not every giant did: PayPal, Boeing, Disney and Nike, each worth more than $100 billion at its record, are still below it. For Nvidia, t"
+          "snippet": "Stock Market Today: The Dow slipped and the Nasdaq fell Monday after Elon Musk's Tesla and SpaceX ended merger talks. Chip plays skid."
         },
         {
-          "title": "Ciena Stock Ahead of Q4 Earnings: Should You Buy, Hold or Sell?",
+          "title": "Southern Company Expands Renewable Portfolio With Texas Solar Project",
           "source": "Zacks",
           "date": "Dec 07, 2026",
-          "snippet": "CIEN heads into Q4 earnings with strong AI-driven optical demand and a growing backlog, but supply constraints and a premium valuation warrant caution."
+          "snippet": "SO expands its renewable energy footprint with its largest solar facility in Texas, backed by customer agreements that enhance long-term revenue visibility."
         }
       ]
     },
     "COF": {
-      "price": 177.19,
-      "change": 0.1,
-      "changePercent": 0.06,
-      "chg": 0.06,
+      "price": 177.79,
+      "change": 0.7,
+      "changePercent": 0.4,
+      "chg": 0.4,
       "history": [
-        183.68,
         182.89,
         178.54,
         178.7,
@@ -187,10 +186,10 @@
         176.04,
         177.08,
         177.23,
-        177.19
+        177.6,
+        177.79
       ],
       "sp": [
-        183.68,
         182.89,
         178.54,
         178.7,
@@ -207,7 +206,8 @@
         176.04,
         177.08,
         177.23,
-        177.19
+        177.6,
+        177.79
       ],
       "sd": [
         0,
@@ -246,12 +246,11 @@
       ]
     },
     "SCHD": {
-      "price": 35.65,
-      "change": -0.06,
-      "changePercent": -0.17,
-      "chg": -0.17,
+      "price": 35.58,
+      "change": -0.13,
+      "changePercent": -0.36,
+      "chg": -0.36,
       "history": [
-        35.66,
         35.6,
         35.41,
         35.43,
@@ -268,10 +267,10 @@
         35.72,
         35.71,
         35.72,
-        35.65
+        35.52,
+        35.58
       ],
       "sp": [
-        35.66,
         35.6,
         35.41,
         35.43,
@@ -288,7 +287,8 @@
         35.72,
         35.71,
         35.72,
-        35.65
+        35.52,
+        35.58
       ],
       "sd": [
         0,
@@ -327,12 +327,11 @@
       ]
     },
     "KO": {
-      "price": 96.37,
-      "change": 0.65,
-      "changePercent": 0.68,
-      "chg": 0.68,
+      "price": 96.21,
+      "change": 0.49,
+      "changePercent": 0.51,
+      "chg": 0.51,
       "history": [
-        94.76,
         94.59,
         94.87,
         94.74,
@@ -349,10 +348,10 @@
         95.37,
         95.7,
         96.5,
-        96.37
+        96.18,
+        96.21
       ],
       "sp": [
-        94.76,
         94.59,
         94.87,
         94.74,
@@ -369,7 +368,8 @@
         95.37,
         95.7,
         96.5,
-        96.37
+        96.18,
+        96.21
       ],
       "sd": [
         0,
@@ -400,20 +400,19 @@
           "snippet": "Apple as the safehaven trade."
         },
         {
-          "title": "Coca-Cola Is Up 36%, Making It One of the Best-Performing Dow Jones Stocks This Year. Is There More Room to Run?",
-          "source": "Motley Fool",
+          "title": "4 Consumer Staples Dividend Stocks That Belong in a Retirement Portfolio",
+          "source": "24/7 Wall St.",
           "date": "Dec 07, 2026",
-          "snippet": "The business's fundamentals and stock valuation provide insight into the investment opportunity."
+          "snippet": "Retirees need paychecks that survive recessions, and one of these four staples stocks has a payout cushion thinner than the rest. Which ones cover their dividends with cash to spare, and where does the risk hide?"
         }
       ]
     },
     "MSFT": {
-      "price": 453.88,
-      "change": 3.88,
-      "changePercent": 0.86,
-      "chg": 0.86,
+      "price": 452.88,
+      "change": 2.88,
+      "changePercent": 0.64,
+      "chg": 0.64,
       "history": [
-        477.93,
         476.73,
         466.74,
         466.82,
@@ -421,7 +420,7 @@
         467.64,
         466.98,
         467.1,
-        467.07,
+        467.14,
         452.43,
         452.92,
         451.64,
@@ -430,10 +429,10 @@
         447.1,
         450.02,
         456.27,
-        453.88
+        453.91,
+        452.88
       ],
       "sp": [
-        477.93,
         476.73,
         466.74,
         466.82,
@@ -441,7 +440,7 @@
         467.64,
         466.98,
         467.1,
-        467.07,
+        467.14,
         452.43,
         452.92,
         451.64,
@@ -450,7 +449,8 @@
         447.1,
         450.02,
         456.27,
-        453.88
+        453.91,
+        452.88
       ],
       "sd": [
         0,
@@ -481,20 +481,19 @@
           "snippet": "Yahoo Finance Executive Editor Brian Sozzi examines how OpenAI's (OPAI.PVT) revenue slowdown is weighing on Microsoft (MSFT) stock, highlighting the tech giant's exposure to OpenAI through its roughly 24% ownership stake."
         },
         {
-          "title": "Microsoft stock is getting crushed. OpenAI's slowdown may be to blame",
-          "source": "Yahoo Finance",
+          "title": "Tesla-SpaceX merger off, more issues for Nvidia, OpenAI slowdown hurts Microsoft",
+          "source": "Yahoo Finance Video",
           "date": "Dec 07, 2026",
-          "snippet": "MSFT shares weaken in large because of OpenAI."
+          "snippet": "Yahoo Finance Executive Editor Brian Sozzi breaks down the biggest stories of the market trading day, including the merger between Tesla (TSLA) and SpaceX (SPCX)  that is no longer on the table, according to recently released security filings. Plus, Sozzi's hot takes on Nvidia  (NVDA) and the company's current problems, besides the Jensen Huang scandal. \n\nBrian Sozzi also goes 1-on-1 with Cerence AI CEO Brian Krzanich on the US government taking a 10% stake in Intel (INTC).  "
         }
       ]
     },
     "NVDA": {
-      "price": 130.92,
-      "change": -7.89,
-      "changePercent": -5.68,
-      "chg": -5.68,
+      "price": 131.32,
+      "change": -7.49,
+      "changePercent": -5.4,
+      "chg": -5.4,
       "history": [
-        152.45,
         151.83,
         148.54,
         150.14,
@@ -511,10 +510,10 @@
         137.54,
         138.63,
         130.24,
-        130.92
+        130.08,
+        131.32
       ],
       "sp": [
-        152.45,
         151.83,
         148.54,
         150.14,
@@ -531,7 +530,8 @@
         137.54,
         138.63,
         130.24,
-        130.92
+        130.08,
+        131.32
       ],
       "sd": [
         0,
@@ -556,26 +556,25 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "Why Wall Street might have a celebrity CEO problem",
-          "source": "Yahoo Finance Video",
+          "title": "Former Intel CEO Brian Krzanich has a message for Nvidia's Jensen Huang after his own scandal",
+          "source": "Yahoo Finance",
           "date": "Dec 07, 2026",
-          "snippet": "Yahoo Finance Executive Editor Brian Sozzi takes a closer look at Nvidia's (NVDA) and Tesla's (TSLA) corporate governance issues. "
+          "snippet": "Some helpful advice to Jensen Huang from a top tech exec that has been there."
         },
         {
-          "title": "Citi slashes Nvidia price target by 20%: What to know",
-          "source": "Yahoo Finance Video",
+          "title": "CoreWeave, Nebius, and Iren stocks sink as analyst cuts neocloud spending forecast",
+          "source": "Yahoo Finance",
           "date": "Dec 07, 2026",
-          "snippet": "Nvidia stock (NVDA) is getting dragged lower Monday morning after the AI chipmaker delayed its 10-Q filing with the US Securities and Exchange Commission (SEC).\n\nYahoo Finance Executive Editor Brian Sozzi reacts to Citi's decision to cut its price target on Nvidia over governance worries stemming from CEO Jensen Huang's recent scandals."
+          "snippet": "Neocloud stocks fell on Monday as the AI trade remained under pressure."
         }
       ]
     },
     "UAL": {
-      "price": 104.55,
-      "change": -2.41,
-      "changePercent": -2.25,
-      "chg": -2.25,
+      "price": 103.94,
+      "change": -3.02,
+      "changePercent": -2.82,
+      "chg": -2.82,
       "history": [
-        107.25,
         107.02,
         108.62,
         108.57,
@@ -590,12 +589,12 @@
         108.0,
         107.66,
         107.52,
-        106.99,
+        106.98,
         104.73,
-        104.55
+        104.39,
+        103.94
       ],
       "sp": [
-        107.25,
         107.02,
         108.62,
         108.57,
@@ -610,9 +609,10 @@
         108.0,
         107.66,
         107.52,
-        106.99,
+        106.98,
         104.73,
-        104.55
+        104.39,
+        103.94
       ],
       "sd": [
         0,
@@ -651,12 +651,11 @@
       ]
     },
     "GOOGL": {
-      "price": 289.54,
-      "change": 4.15,
-      "changePercent": 1.45,
-      "chg": 1.45,
+      "price": 289.8,
+      "change": 4.41,
+      "changePercent": 1.55,
+      "chg": 1.55,
       "history": [
-        291.91,
         291.76,
         290.57,
         290.79,
@@ -670,13 +669,13 @@
         287.86,
         284.93,
         286.03,
-        283.71,
+        283.7,
         285.29,
         289.82,
-        289.54
+        288.79,
+        289.8
       ],
       "sp": [
-        291.91,
         291.76,
         290.57,
         290.79,
@@ -690,10 +689,11 @@
         287.86,
         284.93,
         286.03,
-        283.71,
+        283.7,
         285.29,
         289.82,
-        289.54
+        288.79,
+        289.8
       ],
       "sd": [
         0,
@@ -718,26 +718,25 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "Bitcoin's $1.6 trillion rout shows how its two greatest strengths became its biggest weaknesses",
-          "source": "Yahoo Finance",
+          "title": "\u2018\u20ac1.2 trillion of economic potential\u2019: Meet the most powerful woman in European tech",
+          "source": "Euronews",
           "date": "Dec 07, 2026",
-          "snippet": "No one can order bitcoin's fix, and few can check its math, which is how a quantum scare turned into a fire sale."
+          "snippet": "\u201cWe have to actually make the investments in AI to actually get the benefits of AI,\u201d the president of Google EMEA told The Big Question, pressing the need for regulation to promote the technology industry, not hinder it.View on euronews"
         },
         {
-          "title": "DoorDash Soars 5% on Expanded Wing Drone Deal: \u201cAutonomous Delivery Is Here\u201d",
-          "source": "TIKR",
+          "title": "This Competitive Advantage Could Make the Stock a Long-Term Winner",
+          "source": "24/7 Wall St.",
           "date": "Dec 07, 2026",
-          "snippet": "Key TakeawaysDoorDash stock jumped 5% after it and Alphabet\u2019s Wing expanded drone delivery to 10 more US metros. The drones are small for now, but they sharpen DoorDash\u2019s speed edge over Uber and could carry groceries once its Instacart deal closes."
+          "snippet": "Microsoft shares keep sliding even after a blowout quarter and surging cloud growth. One quiet advantage in how its AI pieces connect may explain why our model still sees a big gap between price and value."
         }
       ]
     },
     "CCL": {
-      "price": 28.26,
-      "change": -0.76,
-      "changePercent": -2.62,
-      "chg": -2.62,
+      "price": 28.37,
+      "change": -0.65,
+      "changePercent": -2.24,
+      "chg": -2.24,
       "history": [
-        29.2,
         29.22,
         29.27,
         29.33,
@@ -754,10 +753,10 @@
         29.03,
         29.0,
         28.39,
-        28.26
+        28.26,
+        28.37
       ],
       "sp": [
-        29.2,
         29.22,
         29.27,
         29.33,
@@ -774,7 +773,8 @@
         29.03,
         29.0,
         28.39,
-        28.26
+        28.26,
+        28.37
       ],
       "sd": [
         0,
@@ -813,12 +813,11 @@
       ]
     },
     "SCLX": {
-      "price": 1.42,
-      "change": -0.03,
-      "changePercent": -2.07,
-      "chg": -2.07,
+      "price": 1.29,
+      "change": -0.16,
+      "changePercent": -11.03,
+      "chg": -11.03,
       "history": [
-        1.63,
         1.62,
         1.54,
         1.48,
@@ -835,10 +834,10 @@
         1.48,
         1.45,
         1.48,
-        1.42
+        1.33,
+        1.29
       ],
       "sp": [
-        1.63,
         1.62,
         1.54,
         1.48,
@@ -855,7 +854,8 @@
         1.48,
         1.45,
         1.48,
-        1.42
+        1.33,
+        1.29
       ],
       "sd": [
         0,
