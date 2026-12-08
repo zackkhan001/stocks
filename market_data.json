@@ -1,14 +1,13 @@
 {
-  "updatedAt": "2026-12-08T19:59:48.803783+00:00",
-  "updated": "2026-12-08T19:59:48.803791+00:00",
+  "updatedAt": "2026-12-08T20:55:49.061629+00:00",
+  "updated": "2026-12-08T20:55:49.061637+00:00",
   "quotes": {
     "AAPL": {
-      "price": 352.8,
-      "change": 3.34,
-      "changePercent": 0.96,
-      "chg": 0.96,
+      "price": 354.1,
+      "change": 4.64,
+      "changePercent": 1.33,
+      "chg": 1.33,
       "history": [
-        347.87,
         346.28,
         345.77,
         344.58,
@@ -25,10 +24,10 @@
         351.92,
         352.16,
         352.34,
-        352.8
+        352.97,
+        354.1
       ],
       "sp": [
-        347.87,
         346.28,
         345.77,
         344.58,
@@ -45,7 +44,8 @@
         351.92,
         352.16,
         352.34,
-        352.8
+        352.97,
+        354.1
       ],
       "sd": [
         0,
@@ -84,12 +84,11 @@
       ]
     },
     "CSCO": {
-      "price": 117.6,
-      "change": 6.96,
-      "changePercent": 6.29,
-      "chg": 6.29,
+      "price": 117.14,
+      "change": 6.5,
+      "changePercent": 5.87,
+      "chg": 5.87,
       "history": [
-        109.17,
         108.44,
         108.82,
         108.31,
@@ -106,10 +105,10 @@
         118.13,
         118.22,
         116.86,
-        117.6
+        117.57,
+        117.14
       ],
       "sp": [
-        109.17,
         108.44,
         108.82,
         108.31,
@@ -126,7 +125,8 @@
         118.13,
         118.22,
         116.86,
-        117.6
+        117.57,
+        117.14
       ],
       "sd": [
         0,
@@ -165,12 +165,11 @@
       ]
     },
     "COF": {
-      "price": 176.25,
-      "change": -1.49,
-      "changePercent": -0.84,
-      "chg": -0.84,
+      "price": 176.32,
+      "change": -1.42,
+      "changePercent": -0.8,
+      "chg": -0.8,
       "history": [
-        177.95,
         176.96,
         177.22,
         176.04,
@@ -187,10 +186,10 @@
         174.37,
         175.25,
         175.56,
-        176.25
+        176.17,
+        176.32
       ],
       "sp": [
-        177.95,
         176.96,
         177.22,
         176.04,
@@ -207,7 +206,8 @@
         174.37,
         175.25,
         175.56,
-        176.25
+        176.17,
+        176.32
       ],
       "sd": [
         0,
@@ -246,12 +246,11 @@
       ]
     },
     "SCHD": {
-      "price": 35.65,
-      "change": 0.18,
-      "changePercent": 0.51,
-      "chg": 0.51,
+      "price": 35.57,
+      "change": 0.1,
+      "changePercent": 0.28,
+      "chg": 0.28,
       "history": [
-        35.83,
         35.76,
         35.72,
         35.72,
@@ -268,10 +267,10 @@
         35.56,
         35.6,
         35.63,
-        35.65
+        35.64,
+        35.57
       ],
       "sp": [
-        35.83,
         35.76,
         35.72,
         35.72,
@@ -288,7 +287,8 @@
         35.56,
         35.6,
         35.63,
-        35.65
+        35.64,
+        35.57
       ],
       "sd": [
         0,
@@ -312,27 +312,26 @@
       ],
       "anchorReturn": null,
       "headlines": [
+        {
+          "title": "How Much Do You Need in Dividend Stocks to Earn $3,000 a Month in Retirement in 2027?",
+          "source": "Motley Fool",
+          "date": "Dec 08, 2026",
+          "snippet": "Want to generate $3,000 a month in retirement from dividend stocks? Here's how much you need invested in a popular dividend ETF and three well-known higher-yielding stocks."
+        },
         {
           "title": "Has SCHD Run Too Far After Its Big Year?",
           "source": "Trefis",
           "date": "Dec 08, 2026",
           "snippet": "The Schwab US Dividend Equity ETF (SCHD), a fund of US companies with long dividend records, is up about 32% over the past 12 months, counting dividends. An S&P 500 fund, which holds about 500 large US companies, gained about 6%. The fund's price rose far faster than its dividends did, yet over three and five years it has only drawn level with the S&P 500 fund. The bigger change for owners is how much of their savings it now fills."
-        },
-        {
-          "title": "The Dividend Aristocrats Demand 25 Straight Years of Raises. SCHD Charges 0.06% and Returned 66.74% Over Five Years to the Aristocrats\u2019 45.1%",
-          "source": "24/7 Wall St.",
-          "date": "Dec 08, 2026",
-          "snippet": "Every NOBL holding has raised its dividend for 25 straight years, yet that rare discipline may not be what retirees actually need. A cheaper rival with a looser screen raises a pointed question about what the streak really buys."
         }
       ]
     },
     "KO": {
-      "price": 96.65,
-      "change": 0.31,
-      "changePercent": 0.32,
-      "chg": 0.32,
+      "price": 97.0,
+      "change": 0.66,
+      "changePercent": 0.69,
+      "chg": 0.69,
       "history": [
-        95.29,
         95.15,
         95.1,
         95.37,
@@ -349,10 +348,10 @@
         96.32,
         96.43,
         96.61,
-        96.65
+        96.93,
+        97.0
       ],
       "sp": [
-        95.29,
         95.15,
         95.1,
         95.37,
@@ -369,7 +368,8 @@
         96.32,
         96.43,
         96.61,
-        96.65
+        96.93,
+        97.0
       ],
       "sd": [
         0,
@@ -393,27 +393,26 @@
       ],
       "anchorReturn": null,
       "headlines": [
+        {
+          "title": "Monthly, Quarterly or Twice a Year: How to Line Up Dividend Payers So a $600,000 Portfolio Pays Something Every Month",
+          "source": "24/7 Wall St.",
+          "date": "Dec 08, 2026",
+          "snippet": "Dividends that land in lumps leave January bare while March overflows, and you end up dipping into savings for the power bill. A five-stock calendar can smooth the gaps, though one holiday-season overlap still leaves a hole."
+        },
         {
           "title": "Coca Cola (KO) Stock Looks Fully Priced On Future Cash Flow",
           "source": "Simply Wall St.",
           "date": "Dec 08, 2026",
           "snippet": "Coca-Cola has quietly turned into one of the market\u2019s steadier long term winners, and that kind of track record naturally raises the question of whether today\u2019s US$96.34 share price is still in line with the cash the business can generate. With sentiment shaped by both headline news and long running brand strength, the real issue for investors is what the stream of future cash flows is worth today. Over the past 5 years, Coca-Cola has delivered a 92.7% total return, which puts real pressure..."
-        },
-        {
-          "title": "Warren Buffett Bought Coca-Cola in 1988 and Never Sold\u2014Here\u2019s What $10,000 Invested Over 25 Years Ago Is Worth Today",
-          "source": "24/7 Wall St.",
-          "date": "Dec 08, 2026",
-          "snippet": "Buffett has held 400 million Coke shares without trimming a single one, yet the stock's best stretch came with a catch that long-term holders rarely mention. A new CEO, a hot 2026 rally, and a rich valuation raise one question about buying now."
         }
       ]
     },
     "MSFT": {
-      "price": 477.13,
-      "change": 18.56,
-      "changePercent": 4.05,
-      "chg": 4.05,
+      "price": 477.55,
+      "change": 18.98,
+      "changePercent": 4.14,
+      "chg": 4.14,
       "history": [
-        451.64,
         449.32,
         450.49,
         447.1,
@@ -430,10 +429,10 @@
         470.58,
         473.55,
         475.68,
-        477.13
+        476.89,
+        477.55
       ],
       "sp": [
-        451.64,
         449.32,
         450.49,
         447.1,
@@ -450,7 +449,8 @@
         470.58,
         473.55,
         475.68,
-        477.13
+        476.89,
+        477.55
       ],
       "sd": [
         0,
@@ -474,64 +474,64 @@
       ],
       "anchorReturn": null,
       "headlines": [
+        {
+          "title": "Pressure building for AI limitations, December Fed Rate decision looms, divergence inside Nvidia",
+          "source": "Yahoo Finance Video",
+          "date": "Dec 08, 2026",
+          "snippet": "Market Hang host, Founder ETFs partner &amp; portfolio manager Michael Monaghan and his panel of experts weigh in on how the memory chip shortage is impacting the auto and tech industries alike. Plus, how AI could save big law firms $150 billion every year across various use cases for productivity gains.Today's panel includes RBC Capital Markets head of derivatives strategy Amy Wu Silverman, Barron's tech news writer Angela Palumbo, Tematica Research chief investment officer Chris Versace, and Yahoo Finance Senior Autos Reporter Pras Subramanian."
+        },
         {
           "title": "The reason data center projects keep government NDAs secret",
           "source": "Yahoo Finance Video",
           "date": "Dec 08, 2026",
           "snippet": "The 8:30 hosts, Julie Hyman, Pras Subramanian, and Jake Conley, discuss Meta  (META) ending its practice of using NDAs for data center contracts. Amazon (AMZN) and Microsoft  (MSFT) are set to follow suit."
-        },
-        {
-          "title": "Microsoft: Government should be able to block 'dangerous' AI models",
-          "source": "Yahoo Finance",
-          "date": "Dec 08, 2026",
-          "snippet": "Microsoft also called for limits on private companies' use of AI tools designed to break encryption."
         }
       ]
     },
     "NVDA": {
-      "price": 130.49,
-      "change": -0.38,
-      "changePercent": -0.29,
-      "chg": -0.29,
+      "price": 130.07,
+      "change": -0.8,
+      "changePercent": -0.61,
+      "chg": -0.61,
       "history": [
-        138.84,
         139.03,
         139.08,
         137.54,
         138.63,
         130.24,
         130.08,
-        130.24,
+        130.23,
         129.73,
         129.25,
         130.02,
-        130.83,
+        130.82,
         131.27,
         129.37,
         130.1,
         130.6,
         131.4,
-        130.49
+        129.87,
+        130.07
       ],
       "sp": [
-        138.84,
         139.03,
         139.08,
         137.54,
         138.63,
         130.24,
         130.08,
-        130.24,
+        130.23,
         129.73,
         129.25,
         130.02,
-        130.83,
+        130.82,
         131.27,
         129.37,
         130.1,
         130.6,
         131.4,
-        130.49
+        129.87,
+        130.07
       ],
       "sd": [
         0,
@@ -556,30 +556,29 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "Nvidia stock wavers after 4-day losing streak as Trump defends company, chip sector attempts rebound",
+          "title": "Justice Department indicts Chinese executive in Nvidia chip smuggling case",
           "source": "Yahoo Finance",
           "date": "Dec 08, 2026",
-          "snippet": "Nvidia stock was on pace to snap a four-day losing streak on Tuesday."
+          "snippet": "The DOJ has unsealed an indictment charging a Chinese executive with facilitating Nvidia chip smuggling to China."
         },
         {
-          "title": "Nvidia's legal headache may only be beginning: Expert",
+          "title": "The next big trade may have nothing to do with AI",
           "source": "Yahoo Finance",
           "date": "Dec 08, 2026",
-          "snippet": "Nvidia is far from out of the woods."
+          "snippet": "Investors are on the hunt for non-tech plays into year-end."
         }
       ]
     },
     "UAL": {
-      "price": 100.85,
-      "change": -1.15,
-      "changePercent": -1.13,
-      "chg": -1.13,
+      "price": 101.04,
+      "change": -0.96,
+      "changePercent": -0.94,
+      "chg": -0.94,
       "history": [
-        108.39,
         108.0,
         107.66,
         107.52,
-        106.99,
+        106.98,
         104.73,
         104.39,
         103.5,
@@ -592,14 +591,14 @@
         100.77,
         101.09,
         100.5,
-        100.85
+        100.93,
+        101.04
       ],
       "sp": [
-        108.39,
         108.0,
         107.66,
         107.52,
-        106.99,
+        106.98,
         104.73,
         104.39,
         103.5,
@@ -612,7 +611,8 @@
         100.77,
         101.09,
         100.5,
-        100.85
+        100.93,
+        101.04
       ],
       "sd": [
         0,
@@ -651,15 +651,14 @@
       ]
     },
     "GOOGL": {
-      "price": 286.04,
-      "change": -1.71,
-      "changePercent": -0.59,
-      "chg": -0.59,
+      "price": 284.61,
+      "change": -3.14,
+      "changePercent": -1.09,
+      "chg": -1.09,
       "history": [
-        287.86,
         284.93,
         286.03,
-        283.71,
+        283.7,
         285.29,
         289.82,
         288.79,
@@ -667,19 +666,19 @@
         289.0,
         288.27,
         287.83,
-        287.76,
+        287.77,
         285.9,
         284.62,
         286.39,
         286.2,
         286.62,
-        286.04
+        285.76,
+        284.61
       ],
       "sp": [
-        287.86,
         284.93,
         286.03,
-        283.71,
+        283.7,
         285.29,
         289.82,
         288.79,
@@ -687,13 +686,14 @@
         289.0,
         288.27,
         287.83,
-        287.76,
+        287.77,
         285.9,
         284.62,
         286.39,
         286.2,
         286.62,
-        286.04
+        285.76,
+        284.61
       ],
       "sd": [
         0,
@@ -718,26 +718,25 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "Alphabet Stocks Rise as Stifel Opens Coverage at Hold With a $300 Target",
-          "source": "GuruFocus.com",
+          "title": "Is the Market Overestimating Bitcoin\u2019s Quantum Risk? Claude AI Answers Anthony Pompliano",
+          "source": "24/7 Wall St.",
           "date": "Dec 08, 2026",
-          "snippet": "Stifel launched on fifteen internet names with nine Holds, calling AI's reshaping of search early rather than resolved."
+          "snippet": "Bitcoin has shed more than 60% from its peak while rumors of an AI cryptography breakthrough rattle traders. Anthony Pompliano says the panic outruns reality, so we asked Claude to test his case against the qubit math, exposed coins, and ETF flows."
         },
         {
-          "title": "Up to 200 platforms face UK under-16 social media ban, unless they remove addictive features",
-          "source": "Reuters",
+          "title": "Google Is \u201cNot Monetizing Those Searches\u201d Like Web Searches, Warns M.G. Siegler. That\u2019s a Problem for Alphabet",
+          "source": "TIKR",
           "date": "Dec 08, 2026",
-          "snippet": "LONDON, Dec 8 (Reuters) - Britain's planned ban on social media access for under-16s could cover as many as 200 platforms, from TikTok to Pinterest, but companies can escape the \u200crestrictions by removing features deemed harmful to children, the government said on Tuesday. The ban, due to come into \u200cforce in May 2027, will target features such as limitless scrolling, addictive algorithms and contact with other users, rather than specify a list of companies \u200baffected."
+          "snippet": "Key TakeawaysGoogle\u2019s Search & other revenue growth slowed to 12% in the third quarter from 19% in the first. M."
         }
       ]
     },
     "CCL": {
-      "price": 28.82,
-      "change": 0.4,
-      "changePercent": 1.41,
-      "chg": 1.41,
+      "price": 29.02,
+      "change": 0.6,
+      "changePercent": 2.11,
+      "chg": 2.11,
       "history": [
-        29.24,
         29.18,
         29.14,
         29.03,
@@ -754,10 +753,10 @@
         28.72,
         28.83,
         28.75,
-        28.82
+        28.87,
+        29.02
       ],
       "sp": [
-        29.24,
         29.18,
         29.14,
         29.03,
@@ -774,7 +773,8 @@
         28.72,
         28.83,
         28.75,
-        28.82
+        28.87,
+        29.02
       ],
       "sd": [
         0,
@@ -818,7 +818,6 @@
       "changePercent": 1.53,
       "chg": 1.53,
       "history": [
-        1.49,
         1.6,
         1.52,
         1.46,
@@ -835,10 +834,10 @@
         1.31,
         1.35,
         1.34,
+        1.32,
         1.33
       ],
       "sp": [
-        1.49,
         1.6,
         1.52,
         1.46,
@@ -855,6 +854,7 @@
         1.31,
         1.35,
         1.34,
+        1.32,
         1.33
       ],
       "sd": [
