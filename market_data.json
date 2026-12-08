@@ -1,14 +1,13 @@
 {
-  "updatedAt": "2026-12-08T17:51:00.929439+00:00",
-  "updated": "2026-12-08T17:51:00.929447+00:00",
+  "updatedAt": "2026-12-08T18:52:39.625800+00:00",
+  "updated": "2026-12-08T18:52:39.625808+00:00",
   "quotes": {
     "AAPL": {
-      "price": 352.5,
-      "change": 3.04,
-      "changePercent": 0.87,
-      "chg": 0.87,
+      "price": 352.35,
+      "change": 2.89,
+      "changePercent": 0.83,
+      "chg": 0.83,
       "history": [
-        347.57,
         347.47,
         347.87,
         346.28,
@@ -25,10 +24,10 @@
         352.33,
         350.35,
         351.92,
-        352.5
+        352.16,
+        352.35
       ],
       "sp": [
-        347.57,
         347.47,
         347.87,
         346.28,
@@ -45,7 +44,8 @@
         352.33,
         350.35,
         351.92,
-        352.5
+        352.16,
+        352.35
       ],
       "sd": [
         0,
@@ -69,27 +69,26 @@
       ],
       "anchorReturn": null,
       "headlines": [
+        {
+          "title": "The chip shortage is also putting a squeeze on autos, not just tech",
+          "source": "Yahoo Finance Video",
+          "date": "Dec 08, 2026",
+          "snippet": "Michael Monaghan and his expert panel weigh in on how the memory chip shortage is impacting the auto and tech industries alike.\n\nToday's Market Hang panel consists of Yahoo Finance's Pras Subramanian, Barron's tech news writer Angela Palumbo, Tematica Research CIO Chris Versace, and RBC Capital Markets head of derivatives strategy Amy Wu Silverman.\n\n"
+        },
         {
           "title": "Why Meta stock is beating Apple, Amazon, and Google as investors rethink the AI trade",
           "source": "Yahoo Finance",
           "date": "Dec 08, 2026",
           "snippet": "Meta shares continue to outperform."
-        },
-        {
-          "title": "Apple Stock Holds Tight In Buy Zone During Holiday Shopping Season",
-          "source": "Investor's Business Daily",
-          "date": "Dec 08, 2026",
-          "snippet": "Apple stock is trading just below its all-time high as analysts expect the consumer electronics giant to deliver robust holiday sales."
         }
       ]
     },
     "CSCO": {
-      "price": 118.93,
-      "change": 8.29,
-      "changePercent": 7.49,
-      "chg": 7.49,
+      "price": 117.44,
+      "change": 6.8,
+      "changePercent": 6.15,
+      "chg": 6.15,
       "history": [
-        108.88,
         109.32,
         109.17,
         108.44,
@@ -106,10 +105,10 @@
         114.65,
         117.72,
         118.13,
-        118.93
+        118.22,
+        117.44
       ],
       "sp": [
-        108.88,
         109.32,
         109.17,
         108.44,
@@ -126,7 +125,8 @@
         114.65,
         117.72,
         118.13,
-        118.93
+        118.22,
+        117.44
       ],
       "sd": [
         0,
@@ -151,26 +151,25 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "Stock Market Midday, Dec. 8: Tesla Extends 10% Rout as Nasdaq Struggles Ahead of Fed Decision",
-          "source": "Motley Fool",
+          "title": "Dow Jones Networking Giant Cisco Systems, CrowdStrike Near Buy Points",
+          "source": "Investor's Business Daily",
           "date": "Dec 08, 2026",
-          "snippet": "Tesla extended its steep sell-off Tuesday as Wall Street struggled to regain momentum ahead of the Federal Reserve's closely watched interest rate decision."
+          "snippet": "Dow Jones networking giant Cisco Systems, along with CrowdStrike stock, Lionsgate and Toast, are among the stocks to watch."
         },
         {
-          "title": "40+ organizations partner with IWBI to improve IAQ testing",
-          "source": "Facilities Dive",
+          "title": "Okta Soars 11% as SailPoint Results Show Identity Security Is \u201cA Key Pillar of AI Security\u201d",
+          "source": "TIKR",
           "date": "Dec 08, 2026",
-          "snippet": "The International WELL Building Institute says the technology integration partnership will help organizations better understand indoor conditions and the full economic value of healthy building investments."
+          "snippet": "Key TakeawaysOkta jumped 11% today after its closest identity-security rival reported more than $120 million of recurring revenue from AI products. That\u2019s proof companies are paying to secure AI agents, good news for Okta, though its own AI agent products are still early."
         }
       ]
     },
     "COF": {
-      "price": 174.49,
-      "change": -3.25,
-      "changePercent": -1.83,
-      "chg": -1.83,
+      "price": 175.02,
+      "change": -2.72,
+      "changePercent": -1.53,
+      "chg": -1.53,
       "history": [
-        178.29,
         178.41,
         177.95,
         176.96,
@@ -187,10 +186,10 @@
         176.13,
         174.27,
         174.37,
-        174.49
+        175.25,
+        175.02
       ],
       "sp": [
-        178.29,
         178.41,
         177.95,
         176.96,
@@ -207,7 +206,8 @@
         176.13,
         174.27,
         174.37,
-        174.49
+        175.25,
+        175.02
       ],
       "sd": [
         0,
@@ -246,12 +246,11 @@
       ]
     },
     "SCHD": {
-      "price": 35.55,
-      "change": 0.08,
-      "changePercent": 0.23,
-      "chg": 0.23,
+      "price": 35.59,
+      "change": 0.12,
+      "changePercent": 0.34,
+      "chg": 0.34,
       "history": [
-        35.97,
         35.83,
         35.83,
         35.76,
@@ -268,10 +267,10 @@
         35.57,
         35.53,
         35.56,
-        35.55
+        35.6,
+        35.59
       ],
       "sp": [
-        35.97,
         35.83,
         35.83,
         35.76,
@@ -288,7 +287,8 @@
         35.57,
         35.53,
         35.56,
-        35.55
+        35.6,
+        35.59
       ],
       "sd": [
         0,
@@ -327,12 +327,11 @@
       ]
     },
     "KO": {
-      "price": 96.18,
-      "change": -0.16,
-      "changePercent": -0.17,
-      "chg": -0.17,
+      "price": 96.42,
+      "change": 0.08,
+      "changePercent": 0.08,
+      "chg": 0.08,
       "history": [
-        95.92,
         95.23,
         95.29,
         95.15,
@@ -349,10 +348,10 @@
         96.35,
         96.5,
         96.32,
-        96.18
+        96.43,
+        96.42
       ],
       "sp": [
-        95.92,
         95.23,
         95.29,
         95.15,
@@ -369,7 +368,8 @@
         96.35,
         96.5,
         96.32,
-        96.18
+        96.43,
+        96.42
       ],
       "sd": [
         0,
@@ -394,26 +394,25 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "Can BRK.B's Equity Portfolio Deliver Returns Amid Market Volatility?",
-          "source": "Zacks",
-          "date": "Dec 08, 2026",
-          "snippet": "Can BRK.B's $352.3 billion cash cushion unlock opportunities amid market volatility, high valuations and a concentrated equity portfolio?"
-        },
-        {
-          "title": "Pepsi-Cola Went Bankrupt in 1923 and Again in 1931. Its New Owner Offered the Company to Coca-Cola, Which Passed. Today PepsiCo Is Worth About $190 Billion, Has Raised Its Dividend 54 Years in a Row and Yields Nearly Twice What Coke Pays",
+          "title": "Warren Buffett Bought Coca-Cola in 1988 and Never Sold\u2014Here\u2019s What $10,000 Invested Over 25 Years Ago Is Worth Today",
           "source": "24/7 Wall St.",
           "date": "Dec 08, 2026",
-          "snippet": "Pepsi-Cola went bankrupt in 1923 and 1931, and Coca-Cola turned down a chance to own it. Today PepsiCo has raised its dividend 54 years in a row and yields 4.3%, nearly twice Coke's 2.2%. Here is what $100,000 pays in each."
+          "snippet": "Buffett has held 400 million Coke shares without trimming a single one, yet the stock's best stretch came with a catch that long-term holders rarely mention. A new CEO, a hot 2026 rally, and a rich valuation raise one question about buying now."
+        },
+        {
+          "title": "Multiple Straight Quarters of Share Gains. Is Coca-Cola (KO) the Ultimate 2027 Hold?",
+          "source": "Insider Monkey",
+          "date": "Dec 08, 2026",
+          "snippet": "We recently published our list of the 10 Best Stocks to Buy and Hold For 2027, and The Coca-Cola Company (NYSE:KO) came in at No. 9. The last few months of 2026 were a reminder that markets do not move in a straight line. Crowded AI infrastructure stocks pulled back sharply in October and November, [\u2026]"
         }
       ]
     },
     "MSFT": {
-      "price": 473.13,
-      "change": 14.56,
+      "price": 473.16,
+      "change": 14.59,
       "changePercent": 3.18,
       "chg": 3.18,
       "history": [
-        452.43,
         452.92,
         451.64,
         449.32,
@@ -430,10 +429,10 @@
         468.65,
         467.92,
         470.58,
-        473.13
+        473.55,
+        473.16
       ],
       "sp": [
-        452.43,
         452.92,
         451.64,
         449.32,
@@ -450,7 +449,8 @@
         468.65,
         467.92,
         470.58,
-        473.13
+        473.55,
+        473.16
       ],
       "sd": [
         0,
@@ -489,12 +489,11 @@
       ]
     },
     "NVDA": {
-      "price": 130.86,
-      "change": -0.01,
-      "changePercent": -0.01,
-      "chg": -0.01,
+      "price": 131.07,
+      "change": 0.2,
+      "changePercent": 0.15,
+      "chg": 0.15,
       "history": [
-        137.51,
         138.45,
         138.84,
         139.03,
@@ -503,18 +502,18 @@
         138.63,
         130.24,
         130.08,
-        130.24,
+        130.23,
         129.73,
         129.25,
         130.02,
-        130.83,
+        130.82,
         131.27,
         129.37,
         130.1,
-        130.86
+        130.6,
+        131.07
       ],
       "sp": [
-        137.51,
         138.45,
         138.84,
         139.03,
@@ -523,15 +522,16 @@
         138.63,
         130.24,
         130.08,
-        130.24,
+        130.23,
         129.73,
         129.25,
         130.02,
-        130.83,
+        130.82,
         131.27,
         129.37,
         130.1,
-        130.86
+        130.6,
+        131.07
       ],
       "sd": [
         0,
@@ -556,32 +556,31 @@
       "anchorReturn": null,
       "headlines": [
         {
+          "title": "Does Jensen Huang face a higher standard?",
+          "source": "Yahoo Finance Video",
+          "date": "Dec 08, 2026",
+          "snippet": "Michael Monaghan and his expert panel weigh in on Nvidia (NVDA) CEO Jensen Huang, debating the standards he's being held to and what accountability should look like for one of Big Tech's most influential leaders.Today's Market Hang panel consists of Yahoo Finance's Pras Subramanian, Barron's tech news writer Angela Palumbo, Tematica Research CIO Chris Versace, and RBC Capital Markets head of derivatives strategy Amy Wu Silverman."
+        },
+        {
           "title": "Justice Department indicts Chinese executive in Nvidia chip smuggling case",
           "source": "Yahoo Finance",
           "date": "Dec 08, 2026",
           "snippet": "The DOJ has unsealed an indictment charging a Chinese executive with facilitating Nvidia chip smuggling to China."
-        },
-        {
-          "title": "Nvidia needs to make its valuation look cheap again: 3 charts to watch",
-          "source": "Yahoo Finance Video",
-          "date": "Dec 08, 2026",
-          "snippet": "Yahoo Finance Executive Editor Brian Sozzi focuses on Nvidia's (NVDA) stock valuation as investors continue to weigh the stock price amid CEO Jensen Huang's return and continued turmoil."
         }
       ]
     },
     "UAL": {
-      "price": 100.91,
-      "change": -1.09,
-      "changePercent": -1.07,
-      "chg": -1.07,
+      "price": 101.0,
+      "change": -1.0,
+      "changePercent": -0.98,
+      "chg": -0.98,
       "history": [
-        108.33,
         108.15,
         108.39,
         108.0,
         107.66,
         107.52,
-        106.99,
+        106.98,
         104.73,
         104.39,
         103.5,
@@ -592,16 +591,16 @@
         100.91,
         99.86,
         100.77,
-        100.91
+        101.09,
+        101.0
       ],
       "sp": [
-        108.33,
         108.15,
         108.39,
         108.0,
         107.66,
         107.52,
-        106.99,
+        106.98,
         104.73,
         104.39,
         103.5,
@@ -612,7 +611,8 @@
         100.91,
         99.86,
         100.77,
-        100.91
+        101.09,
+        101.0
       ],
       "sd": [
         0,
@@ -651,17 +651,16 @@
       ]
     },
     "GOOGL": {
-      "price": 287.17,
-      "change": -0.58,
-      "changePercent": -0.2,
-      "chg": -0.2,
+      "price": 286.41,
+      "change": -1.34,
+      "changePercent": -0.47,
+      "chg": -0.47,
       "history": [
-        286.54,
         287.58,
         287.86,
         284.93,
         286.03,
-        283.71,
+        283.7,
         285.29,
         289.82,
         288.79,
@@ -669,19 +668,19 @@
         289.0,
         288.27,
         287.83,
-        287.76,
+        287.77,
         285.9,
         284.62,
         286.39,
-        287.17
+        286.2,
+        286.41
       ],
       "sp": [
-        286.54,
         287.58,
         287.86,
         284.93,
         286.03,
-        283.71,
+        283.7,
         285.29,
         289.82,
         288.79,
@@ -689,11 +688,12 @@
         289.0,
         288.27,
         287.83,
-        287.76,
+        287.77,
         285.9,
         284.62,
         286.39,
-        287.17
+        286.2,
+        286.41
       ],
       "sd": [
         0,
@@ -718,26 +718,25 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "Musk Says Starlink Will Give Cybercab Riders \u201cSuper High Bandwidth WiFi.\u201d The Merger Is Dead, but the Tie-Up Isn\u2019t",
-          "source": "TIKR",
+          "title": "Google Cloud Doubled, the Stock Fell. Is Alphabet (GOOGL) a 2027 Buy-and-Hold?",
+          "source": "Insider Monkey",
           "date": "Dec 08, 2026",
-          "snippet": "Key TakeawaysTesla and SpaceX ended their merger talks on Monday after failing to agree on terms, including valuation. Elon Musk said Starlink will give Cybercab riders high-bandwidth Wi-Fi, a perk for the Austin riders Uber and Alphabet\u2019s Waymo also compete for."
+          "snippet": "Alphabet Inc. (NASDAQ:GOOGL) holds the 8th spot on our list of the 10 Best Stocks to Buy and Hold For 2027. The last few months of 2026 were a reminder that markets do not move in a straight line. Crowded AI infrastructure stocks pulled back sharply in October and November, the S&P 500 slipped from [\u2026]"
         },
         {
-          "title": "The $7,000 Investment Plan: 3 Stocks With Potential to Double by 2030",
+          "title": "Cantor Eyes $600 for Broadcom\u2014Here\u2019s the Hidden Catalyst Behind That Bold Target",
           "source": "24/7 Wall St.",
           "date": "Dec 08, 2026",
-          "snippet": "Three AI giants, one $7,000 stake in each, and a model that says only some of them clear the double-your-money bar. Which stock falls just short, and what could drag every position toward the bear case?"
+          "snippet": "Broadcom stock is sliding while one Wall Street analyst sticks to a target nearly double today's price. A single customer ramping up in 2027 could explain why, and the math behind it might surprise skeptics."
         }
       ]
     },
     "CCL": {
-      "price": 28.7,
-      "change": 0.28,
-      "changePercent": 0.99,
-      "chg": 0.99,
+      "price": 28.83,
+      "change": 0.41,
+      "changePercent": 1.44,
+      "chg": 1.44,
       "history": [
-        29.26,
         29.2,
         29.24,
         29.18,
@@ -754,10 +753,10 @@
         28.78,
         28.66,
         28.72,
-        28.7
+        28.83,
+        28.83
       ],
       "sp": [
-        29.26,
         29.2,
         29.24,
         29.18,
@@ -774,7 +773,8 @@
         28.78,
         28.66,
         28.72,
-        28.7
+        28.83,
+        28.83
       ],
       "sd": [
         0,
@@ -813,13 +813,11 @@
       ]
     },
     "SCLX": {
-      "price": 1.31,
-      "change": 0.0,
-      "changePercent": 0.0,
-      "chg": 0.0,
+      "price": 1.37,
+      "change": 0.06,
+      "changePercent": 4.58,
+      "chg": 4.58,
       "history": [
-        1.54,
-        1.51,
         1.5,
         1.49,
         1.6,
@@ -835,11 +833,11 @@
         1.32,
         1.31,
         1.3,
-        1.31
+        1.31,
+        1.35,
+        1.37
       ],
       "sp": [
-        1.54,
-        1.51,
         1.5,
         1.49,
         1.6,
@@ -855,7 +853,9 @@
         1.32,
         1.31,
         1.3,
-        1.31
+        1.31,
+        1.35,
+        1.37
       ],
       "sd": [
         0,
