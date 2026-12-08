@@ -1,15 +1,13 @@
 {
-  "updatedAt": "2026-12-08T15:25:16.590654+00:00",
-  "updated": "2026-12-08T15:25:16.590662+00:00",
+  "updatedAt": "2026-12-08T16:41:36.934787+00:00",
+  "updated": "2026-12-08T16:41:36.934796+00:00",
   "quotes": {
     "AAPL": {
-      "price": 352.79,
-      "change": 3.33,
-      "changePercent": 0.95,
-      "chg": 0.95,
+      "price": 350.47,
+      "change": 1.01,
+      "changePercent": 0.29,
+      "chg": 0.29,
       "history": [
-        346.15,
-        345.98,
         346.77,
         347.57,
         347.47,
@@ -25,11 +23,11 @@
         348.04,
         348.27,
         349.46,
-        352.79
+        352.33,
+        350.35,
+        350.47
       ],
       "sp": [
-        346.15,
-        345.98,
         346.77,
         347.57,
         347.47,
@@ -45,7 +43,9 @@
         348.04,
         348.27,
         349.46,
-        352.79
+        352.33,
+        350.35,
+        350.47
       ],
       "sd": [
         0,
@@ -76,21 +76,19 @@
           "snippet": "Meta shares continue to outperform."
         },
         {
-          "title": "A Historically Bad Month For Nvidia. It Was The Most Bought Stock.",
-          "source": "Investor's Business Daily",
+          "title": "Goldman Sachs vs. JPMorgan Chase: Which Financial Stock Is a Better Buy for 2027?",
+          "source": "Motley Fool",
           "date": "Dec 08, 2026",
-          "snippet": "Investors dumped the largest technology stocks in November, Schwab data showed. But they \"bought the dip\" in one big loser."
+          "snippet": "Goldman's institutional focus and JPMorgan's sprawling consumer footprint pull in opposite directions, and their valuation gap may tip the scales."
         }
       ]
     },
     "CSCO": {
-      "price": 114.62,
-      "change": 3.98,
-      "changePercent": 3.6,
-      "chg": 3.6,
+      "price": 118.81,
+      "change": 8.17,
+      "changePercent": 7.38,
+      "chg": 7.38,
       "history": [
-        109.92,
-        109.88,
         109.08,
         108.88,
         109.32,
@@ -106,11 +104,11 @@
         110.81,
         110.64,
         110.67,
-        114.62
+        114.65,
+        117.72,
+        118.81
       ],
       "sp": [
-        109.92,
-        109.88,
         109.08,
         108.88,
         109.32,
@@ -126,7 +124,9 @@
         110.81,
         110.64,
         110.67,
-        114.62
+        114.65,
+        117.72,
+        118.81
       ],
       "sd": [
         0,
@@ -150,28 +150,26 @@
       ],
       "anchorReturn": null,
       "headlines": [
+        {
+          "title": "SailPoint Soars 12% as AI-Driven ARR Tops $120 Million: CEO Calls Non-Human Identity Security \u201cNon-Negotiable\u201d",
+          "source": "TIKR",
+          "date": "Dec 08, 2026",
+          "snippet": "Key TakeawaysSailPoint shares jumped 12% today as its AI-driven ARR topped $120 million, beating its $100 million year-end target a quarter early. Fortinet, Cloudflare and Cisco rose too, as cybersecurity stocks bounced back from Monday\u2019s selloff."
+        },
         {
           "title": "What Could Still Lift Cisco Stock?",
           "source": "Trefis",
           "date": "Dec 08, 2026",
           "snippet": "For questions about this article or underlying research, email help@trefis.com."
-        },
-        {
-          "title": "Cisco\u2019s President Says AI Can Liberate \u2018Legacy\u2019 Companies",
-          "source": "The Wall Street Journal",
-          "date": "Dec 08, 2026",
-          "snippet": "Plus, highlights from the WSJ CEO Council Summit"
         }
       ]
     },
     "COF": {
-      "price": 176.51,
-      "change": -1.23,
-      "changePercent": -0.69,
-      "chg": -0.69,
+      "price": 173.88,
+      "change": -3.86,
+      "changePercent": -2.17,
+      "chg": -2.17,
       "history": [
-        179.65,
-        178.96,
         179.49,
         178.29,
         178.41,
@@ -187,11 +185,11 @@
         177.03,
         177.29,
         177.74,
-        176.51
+        176.13,
+        174.29,
+        173.88
       ],
       "sp": [
-        179.65,
-        178.96,
         179.49,
         178.29,
         178.41,
@@ -207,7 +205,9 @@
         177.03,
         177.29,
         177.74,
-        176.51
+        176.13,
+        174.29,
+        173.88
       ],
       "sd": [
         0,
@@ -231,28 +231,26 @@
       ],
       "anchorReturn": null,
       "headlines": [
+        {
+          "title": "JPMorgan Explores AI Shopping: Can it Fuel Growth in Card Revenues?",
+          "source": "Zacks",
+          "date": "Dec 08, 2026",
+          "snippet": "JPM explores AI-powered shopping integrations to capture more digital spending and boost card revenues, though fraud and liability risks persist."
+        },
         {
           "title": "Mastercard (MA) Is Working To Keep A Major Credit Card Partner",
           "source": "Simply Wall St.",
           "date": "Dec 08, 2026",
           "snippet": "Mastercard (NYSE:MA) is working to keep Capital One\u2019s credit card business as Capital One tests moving onto the Discover network. Capital One has already shifted its debit card portfolio from Mastercard to Discover following its acquisition of Discover Financial Services. The current testing phase focuses on Capital One\u2019s credit card transactions and how they would be processed on Discover\u2019s infrastructure. The potential move of Capital One\u2019s credit card portfolio to Discover is just one..."
-        },
-        {
-          "title": "Mastercard Is Near Its High. TD Cowen Sees Another 16% and Names It a Best Idea for 2027",
-          "source": "TIKR",
-          "date": "Dec 08, 2026",
-          "snippet": "Key TakeawaysTD Cowen kept its Buy rating on Mastercard, raised its target to $781 from $726 and named it a best idea for 2027. The new target is 16% above Monday\u2019s close."
         }
       ]
     },
     "SCHD": {
-      "price": 35.58,
-      "change": 0.11,
-      "changePercent": 0.31,
-      "chg": 0.31,
+      "price": 35.51,
+      "change": 0.04,
+      "changePercent": 0.11,
+      "chg": 0.11,
       "history": [
-        35.51,
-        35.5,
         35.58,
         35.97,
         35.83,
@@ -268,11 +266,11 @@
         35.5,
         35.47,
         35.47,
-        35.58
+        35.57,
+        35.53,
+        35.51
       ],
       "sp": [
-        35.51,
-        35.5,
         35.58,
         35.97,
         35.83,
@@ -288,7 +286,9 @@
         35.5,
         35.47,
         35.47,
-        35.58
+        35.57,
+        35.53,
+        35.51
       ],
       "sd": [
         0,
@@ -312,28 +312,26 @@
       ],
       "anchorReturn": null,
       "headlines": [
+        {
+          "title": "Has SCHD Run Too Far After Its Big Year?",
+          "source": "Trefis",
+          "date": "Dec 08, 2026",
+          "snippet": "The Schwab US Dividend Equity ETF (SCHD), a fund of US companies with long dividend records, is up about 32% over the past 12 months, counting dividends. An S&P 500 fund, which holds about 500 large US companies, gained about 6%. The fund's price rose far faster than its dividends did, yet over three and five years it has only drawn level with the S&P 500 fund. The bigger change for owners is how much of their savings it now fills."
+        },
         {
           "title": "The Dividend Aristocrats Demand 25 Straight Years of Raises. SCHD Charges 0.06% and Returned 66.74% Over Five Years to the Aristocrats\u2019 45.1%",
           "source": "24/7 Wall St.",
           "date": "Dec 08, 2026",
           "snippet": "Every NOBL holding has raised its dividend for 25 straight years, yet that rare discipline may not be what retirees actually need. A cheaper rival with a looser screen raises a pointed question about what the streak really buys."
-        },
-        {
-          "title": "SCHD Yields 2.95%, but Its Payout Grew Just 2% Over the Past Year",
-          "source": "Motley Fool",
-          "date": "Dec 08, 2026",
-          "snippet": "How much income this popular dividend ETF pays a decade from now depends far more on its raises than on today's yield."
         }
       ]
     },
     "KO": {
-      "price": 96.42,
-      "change": 0.08,
-      "changePercent": 0.08,
-      "chg": 0.08,
+      "price": 96.46,
+      "change": 0.12,
+      "changePercent": 0.12,
+      "chg": 0.12,
       "history": [
-        94.95,
-        94.85,
         94.82,
         95.92,
         95.23,
@@ -349,11 +347,11 @@
         96.38,
         96.29,
         96.35,
-        96.42
+        96.35,
+        96.5,
+        96.46
       ],
       "sp": [
-        94.95,
-        94.85,
         94.82,
         95.92,
         95.23,
@@ -369,7 +367,9 @@
         96.38,
         96.29,
         96.35,
-        96.42
+        96.35,
+        96.5,
+        96.46
       ],
       "sd": [
         0,
@@ -394,27 +394,25 @@
       "anchorReturn": null,
       "headlines": [
         {
+          "title": "Can BRK.B's Equity Portfolio Deliver Returns Amid Market Volatility?",
+          "source": "Zacks",
+          "date": "Dec 08, 2026",
+          "snippet": "Can BRK.B's $352.3 billion cash cushion unlock opportunities amid market volatility, high valuations and a concentrated equity portfolio?"
+        },
+        {
           "title": "Pepsi-Cola Went Bankrupt in 1923 and Again in 1931. Its New Owner Offered the Company to Coca-Cola, Which Passed. Today PepsiCo Is Worth About $190 Billion, Has Raised Its Dividend 54 Years in a Row and Yields Nearly Twice What Coke Pays",
           "source": "24/7 Wall St.",
           "date": "Dec 08, 2026",
           "snippet": "Pepsi-Cola went bankrupt in 1923 and 1931, and Coca-Cola turned down a chance to own it. Today PepsiCo has raised its dividend 54 years in a row and yields 4.3%, nearly twice Coke's 2.2%. Here is what $100,000 pays in each."
-        },
-        {
-          "title": "5 Dividend Kings to Buy in December for Lifelong Income",
-          "source": "24/7 Wall St.",
-          "date": "Dec 08, 2026",
-          "snippet": "McDonald's just crossed a line only a tiny club of companies ever reach, yet one rival on this list offers a bigger yield and a thinner safety cushion. Which of five payout machines belongs in a retirement portfolio this month?"
         }
       ]
     },
     "MSFT": {
-      "price": 469.45,
-      "change": 10.88,
-      "changePercent": 2.37,
-      "chg": 2.37,
+      "price": 468.5,
+      "change": 9.93,
+      "changePercent": 2.17,
+      "chg": 2.17,
       "history": [
-        466.98,
-        467.1,
         467.14,
         452.43,
         452.92,
@@ -430,11 +428,11 @@
         452.08,
         455.45,
         458.72,
-        469.45
+        468.65,
+        467.92,
+        468.5
       ],
       "sp": [
-        466.98,
-        467.1,
         467.14,
         452.43,
         452.92,
@@ -450,7 +448,9 @@
         452.08,
         455.45,
         458.72,
-        469.45
+        468.65,
+        467.92,
+        468.5
       ],
       "sd": [
         0,
@@ -489,13 +489,11 @@
       ]
     },
     "NVDA": {
-      "price": 131.82,
-      "change": 0.95,
-      "changePercent": 0.73,
-      "chg": 0.73,
+      "price": 129.4,
+      "change": -1.47,
+      "changePercent": -1.12,
+      "chg": -1.12,
       "history": [
-        149.25,
-        149.7,
         150.47,
         137.51,
         138.45,
@@ -511,11 +509,11 @@
         129.25,
         130.02,
         130.82,
-        131.82
+        131.27,
+        129.37,
+        129.4
       ],
       "sp": [
-        149.25,
-        149.7,
         150.47,
         137.51,
         138.45,
@@ -531,7 +529,9 @@
         129.25,
         130.02,
         130.82,
-        131.82
+        131.27,
+        129.37,
+        129.4
       ],
       "sd": [
         0,
@@ -556,27 +556,25 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "Nvidia stock poised to snap 4-day losing streak as Trump defends company, chip sector stabilizes",
+          "title": "US intelligence is investigating whether Megaspeed is a Chinese government front",
+          "source": "Yahoo Finance",
+          "date": "Dec 08, 2026",
+          "snippet": "US intelligence is looking into whether Megaspeed was set up as a front by China's spy agency."
+        },
+        {
+          "title": "Nvidia stock wavers after 4-day losing streak as Trump defends company, chip sector attempts rebound",
           "source": "Yahoo Finance",
           "date": "Dec 08, 2026",
           "snippet": "Nvidia stock was on pace to snap a four-day losing streak on Tuesday."
-        },
-        {
-          "title": "The Federal Reserve could be the stock market's next big problem",
-          "source": "Yahoo Finance",
-          "date": "Dec 08, 2026",
-          "snippet": "Welcome back to the Fed market risk."
         }
       ]
     },
     "UAL": {
-      "price": 101.17,
-      "change": -0.83,
-      "changePercent": -0.81,
-      "chg": -0.81,
+      "price": 100.07,
+      "change": -1.93,
+      "changePercent": -1.89,
+      "chg": -1.89,
       "history": [
-        108.53,
-        108.74,
         108.92,
         108.33,
         108.15,
@@ -592,11 +590,11 @@
         103.02,
         102.17,
         101.99,
-        101.17
+        100.91,
+        99.86,
+        100.07
       ],
       "sp": [
-        108.53,
-        108.74,
         108.92,
         108.33,
         108.15,
@@ -612,7 +610,9 @@
         103.02,
         102.17,
         101.99,
-        101.17
+        100.91,
+        99.86,
+        100.07
       ],
       "sd": [
         0,
@@ -651,13 +651,11 @@
       ]
     },
     "GOOGL": {
-      "price": 286.64,
-      "change": -1.11,
-      "changePercent": -0.39,
-      "chg": -0.39,
+      "price": 284.93,
+      "change": -2.82,
+      "changePercent": -0.98,
+      "chg": -0.98,
       "history": [
-        290.62,
-        291.08,
         291.62,
         286.54,
         287.58,
@@ -673,11 +671,11 @@
         288.27,
         287.83,
         287.77,
-        286.64
+        285.9,
+        284.62,
+        284.93
       ],
       "sp": [
-        290.62,
-        291.08,
         291.62,
         286.54,
         287.58,
@@ -693,7 +691,9 @@
         288.27,
         287.83,
         287.77,
-        286.64
+        285.9,
+        284.62,
+        284.93
       ],
       "sd": [
         0,
@@ -718,27 +718,25 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "Meta ends NDA requirements for data centers",
+          "title": "Why OpenAI could rebound after GPT-6.2",
           "source": "Yahoo Finance Video",
           "date": "Dec 08, 2026",
-          "snippet": "Meta Platforms (META) is ending its policy requiring government officials to sign non-disclosure agreements.\n\nThe 8:30 Hosts Jake Conley, Julie Hyman, and Pras Subramanian discuss this news and how it relates to the latest data center opposition represented in the 2026 midterm elections."
+          "snippet": "In the Loop, Host Ejaaz Ahamadeen takes a look at the speed at which the competitive landscape can shift in the AI race. Using Google's (GOOG, GOOGL) resurgence as an example, Ahamadeen argues that OpenAI (OPAI.PVT) could stage a similar comeback following the release of ChatGPT 6.2."
         },
         {
-          "title": "TeraWulf Sinks 14% in a Week as AI Selloff Meets a $5 Billion Bond Plan. Its Lease Is \u201cBackstopped by Google\u201d",
+          "title": "Sergey Brin\u2019s Alphabet Stake Has Lost $83 Billion Since May. Alphabet\u2019s Proxy Counts Only About Half of It",
           "source": "TIKR",
           "date": "Dec 08, 2026",
-          "snippet": "Key TakeawaysTeraWulf fell 11% in a week after a $5 billion bond plan for Anthropic\u2019s Kentucky campus landed in an AI infrastructure selloff that also hit Cipher Digital. Google backs Anthropic\u2019s rent until Anthropic earns a strong investment-grade rating, which should lower TeraWulf\u2019s borrowing costs."
+          "snippet": "Key TakeawaysSergey Brin\u2019s Alphabet shares were worth $205. 26 billion at the Dec."
         }
       ]
     },
     "CCL": {
-      "price": 28.8,
-      "change": 0.38,
-      "changePercent": 1.34,
-      "chg": 1.34,
+      "price": 28.59,
+      "change": 0.17,
+      "changePercent": 0.6,
+      "chg": 0.6,
       "history": [
-        29.39,
-        29.44,
         29.39,
         29.26,
         29.2,
@@ -754,12 +752,12 @@
         28.32,
         28.35,
         28.43,
-        28.8
+        28.78,
+        28.66,
+        28.59
       ],
       "sp": [
         29.39,
-        29.44,
-        29.39,
         29.26,
         29.2,
         29.24,
@@ -774,7 +772,9 @@
         28.32,
         28.35,
         28.43,
-        28.8
+        28.78,
+        28.66,
+        28.59
       ],
       "sd": [
         0,
@@ -813,12 +813,11 @@
       ]
     },
     "SCLX": {
-      "price": 1.3,
-      "change": -0.01,
-      "changePercent": -0.76,
-      "chg": -0.76,
+      "price": 1.31,
+      "change": 0.0,
+      "changePercent": 0.0,
+      "chg": 0.0,
       "history": [
-        1.52,
         1.54,
         1.51,
         1.5,
@@ -835,10 +834,10 @@
         1.32,
         1.32,
         1.31,
-        1.3
+        1.3,
+        1.31
       ],
       "sp": [
-        1.52,
         1.54,
         1.51,
         1.5,
@@ -855,7 +854,8 @@
         1.32,
         1.32,
         1.31,
-        1.3
+        1.3,
+        1.31
       ],
       "sd": [
         0,
