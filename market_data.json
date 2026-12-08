@@ -1,14 +1,13 @@
 {
-  "updatedAt": "2026-12-08T14:12:43.405069+00:00",
-  "updated": "2026-12-08T14:12:43.405080+00:00",
+  "updatedAt": "2026-12-08T15:25:16.590654+00:00",
+  "updated": "2026-12-08T15:25:16.590662+00:00",
   "quotes": {
     "AAPL": {
-      "price": 349.46,
-      "change": 3.59,
-      "changePercent": 1.04,
-      "chg": 1.04,
+      "price": 352.79,
+      "change": 3.33,
+      "changePercent": 0.95,
+      "chg": 0.95,
       "history": [
-        345.84,
         346.15,
         345.98,
         346.77,
@@ -25,10 +24,10 @@
         347.49,
         348.04,
         348.27,
-        349.46
+        349.46,
+        352.79
       ],
       "sp": [
-        345.84,
         346.15,
         345.98,
         346.77,
@@ -45,7 +44,8 @@
         347.49,
         348.04,
         348.27,
-        349.46
+        349.46,
+        352.79
       ],
       "sd": [
         0,
@@ -76,22 +76,21 @@
           "snippet": "Meta shares continue to outperform."
         },
         {
-          "title": "Qualcomm Stock Could Gain 25% as AI Demand Expands",
-          "source": "24/7 Wall St.",
+          "title": "A Historically Bad Month For Nvidia. It Was The Most Bought Stock.",
+          "source": "Investor's Business Daily",
           "date": "Dec 08, 2026",
-          "snippet": "Qualcomm is landing Amazon as a data center customer and posting record automotive sales, yet its shares keep sliding. What would it take for Wall Street to finally notice, and how fast could the stock move once it does?"
+          "snippet": "Investors dumped the largest technology stocks in November, Schwab data showed. But they \"bought the dip\" in one big loser."
         }
       ]
     },
     "CSCO": {
-      "price": 110.67,
-      "change": 1.21,
-      "changePercent": 1.11,
-      "chg": 1.11,
+      "price": 114.62,
+      "change": 3.98,
+      "changePercent": 3.6,
+      "chg": 3.6,
       "history": [
-        110.04,
         109.92,
-        109.89,
+        109.88,
         109.08,
         108.88,
         109.32,
@@ -106,12 +105,12 @@
         111.85,
         110.81,
         110.64,
-        110.67
+        110.67,
+        114.62
       ],
       "sp": [
-        110.04,
         109.92,
-        109.89,
+        109.88,
         109.08,
         108.88,
         109.32,
@@ -126,7 +125,8 @@
         111.85,
         110.81,
         110.64,
-        110.67
+        110.67,
+        114.62
       ],
       "sd": [
         0,
@@ -151,10 +151,10 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "Why Cisco isn't worried about AI infrastructure spending: CEO explains",
-          "source": "Yahoo Finance Video",
+          "title": "What Could Still Lift Cisco Stock?",
+          "source": "Trefis",
           "date": "Dec 08, 2026",
-          "snippet": "Cisco (CSCO) CEO Chuck Robbins sits down with Deirdre Bosa to share his thoughts on the neoclouds and whether capital is a worrisome bottleneck for the AI industry."
+          "snippet": "For questions about this article or underlying research, email help@trefis.com."
         },
         {
           "title": "Cisco\u2019s President Says AI Can Liberate \u2018Legacy\u2019 Companies",
@@ -165,12 +165,11 @@
       ]
     },
     "COF": {
-      "price": 177.74,
-      "change": 0.65,
-      "changePercent": 0.37,
-      "chg": 0.37,
+      "price": 176.51,
+      "change": -1.23,
+      "changePercent": -0.69,
+      "chg": -0.69,
       "history": [
-        179.5,
         179.65,
         178.96,
         179.49,
@@ -187,10 +186,10 @@
         177.84,
         177.03,
         177.29,
-        177.74
+        177.74,
+        176.51
       ],
       "sp": [
-        179.5,
         179.65,
         178.96,
         179.49,
@@ -207,7 +206,8 @@
         177.84,
         177.03,
         177.29,
-        177.74
+        177.74,
+        176.51
       ],
       "sd": [
         0,
@@ -246,12 +246,11 @@
       ]
     },
     "SCHD": {
-      "price": 35.47,
-      "change": -0.24,
-      "changePercent": -0.67,
-      "chg": -0.67,
+      "price": 35.58,
+      "change": 0.11,
+      "changePercent": 0.31,
+      "chg": 0.31,
       "history": [
-        35.49,
         35.51,
         35.5,
         35.58,
@@ -268,10 +267,10 @@
         35.56,
         35.5,
         35.47,
-        35.47
+        35.47,
+        35.58
       ],
       "sp": [
-        35.49,
         35.51,
         35.5,
         35.58,
@@ -288,7 +287,8 @@
         35.56,
         35.5,
         35.47,
-        35.47
+        35.47,
+        35.58
       ],
       "sd": [
         0,
@@ -327,12 +327,11 @@
       ]
     },
     "KO": {
-      "price": 96.35,
-      "change": 0.63,
-      "changePercent": 0.66,
-      "chg": 0.66,
+      "price": 96.42,
+      "change": 0.08,
+      "changePercent": 0.08,
+      "chg": 0.08,
       "history": [
-        94.79,
         94.95,
         94.85,
         94.82,
@@ -349,10 +348,10 @@
         96.46,
         96.38,
         96.29,
-        96.35
+        96.35,
+        96.42
       ],
       "sp": [
-        94.79,
         94.95,
         94.85,
         94.82,
@@ -369,7 +368,8 @@
         96.46,
         96.38,
         96.29,
-        96.35
+        96.35,
+        96.42
       ],
       "sd": [
         0,
@@ -393,30 +393,29 @@
       ],
       "anchorReturn": null,
       "headlines": [
+        {
+          "title": "Pepsi-Cola Went Bankrupt in 1923 and Again in 1931. Its New Owner Offered the Company to Coca-Cola, Which Passed. Today PepsiCo Is Worth About $190 Billion, Has Raised Its Dividend 54 Years in a Row and Yields Nearly Twice What Coke Pays",
+          "source": "24/7 Wall St.",
+          "date": "Dec 08, 2026",
+          "snippet": "Pepsi-Cola went bankrupt in 1923 and 1931, and Coca-Cola turned down a chance to own it. Today PepsiCo has raised its dividend 54 years in a row and yields 4.3%, nearly twice Coke's 2.2%. Here is what $100,000 pays in each."
+        },
         {
           "title": "5 Dividend Kings to Buy in December for Lifelong Income",
           "source": "24/7 Wall St.",
           "date": "Dec 08, 2026",
           "snippet": "McDonald's just crossed a line only a tiny club of companies ever reach, yet one rival on this list offers a bigger yield and a thinner safety cushion. Which of five payout machines belongs in a retirement portfolio this month?"
-        },
-        {
-          "title": "In 1919 a Banker in a Florida Tobacco Town Urged Farmers and Widows to Put Their Money in Coca-Cola at $40 a Share. The Families Wrote It Into Their Wills, and by 1996 the Town Held $375 Million of It",
-          "source": "24/7 Wall St.",
-          "date": "Dec 08, 2026",
-          "snippet": "Quincy, Florida, bought Coca-Cola at $40 a share in 1919 and handed it down in its wills. One of those shares is now 9,216 shares paying about $19,500 a year."
         }
       ]
     },
     "MSFT": {
-      "price": 458.72,
-      "change": 8.72,
-      "changePercent": 1.94,
-      "chg": 1.94,
+      "price": 469.45,
+      "change": 10.88,
+      "changePercent": 2.37,
+      "chg": 2.37,
       "history": [
-        467.64,
         466.98,
         467.1,
-        467.07,
+        467.14,
         452.43,
         452.92,
         451.64,
@@ -430,13 +429,13 @@
         452.1,
         452.08,
         455.45,
-        458.72
+        458.72,
+        469.45
       ],
       "sp": [
-        467.64,
         466.98,
         467.1,
-        467.07,
+        467.14,
         452.43,
         452.92,
         451.64,
@@ -450,7 +449,8 @@
         452.1,
         452.08,
         455.45,
-        458.72
+        458.72,
+        469.45
       ],
       "sd": [
         0,
@@ -474,27 +474,26 @@
       ],
       "anchorReturn": null,
       "headlines": [
+        {
+          "title": "The reason data center projects keep government NDAs secret",
+          "source": "Yahoo Finance Video",
+          "date": "Dec 08, 2026",
+          "snippet": "The 8:30 hosts, Julie Hyman, Pras Subramanian, and Jake Conley, discuss Meta  (META) ending its practice of using NDAs for data center contracts. Amazon (AMZN) and Microsoft  (MSFT) are set to follow suit."
+        },
         {
           "title": "Microsoft: Government should be able to block 'dangerous' AI models",
           "source": "Yahoo Finance",
           "date": "Dec 08, 2026",
           "snippet": "Microsoft also called for limits on private companies' use of AI tools designed to break encryption."
-        },
-        {
-          "title": "Wall Street is sorting the AI trade by who can pay for it",
-          "source": "Yahoo Finance Video",
-          "date": "Dec 08, 2026",
-          "snippet": "Microsoft, Amazon, Google and Meta held up today while CoreWeave, Oracle, Nebius and IREN sold off. Deirdre Bosa explains why that split is about to get wider. With the Fed set to hike again this week, the neoclouds that borrow billions to buy Nvidia chips before they have customers are getting squeezed: Bloomberg Intelligence just cut its 2027-2030 neocloud spending forecast by 40%, CoreWeave's bonds were yielding around 18% versus 5% for Treasuries, and the company chose to dilute shareholders with a $3 billion stock sale instead."
         }
       ]
     },
     "NVDA": {
-      "price": 130.83,
-      "change": -7.98,
-      "changePercent": -5.75,
-      "chg": -5.75,
+      "price": 131.82,
+      "change": 0.95,
+      "changePercent": 0.73,
+      "chg": 0.73,
       "history": [
-        149.57,
         149.25,
         149.7,
         150.47,
@@ -507,14 +506,14 @@
         138.63,
         130.24,
         130.08,
-        130.24,
+        130.23,
         129.73,
         129.25,
         130.02,
-        130.83
+        130.82,
+        131.82
       ],
       "sp": [
-        149.57,
         149.25,
         149.7,
         150.47,
@@ -527,11 +526,12 @@
         138.63,
         130.24,
         130.08,
-        130.24,
+        130.23,
         129.73,
         129.25,
         130.02,
-        130.83
+        130.82,
+        131.82
       ],
       "sd": [
         0,
@@ -556,7 +556,7 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "Nvidia stock poised to snap 4-day losing streak as Trump defends company, chip sector rises",
+          "title": "Nvidia stock poised to snap 4-day losing streak as Trump defends company, chip sector stabilizes",
           "source": "Yahoo Finance",
           "date": "Dec 08, 2026",
           "snippet": "Nvidia stock was on pace to snap a four-day losing streak on Tuesday."
@@ -570,12 +570,11 @@
       ]
     },
     "UAL": {
-      "price": 101.99,
-      "change": -4.97,
-      "changePercent": -4.65,
-      "chg": -4.65,
+      "price": 101.17,
+      "change": -0.83,
+      "changePercent": -0.81,
+      "chg": -0.81,
       "history": [
-        108.6,
         108.53,
         108.74,
         108.92,
@@ -585,17 +584,17 @@
         108.0,
         107.66,
         107.52,
-        106.99,
+        106.98,
         104.73,
         104.39,
         103.5,
         103.36,
         103.02,
         102.17,
-        101.99
+        101.99,
+        101.17
       ],
       "sp": [
-        108.6,
         108.53,
         108.74,
         108.92,
@@ -605,14 +604,15 @@
         108.0,
         107.66,
         107.52,
-        106.99,
+        106.98,
         104.73,
         104.39,
         103.5,
         103.36,
         103.02,
         102.17,
-        101.99
+        101.99,
+        101.17
       ],
       "sd": [
         0,
@@ -651,12 +651,11 @@
       ]
     },
     "GOOGL": {
-      "price": 287.76,
-      "change": 2.59,
-      "changePercent": 0.91,
-      "chg": 0.91,
+      "price": 286.64,
+      "change": -1.11,
+      "changePercent": -0.39,
+      "chg": -0.39,
       "history": [
-        290.8,
         290.62,
         291.08,
         291.62,
@@ -665,7 +664,7 @@
         287.86,
         284.93,
         286.03,
-        283.71,
+        283.7,
         285.29,
         289.82,
         288.79,
@@ -673,10 +672,10 @@
         289.0,
         288.27,
         287.83,
-        287.76
+        287.77,
+        286.64
       ],
       "sp": [
-        290.8,
         290.62,
         291.08,
         291.62,
@@ -685,7 +684,7 @@
         287.86,
         284.93,
         286.03,
-        283.71,
+        283.7,
         285.29,
         289.82,
         288.79,
@@ -693,7 +692,8 @@
         289.0,
         288.27,
         287.83,
-        287.76
+        287.77,
+        286.64
       ],
       "sd": [
         0,
@@ -718,26 +718,25 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "Wall Street is sorting the AI trade by who can pay for it",
+          "title": "Meta ends NDA requirements for data centers",
           "source": "Yahoo Finance Video",
           "date": "Dec 08, 2026",
-          "snippet": "Microsoft, Amazon, Google and Meta held up today while CoreWeave, Oracle, Nebius and IREN sold off. Deirdre Bosa explains why that split is about to get wider. With the Fed set to hike again this week, the neoclouds that borrow billions to buy Nvidia chips before they have customers are getting squeezed: Bloomberg Intelligence just cut its 2027-2030 neocloud spending forecast by 40%, CoreWeave's bonds were yielding around 18% versus 5% for Treasuries, and the company chose to dilute shareholders with a $3 billion stock sale instead."
+          "snippet": "Meta Platforms (META) is ending its policy requiring government officials to sign non-disclosure agreements.\n\nThe 8:30 Hosts Jake Conley, Julie Hyman, and Pras Subramanian discuss this news and how it relates to the latest data center opposition represented in the 2026 midterm elections."
         },
         {
-          "title": "Booking Targets 15% EPS Growth as AI and Buybacks Fuel Long-Term Plan",
-          "source": "MarketBeat",
+          "title": "TeraWulf Sinks 14% in a Week as AI Selloff Meets a $5 Billion Bond Plan. Its Lease Is \u201cBackstopped by Google\u201d",
+          "source": "TIKR",
           "date": "Dec 08, 2026",
-          "snippet": "Booking (NASDAQ:BKNG) expects to grow gross bookings and revenue by at least 8% annually and earnings per share by at least 15%, Chief Financial Officer Ewout Steenbergen said, outlining a long-term framework supported by travel demand, expansion beyond accommodations and share buybacks. Speaking w"
+          "snippet": "Key TakeawaysTeraWulf fell 11% in a week after a $5 billion bond plan for Anthropic\u2019s Kentucky campus landed in an AI infrastructure selloff that also hit Cipher Digital. Google backs Anthropic\u2019s rent until Anthropic earns a strong investment-grade rating, which should lower TeraWulf\u2019s borrowing costs."
         }
       ]
     },
     "CCL": {
-      "price": 28.43,
-      "change": -0.59,
-      "changePercent": -2.03,
-      "chg": -2.03,
+      "price": 28.8,
+      "change": 0.38,
+      "changePercent": 1.34,
+      "chg": 1.34,
       "history": [
-        29.39,
         29.39,
         29.44,
         29.39,
@@ -754,11 +753,11 @@
         28.29,
         28.32,
         28.35,
-        28.43
+        28.43,
+        28.8
       ],
       "sp": [
         29.39,
-        29.39,
         29.44,
         29.39,
         29.26,
@@ -774,7 +773,8 @@
         28.29,
         28.32,
         28.35,
-        28.43
+        28.43,
+        28.8
       ],
       "sd": [
         0,
@@ -813,12 +813,11 @@
       ]
     },
     "SCLX": {
-      "price": 1.31,
-      "change": -0.14,
-      "changePercent": -9.66,
-      "chg": -9.66,
+      "price": 1.3,
+      "change": -0.01,
+      "changePercent": -0.76,
+      "chg": -0.76,
       "history": [
-        1.49,
         1.52,
         1.54,
         1.51,
@@ -835,10 +834,10 @@
         1.29,
         1.32,
         1.32,
-        1.31
+        1.31,
+        1.3
       ],
       "sp": [
-        1.49,
         1.52,
         1.54,
         1.51,
@@ -855,7 +854,8 @@
         1.29,
         1.32,
         1.32,
-        1.31
+        1.31,
+        1.3
       ],
       "sd": [
         0,
