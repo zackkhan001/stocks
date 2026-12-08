@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-08T20:55:49.061629+00:00",
-  "updated": "2026-12-08T20:55:49.061637+00:00",
+  "updatedAt": "2026-12-08T21:50:56.172370+00:00",
+  "updated": "2026-12-08T21:50:56.172377+00:00",
   "quotes": {
     "AAPL": {
-      "price": 354.1,
-      "change": 4.64,
-      "changePercent": 1.33,
-      "chg": 1.33,
+      "price": 354.03,
+      "change": 4.57,
+      "changePercent": 1.31,
+      "chg": 1.31,
       "history": [
         346.28,
         345.77,
@@ -25,7 +25,7 @@
         352.16,
         352.34,
         352.97,
-        354.1
+        354.03
       ],
       "sp": [
         346.28,
@@ -45,7 +45,7 @@
         352.16,
         352.34,
         352.97,
-        354.1
+        354.03
       ],
       "sd": [
         0,
@@ -84,10 +84,10 @@
       ]
     },
     "CSCO": {
-      "price": 117.14,
-      "change": 6.5,
-      "changePercent": 5.87,
-      "chg": 5.87,
+      "price": 117.01,
+      "change": 6.37,
+      "changePercent": 5.76,
+      "chg": 5.76,
       "history": [
         108.44,
         108.82,
@@ -106,7 +106,7 @@
         118.22,
         116.86,
         117.57,
-        117.14
+        117.01
       ],
       "sp": [
         108.44,
@@ -126,7 +126,7 @@
         118.22,
         116.86,
         117.57,
-        117.14
+        117.01
       ],
       "sd": [
         0,
@@ -151,24 +151,24 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "Dow Jones Networking Giant Cisco Systems, CrowdStrike Near Buy Points",
-          "source": "Investor's Business Daily",
+          "title": "US stocks advance ahead of Fed decision",
+          "source": "AFP",
           "date": "Dec 08, 2026",
-          "snippet": "Dow Jones networking giant Cisco Systems, along with CrowdStrike stock, Lionsgate and Toast, are among the stocks to watch."
+          "snippet": "Wall Street stocks rose following a mid-session swoon as most leading technology companies bounced back ahead of an expected Federal Reserve interest rate hike.The central bank opened a two-day meeting Tuesday, with markets expecting a 25-basis-point interest rate hike to combat stubbornly high inflation.\u00a0"
         },
         {
-          "title": "Okta Soars 11% as SailPoint Results Show Identity Security Is \u201cA Key Pillar of AI Security\u201d",
-          "source": "TIKR",
+          "title": "A Tech Stock Rally Is Boosting the Market",
+          "source": "Barrons.com",
           "date": "Dec 08, 2026",
-          "snippet": "Key TakeawaysOkta jumped 11% today after its closest identity-security rival reported more than $120 million of recurring revenue from AI products. That\u2019s proof companies are paying to secure AI agents, good news for Okta, though its own AI agent products are still early."
+          "snippet": "Fewer than half of the stocks in the S&P 500 are rising, but the index is now riding a solid gain."
         }
       ]
     },
     "COF": {
-      "price": 176.32,
-      "change": -1.42,
-      "changePercent": -0.8,
-      "chg": -0.8,
+      "price": 176.17,
+      "change": -1.57,
+      "changePercent": -0.88,
+      "chg": -0.88,
       "history": [
         176.96,
         177.22,
@@ -187,7 +187,7 @@
         175.25,
         175.56,
         176.17,
-        176.32
+        176.17
       ],
       "sp": [
         176.96,
@@ -207,7 +207,7 @@
         175.25,
         175.56,
         176.17,
-        176.32
+        176.17
       ],
       "sd": [
         0,
@@ -246,10 +246,10 @@
       ]
     },
     "SCHD": {
-      "price": 35.57,
-      "change": 0.1,
-      "changePercent": 0.28,
-      "chg": 0.28,
+      "price": 35.56,
+      "change": 0.09,
+      "changePercent": 0.25,
+      "chg": 0.25,
       "history": [
         35.76,
         35.72,
@@ -268,7 +268,7 @@
         35.6,
         35.63,
         35.64,
-        35.57
+        35.56
       ],
       "sp": [
         35.76,
@@ -288,7 +288,7 @@
         35.6,
         35.63,
         35.64,
-        35.57
+        35.56
       ],
       "sd": [
         0,
@@ -313,24 +313,24 @@
       "anchorReturn": null,
       "headlines": [
         {
+          "title": "He\u2019ll Downsize at 67 and Walk Away With $350,000 From the House Sale. Here\u2019s the Monthly Dividend Paycheck That Money Can Add",
+          "source": "24/7 Wall St.",
+          "date": "Dec 08, 2026",
+          "snippet": "A $350,000 closing check feels safer than any brokerage account ever will. Turning it into a monthly paycheck means choosing between a bigger check now and one that survives his 80s, and each extra point of yield carries a hidden price."
+        },
+        {
           "title": "How Much Do You Need in Dividend Stocks to Earn $3,000 a Month in Retirement in 2027?",
           "source": "Motley Fool",
           "date": "Dec 08, 2026",
           "snippet": "Want to generate $3,000 a month in retirement from dividend stocks? Here's how much you need invested in a popular dividend ETF and three well-known higher-yielding stocks."
-        },
-        {
-          "title": "Has SCHD Run Too Far After Its Big Year?",
-          "source": "Trefis",
-          "date": "Dec 08, 2026",
-          "snippet": "The Schwab US Dividend Equity ETF (SCHD), a fund of US companies with long dividend records, is up about 32% over the past 12 months, counting dividends. An S&P 500 fund, which holds about 500 large US companies, gained about 6%. The fund's price rose far faster than its dividends did, yet over three and five years it has only drawn level with the S&P 500 fund. The bigger change for owners is how much of their savings it now fills."
         }
       ]
     },
     "KO": {
-      "price": 97.0,
-      "change": 0.66,
-      "changePercent": 0.69,
-      "chg": 0.69,
+      "price": 97.05,
+      "change": 0.71,
+      "changePercent": 0.74,
+      "chg": 0.74,
       "history": [
         95.15,
         95.1,
@@ -349,7 +349,7 @@
         96.43,
         96.61,
         96.93,
-        97.0
+        97.05
       ],
       "sp": [
         95.15,
@@ -369,7 +369,7 @@
         96.43,
         96.61,
         96.93,
-        97.0
+        97.05
       ],
       "sd": [
         0,
@@ -408,10 +408,10 @@
       ]
     },
     "MSFT": {
-      "price": 477.55,
-      "change": 18.98,
-      "changePercent": 4.14,
-      "chg": 4.14,
+      "price": 476.82,
+      "change": 18.25,
+      "changePercent": 3.98,
+      "chg": 3.98,
       "history": [
         449.32,
         450.49,
@@ -430,7 +430,7 @@
         473.55,
         475.68,
         476.89,
-        477.55
+        476.82
       ],
       "sp": [
         449.32,
@@ -450,7 +450,7 @@
         473.55,
         475.68,
         476.89,
-        477.55
+        476.82
       ],
       "sd": [
         0,
@@ -489,10 +489,10 @@
       ]
     },
     "NVDA": {
-      "price": 130.07,
-      "change": -0.8,
-      "changePercent": -0.61,
-      "chg": -0.61,
+      "price": 129.72,
+      "change": -1.15,
+      "changePercent": -0.88,
+      "chg": -0.88,
       "history": [
         139.03,
         139.08,
@@ -511,7 +511,7 @@
         130.6,
         131.4,
         129.87,
-        130.07
+        129.72
       ],
       "sp": [
         139.03,
@@ -531,7 +531,7 @@
         130.6,
         131.4,
         129.87,
-        130.07
+        129.72
       ],
       "sd": [
         0,
@@ -556,24 +556,24 @@
       "anchorReturn": null,
       "headlines": [
         {
+          "title": "Nvidia stock posts 5th day of losses as Trump defends company, chip sector rebound fades",
+          "source": "Yahoo Finance",
+          "date": "Dec 08, 2026",
+          "snippet": "Nvidia stock was on pace to snap a four-day losing streak on Tuesday."
+        },
+        {
           "title": "Justice Department indicts Chinese executive in Nvidia chip smuggling case",
           "source": "Yahoo Finance",
           "date": "Dec 08, 2026",
           "snippet": "The DOJ has unsealed an indictment charging a Chinese executive with facilitating Nvidia chip smuggling to China."
-        },
-        {
-          "title": "The next big trade may have nothing to do with AI",
-          "source": "Yahoo Finance",
-          "date": "Dec 08, 2026",
-          "snippet": "Investors are on the hunt for non-tech plays into year-end."
         }
       ]
     },
     "UAL": {
-      "price": 101.04,
-      "change": -0.96,
-      "changePercent": -0.94,
-      "chg": -0.94,
+      "price": 101.05,
+      "change": -0.95,
+      "changePercent": -0.93,
+      "chg": -0.93,
       "history": [
         108.0,
         107.66,
@@ -592,7 +592,7 @@
         101.09,
         100.5,
         100.93,
-        101.04
+        101.05
       ],
       "sp": [
         108.0,
@@ -612,7 +612,7 @@
         101.09,
         100.5,
         100.93,
-        101.04
+        101.05
       ],
       "sd": [
         0,
@@ -651,10 +651,10 @@
       ]
     },
     "GOOGL": {
-      "price": 284.61,
-      "change": -3.14,
-      "changePercent": -1.09,
-      "chg": -1.09,
+      "price": 284.52,
+      "change": -3.23,
+      "changePercent": -1.12,
+      "chg": -1.12,
       "history": [
         284.93,
         286.03,
@@ -673,7 +673,7 @@
         286.2,
         286.62,
         285.76,
-        284.61
+        284.52
       ],
       "sp": [
         284.93,
@@ -693,7 +693,7 @@
         286.2,
         286.62,
         285.76,
-        284.61
+        284.52
       ],
       "sd": [
         0,
@@ -718,24 +718,24 @@
       "anchorReturn": null,
       "headlines": [
         {
+          "title": "\u201cDo You Really Need an iPhone Anymore?\u201d Asks M.G. Siegler. Apple Is Weighing an App Store for AI Agents",
+          "source": "TIKR",
+          "date": "Dec 08, 2026",
+          "snippet": "Key TakeawaysBloomberg\u2019s Mark Gurman reported that Apple has discussed an app store for AI agents to protect an App Store business that brings in more than $20 billion a year. M."
+        },
+        {
           "title": "Is the Market Overestimating Bitcoin\u2019s Quantum Risk? Claude AI Answers Anthony Pompliano",
           "source": "24/7 Wall St.",
           "date": "Dec 08, 2026",
           "snippet": "Bitcoin has shed more than 60% from its peak while rumors of an AI cryptography breakthrough rattle traders. Anthony Pompliano says the panic outruns reality, so we asked Claude to test his case against the qubit math, exposed coins, and ETF flows."
-        },
-        {
-          "title": "Google Is \u201cNot Monetizing Those Searches\u201d Like Web Searches, Warns M.G. Siegler. That\u2019s a Problem for Alphabet",
-          "source": "TIKR",
-          "date": "Dec 08, 2026",
-          "snippet": "Key TakeawaysGoogle\u2019s Search & other revenue growth slowed to 12% in the third quarter from 19% in the first. M."
         }
       ]
     },
     "CCL": {
-      "price": 29.02,
-      "change": 0.6,
-      "changePercent": 2.11,
-      "chg": 2.11,
+      "price": 29.0,
+      "change": 0.58,
+      "changePercent": 2.04,
+      "chg": 2.04,
       "history": [
         29.18,
         29.14,
@@ -754,7 +754,7 @@
         28.83,
         28.75,
         28.87,
-        29.02
+        29.0
       ],
       "sp": [
         29.18,
@@ -774,7 +774,7 @@
         28.83,
         28.75,
         28.87,
-        29.02
+        29.0
       ],
       "sd": [
         0,
