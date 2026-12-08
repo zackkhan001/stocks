@@ -1,14 +1,13 @@
 {
-  "updatedAt": "2026-12-08T16:41:36.934787+00:00",
-  "updated": "2026-12-08T16:41:36.934796+00:00",
+  "updatedAt": "2026-12-08T17:51:00.929439+00:00",
+  "updated": "2026-12-08T17:51:00.929447+00:00",
   "quotes": {
     "AAPL": {
-      "price": 350.47,
-      "change": 1.01,
-      "changePercent": 0.29,
-      "chg": 0.29,
+      "price": 352.5,
+      "change": 3.04,
+      "changePercent": 0.87,
+      "chg": 0.87,
       "history": [
-        346.77,
         347.57,
         347.47,
         347.87,
@@ -25,10 +24,10 @@
         349.46,
         352.33,
         350.35,
-        350.47
+        351.92,
+        352.5
       ],
       "sp": [
-        346.77,
         347.57,
         347.47,
         347.87,
@@ -45,7 +44,8 @@
         349.46,
         352.33,
         350.35,
-        350.47
+        351.92,
+        352.5
       ],
       "sd": [
         0,
@@ -76,20 +76,19 @@
           "snippet": "Meta shares continue to outperform."
         },
         {
-          "title": "Goldman Sachs vs. JPMorgan Chase: Which Financial Stock Is a Better Buy for 2027?",
-          "source": "Motley Fool",
+          "title": "Apple Stock Holds Tight In Buy Zone During Holiday Shopping Season",
+          "source": "Investor's Business Daily",
           "date": "Dec 08, 2026",
-          "snippet": "Goldman's institutional focus and JPMorgan's sprawling consumer footprint pull in opposite directions, and their valuation gap may tip the scales."
+          "snippet": "Apple stock is trading just below its all-time high as analysts expect the consumer electronics giant to deliver robust holiday sales."
         }
       ]
     },
     "CSCO": {
-      "price": 118.81,
-      "change": 8.17,
-      "changePercent": 7.38,
-      "chg": 7.38,
+      "price": 118.93,
+      "change": 8.29,
+      "changePercent": 7.49,
+      "chg": 7.49,
       "history": [
-        109.08,
         108.88,
         109.32,
         109.17,
@@ -106,10 +105,10 @@
         110.67,
         114.65,
         117.72,
-        118.81
+        118.13,
+        118.93
       ],
       "sp": [
-        109.08,
         108.88,
         109.32,
         109.17,
@@ -126,7 +125,8 @@
         110.67,
         114.65,
         117.72,
-        118.81
+        118.13,
+        118.93
       ],
       "sd": [
         0,
@@ -151,26 +151,25 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "SailPoint Soars 12% as AI-Driven ARR Tops $120 Million: CEO Calls Non-Human Identity Security \u201cNon-Negotiable\u201d",
-          "source": "TIKR",
+          "title": "Stock Market Midday, Dec. 8: Tesla Extends 10% Rout as Nasdaq Struggles Ahead of Fed Decision",
+          "source": "Motley Fool",
           "date": "Dec 08, 2026",
-          "snippet": "Key TakeawaysSailPoint shares jumped 12% today as its AI-driven ARR topped $120 million, beating its $100 million year-end target a quarter early. Fortinet, Cloudflare and Cisco rose too, as cybersecurity stocks bounced back from Monday\u2019s selloff."
+          "snippet": "Tesla extended its steep sell-off Tuesday as Wall Street struggled to regain momentum ahead of the Federal Reserve's closely watched interest rate decision."
         },
         {
-          "title": "What Could Still Lift Cisco Stock?",
-          "source": "Trefis",
+          "title": "40+ organizations partner with IWBI to improve IAQ testing",
+          "source": "Facilities Dive",
           "date": "Dec 08, 2026",
-          "snippet": "For questions about this article or underlying research, email help@trefis.com."
+          "snippet": "The International WELL Building Institute says the technology integration partnership will help organizations better understand indoor conditions and the full economic value of healthy building investments."
         }
       ]
     },
     "COF": {
-      "price": 173.88,
-      "change": -3.86,
-      "changePercent": -2.17,
-      "chg": -2.17,
+      "price": 174.49,
+      "change": -3.25,
+      "changePercent": -1.83,
+      "chg": -1.83,
       "history": [
-        179.49,
         178.29,
         178.41,
         177.95,
@@ -186,11 +185,11 @@
         177.29,
         177.74,
         176.13,
-        174.29,
-        173.88
+        174.27,
+        174.37,
+        174.49
       ],
       "sp": [
-        179.49,
         178.29,
         178.41,
         177.95,
@@ -206,8 +205,9 @@
         177.29,
         177.74,
         176.13,
-        174.29,
-        173.88
+        174.27,
+        174.37,
+        174.49
       ],
       "sd": [
         0,
@@ -246,12 +246,11 @@
       ]
     },
     "SCHD": {
-      "price": 35.51,
-      "change": 0.04,
-      "changePercent": 0.11,
-      "chg": 0.11,
+      "price": 35.55,
+      "change": 0.08,
+      "changePercent": 0.23,
+      "chg": 0.23,
       "history": [
-        35.58,
         35.97,
         35.83,
         35.83,
@@ -268,10 +267,10 @@
         35.47,
         35.57,
         35.53,
-        35.51
+        35.56,
+        35.55
       ],
       "sp": [
-        35.58,
         35.97,
         35.83,
         35.83,
@@ -288,7 +287,8 @@
         35.47,
         35.57,
         35.53,
-        35.51
+        35.56,
+        35.55
       ],
       "sd": [
         0,
@@ -327,12 +327,11 @@
       ]
     },
     "KO": {
-      "price": 96.46,
-      "change": 0.12,
-      "changePercent": 0.12,
-      "chg": 0.12,
+      "price": 96.18,
+      "change": -0.16,
+      "changePercent": -0.17,
+      "chg": -0.17,
       "history": [
-        94.82,
         95.92,
         95.23,
         95.29,
@@ -349,10 +348,10 @@
         96.35,
         96.35,
         96.5,
-        96.46
+        96.32,
+        96.18
       ],
       "sp": [
-        94.82,
         95.92,
         95.23,
         95.29,
@@ -369,7 +368,8 @@
         96.35,
         96.35,
         96.5,
-        96.46
+        96.32,
+        96.18
       ],
       "sd": [
         0,
@@ -408,12 +408,11 @@
       ]
     },
     "MSFT": {
-      "price": 468.5,
-      "change": 9.93,
-      "changePercent": 2.17,
-      "chg": 2.17,
+      "price": 473.13,
+      "change": 14.56,
+      "changePercent": 3.18,
+      "chg": 3.18,
       "history": [
-        467.14,
         452.43,
         452.92,
         451.64,
@@ -430,10 +429,10 @@
         458.72,
         468.65,
         467.92,
-        468.5
+        470.58,
+        473.13
       ],
       "sp": [
-        467.14,
         452.43,
         452.92,
         451.64,
@@ -450,7 +449,8 @@
         458.72,
         468.65,
         467.92,
-        468.5
+        470.58,
+        473.13
       ],
       "sd": [
         0,
@@ -489,12 +489,11 @@
       ]
     },
     "NVDA": {
-      "price": 129.4,
-      "change": -1.47,
-      "changePercent": -1.12,
-      "chg": -1.12,
+      "price": 130.86,
+      "change": -0.01,
+      "changePercent": -0.01,
+      "chg": -0.01,
       "history": [
-        150.47,
         137.51,
         138.45,
         138.84,
@@ -504,17 +503,17 @@
         138.63,
         130.24,
         130.08,
-        130.23,
+        130.24,
         129.73,
         129.25,
         130.02,
-        130.82,
+        130.83,
         131.27,
         129.37,
-        129.4
+        130.1,
+        130.86
       ],
       "sp": [
-        150.47,
         137.51,
         138.45,
         138.84,
@@ -524,14 +523,15 @@
         138.63,
         130.24,
         130.08,
-        130.23,
+        130.24,
         129.73,
         129.25,
         130.02,
-        130.82,
+        130.83,
         131.27,
         129.37,
-        129.4
+        130.1,
+        130.86
       ],
       "sd": [
         0,
@@ -556,33 +556,32 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "US intelligence is investigating whether Megaspeed is a Chinese government front",
+          "title": "Justice Department indicts Chinese executive in Nvidia chip smuggling case",
           "source": "Yahoo Finance",
           "date": "Dec 08, 2026",
-          "snippet": "US intelligence is looking into whether Megaspeed was set up as a front by China's spy agency."
+          "snippet": "The DOJ has unsealed an indictment charging a Chinese executive with facilitating Nvidia chip smuggling to China."
         },
         {
-          "title": "Nvidia stock wavers after 4-day losing streak as Trump defends company, chip sector attempts rebound",
-          "source": "Yahoo Finance",
+          "title": "Nvidia needs to make its valuation look cheap again: 3 charts to watch",
+          "source": "Yahoo Finance Video",
           "date": "Dec 08, 2026",
-          "snippet": "Nvidia stock was on pace to snap a four-day losing streak on Tuesday."
+          "snippet": "Yahoo Finance Executive Editor Brian Sozzi focuses on Nvidia's (NVDA) stock valuation as investors continue to weigh the stock price amid CEO Jensen Huang's return and continued turmoil."
         }
       ]
     },
     "UAL": {
-      "price": 100.07,
-      "change": -1.93,
-      "changePercent": -1.89,
-      "chg": -1.89,
+      "price": 100.91,
+      "change": -1.09,
+      "changePercent": -1.07,
+      "chg": -1.07,
       "history": [
-        108.92,
         108.33,
         108.15,
         108.39,
         108.0,
         107.66,
         107.52,
-        106.98,
+        106.99,
         104.73,
         104.39,
         103.5,
@@ -592,17 +591,17 @@
         101.99,
         100.91,
         99.86,
-        100.07
+        100.77,
+        100.91
       ],
       "sp": [
-        108.92,
         108.33,
         108.15,
         108.39,
         108.0,
         107.66,
         107.52,
-        106.98,
+        106.99,
         104.73,
         104.39,
         103.5,
@@ -612,7 +611,8 @@
         101.99,
         100.91,
         99.86,
-        100.07
+        100.77,
+        100.91
       ],
       "sd": [
         0,
@@ -651,18 +651,17 @@
       ]
     },
     "GOOGL": {
-      "price": 284.93,
-      "change": -2.82,
-      "changePercent": -0.98,
-      "chg": -0.98,
+      "price": 287.17,
+      "change": -0.58,
+      "changePercent": -0.2,
+      "chg": -0.2,
       "history": [
-        291.62,
         286.54,
         287.58,
         287.86,
         284.93,
         286.03,
-        283.7,
+        283.71,
         285.29,
         289.82,
         288.79,
@@ -670,19 +669,19 @@
         289.0,
         288.27,
         287.83,
-        287.77,
+        287.76,
         285.9,
         284.62,
-        284.93
+        286.39,
+        287.17
       ],
       "sp": [
-        291.62,
         286.54,
         287.58,
         287.86,
         284.93,
         286.03,
-        283.7,
+        283.71,
         285.29,
         289.82,
         288.79,
@@ -690,10 +689,11 @@
         289.0,
         288.27,
         287.83,
-        287.77,
+        287.76,
         285.9,
         284.62,
-        284.93
+        286.39,
+        287.17
       ],
       "sd": [
         0,
@@ -718,26 +718,25 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "Why OpenAI could rebound after GPT-6.2",
-          "source": "Yahoo Finance Video",
-          "date": "Dec 08, 2026",
-          "snippet": "In the Loop, Host Ejaaz Ahamadeen takes a look at the speed at which the competitive landscape can shift in the AI race. Using Google's (GOOG, GOOGL) resurgence as an example, Ahamadeen argues that OpenAI (OPAI.PVT) could stage a similar comeback following the release of ChatGPT 6.2."
-        },
-        {
-          "title": "Sergey Brin\u2019s Alphabet Stake Has Lost $83 Billion Since May. Alphabet\u2019s Proxy Counts Only About Half of It",
+          "title": "Musk Says Starlink Will Give Cybercab Riders \u201cSuper High Bandwidth WiFi.\u201d The Merger Is Dead, but the Tie-Up Isn\u2019t",
           "source": "TIKR",
           "date": "Dec 08, 2026",
-          "snippet": "Key TakeawaysSergey Brin\u2019s Alphabet shares were worth $205. 26 billion at the Dec."
+          "snippet": "Key TakeawaysTesla and SpaceX ended their merger talks on Monday after failing to agree on terms, including valuation. Elon Musk said Starlink will give Cybercab riders high-bandwidth Wi-Fi, a perk for the Austin riders Uber and Alphabet\u2019s Waymo also compete for."
+        },
+        {
+          "title": "The $7,000 Investment Plan: 3 Stocks With Potential to Double by 2030",
+          "source": "24/7 Wall St.",
+          "date": "Dec 08, 2026",
+          "snippet": "Three AI giants, one $7,000 stake in each, and a model that says only some of them clear the double-your-money bar. Which stock falls just short, and what could drag every position toward the bear case?"
         }
       ]
     },
     "CCL": {
-      "price": 28.59,
-      "change": 0.17,
-      "changePercent": 0.6,
-      "chg": 0.6,
+      "price": 28.7,
+      "change": 0.28,
+      "changePercent": 0.99,
+      "chg": 0.99,
       "history": [
-        29.39,
         29.26,
         29.2,
         29.24,
@@ -754,10 +753,10 @@
         28.43,
         28.78,
         28.66,
-        28.59
+        28.72,
+        28.7
       ],
       "sp": [
-        29.39,
         29.26,
         29.2,
         29.24,
@@ -774,7 +773,8 @@
         28.43,
         28.78,
         28.66,
-        28.59
+        28.72,
+        28.7
       ],
       "sd": [
         0,
@@ -798,17 +798,17 @@
       ],
       "anchorReturn": null,
       "headlines": [
+        {
+          "title": "Carnival Stock Gains 25% in 3 Months: Should You Buy, Sell or Hold?",
+          "source": "Zacks",
+          "date": "Dec 08, 2026",
+          "snippet": "CCL stock rises 25.1% in three months, with record bookings and a valuation discount offering appeal, while fleet refits pose near-term risks."
+        },
         {
           "title": "Can RCL's 35% Multiyear Yield Gain Narrow the Land-Based Pricing Gap?",
           "source": "Zacks",
           "date": "Dec 08, 2026",
           "snippet": "Royal Caribbean sees further pricing runway as cruise yields remain below land-based inflation, supported by record bookings and strong value."
-        },
-        {
-          "title": "Can Carnival's 34% Europe Mix Strengthen Fiscal 2027 Profitability?",
-          "source": "Zacks",
-          "date": "Dec 08, 2026",
-          "snippet": "CCL's 34% Europe deployment can support fiscal 2027 profitability as record pricing and broader seasonality likely enhance fleet economics."
         }
       ]
     },
