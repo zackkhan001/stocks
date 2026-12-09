@@ -1,14 +1,13 @@
 {
-  "updatedAt": "2026-12-08T21:50:56.172370+00:00",
-  "updated": "2026-12-08T21:50:56.172377+00:00",
+  "updatedAt": "2026-12-09T14:49:46.068380+00:00",
+  "updated": "2026-12-09T14:49:46.068388+00:00",
   "quotes": {
     "AAPL": {
-      "price": 354.03,
-      "change": 4.57,
-      "changePercent": 1.31,
-      "chg": 1.31,
+      "price": 351.7,
+      "change": -2.35,
+      "changePercent": -0.66,
+      "chg": -0.66,
       "history": [
-        346.28,
         345.77,
         344.58,
         345.69,
@@ -25,10 +24,10 @@
         352.16,
         352.34,
         352.97,
-        354.03
+        354.03,
+        351.7
       ],
       "sp": [
-        346.28,
         345.77,
         344.58,
         345.69,
@@ -45,7 +44,8 @@
         352.16,
         352.34,
         352.97,
-        354.03
+        354.03,
+        351.7
       ],
       "sd": [
         0,
@@ -70,26 +70,25 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "The chip shortage is also putting a squeeze on autos, not just tech",
-          "source": "Yahoo Finance Video",
-          "date": "Dec 08, 2026",
-          "snippet": "Michael Monaghan and his expert panel weigh in on how the memory chip shortage is impacting the auto and tech industries alike.\n\nToday's Market Hang panel consists of Yahoo Finance's Pras Subramanian, Barron's tech news writer Angela Palumbo, Tematica Research CIO Chris Versace, and RBC Capital Markets head of derivatives strategy Amy Wu Silverman.\n\n"
+          "title": "Coinbase Tokenized Stocks Hit $10 Billion In Trading Volumes",
+          "source": "CryptoProwl",
+          "date": "Dec 09, 2026",
+          "snippet": "Coinbase Global\u2019s (NASDAQ: $COIN) tokenized stocks have surpassed $10 billion U.S. in cumulative trading volu..."
         },
         {
-          "title": "Why Meta stock is beating Apple, Amazon, and Google as investors rethink the AI trade",
-          "source": "Yahoo Finance",
-          "date": "Dec 08, 2026",
-          "snippet": "Meta shares continue to outperform."
+          "title": "Apple Stock Could Be Approaching a Major Turning Point. Here\u2019s My Price Prediction",
+          "source": "24/7 Wall St.",
+          "date": "Dec 09, 2026",
+          "snippet": "Apple just posted a record year and expects its biggest holiday quarter ever, yet analysts keep cutting estimates and memory costs are squeezing margins. Can a 38 times earnings stock still reward buyers, or is the good news already priced in?"
         }
       ]
     },
     "CSCO": {
-      "price": 117.01,
-      "change": 6.37,
-      "changePercent": 5.76,
-      "chg": 5.76,
+      "price": 117.87,
+      "change": 0.86,
+      "changePercent": 0.73,
+      "chg": 0.73,
       "history": [
-        108.44,
         108.82,
         108.31,
         109.48,
@@ -106,10 +105,10 @@
         118.22,
         116.86,
         117.57,
-        117.01
+        117.01,
+        117.87
       ],
       "sp": [
-        108.44,
         108.82,
         108.31,
         109.48,
@@ -126,7 +125,8 @@
         118.22,
         116.86,
         117.57,
-        117.01
+        117.01,
+        117.87
       ],
       "sd": [
         0,
@@ -151,26 +151,25 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "US stocks advance ahead of Fed decision",
-          "source": "AFP",
-          "date": "Dec 08, 2026",
-          "snippet": "Wall Street stocks rose following a mid-session swoon as most leading technology companies bounced back ahead of an expected Federal Reserve interest rate hike.The central bank opened a two-day meeting Tuesday, with markets expecting a 25-basis-point interest rate hike to combat stubbornly high inflation.\u00a0"
+          "title": "Big Tech AI spending on track to top $1 trillion, rivaling dot-com telecom boom: Chart of the Day",
+          "source": "Yahoo Finance",
+          "date": "Dec 09, 2026",
+          "snippet": "Telecom stocks peaked more than a year before telecom spending did, a lesson for anyone holding Big Tech now."
         },
         {
-          "title": "A Tech Stock Rally Is Boosting the Market",
-          "source": "Barrons.com",
-          "date": "Dec 08, 2026",
-          "snippet": "Fewer than half of the stocks in the S&P 500 are rising, but the index is now riding a solid gain."
+          "title": "What Was Cisco Telling You Before Its Stock Ran?",
+          "source": "Trefis",
+          "date": "Dec 09, 2026",
+          "snippet": "Over the year from December 5, 2025 to December 8, 2026, Cisco Systems shares returned about 53% counting dividends, while the S&P 500 returned about 7%. The shares had already gained about 20% in the six months before that, from June 6 to December 5, 2025. The rise turned out to be about Cisco's networking gear and the AI spending behind it. If you missed it, the question is whether that was visible early, and whether it still is."
         }
       ]
     },
     "COF": {
-      "price": 176.17,
-      "change": -1.57,
-      "changePercent": -0.88,
-      "chg": -0.88,
+      "price": 179.37,
+      "change": 3.2,
+      "changePercent": 1.82,
+      "chg": 1.82,
       "history": [
-        176.96,
         177.22,
         176.04,
         177.08,
@@ -187,10 +186,10 @@
         175.25,
         175.56,
         176.17,
-        176.17
+        176.17,
+        179.37
       ],
       "sp": [
-        176.96,
         177.22,
         176.04,
         177.08,
@@ -207,7 +206,8 @@
         175.25,
         175.56,
         176.17,
-        176.17
+        176.17,
+        179.37
       ],
       "sd": [
         0,
@@ -234,24 +234,23 @@
         {
           "title": "JPMorgan Explores AI Shopping: Can it Fuel Growth in Card Revenues?",
           "source": "Zacks",
-          "date": "Dec 08, 2026",
+          "date": "Dec 09, 2026",
           "snippet": "JPM explores AI-powered shopping integrations to capture more digital spending and boost card revenues, though fraud and liability risks persist."
         },
         {
           "title": "Mastercard (MA) Is Working To Keep A Major Credit Card Partner",
           "source": "Simply Wall St.",
-          "date": "Dec 08, 2026",
+          "date": "Dec 09, 2026",
           "snippet": "Mastercard (NYSE:MA) is working to keep Capital One\u2019s credit card business as Capital One tests moving onto the Discover network. Capital One has already shifted its debit card portfolio from Mastercard to Discover following its acquisition of Discover Financial Services. The current testing phase focuses on Capital One\u2019s credit card transactions and how they would be processed on Discover\u2019s infrastructure. The potential move of Capital One\u2019s credit card portfolio to Discover is just one..."
         }
       ]
     },
     "SCHD": {
-      "price": 35.56,
-      "change": 0.09,
-      "changePercent": 0.25,
-      "chg": 0.25,
+      "price": 35.39,
+      "change": -0.18,
+      "changePercent": -0.51,
+      "chg": -0.51,
       "history": [
-        35.76,
         35.72,
         35.72,
         35.71,
@@ -268,10 +267,10 @@
         35.6,
         35.63,
         35.64,
-        35.56
+        35.56,
+        35.39
       ],
       "sp": [
-        35.76,
         35.72,
         35.72,
         35.71,
@@ -288,7 +287,8 @@
         35.6,
         35.63,
         35.64,
-        35.56
+        35.56,
+        35.39
       ],
       "sd": [
         0,
@@ -313,26 +313,25 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "He\u2019ll Downsize at 67 and Walk Away With $350,000 From the House Sale. Here\u2019s the Monthly Dividend Paycheck That Money Can Add",
+          "title": "$8,600 a Month at 61 Sounds Simple\u2014Until You Factor in This Catch",
           "source": "24/7 Wall St.",
-          "date": "Dec 08, 2026",
-          "snippet": "A $350,000 closing check feels safer than any brokerage account ever will. Turning it into a monthly paycheck means choosing between a bigger check now and one that survives his 80s, and each extra point of yield carries a hidden price."
+          "date": "Dec 09, 2026",
+          "snippet": "The capital needed to throw off $103,200 a year swings by nearly $2 million depending on the yield you chase. At 61, health insurance, taxes, and a four-year gap to Medicare can quietly decide which strategy actually wins."
         },
         {
-          "title": "How Much Do You Need in Dividend Stocks to Earn $3,000 a Month in Retirement in 2027?",
-          "source": "Motley Fool",
-          "date": "Dec 08, 2026",
-          "snippet": "Want to generate $3,000 a month in retirement from dividend stocks? Here's how much you need invested in a popular dividend ETF and three well-known higher-yielding stocks."
+          "title": "He\u2019ll Downsize at 67 and Walk Away With $350,000 From the House Sale. Here\u2019s the Monthly Dividend Paycheck That Money Can Add",
+          "source": "24/7 Wall St.",
+          "date": "Dec 09, 2026",
+          "snippet": "A $350,000 closing check feels safer than any brokerage account ever will. Turning it into a monthly paycheck means choosing between a bigger check now and one that survives his 80s, and each extra point of yield carries a hidden price."
         }
       ]
     },
     "KO": {
-      "price": 97.05,
-      "change": 0.71,
-      "changePercent": 0.74,
-      "chg": 0.74,
+      "price": 96.71,
+      "change": -0.34,
+      "changePercent": -0.35,
+      "chg": -0.35,
       "history": [
-        95.15,
         95.1,
         95.37,
         95.7,
@@ -349,10 +348,10 @@
         96.43,
         96.61,
         96.93,
-        97.05
+        97.05,
+        96.71
       ],
       "sp": [
-        95.15,
         95.1,
         95.37,
         95.7,
@@ -369,7 +368,8 @@
         96.43,
         96.61,
         96.93,
-        97.05
+        97.05,
+        96.71
       ],
       "sd": [
         0,
@@ -394,26 +394,25 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "Monthly, Quarterly or Twice a Year: How to Line Up Dividend Payers So a $600,000 Portfolio Pays Something Every Month",
+          "title": "Coca-Cola Has Quietly Outrun AI Chip Stocks. Buy, Sell or Hold Now?",
           "source": "24/7 Wall St.",
-          "date": "Dec 08, 2026",
-          "snippet": "Dividends that land in lumps leave January bare while March overflows, and you end up dipping into savings for the power bill. A five-stock calendar can smooth the gaps, though one holiday-season overlap still leaves a hole."
+          "date": "Dec 09, 2026",
+          "snippet": "While AI chip darlings slid hard, a 130-year-old soda maker kept climbing, and now it sits near a record high with a rich multiple. One February announcement could decide whether the rally has room left to run."
         },
         {
-          "title": "Coca Cola (KO) Stock Looks Fully Priced On Future Cash Flow",
-          "source": "Simply Wall St.",
-          "date": "Dec 08, 2026",
-          "snippet": "Coca-Cola has quietly turned into one of the market\u2019s steadier long term winners, and that kind of track record naturally raises the question of whether today\u2019s US$96.34 share price is still in line with the cash the business can generate. With sentiment shaped by both headline news and long running brand strength, the real issue for investors is what the stream of future cash flows is worth today. Over the past 5 years, Coca-Cola has delivered a 92.7% total return, which puts real pressure..."
+          "title": "The Dividend Payers That Kept Paying Through 2008 and 2020: What $500,000 in Them Pays a Month Today",
+          "source": "24/7 Wall St.",
+          "date": "Dec 09, 2026",
+          "snippet": "Six household names never skipped a dividend through 2008 or 2020, yet their yields trail the flashy 10% payers many retirees chase. Why might the smaller check end up winning, and what trade-off are you accepting?"
         }
       ]
     },
     "MSFT": {
-      "price": 476.82,
-      "change": 18.25,
-      "changePercent": 3.98,
-      "chg": 3.98,
+      "price": 465.11,
+      "change": -11.77,
+      "changePercent": -2.47,
+      "chg": -2.47,
       "history": [
-        449.32,
         450.49,
         447.1,
         450.02,
@@ -430,10 +429,10 @@
         473.55,
         475.68,
         476.89,
-        476.82
+        476.82,
+        465.11
       ],
       "sp": [
-        449.32,
         450.49,
         447.1,
         450.02,
@@ -450,7 +449,8 @@
         473.55,
         475.68,
         476.89,
-        476.82
+        476.82,
+        465.11
       ],
       "sd": [
         0,
@@ -475,26 +475,25 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "Pressure building for AI limitations, December Fed Rate decision looms, divergence inside Nvidia",
-          "source": "Yahoo Finance Video",
-          "date": "Dec 08, 2026",
-          "snippet": "Market Hang host, Founder ETFs partner &amp; portfolio manager Michael Monaghan and his panel of experts weigh in on how the memory chip shortage is impacting the auto and tech industries alike. Plus, how AI could save big law firms $150 billion every year across various use cases for productivity gains.Today's panel includes RBC Capital Markets head of derivatives strategy Amy Wu Silverman, Barron's tech news writer Angela Palumbo, Tematica Research chief investment officer Chris Versace, and Yahoo Finance Senior Autos Reporter Pras Subramanian."
+          "title": "Microsoft's new workplace reality: Give 1,000% or take a buyout",
+          "source": "Yahoo Finance",
+          "date": "Dec 09, 2026",
+          "snippet": "MSFT is requiring a new level of employee commitment."
         },
         {
-          "title": "The reason data center projects keep government NDAs secret",
-          "source": "Yahoo Finance Video",
-          "date": "Dec 08, 2026",
-          "snippet": "The 8:30 hosts, Julie Hyman, Pras Subramanian, and Jake Conley, discuss Meta  (META) ending its practice of using NDAs for data center contracts. Amazon (AMZN) and Microsoft  (MSFT) are set to follow suit."
+          "title": "Big Tech AI spending on track to top $1 trillion, rivaling dot-com telecom boom: Chart of the Day",
+          "source": "Yahoo Finance",
+          "date": "Dec 09, 2026",
+          "snippet": "Telecom stocks peaked more than a year before telecom spending did, a lesson for anyone holding Big Tech now."
         }
       ]
     },
     "NVDA": {
-      "price": 129.72,
-      "change": -1.15,
-      "changePercent": -0.88,
-      "chg": -0.88,
+      "price": 131.91,
+      "change": 2.05,
+      "changePercent": 1.58,
+      "chg": 1.58,
       "history": [
-        139.03,
         139.08,
         137.54,
         138.63,
@@ -511,10 +510,10 @@
         130.6,
         131.4,
         129.87,
-        129.72
+        129.72,
+        131.91
       ],
       "sp": [
-        139.03,
         139.08,
         137.54,
         138.63,
@@ -531,7 +530,8 @@
         130.6,
         131.4,
         129.87,
-        129.72
+        129.72,
+        131.91
       ],
       "sd": [
         0,
@@ -556,26 +556,25 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "Nvidia stock posts 5th day of losses as Trump defends company, chip sector rebound fades",
+          "title": "Nvidia stock poised to snap 5-day losing streak as investors await financial 10-Q report",
           "source": "Yahoo Finance",
-          "date": "Dec 08, 2026",
-          "snippet": "Nvidia stock was on pace to snap a four-day losing streak on Tuesday."
+          "date": "Dec 09, 2026",
+          "snippet": "Nvidia stock was poised to snap a 5-day losing streak on Wednesday as shares gained modestly."
         },
         {
-          "title": "Justice Department indicts Chinese executive in Nvidia chip smuggling case",
-          "source": "Yahoo Finance",
-          "date": "Dec 08, 2026",
-          "snippet": "The DOJ has unsealed an indictment charging a Chinese executive with facilitating Nvidia chip smuggling to China."
+          "title": "What happens if Nvidia misses its SEC filing deadline?",
+          "source": "Yahoo Finance Video",
+          "date": "Dec 09, 2026",
+          "snippet": "Embattled AI giant Nvidia (NVDA) faces another hurdle Wednesday as its 5:30 p.m. ET deadline to submit its latest 10-Q filing to the Securities and Exchange Commission (SEC) approaches\n\nOn \"The 8:30,\" host Julie Hyman, Pras Subramanian, and Jake Conley examine the factors behind the delayed filing, the potential consequences of missing the deadline, and what to expect from Nvidia CEO Jensen Huang and Commerce Secretary Howard Lutnick's congressional testimony later this week."
         }
       ]
     },
     "UAL": {
-      "price": 101.05,
-      "change": -0.95,
-      "changePercent": -0.93,
-      "chg": -0.93,
+      "price": 103.69,
+      "change": 2.63,
+      "changePercent": 2.6,
+      "chg": 2.6,
       "history": [
-        108.0,
         107.66,
         107.52,
         106.98,
@@ -592,10 +591,10 @@
         101.09,
         100.5,
         100.93,
-        101.05
+        101.05,
+        103.69
       ],
       "sp": [
-        108.0,
         107.66,
         107.52,
         106.98,
@@ -612,7 +611,8 @@
         101.09,
         100.5,
         100.93,
-        101.05
+        101.05,
+        103.69
       ],
       "sd": [
         0,
@@ -639,24 +639,23 @@
         {
           "title": "Is American Airlines Stock Cheap Enough Yet?",
           "source": "Trefis",
-          "date": "Dec 08, 2026",
+          "date": "Dec 09, 2026",
           "snippet": "If you have waited for a better price on American Airlines, you have one. It closed Friday at about $12, roughly a third below its highest close of the past year, set on July 1. The harder question is whether you would be early, because fuel costs have eaten into the airline's strong sales growth, and the next clear read on that comes with its report expected in January 2027."
         },
         {
           "title": "UAL Brings Holiday Cheer to Children With Fantasy Flights",
           "source": "Zacks",
-          "date": "Dec 08, 2026",
+          "date": "Dec 09, 2026",
           "snippet": "Unites Airlines spreads holiday cheer through its annual Fantasy Flights initiative across 19 cities, strengthening community ties with support from over 1,600 volunteers."
         }
       ]
     },
     "GOOGL": {
-      "price": 284.52,
-      "change": -3.23,
-      "changePercent": -1.12,
-      "chg": -1.12,
+      "price": 284.41,
+      "change": -0.14,
+      "changePercent": -0.05,
+      "chg": -0.05,
       "history": [
-        284.93,
         286.03,
         283.7,
         285.29,
@@ -673,10 +672,10 @@
         286.2,
         286.62,
         285.76,
-        284.52
+        284.52,
+        284.41
       ],
       "sp": [
-        284.93,
         286.03,
         283.7,
         285.29,
@@ -693,7 +692,8 @@
         286.2,
         286.62,
         285.76,
-        284.52
+        284.52,
+        284.41
       ],
       "sd": [
         0,
@@ -718,26 +718,25 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "\u201cDo You Really Need an iPhone Anymore?\u201d Asks M.G. Siegler. Apple Is Weighing an App Store for AI Agents",
-          "source": "TIKR",
-          "date": "Dec 08, 2026",
-          "snippet": "Key TakeawaysBloomberg\u2019s Mark Gurman reported that Apple has discussed an app store for AI agents to protect an App Store business that brings in more than $20 billion a year. M."
+          "title": "Apple Stock Could Be Approaching a Major Turning Point. Here\u2019s My Price Prediction",
+          "source": "24/7 Wall St.",
+          "date": "Dec 09, 2026",
+          "snippet": "Apple just posted a record year and expects its biggest holiday quarter ever, yet analysts keep cutting estimates and memory costs are squeezing margins. Can a 38 times earnings stock still reward buyers, or is the good news already priced in?"
         },
         {
-          "title": "Is the Market Overestimating Bitcoin\u2019s Quantum Risk? Claude AI Answers Anthony Pompliano",
-          "source": "24/7 Wall St.",
-          "date": "Dec 08, 2026",
-          "snippet": "Bitcoin has shed more than 60% from its peak while rumors of an AI cryptography breakthrough rattle traders. Anthony Pompliano says the panic outruns reality, so we asked Claude to test his case against the qubit math, exposed coins, and ETF flows."
+          "title": "2 \"Magnificent Seven\" Stocks to Buy Hand Over Fist Heading Into 2027",
+          "source": "Motley Fool",
+          "date": "Dec 09, 2026",
+          "snippet": "Some of America's most valuable technology stocks are attractively valued ahead of next year."
         }
       ]
     },
     "CCL": {
-      "price": 29.0,
-      "change": 0.58,
-      "changePercent": 2.04,
-      "chg": 2.04,
+      "price": 29.28,
+      "change": 0.27,
+      "changePercent": 0.93,
+      "chg": 0.93,
       "history": [
-        29.18,
         29.14,
         29.03,
         29.0,
@@ -754,10 +753,10 @@
         28.83,
         28.75,
         28.87,
-        29.0
+        29.0,
+        29.28
       ],
       "sp": [
-        29.18,
         29.14,
         29.03,
         29.0,
@@ -774,7 +773,8 @@
         28.83,
         28.75,
         28.87,
-        29.0
+        29.0,
+        29.28
       ],
       "sd": [
         0,
@@ -799,26 +799,25 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "Carnival Stock Gains 25% in 3 Months: Should You Buy, Sell or Hold?",
-          "source": "Zacks",
-          "date": "Dec 08, 2026",
-          "snippet": "CCL stock rises 25.1% in three months, with record bookings and a valuation discount offering appeal, while fleet refits pose near-term risks."
+          "title": "Why Has Carnival Stock Trailed Hilton?",
+          "source": "Trefis",
+          "date": "Dec 09, 2026",
+          "snippet": "Two companies in the hotels, resorts and cruise lines industry gave their owners very different results over the five years to December 2026. One stock returned about 164%, and the other about 52%. The first is Hilton Worldwide (HLT) and the second is Carnival Corporation (CCL). Where would you guess the gap came from: faster sales growth, fatter profits, or investors paying more."
         },
         {
-          "title": "Can RCL's 35% Multiyear Yield Gain Narrow the Land-Based Pricing Gap?",
+          "title": "Carnival Stock Gains 25% in 3 Months: Should You Buy, Sell or Hold?",
           "source": "Zacks",
-          "date": "Dec 08, 2026",
-          "snippet": "Royal Caribbean sees further pricing runway as cruise yields remain below land-based inflation, supported by record bookings and strong value."
+          "date": "Dec 09, 2026",
+          "snippet": "CCL stock rises 25.1% in three months, with record bookings and a valuation discount offering appeal, while fleet refits pose near-term risks."
         }
       ]
     },
     "SCLX": {
-      "price": 1.33,
-      "change": 0.02,
-      "changePercent": 1.53,
-      "chg": 1.53,
+      "price": 1.3,
+      "change": -0.03,
+      "changePercent": -2.26,
+      "chg": -2.26,
       "history": [
-        1.6,
         1.52,
         1.46,
         1.48,
@@ -835,10 +834,10 @@
         1.35,
         1.34,
         1.32,
-        1.33
+        1.33,
+        1.3
       ],
       "sp": [
-        1.6,
         1.52,
         1.46,
         1.48,
@@ -855,7 +854,8 @@
         1.35,
         1.34,
         1.32,
-        1.33
+        1.33,
+        1.3
       ],
       "sd": [
         0,
@@ -882,13 +882,13 @@
         {
           "title": "Datavault AI Stock Jumps 31% Even as Its Bitcoin Sits Stuck at Biconomy",
           "source": "Unchained",
-          "date": "Dec 08, 2026",
+          "date": "Dec 09, 2026",
           "snippet": "Its restatement takes every reported bitcoin off the books, including 837 BTC Scilex agreed to buy in June. No definitive deal has been disclosed."
         },
         {
           "title": "Bitcoin Treasury Datavault AI Says It Can\u2019t Access Its BTC, Stock Tanks",
           "source": "decrypt",
-          "date": "Dec 08, 2026",
+          "date": "Dec 09, 2026",
           "snippet": "Datavault AI says it has been unable to withdraw its Bitcoin from Biconomy since June and will restate four financial reports tied to a $150 million Scilex deal."
         }
       ]
