@@ -1,15 +1,13 @@
 {
-  "updatedAt": "2026-12-09T14:49:46.068380+00:00",
-  "updated": "2026-12-09T14:49:46.068388+00:00",
+  "updatedAt": "2026-12-09T16:37:17.908093+00:00",
+  "updated": "2026-12-09T16:37:17.908102+00:00",
   "quotes": {
     "AAPL": {
-      "price": 351.7,
-      "change": -2.35,
-      "changePercent": -0.66,
-      "chg": -0.66,
+      "price": 352.14,
+      "change": -1.91,
+      "changePercent": -0.54,
+      "chg": -0.54,
       "history": [
-        345.77,
-        344.58,
         345.69,
         348.78,
         347.03,
@@ -25,11 +23,11 @@
         352.34,
         352.97,
         354.03,
-        351.7
+        351.8,
+        352.03,
+        352.14
       ],
       "sp": [
-        345.77,
-        344.58,
         345.69,
         348.78,
         347.03,
@@ -45,7 +43,9 @@
         352.34,
         352.97,
         354.03,
-        351.7
+        351.8,
+        352.03,
+        352.14
       ],
       "sd": [
         0,
@@ -70,27 +70,25 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "Coinbase Tokenized Stocks Hit $10 Billion In Trading Volumes",
-          "source": "CryptoProwl",
+          "title": "Apple (AAPL) Is Fast Tracking A HomeView Robot For 2027",
+          "source": "Simply Wall St.",
           "date": "Dec 09, 2026",
-          "snippet": "Coinbase Global\u2019s (NASDAQ: $COIN) tokenized stocks have surpassed $10 billion U.S. in cumulative trading volu..."
+          "snippet": "Apple (NasdaqGS:AAPL) is fast tracking a robotic version of its HomeView smart display for a planned consumer launch in 2027. The company has reached internal engineering milestones on the HomeView robot that support the current 2027 rollout timeframe. Management is exploring a dedicated App Store for AI agents that would sit alongside existing digital storefronts in the Apple ecosystem. Apple's accelerated HomeView robot plan and potential AI agent App Store deserve weighing against the..."
         },
         {
-          "title": "Apple Stock Could Be Approaching a Major Turning Point. Here\u2019s My Price Prediction",
-          "source": "24/7 Wall St.",
+          "title": "Broadcom earnings, Micron's stock buyback, the Fed, & Nvidia: Key stories to watch",
+          "source": "Yahoo Finance Video",
           "date": "Dec 09, 2026",
-          "snippet": "Apple just posted a record year and expects its biggest holiday quarter ever, yet analysts keep cutting estimates and memory costs are squeezing margins. Can a 38 times earnings stock still reward buyers, or is the good news already priced in?"
+          "snippet": "It's a big day for Wall Street, with the Federal Reserve's policy decision on deck, Nvidia's (NVDA) 10-Q filing deadline looming, Broadcom's (AVGO) quarterly earnings release, and Micron's (MU) $130 billion stock buyback authorization.\n\nYahoo Finance Executive Editor Brian Sozzi takes a closer look."
         }
       ]
     },
     "CSCO": {
-      "price": 117.87,
-      "change": 0.86,
-      "changePercent": 0.73,
-      "chg": 0.73,
+      "price": 119.48,
+      "change": 2.47,
+      "changePercent": 2.11,
+      "chg": 2.11,
       "history": [
-        108.82,
-        108.31,
         109.48,
         113.64,
         112.69,
@@ -106,11 +104,11 @@
         116.86,
         117.57,
         117.01,
-        117.87
+        118.15,
+        119.39,
+        119.48
       ],
       "sp": [
-        108.82,
-        108.31,
         109.48,
         113.64,
         112.69,
@@ -126,7 +124,9 @@
         116.86,
         117.57,
         117.01,
-        117.87
+        118.15,
+        119.39,
+        119.48
       ],
       "sd": [
         0,
@@ -165,13 +165,11 @@
       ]
     },
     "COF": {
-      "price": 179.37,
-      "change": 3.2,
-      "changePercent": 1.82,
-      "chg": 1.82,
+      "price": 177.23,
+      "change": 1.06,
+      "changePercent": 0.6,
+      "chg": 0.6,
       "history": [
-        177.22,
-        176.04,
         177.08,
         177.23,
         177.6,
@@ -187,11 +185,11 @@
         175.56,
         176.17,
         176.17,
-        179.37
+        177.38,
+        177.09,
+        177.23
       ],
       "sp": [
-        177.22,
-        176.04,
         177.08,
         177.23,
         177.6,
@@ -207,7 +205,9 @@
         175.56,
         176.17,
         176.17,
-        179.37
+        177.38,
+        177.09,
+        177.23
       ],
       "sd": [
         0,
@@ -246,13 +246,11 @@
       ]
     },
     "SCHD": {
-      "price": 35.39,
-      "change": -0.18,
-      "changePercent": -0.51,
-      "chg": -0.51,
+      "price": 35.21,
+      "change": -0.36,
+      "changePercent": -1.01,
+      "chg": -1.01,
       "history": [
-        35.72,
-        35.72,
         35.71,
         35.72,
         35.52,
@@ -268,11 +266,11 @@
         35.63,
         35.64,
         35.56,
-        35.39
+        35.26,
+        35.21,
+        35.21
       ],
       "sp": [
-        35.72,
-        35.72,
         35.71,
         35.72,
         35.52,
@@ -288,7 +286,9 @@
         35.63,
         35.64,
         35.56,
-        35.39
+        35.26,
+        35.21,
+        35.21
       ],
       "sd": [
         0,
@@ -313,27 +313,25 @@
       "anchorReturn": null,
       "headlines": [
         {
+          "title": "A Couple With $750,000 Will Split It Into Three Buckets: Cash, Bonds and Dividend Payers. Here\u2019s the Monthly Paycheck Each Bucket Delivers",
+          "source": "24/7 Wall St.",
+          "date": "Dec 09, 2026",
+          "snippet": "After a market drop cost them sleep, one couple gave every dollar of their nest egg a single job. Their plan promises calm during a crash, but one hidden gap in the math could still force hard choices."
+        },
+        {
           "title": "$8,600 a Month at 61 Sounds Simple\u2014Until You Factor in This Catch",
           "source": "24/7 Wall St.",
           "date": "Dec 09, 2026",
           "snippet": "The capital needed to throw off $103,200 a year swings by nearly $2 million depending on the yield you chase. At 61, health insurance, taxes, and a four-year gap to Medicare can quietly decide which strategy actually wins."
-        },
-        {
-          "title": "He\u2019ll Downsize at 67 and Walk Away With $350,000 From the House Sale. Here\u2019s the Monthly Dividend Paycheck That Money Can Add",
-          "source": "24/7 Wall St.",
-          "date": "Dec 09, 2026",
-          "snippet": "A $350,000 closing check feels safer than any brokerage account ever will. Turning it into a monthly paycheck means choosing between a bigger check now and one that survives his 80s, and each extra point of yield carries a hidden price."
         }
       ]
     },
     "KO": {
-      "price": 96.71,
-      "change": -0.34,
-      "changePercent": -0.35,
-      "chg": -0.35,
+      "price": 95.63,
+      "change": -1.42,
+      "changePercent": -1.46,
+      "chg": -1.46,
       "history": [
-        95.1,
-        95.37,
         95.7,
         96.5,
         96.18,
@@ -349,11 +347,11 @@
         96.61,
         96.93,
         97.05,
-        96.71
+        96.36,
+        95.67,
+        95.63
       ],
       "sp": [
-        95.1,
-        95.37,
         95.7,
         96.5,
         96.18,
@@ -369,7 +367,9 @@
         96.61,
         96.93,
         97.05,
-        96.71
+        96.36,
+        95.67,
+        95.63
       ],
       "sd": [
         0,
@@ -408,13 +408,11 @@
       ]
     },
     "MSFT": {
-      "price": 465.11,
-      "change": -11.77,
-      "changePercent": -2.47,
-      "chg": -2.47,
+      "price": 459.33,
+      "change": -17.55,
+      "changePercent": -3.68,
+      "chg": -3.68,
       "history": [
-        450.49,
-        447.1,
         450.02,
         456.27,
         453.91,
@@ -430,11 +428,11 @@
         475.68,
         476.89,
         476.82,
-        465.11
+        460.62,
+        458.98,
+        459.33
       ],
       "sp": [
-        450.49,
-        447.1,
         450.02,
         456.27,
         453.91,
@@ -450,7 +448,9 @@
         475.68,
         476.89,
         476.82,
-        465.11
+        460.62,
+        458.98,
+        459.33
       ],
       "sd": [
         0,
@@ -489,13 +489,11 @@
       ]
     },
     "NVDA": {
-      "price": 131.91,
-      "change": 2.05,
-      "changePercent": 1.58,
-      "chg": 1.58,
+      "price": 133.55,
+      "change": 3.69,
+      "changePercent": 2.84,
+      "chg": 2.84,
       "history": [
-        139.08,
-        137.54,
         138.63,
         130.24,
         130.08,
@@ -511,11 +509,11 @@
         131.4,
         129.87,
         129.72,
-        131.91
+        131.9,
+        133.01,
+        133.55
       ],
       "sp": [
-        139.08,
-        137.54,
         138.63,
         130.24,
         130.08,
@@ -531,7 +529,9 @@
         131.4,
         129.87,
         129.72,
-        131.91
+        131.9,
+        133.01,
+        133.55
       ],
       "sd": [
         0,
@@ -556,27 +556,25 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "Nvidia stock poised to snap 5-day losing streak as investors await financial 10-Q report",
-          "source": "Yahoo Finance",
-          "date": "Dec 09, 2026",
-          "snippet": "Nvidia stock was poised to snap a 5-day losing streak on Wednesday as shares gained modestly."
-        },
-        {
-          "title": "What happens if Nvidia misses its SEC filing deadline?",
+          "title": "Broadcom earnings, Micron's stock buyback, the Fed, & Nvidia: Key stories to watch",
           "source": "Yahoo Finance Video",
           "date": "Dec 09, 2026",
-          "snippet": "Embattled AI giant Nvidia (NVDA) faces another hurdle Wednesday as its 5:30 p.m. ET deadline to submit its latest 10-Q filing to the Securities and Exchange Commission (SEC) approaches\n\nOn \"The 8:30,\" host Julie Hyman, Pras Subramanian, and Jake Conley examine the factors behind the delayed filing, the potential consequences of missing the deadline, and what to expect from Nvidia CEO Jensen Huang and Commerce Secretary Howard Lutnick's congressional testimony later this week."
+          "snippet": "It's a big day for Wall Street, with the Federal Reserve's policy decision on deck, Nvidia's (NVDA) 10-Q filing deadline looming, Broadcom's (AVGO) quarterly earnings release, and Micron's (MU) $130 billion stock buyback authorization.\n\nYahoo Finance Executive Editor Brian Sozzi takes a closer look."
+        },
+        {
+          "title": "Nvidia is not Enron: Why JPMorgan says the comparison goes too far",
+          "source": "Yahoo Finance Video",
+          "date": "Dec 09, 2026",
+          "snippet": "JPMorgan (JPM) released a note on Tuesday addressing the frequent comparisons between Nvidia (NVDA) and Enron. Yahoo Finance Executive Editor Brian Sozzi takes a closer look."
         }
       ]
     },
     "UAL": {
-      "price": 103.69,
-      "change": 2.63,
-      "changePercent": 2.6,
-      "chg": 2.6,
+      "price": 104.14,
+      "change": 3.08,
+      "changePercent": 3.05,
+      "chg": 3.05,
       "history": [
-        107.66,
-        107.52,
         106.98,
         104.73,
         104.39,
@@ -592,11 +590,11 @@
         100.5,
         100.93,
         101.05,
-        103.69
+        104.87,
+        104.08,
+        104.14
       ],
       "sp": [
-        107.66,
-        107.52,
         106.98,
         104.73,
         104.39,
@@ -612,7 +610,9 @@
         100.5,
         100.93,
         101.05,
-        103.69
+        104.87,
+        104.08,
+        104.14
       ],
       "sd": [
         0,
@@ -651,13 +651,11 @@
       ]
     },
     "GOOGL": {
-      "price": 284.41,
-      "change": -0.14,
-      "changePercent": -0.05,
-      "chg": -0.05,
+      "price": 281.69,
+      "change": -2.86,
+      "changePercent": -1.01,
+      "chg": -1.01,
       "history": [
-        286.03,
-        283.7,
         285.29,
         289.82,
         288.79,
@@ -673,11 +671,11 @@
         286.62,
         285.76,
         284.52,
-        284.41
+        282.96,
+        282.12,
+        281.69
       ],
       "sp": [
-        286.03,
-        283.7,
         285.29,
         289.82,
         288.79,
@@ -693,7 +691,9 @@
         286.62,
         285.76,
         284.52,
-        284.41
+        282.96,
+        282.12,
+        281.69
       ],
       "sd": [
         0,
@@ -718,27 +718,25 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "Apple Stock Could Be Approaching a Major Turning Point. Here\u2019s My Price Prediction",
-          "source": "24/7 Wall St.",
+          "title": "Exclusive: dLocal CEO on payment economics, sustaining growth and what\u2019s next",
+          "source": "Investing.com",
           "date": "Dec 09, 2026",
-          "snippet": "Apple just posted a record year and expects its biggest holiday quarter ever, yet analysts keep cutting estimates and memory costs are squeezing margins. Can a 38 times earnings stock still reward buyers, or is the good news already priced in?"
+          "snippet": "Investing.com \u2013 A decade ago, dLocal started with a single product and payment method in Brazil. Today, it supports over 1,000 payment methods across more than 60 markets."
         },
         {
-          "title": "2 \"Magnificent Seven\" Stocks to Buy Hand Over Fist Heading Into 2027",
-          "source": "Motley Fool",
+          "title": "Google DeepMind's Eusebe Says Humanity Is at Core of AI",
+          "source": "Bloomberg",
           "date": "Dec 09, 2026",
-          "snippet": "Some of America's most valuable technology stocks are attractively valued ahead of next year."
+          "snippet": "Melanie Eusebe, Google DeepMind's head of AI in society, discusses artificial intelligence and how tools and discoveries need to be not only human-centered, but \"human-led.\" She speaks at Bloomberg's annual Women, Money &amp; Power event in London."
         }
       ]
     },
     "CCL": {
-      "price": 29.28,
-      "change": 0.27,
-      "changePercent": 0.93,
-      "chg": 0.93,
+      "price": 29.13,
+      "change": 0.12,
+      "changePercent": 0.41,
+      "chg": 0.41,
       "history": [
-        29.14,
-        29.03,
         29.0,
         28.39,
         28.26,
@@ -754,11 +752,11 @@
         28.75,
         28.87,
         29.0,
-        29.28
+        29.25,
+        29.1,
+        29.13
       ],
       "sp": [
-        29.14,
-        29.03,
         29.0,
         28.39,
         28.26,
@@ -774,7 +772,9 @@
         28.75,
         28.87,
         29.0,
-        29.28
+        29.25,
+        29.1,
+        29.13
       ],
       "sd": [
         0,
@@ -798,17 +798,17 @@
       ],
       "anchorReturn": null,
       "headlines": [
+        {
+          "title": "RCL Stock Gains 27% in 3 Months: Should You Buy, Sell or Hold?",
+          "source": "Zacks",
+          "date": "Dec 09, 2026",
+          "snippet": "Royal Caribbean stock rises 27.3% in three months as cruise demand strengthens, but valuation concerns and rising investment commitments warrant a closer look."
+        },
         {
           "title": "Why Has Carnival Stock Trailed Hilton?",
           "source": "Trefis",
           "date": "Dec 09, 2026",
           "snippet": "Two companies in the hotels, resorts and cruise lines industry gave their owners very different results over the five years to December 2026. One stock returned about 164%, and the other about 52%. The first is Hilton Worldwide (HLT) and the second is Carnival Corporation (CCL). Where would you guess the gap came from: faster sales growth, fatter profits, or investors paying more."
-        },
-        {
-          "title": "Carnival Stock Gains 25% in 3 Months: Should You Buy, Sell or Hold?",
-          "source": "Zacks",
-          "date": "Dec 09, 2026",
-          "snippet": "CCL stock rises 25.1% in three months, with record bookings and a valuation discount offering appeal, while fleet refits pose near-term risks."
         }
       ]
     },
@@ -818,7 +818,6 @@
       "changePercent": -2.26,
       "chg": -2.26,
       "history": [
-        1.52,
         1.46,
         1.48,
         1.45,
@@ -834,11 +833,11 @@
         1.35,
         1.34,
         1.32,
+        1.33,
         1.33,
         1.3
       ],
       "sp": [
-        1.52,
         1.46,
         1.48,
         1.45,
@@ -854,6 +853,7 @@
         1.35,
         1.34,
         1.32,
+        1.33,
         1.33,
         1.3
       ],
