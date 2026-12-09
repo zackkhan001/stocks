@@ -1,15 +1,13 @@
 {
-  "updatedAt": "2026-12-09T19:29:10.327961+00:00",
-  "updated": "2026-12-09T19:29:10.327970+00:00",
+  "updatedAt": "2026-12-09T20:48:17.843948+00:00",
+  "updated": "2026-12-09T20:48:17.843957+00:00",
   "quotes": {
     "AAPL": {
-      "price": 348.49,
-      "change": -5.56,
-      "changePercent": -1.57,
-      "chg": -1.57,
+      "price": 350.65,
+      "change": -3.4,
+      "changePercent": -0.96,
+      "chg": -0.96,
       "history": [
-        347.03,
-        346.2,
         347.49,
         348.04,
         348.27,
@@ -25,11 +23,11 @@
         352.03,
         351.71,
         351.17,
-        348.49
+        348.31,
+        348.57,
+        350.65
       ],
       "sp": [
-        347.03,
-        346.2,
         347.49,
         348.04,
         348.27,
@@ -45,7 +43,9 @@
         352.03,
         351.71,
         351.17,
-        348.49
+        348.31,
+        348.57,
+        350.65
       ],
       "sd": [
         0,
@@ -70,27 +70,25 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "Apple Rose Nearly 30% in 2026. Can It Repeat in 2027?",
-          "source": "Motley Fool",
+          "title": "Tech Insiders Are Dumping Billions: Inside the 5 Biggest Executive Stock Sales of December 2026",
+          "source": "Insider Monkey",
           "date": "Dec 09, 2026",
-          "snippet": "Apple's stock trades at an expensive valuation."
+          "snippet": "A cloud networking company\u2019s chairperson and chief executive reported selling $327.68 million of her company\u2019s stock between November 25 and December 3, 2026, according to her SEC Form 4 filings, and those sales alone were larger than the total for any other company on this list. Part of the stock sat in her own name [\u2026]"
         },
         {
-          "title": "Bitcoin developers unveil 'Plan B' amid AI, Quantum fears",
-          "source": "TheStreet",
+          "title": "Outage reports hit Cloudflare as bitcoin fans troll the company",
+          "source": "Yahoo Finance Video",
           "date": "Dec 09, 2026",
-          "snippet": "Ten developers propose a backup signature system for Bitcoin, but coins in existing wallets would still need to be moved."
+          "snippet": "Scott Melker discusses bitcoin (BTC-USD) fans' backlash against Cloudflare (NET) CEO Matthew Prince after his vague posts questioning the cryptocurrency's security sparked a wave of outage reports, overwhelming the company's customer service.\n\n\"The Daily Wolf with Scott Melker\" airs every day at 12:00 p.m. Tune in for your daily dose of all things crypto."
         }
       ]
     },
     "CSCO": {
-      "price": 119.77,
-      "change": 2.76,
-      "changePercent": 2.36,
-      "chg": 2.36,
+      "price": 119.69,
+      "change": 2.68,
+      "changePercent": 2.29,
+      "chg": 2.29,
       "history": [
-        112.69,
-        112.49,
         111.85,
         110.81,
         110.64,
@@ -106,11 +104,11 @@
         119.39,
         119.73,
         119.78,
-        119.77
+        119.77,
+        118.46,
+        119.69
       ],
       "sp": [
-        112.69,
-        112.49,
         111.85,
         110.81,
         110.64,
@@ -126,7 +124,9 @@
         119.39,
         119.73,
         119.78,
-        119.77
+        119.77,
+        118.46,
+        119.69
       ],
       "sd": [
         0,
@@ -157,7 +157,7 @@
           "snippet": "Telecom stocks peaked more than a year before telecom spending did, a lesson for anyone holding Big Tech now."
         },
         {
-          "title": "Stock Market Today: Nasdaq Skids After Fed Hikes Rates; Cisco Extending Win Streak (Live Coverage)",
+          "title": "Stock Market Today: Nasdaq Slumps On Hawkish Warsh Comments; These Software Stocks Tumble (Live Coverage)",
           "source": "Investor's Business Daily",
           "date": "Dec 09, 2026",
           "snippet": "The Dow Jones index falls Wednesday after the Fed raises its key interest rate."
@@ -165,13 +165,11 @@
       ]
     },
     "COF": {
-      "price": 173.23,
-      "change": -2.94,
-      "changePercent": -1.67,
-      "chg": -1.67,
+      "price": 173.29,
+      "change": -2.88,
+      "changePercent": -1.63,
+      "chg": -1.63,
       "history": [
-        177.6,
-        177.48,
         177.84,
         177.03,
         177.29,
@@ -187,11 +185,11 @@
         177.09,
         176.04,
         175.78,
-        173.23
+        173.2,
+        172.93,
+        173.29
       ],
       "sp": [
-        177.6,
-        177.48,
         177.84,
         177.03,
         177.29,
@@ -207,7 +205,9 @@
         177.09,
         176.04,
         175.78,
-        173.23
+        173.2,
+        172.93,
+        173.29
       ],
       "sd": [
         0,
@@ -246,13 +246,11 @@
       ]
     },
     "SCHD": {
-      "price": 34.92,
-      "change": -0.65,
-      "changePercent": -1.83,
-      "chg": -1.83,
+      "price": 35.08,
+      "change": -0.49,
+      "changePercent": -1.38,
+      "chg": -1.38,
       "history": [
-        35.52,
-        35.51,
         35.56,
         35.5,
         35.47,
@@ -268,11 +266,11 @@
         35.21,
         35.17,
         35.13,
-        34.92
+        34.92,
+        34.85,
+        35.08
       ],
       "sp": [
-        35.52,
-        35.51,
         35.56,
         35.5,
         35.47,
@@ -288,7 +286,9 @@
         35.21,
         35.17,
         35.13,
-        34.92
+        34.92,
+        34.85,
+        35.08
       ],
       "sd": [
         0,
@@ -327,13 +327,11 @@
       ]
     },
     "KO": {
-      "price": 95.54,
-      "change": -1.51,
-      "changePercent": -1.56,
-      "chg": -1.56,
+      "price": 96.22,
+      "change": -0.83,
+      "changePercent": -0.86,
+      "chg": -0.86,
       "history": [
-        96.18,
-        96.31,
         96.46,
         96.38,
         96.29,
@@ -349,11 +347,11 @@
         95.66,
         95.75,
         95.6,
-        95.54
+        95.57,
+        95.86,
+        96.22
       ],
       "sp": [
-        96.18,
-        96.31,
         96.46,
         96.38,
         96.29,
@@ -369,7 +367,9 @@
         95.66,
         95.75,
         95.6,
-        95.54
+        95.57,
+        95.86,
+        96.22
       ],
       "sd": [
         0,
@@ -394,27 +394,25 @@
       "anchorReturn": null,
       "headlines": [
         {
+          "title": "Here's How Much Income $10,000 in Coca-Cola Stock Pays Each Year",
+          "source": "Motley Fool",
+          "date": "Dec 09, 2026",
+          "snippet": "The beverage giant has raised its payout 64 years in a row, but this year's rally changed what a new buyer gets."
+        },
+        {
           "title": "Coca-Cola Has Quietly Outrun AI Chip Stocks. Buy, Sell or Hold Now?",
           "source": "24/7 Wall St.",
           "date": "Dec 09, 2026",
           "snippet": "While AI chip darlings slid hard, a 130-year-old soda maker kept climbing, and now it sits near a record high with a rich multiple. One February announcement could decide whether the rally has room left to run."
-        },
-        {
-          "title": "The Dividend Payers That Kept Paying Through 2008 and 2020: What $500,000 in Them Pays a Month Today",
-          "source": "24/7 Wall St.",
-          "date": "Dec 09, 2026",
-          "snippet": "Six household names never skipped a dividend through 2008 or 2020, yet their yields trail the flashy 10% payers many retirees chase. Why might the smaller check end up winning, and what trade-off are you accepting?"
         }
       ]
     },
     "MSFT": {
-      "price": 454.41,
-      "change": -22.47,
-      "changePercent": -4.71,
-      "chg": -4.71,
+      "price": 456.3,
+      "change": -20.58,
+      "changePercent": -4.32,
+      "chg": -4.32,
       "history": [
-        453.91,
-        451.34,
         452.1,
         452.08,
         455.45,
@@ -430,11 +428,11 @@
         458.98,
         457.9,
         459.17,
-        454.41
+        454.38,
+        454.46,
+        456.3
       ],
       "sp": [
-        453.91,
-        451.34,
         452.1,
         452.08,
         455.45,
@@ -450,7 +448,9 @@
         458.98,
         457.9,
         459.17,
-        454.41
+        454.38,
+        454.46,
+        456.3
       ],
       "sd": [
         0,
@@ -489,13 +489,11 @@
       ]
     },
     "NVDA": {
-      "price": 130.62,
-      "change": 0.76,
-      "changePercent": 0.59,
-      "chg": 0.59,
+      "price": 129.82,
+      "change": -0.04,
+      "changePercent": -0.03,
+      "chg": -0.03,
       "history": [
-        130.08,
-        130.23,
         129.73,
         129.25,
         130.02,
@@ -511,11 +509,11 @@
         133.01,
         132.63,
         132.34,
-        130.62
+        130.43,
+        129.65,
+        129.82
       ],
       "sp": [
-        130.08,
-        130.23,
         129.73,
         129.25,
         130.02,
@@ -531,7 +529,9 @@
         133.01,
         132.63,
         132.34,
-        130.62
+        130.43,
+        129.65,
+        129.82
       ],
       "sd": [
         0,
@@ -556,27 +556,25 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "Nvidia and PwC are Wall Street's 'will they, won't they' story right now",
-          "source": "Yahoo Finance Video",
-          "date": "Dec 09, 2026",
-          "snippet": "Host Turney Duff and his panel of experts weigh in on what Nvidia's (NVDA) withdrawn reliance on long-time auditor PwC represents for the AI chipmaker as investors await its third quarter 10-Q filing.\n\nToday's panel includes ETF.com president Dave Nadig, J.P. Morgan Asset Management associate director of US equity research and portfolio manager Danielle Hines, Baird Investment Strategist Ross Mayfield, and Axios markets reporter Emily Peck.\n\n"
-        },
-        {
-          "title": "After Nvidia hearing, Sen. Warren says AI executives could face jail time if their models hurt people",
+          "title": "How Nvidia's chips move across the world",
           "source": "Yahoo Finance",
           "date": "Dec 09, 2026",
-          "snippet": "Sen. Elizabeth Warren (D-Mass.) plans to call for possible jail time for executives who release dangerous AI models that end up hurting people."
+          "snippet": "Nvidia chips travel the world before they end up in data centers."
+        },
+        {
+          "title": "Trump weighs in on interest rate decision, AI concerns piling up, Nvidia faces test with auditor",
+          "source": "Yahoo Finance Video",
+          "date": "Dec 09, 2026",
+          "snippet": "Market Hang Host Turney Duff and his panel of experts weigh in on the looming FOMC decision and President Trump restating his views to the board that rates should be lowered. Plus, the panel conducts an AI \"check-up\": concerns across the industry, such as AI pushing into the creative realm and the ups and downs of the AI trade, pose challenges for investors. \n\nToday's panel includes Dave Nadig, ETF.com president; Danielle Hines, JPMorgan Asset Management Associate Director of US Equity Research; Ross Mayfield, Baird Investment Strategist; and Emily Peck, Axios Markets Reporter."
         }
       ]
     },
     "UAL": {
-      "price": 102.73,
-      "change": 1.67,
-      "changePercent": 1.65,
-      "chg": 1.65,
+      "price": 105.36,
+      "change": 4.3,
+      "changePercent": 4.25,
+      "chg": 4.25,
       "history": [
-        104.39,
-        103.5,
         103.36,
         103.02,
         102.17,
@@ -592,11 +590,11 @@
         104.08,
         103.71,
         104.46,
-        102.73
+        102.73,
+        104.78,
+        105.36
       ],
       "sp": [
-        104.39,
-        103.5,
         103.36,
         103.02,
         102.17,
@@ -612,7 +610,9 @@
         104.08,
         103.71,
         104.46,
-        102.73
+        102.73,
+        104.78,
+        105.36
       ],
       "sd": [
         0,
@@ -651,13 +651,11 @@
       ]
     },
     "GOOGL": {
-      "price": 279.6,
-      "change": -4.95,
-      "changePercent": -1.74,
-      "chg": -1.74,
+      "price": 281.39,
+      "change": -3.16,
+      "changePercent": -1.11,
+      "chg": -1.11,
       "history": [
-        288.79,
-        288.68,
         289.0,
         288.27,
         287.83,
@@ -673,11 +671,11 @@
         282.12,
         281.28,
         281.8,
-        279.6
+        279.52,
+        279.02,
+        281.39
       ],
       "sp": [
-        288.79,
-        288.68,
         289.0,
         288.27,
         287.83,
@@ -693,7 +691,9 @@
         282.12,
         281.28,
         281.8,
-        279.6
+        279.52,
+        279.02,
+        281.39
       ],
       "sd": [
         0,
@@ -718,27 +718,25 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "Not Tesla. Not Alphabet. This Is the Robotaxi Stock I'd Buy for 2030.",
-          "source": "Motley Fool",
+          "title": "Cathie Wood\u2019s ARK Invest Buys AMD, RKLB, and More; Offloads NVDA Shares",
+          "source": "TipRanks",
           "date": "Dec 09, 2026",
-          "snippet": "Mobileye may not need to win the robotaxi race to reward shareholders by 2030."
+          "snippet": "Cathie Wood\u2019s ARK Invest bought shares of Advanced Micro Devices (AMD) and Rocket Lab (RKLB) on Tuesday, December 8. The investment firm also bought shares of Tesla (TSLA) and Robinhood (HOOD). According to ARK\u2019s daily disclosures, the firm sold shares of Nvidia (NVDA), Meta Platforms (META), and Shopify (SHOP). Wood Buys AMD, RKLB, and More Wood\u2019s ARK bought 25,860 shares of chip giant AMD through the ARK Innovation ETF (ARKK), ARK Autonomous Technology & Robotics ETF (ARKQ) and ARK Space & Def"
         },
         {
-          "title": "Bitcoin developers unveil 'Plan B' amid AI, Quantum fears",
+          "title": "Jim Cramer sounds alarm on cryptography threats",
           "source": "TheStreet",
           "date": "Dec 09, 2026",
-          "snippet": "Ten developers propose a backup signature system for Bitcoin, but coins in existing wallets would still need to be moved."
+          "snippet": "CNBC host Jim Cramer sends two alarming messages in a row on the cryptography threats."
         }
       ]
     },
     "CCL": {
-      "price": 29.12,
-      "change": 0.11,
-      "changePercent": 0.38,
-      "chg": 0.38,
+      "price": 29.61,
+      "change": 0.6,
+      "changePercent": 2.07,
+      "chg": 2.07,
       "history": [
-        28.26,
-        28.31,
         28.29,
         28.32,
         28.35,
@@ -754,11 +752,11 @@
         29.1,
         29.27,
         29.25,
-        29.12
+        29.14,
+        29.39,
+        29.61
       ],
       "sp": [
-        28.26,
-        28.31,
         28.29,
         28.32,
         28.35,
@@ -774,7 +772,9 @@
         29.1,
         29.27,
         29.25,
-        29.12
+        29.14,
+        29.39,
+        29.61
       ],
       "sd": [
         0,
@@ -813,13 +813,11 @@
       ]
     },
     "SCLX": {
-      "price": 1.25,
-      "change": -0.08,
-      "changePercent": -6.02,
-      "chg": -6.02,
+      "price": 1.26,
+      "change": -0.07,
+      "changePercent": -5.26,
+      "chg": -5.26,
       "history": [
-        1.48,
-        1.33,
         1.29,
         1.29,
         1.32,
@@ -835,11 +833,11 @@
         1.3,
         1.28,
         1.27,
-        1.25
+        1.25,
+        1.27,
+        1.26
       ],
       "sp": [
-        1.48,
-        1.33,
         1.29,
         1.29,
         1.32,
@@ -855,7 +853,9 @@
         1.3,
         1.28,
         1.27,
-        1.25
+        1.25,
+        1.27,
+        1.26
       ],
       "sd": [
         0,
