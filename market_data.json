@@ -1,14 +1,13 @@
 {
-  "updatedAt": "2026-12-09T16:37:17.908093+00:00",
-  "updated": "2026-12-09T16:37:17.908102+00:00",
+  "updatedAt": "2026-12-09T18:02:00.776380+00:00",
+  "updated": "2026-12-09T18:02:00.776389+00:00",
   "quotes": {
     "AAPL": {
-      "price": 352.14,
-      "change": -1.91,
-      "changePercent": -0.54,
-      "chg": -0.54,
+      "price": 351.26,
+      "change": -2.79,
+      "changePercent": -0.79,
+      "chg": -0.79,
       "history": [
-        345.69,
         348.78,
         347.03,
         346.2,
@@ -25,10 +24,10 @@
         354.03,
         351.8,
         352.03,
-        352.14
+        351.71,
+        351.26
       ],
       "sp": [
-        345.69,
         348.78,
         347.03,
         346.2,
@@ -45,7 +44,8 @@
         354.03,
         351.8,
         352.03,
-        352.14
+        351.71,
+        351.26
       ],
       "sd": [
         0,
@@ -70,26 +70,25 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "Apple (AAPL) Is Fast Tracking A HomeView Robot For 2027",
-          "source": "Simply Wall St.",
+          "title": "Corning vs. Honeywell Technologies: Which Stock Is a Better Buy for 2027?",
+          "source": "Motley Fool",
           "date": "Dec 09, 2026",
-          "snippet": "Apple (NasdaqGS:AAPL) is fast tracking a robotic version of its HomeView smart display for a planned consumer launch in 2027. The company has reached internal engineering milestones on the HomeView robot that support the current 2027 rollout timeframe. Management is exploring a dedicated App Store for AI agents that would sit alongside existing digital storefronts in the Apple ecosystem. Apple's accelerated HomeView robot plan and potential AI agent App Store deserve weighing against the..."
+          "snippet": "Corning's 19% revenue growth and Honeywell's $20 billion in sales frame a close call for 2027, but the valuation gap may be the deciding factor."
         },
         {
-          "title": "Broadcom earnings, Micron's stock buyback, the Fed, & Nvidia: Key stories to watch",
-          "source": "Yahoo Finance Video",
+          "title": "Apple's iPhone $250M settlement claim deadline is coming up",
+          "source": "USA TODAY",
           "date": "Dec 09, 2026",
-          "snippet": "It's a big day for Wall Street, with the Federal Reserve's policy decision on deck, Nvidia's (NVDA) 10-Q filing deadline looming, Broadcom's (AVGO) quarterly earnings release, and Micron's (MU) $130 billion stock buyback authorization.\n\nYahoo Finance Executive Editor Brian Sozzi takes a closer look."
+          "snippet": "iPhone owners eligible for money from a $250 million class action settlement involving Apple have just a few weeks left to file a claim."
         }
       ]
     },
     "CSCO": {
-      "price": 119.48,
-      "change": 2.47,
-      "changePercent": 2.11,
-      "chg": 2.11,
+      "price": 120.17,
+      "change": 3.16,
+      "changePercent": 2.7,
+      "chg": 2.7,
       "history": [
-        109.48,
         113.64,
         112.69,
         112.49,
@@ -106,10 +105,10 @@
         117.01,
         118.15,
         119.39,
-        119.48
+        119.73,
+        120.17
       ],
       "sp": [
-        109.48,
         113.64,
         112.69,
         112.49,
@@ -126,7 +125,8 @@
         117.01,
         118.15,
         119.39,
-        119.48
+        119.73,
+        120.17
       ],
       "sd": [
         0,
@@ -165,12 +165,11 @@
       ]
     },
     "COF": {
-      "price": 177.23,
-      "change": 1.06,
-      "changePercent": 0.6,
-      "chg": 0.6,
+      "price": 175.94,
+      "change": -0.23,
+      "changePercent": -0.13,
+      "chg": -0.13,
       "history": [
-        177.08,
         177.23,
         177.6,
         177.48,
@@ -187,10 +186,10 @@
         176.17,
         177.38,
         177.09,
-        177.23
+        176.04,
+        175.94
       ],
       "sp": [
-        177.08,
         177.23,
         177.6,
         177.48,
@@ -207,7 +206,8 @@
         176.17,
         177.38,
         177.09,
-        177.23
+        176.04,
+        175.94
       ],
       "sd": [
         0,
@@ -246,12 +246,11 @@
       ]
     },
     "SCHD": {
-      "price": 35.21,
-      "change": -0.36,
-      "changePercent": -1.01,
-      "chg": -1.01,
+      "price": 35.13,
+      "change": -0.44,
+      "changePercent": -1.24,
+      "chg": -1.24,
       "history": [
-        35.71,
         35.72,
         35.52,
         35.51,
@@ -268,10 +267,10 @@
         35.56,
         35.26,
         35.21,
-        35.21
+        35.17,
+        35.13
       ],
       "sp": [
-        35.71,
         35.72,
         35.52,
         35.51,
@@ -288,7 +287,8 @@
         35.56,
         35.26,
         35.21,
-        35.21
+        35.17,
+        35.13
       ],
       "sd": [
         0,
@@ -327,12 +327,11 @@
       ]
     },
     "KO": {
-      "price": 95.63,
-      "change": -1.42,
-      "changePercent": -1.46,
-      "chg": -1.46,
+      "price": 95.69,
+      "change": -1.36,
+      "changePercent": -1.4,
+      "chg": -1.4,
       "history": [
-        95.7,
         96.5,
         96.18,
         96.31,
@@ -348,11 +347,11 @@
         96.93,
         97.05,
         96.36,
-        95.67,
-        95.63
+        95.66,
+        95.75,
+        95.69
       ],
       "sp": [
-        95.7,
         96.5,
         96.18,
         96.31,
@@ -368,8 +367,9 @@
         96.93,
         97.05,
         96.36,
-        95.67,
-        95.63
+        95.66,
+        95.75,
+        95.69
       ],
       "sd": [
         0,
@@ -408,12 +408,11 @@
       ]
     },
     "MSFT": {
-      "price": 459.33,
-      "change": -17.55,
-      "changePercent": -3.68,
-      "chg": -3.68,
+      "price": 458.57,
+      "change": -18.31,
+      "changePercent": -3.84,
+      "chg": -3.84,
       "history": [
-        450.02,
         456.27,
         453.91,
         451.34,
@@ -430,10 +429,10 @@
         476.82,
         460.62,
         458.98,
-        459.33
+        457.9,
+        458.57
       ],
       "sp": [
-        450.02,
         456.27,
         453.91,
         451.34,
@@ -450,7 +449,8 @@
         476.82,
         460.62,
         458.98,
-        459.33
+        457.9,
+        458.57
       ],
       "sd": [
         0,
@@ -489,19 +489,18 @@
       ]
     },
     "NVDA": {
-      "price": 133.55,
-      "change": 3.69,
-      "changePercent": 2.84,
-      "chg": 2.84,
+      "price": 132.18,
+      "change": 2.32,
+      "changePercent": 1.79,
+      "chg": 1.79,
       "history": [
-        138.63,
         130.24,
         130.08,
-        130.23,
+        130.24,
         129.73,
         129.25,
         130.02,
-        130.82,
+        130.83,
         131.27,
         129.37,
         130.1,
@@ -511,17 +510,17 @@
         129.72,
         131.9,
         133.01,
-        133.55
+        132.63,
+        132.18
       ],
       "sp": [
-        138.63,
         130.24,
         130.08,
-        130.23,
+        130.24,
         129.73,
         129.25,
         130.02,
-        130.82,
+        130.83,
         131.27,
         129.37,
         130.1,
@@ -531,7 +530,8 @@
         129.72,
         131.9,
         133.01,
-        133.55
+        132.63,
+        132.18
       ],
       "sd": [
         0,
@@ -555,27 +555,26 @@
       ],
       "anchorReturn": null,
       "headlines": [
+        {
+          "title": "After Nvidia hearing, Sen. Warren says AI executives could face jail time if their models hurt people",
+          "source": "Yahoo Finance",
+          "date": "Dec 09, 2026",
+          "snippet": "Sen. Elizabeth Warren (D-Mass.) plans to call for possible jail time for executives who release dangerous AI models that end up hurting people."
+        },
         {
           "title": "Broadcom earnings, Micron's stock buyback, the Fed, & Nvidia: Key stories to watch",
           "source": "Yahoo Finance Video",
           "date": "Dec 09, 2026",
           "snippet": "It's a big day for Wall Street, with the Federal Reserve's policy decision on deck, Nvidia's (NVDA) 10-Q filing deadline looming, Broadcom's (AVGO) quarterly earnings release, and Micron's (MU) $130 billion stock buyback authorization.\n\nYahoo Finance Executive Editor Brian Sozzi takes a closer look."
-        },
-        {
-          "title": "Nvidia is not Enron: Why JPMorgan says the comparison goes too far",
-          "source": "Yahoo Finance Video",
-          "date": "Dec 09, 2026",
-          "snippet": "JPMorgan (JPM) released a note on Tuesday addressing the frequent comparisons between Nvidia (NVDA) and Enron. Yahoo Finance Executive Editor Brian Sozzi takes a closer look."
         }
       ]
     },
     "UAL": {
-      "price": 104.14,
-      "change": 3.08,
-      "changePercent": 3.05,
-      "chg": 3.05,
+      "price": 103.66,
+      "change": 2.6,
+      "changePercent": 2.57,
+      "chg": 2.57,
       "history": [
-        106.98,
         104.73,
         104.39,
         103.5,
@@ -592,10 +591,10 @@
         101.05,
         104.87,
         104.08,
-        104.14
+        103.71,
+        103.66
       ],
       "sp": [
-        106.98,
         104.73,
         104.39,
         103.5,
@@ -612,7 +611,8 @@
         101.05,
         104.87,
         104.08,
-        104.14
+        103.71,
+        103.66
       ],
       "sd": [
         0,
@@ -636,34 +636,33 @@
       ],
       "anchorReturn": null,
       "headlines": [
+        {
+          "title": "Navan Soars 18% on Beat-and-Raise Quarter and First-Ever GAAP Operating Profit",
+          "source": "TIKR",
+          "date": "Dec 09, 2026",
+          "snippet": "Key TakeawaysNavan shares jumped 18% after revenue rose 40% to $273 million, beating the $254 million consensus, and it posted its first GAAP operating profit. Record signed bookings and new customers such as United Airlines support a raised outlook and mid-30s% growth next year."
+        },
         {
           "title": "Is American Airlines Stock Cheap Enough Yet?",
           "source": "Trefis",
           "date": "Dec 09, 2026",
           "snippet": "If you have waited for a better price on American Airlines, you have one. It closed Friday at about $12, roughly a third below its highest close of the past year, set on July 1. The harder question is whether you would be early, because fuel costs have eaten into the airline's strong sales growth, and the next clear read on that comes with its report expected in January 2027."
-        },
-        {
-          "title": "UAL Brings Holiday Cheer to Children With Fantasy Flights",
-          "source": "Zacks",
-          "date": "Dec 09, 2026",
-          "snippet": "Unites Airlines spreads holiday cheer through its annual Fantasy Flights initiative across 19 cities, strengthening community ties with support from over 1,600 volunteers."
         }
       ]
     },
     "GOOGL": {
-      "price": 281.69,
-      "change": -2.86,
-      "changePercent": -1.01,
-      "chg": -1.01,
+      "price": 280.5,
+      "change": -4.05,
+      "changePercent": -1.42,
+      "chg": -1.42,
       "history": [
-        285.29,
         289.82,
         288.79,
         288.68,
         289.0,
         288.27,
         287.83,
-        287.77,
+        287.76,
         285.9,
         284.62,
         286.39,
@@ -673,17 +672,17 @@
         284.52,
         282.96,
         282.12,
-        281.69
+        281.28,
+        280.5
       ],
       "sp": [
-        285.29,
         289.82,
         288.79,
         288.68,
         289.0,
         288.27,
         287.83,
-        287.77,
+        287.76,
         285.9,
         284.62,
         286.39,
@@ -693,7 +692,8 @@
         284.52,
         282.96,
         282.12,
-        281.69
+        281.28,
+        280.5
       ],
       "sd": [
         0,
@@ -718,26 +718,25 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "Exclusive: dLocal CEO on payment economics, sustaining growth and what\u2019s next",
-          "source": "Investing.com",
+          "title": "How bitcoin developers are upgrading their quantum-security plans",
+          "source": "Yahoo Finance Video",
           "date": "Dec 09, 2026",
-          "snippet": "Investing.com \u2013 A decade ago, dLocal started with a single product and payment method in Brazil. Today, it supports over 1,000 payment methods across more than 60 markets."
+          "snippet": "Scott Melker outlines what crypto investors should know about the updates to bitcoin (BTC-USD) developers' security design.\n\n\"The Daily Wolf with Scott Melker\" airs every day at 12:00 p.m. Tune in for your daily dose of all things crypto."
         },
         {
-          "title": "Google DeepMind's Eusebe Says Humanity Is at Core of AI",
-          "source": "Bloomberg",
+          "title": "Stock Market Today: Nasdaq Turns Red As Fed's Policy Comments Loom; Bitcoin Jumps On Google News (Live Coverage)",
+          "source": "Investor's Business Daily",
           "date": "Dec 09, 2026",
-          "snippet": "Melanie Eusebe, Google DeepMind's head of AI in society, discusses artificial intelligence and how tools and discoveries need to be not only human-centered, but \"human-led.\" She speaks at Bloomberg's annual Women, Money &amp; Power event in London."
+          "snippet": "The Dow Jones index slips Wednesday ahead of the Fed's rate decision and Warsh's comments. Nvidia's 10-Q report is due today."
         }
       ]
     },
     "CCL": {
-      "price": 29.13,
-      "change": 0.12,
-      "changePercent": 0.41,
-      "chg": 0.41,
+      "price": 29.3,
+      "change": 0.29,
+      "changePercent": 1.0,
+      "chg": 1.0,
       "history": [
-        29.0,
         28.39,
         28.26,
         28.31,
@@ -754,10 +753,10 @@
         29.0,
         29.25,
         29.1,
-        29.13
+        29.27,
+        29.3
       ],
       "sp": [
-        29.0,
         28.39,
         28.26,
         28.31,
@@ -774,7 +773,8 @@
         29.0,
         29.25,
         29.1,
-        29.13
+        29.27,
+        29.3
       ],
       "sd": [
         0,
@@ -798,27 +798,26 @@
       ],
       "anchorReturn": null,
       "headlines": [
+        {
+          "title": "Will Carnival (CCL) Beat Estimates Again in Its Next Earnings Report?",
+          "source": "Zacks",
+          "date": "Dec 09, 2026",
+          "snippet": "Carnival (CCL) has an impressive earnings surprise history and currently possesses the right combination of the two key ingredients for a likely beat in its next quarterly report."
+        },
         {
           "title": "RCL Stock Gains 27% in 3 Months: Should You Buy, Sell or Hold?",
           "source": "Zacks",
           "date": "Dec 09, 2026",
           "snippet": "Royal Caribbean stock rises 27.3% in three months as cruise demand strengthens, but valuation concerns and rising investment commitments warrant a closer look."
-        },
-        {
-          "title": "Why Has Carnival Stock Trailed Hilton?",
-          "source": "Trefis",
-          "date": "Dec 09, 2026",
-          "snippet": "Two companies in the hotels, resorts and cruise lines industry gave their owners very different results over the five years to December 2026. One stock returned about 164%, and the other about 52%. The first is Hilton Worldwide (HLT) and the second is Carnival Corporation (CCL). Where would you guess the gap came from: faster sales growth, fatter profits, or investors paying more."
         }
       ]
     },
     "SCLX": {
-      "price": 1.3,
-      "change": -0.03,
-      "changePercent": -2.26,
-      "chg": -2.26,
+      "price": 1.28,
+      "change": -0.05,
+      "changePercent": -3.76,
+      "chg": -3.76,
       "history": [
-        1.46,
         1.48,
         1.45,
         1.48,
@@ -835,10 +834,10 @@
         1.32,
         1.33,
         1.33,
-        1.3
+        1.3,
+        1.28
       ],
       "sp": [
-        1.46,
         1.48,
         1.45,
         1.48,
@@ -855,7 +854,8 @@
         1.32,
         1.33,
         1.33,
-        1.3
+        1.3,
+        1.28
       ],
       "sd": [
         0,
