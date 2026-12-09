@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-09T20:48:17.843948+00:00",
-  "updated": "2026-12-09T20:48:17.843957+00:00",
+  "updatedAt": "2026-12-09T22:00:52.629061+00:00",
+  "updated": "2026-12-09T22:00:52.629070+00:00",
   "quotes": {
     "AAPL": {
-      "price": 350.65,
-      "change": -3.4,
-      "changePercent": -0.96,
-      "chg": -0.96,
+      "price": 352.4,
+      "change": -1.65,
+      "changePercent": -0.47,
+      "chg": -0.47,
       "history": [
         347.49,
         348.04,
@@ -25,7 +25,7 @@
         351.17,
         348.31,
         348.57,
-        350.65
+        352.4
       ],
       "sp": [
         347.49,
@@ -45,7 +45,7 @@
         351.17,
         348.31,
         348.57,
-        350.65
+        352.4
       ],
       "sd": [
         0,
@@ -70,24 +70,24 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "Tech Insiders Are Dumping Billions: Inside the 5 Biggest Executive Stock Sales of December 2026",
-          "source": "Insider Monkey",
+          "title": "HSBC Sees Major Stock Market Shift Heading Into 2027",
+          "source": "GuruFocus.com",
           "date": "Dec 09, 2026",
-          "snippet": "A cloud networking company\u2019s chairperson and chief executive reported selling $327.68 million of her company\u2019s stock between November 25 and December 3, 2026, according to her SEC Form 4 filings, and those sales alone were larger than the total for any other company on this list. Part of the stock sat in her own name [\u2026]"
+          "snippet": "A familiar stock market trend could finally be changing."
         },
         {
-          "title": "Outage reports hit Cloudflare as bitcoin fans troll the company",
-          "source": "Yahoo Finance Video",
+          "title": "A $2 Billion Reason Why Apple Stock In Focus Today",
+          "source": "GuruFocus.com",
           "date": "Dec 09, 2026",
-          "snippet": "Scott Melker discusses bitcoin (BTC-USD) fans' backlash against Cloudflare (NET) CEO Matthew Prince after his vague posts questioning the cryptocurrency's security sparked a wave of outage reports, overwhelming the company's customer service.\n\n\"The Daily Wolf with Scott Melker\" airs every day at 12:00 p.m. Tune in for your daily dose of all things crypto."
+          "snippet": "Apple says EU found no credible harm as it appeals App Store streaming fine"
         }
       ]
     },
     "CSCO": {
-      "price": 119.69,
-      "change": 2.68,
-      "changePercent": 2.29,
-      "chg": 2.29,
+      "price": 120.58,
+      "change": 3.57,
+      "changePercent": 3.05,
+      "chg": 3.05,
       "history": [
         111.85,
         110.81,
@@ -106,7 +106,7 @@
         119.78,
         119.77,
         118.46,
-        119.69
+        120.58
       ],
       "sp": [
         111.85,
@@ -126,7 +126,7 @@
         119.78,
         119.77,
         118.46,
-        119.69
+        120.58
       ],
       "sd": [
         0,
@@ -157,7 +157,7 @@
           "snippet": "Telecom stocks peaked more than a year before telecom spending did, a lesson for anyone holding Big Tech now."
         },
         {
-          "title": "Stock Market Today: Nasdaq Slumps On Hawkish Warsh Comments; These Software Stocks Tumble (Live Coverage)",
+          "title": "Stock Market Today: Nasdaq Reverses Higher As U.S. Shutdown Looms; Nvidia 10-Q On Watch",
           "source": "Investor's Business Daily",
           "date": "Dec 09, 2026",
           "snippet": "The Dow Jones index falls Wednesday after the Fed raises its key interest rate."
@@ -165,10 +165,10 @@
       ]
     },
     "COF": {
-      "price": 173.29,
-      "change": -2.88,
-      "changePercent": -1.63,
-      "chg": -1.63,
+      "price": 173.66,
+      "change": -2.51,
+      "changePercent": -1.42,
+      "chg": -1.42,
       "history": [
         177.84,
         177.03,
@@ -187,7 +187,7 @@
         175.78,
         173.2,
         172.93,
-        173.29
+        173.66
       ],
       "sp": [
         177.84,
@@ -207,7 +207,7 @@
         175.78,
         173.2,
         172.93,
-        173.29
+        173.66
       ],
       "sd": [
         0,
@@ -246,10 +246,10 @@
       ]
     },
     "SCHD": {
-      "price": 35.08,
-      "change": -0.49,
-      "changePercent": -1.38,
-      "chg": -1.38,
+      "price": 35.15,
+      "change": -0.42,
+      "changePercent": -1.18,
+      "chg": -1.18,
       "history": [
         35.56,
         35.5,
@@ -268,7 +268,7 @@
         35.13,
         34.92,
         34.85,
-        35.08
+        35.15
       ],
       "sp": [
         35.56,
@@ -288,7 +288,7 @@
         35.13,
         34.92,
         34.85,
-        35.08
+        35.15
       ],
       "sd": [
         0,
@@ -327,10 +327,10 @@
       ]
     },
     "KO": {
-      "price": 96.22,
-      "change": -0.83,
-      "changePercent": -0.86,
-      "chg": -0.86,
+      "price": 96.08,
+      "change": -0.97,
+      "changePercent": -1.0,
+      "chg": -1.0,
       "history": [
         96.46,
         96.38,
@@ -349,7 +349,7 @@
         95.6,
         95.57,
         95.86,
-        96.22
+        96.08
       ],
       "sp": [
         96.46,
@@ -369,7 +369,7 @@
         95.6,
         95.57,
         95.86,
-        96.22
+        96.08
       ],
       "sd": [
         0,
@@ -394,24 +394,24 @@
       "anchorReturn": null,
       "headlines": [
         {
+          "title": "She\u2019ll Inherit $400,000 From Her Mother at 60. Here\u2019s the Monthly Dividend Paycheck It Can Add Without Touching the Principal",
+          "source": "24/7 Wall St.",
+          "date": "Dec 09, 2026",
+          "snippet": "A $400,000 inheritance sounds like a retirement plan until you ask what it can pay each month without shrinking. Chasing the biggest yield can break that rule, and six blue chips each carry a catch."
+        },
+        {
           "title": "Here's How Much Income $10,000 in Coca-Cola Stock Pays Each Year",
           "source": "Motley Fool",
           "date": "Dec 09, 2026",
           "snippet": "The beverage giant has raised its payout 64 years in a row, but this year's rally changed what a new buyer gets."
-        },
-        {
-          "title": "Coca-Cola Has Quietly Outrun AI Chip Stocks. Buy, Sell or Hold Now?",
-          "source": "24/7 Wall St.",
-          "date": "Dec 09, 2026",
-          "snippet": "While AI chip darlings slid hard, a 130-year-old soda maker kept climbing, and now it sits near a record high with a rich multiple. One February announcement could decide whether the rally has room left to run."
         }
       ]
     },
     "MSFT": {
-      "price": 456.3,
-      "change": -20.58,
-      "changePercent": -4.32,
-      "chg": -4.32,
+      "price": 457.85,
+      "change": -19.03,
+      "changePercent": -3.99,
+      "chg": -3.99,
       "history": [
         452.1,
         452.08,
@@ -430,7 +430,7 @@
         459.17,
         454.38,
         454.46,
-        456.3
+        457.85
       ],
       "sp": [
         452.1,
@@ -450,7 +450,7 @@
         459.17,
         454.38,
         454.46,
-        456.3
+        457.85
       ],
       "sd": [
         0,
@@ -489,15 +489,15 @@
       ]
     },
     "NVDA": {
-      "price": 129.82,
-      "change": -0.04,
-      "changePercent": -0.03,
-      "chg": -0.03,
+      "price": 132.96,
+      "change": 3.1,
+      "changePercent": 2.39,
+      "chg": 2.39,
       "history": [
         129.73,
         129.25,
         130.02,
-        130.82,
+        130.83,
         131.27,
         129.37,
         130.1,
@@ -511,13 +511,13 @@
         132.34,
         130.43,
         129.65,
-        129.82
+        132.96
       ],
       "sp": [
         129.73,
         129.25,
         130.02,
-        130.82,
+        130.83,
         131.27,
         129.37,
         130.1,
@@ -531,7 +531,7 @@
         132.34,
         130.43,
         129.65,
-        129.82
+        132.96
       ],
       "sd": [
         0,
@@ -555,25 +555,25 @@
       ],
       "anchorReturn": null,
       "headlines": [
+        {
+          "title": "Nvidia files delayed 10-Q revealing 'multiple securities lawsuits' related to CEO Jensen Huang and Megaspeed",
+          "source": "Yahoo Finance",
+          "date": "Dec 09, 2026",
+          "snippet": "Nvidia files delayed 10-Q report."
+        },
         {
           "title": "How Nvidia's chips move across the world",
           "source": "Yahoo Finance",
           "date": "Dec 09, 2026",
           "snippet": "Nvidia chips travel the world before they end up in data centers."
-        },
-        {
-          "title": "Trump weighs in on interest rate decision, AI concerns piling up, Nvidia faces test with auditor",
-          "source": "Yahoo Finance Video",
-          "date": "Dec 09, 2026",
-          "snippet": "Market Hang Host Turney Duff and his panel of experts weigh in on the looming FOMC decision and President Trump restating his views to the board that rates should be lowered. Plus, the panel conducts an AI \"check-up\": concerns across the industry, such as AI pushing into the creative realm and the ups and downs of the AI trade, pose challenges for investors. \n\nToday's panel includes Dave Nadig, ETF.com president; Danielle Hines, JPMorgan Asset Management Associate Director of US Equity Research; Ross Mayfield, Baird Investment Strategist; and Emily Peck, Axios Markets Reporter."
         }
       ]
     },
     "UAL": {
-      "price": 105.36,
-      "change": 4.3,
-      "changePercent": 4.25,
-      "chg": 4.25,
+      "price": 106.33,
+      "change": 5.27,
+      "changePercent": 5.21,
+      "chg": 5.21,
       "history": [
         103.36,
         103.02,
@@ -592,7 +592,7 @@
         104.46,
         102.73,
         104.78,
-        105.36
+        106.33
       ],
       "sp": [
         103.36,
@@ -612,7 +612,7 @@
         104.46,
         102.73,
         104.78,
-        105.36
+        106.33
       ],
       "sd": [
         0,
@@ -637,29 +637,29 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "Navan Soars 18% on Beat-and-Raise Quarter and First-Ever GAAP Operating Profit",
-          "source": "TIKR",
+          "title": "Delta, United Airlines Face Troubling 2027 Forecast",
+          "source": "GuruFocus.com",
           "date": "Dec 09, 2026",
-          "snippet": "Key TakeawaysNavan shares jumped 18% after revenue rose 40% to $273 million, beating the $254 million consensus, and it posted its first GAAP operating profit. Record signed bookings and new customers such as United Airlines support a raised outlook and mid-30s% growth next year."
+          "snippet": "Higher ticket prices may offer airlines surprisingly little relief."
         },
         {
-          "title": "Is American Airlines Stock Cheap Enough Yet?",
-          "source": "Trefis",
+          "title": "Marriott Vacations Stock Has Doubled This Year With a New Way to Sell Timeshares",
+          "source": "Barrons.com",
           "date": "Dec 09, 2026",
-          "snippet": "If you have waited for a better price on American Airlines, you have one. It closed Friday at about $12, roughly a third below its highest close of the past year, set on July 1. The harder question is whether you would be early, because fuel costs have eaten into the airline's strong sales growth, and the next clear read on that comes with its report expected in January 2027."
+          "snippet": "The timeshare operator raised its 2026 outlook and is using private concerts, cruises, and other events to sell more to existing owners."
         }
       ]
     },
     "GOOGL": {
-      "price": 281.39,
-      "change": -3.16,
-      "changePercent": -1.11,
-      "chg": -1.11,
+      "price": 282.64,
+      "change": -1.91,
+      "changePercent": -0.67,
+      "chg": -0.67,
       "history": [
         289.0,
         288.27,
         287.83,
-        287.77,
+        287.76,
         285.9,
         284.62,
         286.39,
@@ -673,13 +673,13 @@
         281.8,
         279.52,
         279.02,
-        281.39
+        282.64
       ],
       "sp": [
         289.0,
         288.27,
         287.83,
-        287.77,
+        287.76,
         285.9,
         284.62,
         286.39,
@@ -693,7 +693,7 @@
         281.8,
         279.52,
         279.02,
-        281.39
+        282.64
       ],
       "sd": [
         0,
@@ -718,24 +718,24 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "Cathie Wood\u2019s ARK Invest Buys AMD, RKLB, and More; Offloads NVDA Shares",
-          "source": "TipRanks",
+          "title": "Broadcom gives upbeat outlook, tops revenue and earnings estimates",
+          "source": "Yahoo Finance",
           "date": "Dec 09, 2026",
-          "snippet": "Cathie Wood\u2019s ARK Invest bought shares of Advanced Micro Devices (AMD) and Rocket Lab (RKLB) on Tuesday, December 8. The investment firm also bought shares of Tesla (TSLA) and Robinhood (HOOD). According to ARK\u2019s daily disclosures, the firm sold shares of Nvidia (NVDA), Meta Platforms (META), and Shopify (SHOP). Wood Buys AMD, RKLB, and More Wood\u2019s ARK bought 25,860 shares of chip giant AMD through the ARK Innovation ETF (ARKK), ARK Autonomous Technology & Robotics ETF (ARKQ) and ARK Space & Def"
+          "snippet": "Broadcom's results are a positive note for the AI trade."
         },
         {
-          "title": "Jim Cramer sounds alarm on cryptography threats",
-          "source": "TheStreet",
+          "title": "Google's new quantum research looks very bad for bitcoin. Here's why.",
+          "source": "Yahoo Finance Video",
           "date": "Dec 09, 2026",
-          "snippet": "CNBC host Jim Cramer sends two alarming messages in a row on the cryptography threats."
+          "snippet": "Google's (GOOG, GOOGL) quantum computing researchers now estimate that, by 2035, a group of 13 quantum computers working in tandem could crack a bitcoin security key in 21 seconds.\n\nYahoo Finance Markets and Data Editor Jared Blikre joins Deirdre Bosa Live to take a closer look at two charts illustrating Google's new findings."
         }
       ]
     },
     "CCL": {
-      "price": 29.61,
-      "change": 0.6,
-      "changePercent": 2.07,
-      "chg": 2.07,
+      "price": 29.81,
+      "change": 0.8,
+      "changePercent": 2.76,
+      "chg": 2.76,
       "history": [
         28.29,
         28.32,
@@ -754,7 +754,7 @@
         29.25,
         29.14,
         29.39,
-        29.61
+        29.81
       ],
       "sp": [
         28.29,
@@ -774,7 +774,7 @@
         29.25,
         29.14,
         29.39,
-        29.61
+        29.81
       ],
       "sd": [
         0,
@@ -798,25 +798,25 @@
       ],
       "anchorReturn": null,
       "headlines": [
+        {
+          "title": "Marriott Vacations Stock Has Doubled This Year With a New Way to Sell Timeshares",
+          "source": "Barrons.com",
+          "date": "Dec 09, 2026",
+          "snippet": "The timeshare operator raised its 2026 outlook and is using private concerts, cruises, and other events to sell more to existing owners."
+        },
         {
           "title": "Will Carnival (CCL) Beat Estimates Again in Its Next Earnings Report?",
           "source": "Zacks",
           "date": "Dec 09, 2026",
           "snippet": "Carnival (CCL) has an impressive earnings surprise history and currently possesses the right combination of the two key ingredients for a likely beat in its next quarterly report."
-        },
-        {
-          "title": "RCL Stock Gains 27% in 3 Months: Should You Buy, Sell or Hold?",
-          "source": "Zacks",
-          "date": "Dec 09, 2026",
-          "snippet": "Royal Caribbean stock rises 27.3% in three months as cruise demand strengthens, but valuation concerns and rising investment commitments warrant a closer look."
         }
       ]
     },
     "SCLX": {
-      "price": 1.26,
-      "change": -0.07,
-      "changePercent": -5.26,
-      "chg": -5.26,
+      "price": 1.25,
+      "change": -0.08,
+      "changePercent": -6.02,
+      "chg": -6.02,
       "history": [
         1.29,
         1.29,
@@ -835,7 +835,7 @@
         1.27,
         1.25,
         1.27,
-        1.26
+        1.25
       ],
       "sp": [
         1.29,
@@ -855,7 +855,7 @@
         1.27,
         1.25,
         1.27,
-        1.26
+        1.25
       ],
       "sd": [
         0,
