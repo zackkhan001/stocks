@@ -1,14 +1,13 @@
 {
-  "updatedAt": "2026-12-09T22:00:52.629061+00:00",
-  "updated": "2026-12-09T22:00:52.629070+00:00",
+  "updatedAt": "2026-12-10T14:51:10.645886+00:00",
+  "updated": "2026-12-10T14:51:10.645895+00:00",
   "quotes": {
     "AAPL": {
-      "price": 352.4,
-      "change": -1.65,
-      "changePercent": -0.47,
-      "chg": -0.47,
+      "price": 350.95,
+      "change": -1.32,
+      "changePercent": -0.37,
+      "chg": -0.37,
       "history": [
-        347.49,
         348.04,
         348.27,
         349.46,
@@ -25,10 +24,10 @@
         351.17,
         348.31,
         348.57,
-        352.4
+        352.4,
+        350.95
       ],
       "sp": [
-        347.49,
         348.04,
         348.27,
         349.46,
@@ -45,7 +44,8 @@
         351.17,
         348.31,
         348.57,
-        352.4
+        352.4,
+        350.95
       ],
       "sd": [
         0,
@@ -70,26 +70,25 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "HSBC Sees Major Stock Market Shift Heading Into 2027",
-          "source": "GuruFocus.com",
-          "date": "Dec 09, 2026",
-          "snippet": "A familiar stock market trend could finally be changing."
+          "title": "How Arc'teryx gets people to buy $1K jackets in this economy: CEO",
+          "source": "Yahoo Finance Video",
+          "date": "Dec 10, 2026",
+          "snippet": "Arc'teryx isn't cheap, and that's exactly the point. CEO Stuart Haselden tells Yahoo Finance Executive Editor Brian Sozzi how the Amer Sports brand turned high price tags into a growth engine: an uncompromising design process requires premium pricing for the margin structure to work, and customers keep paying for it. Haselden walks through the numbers behind the breakout hard-shell jackets"
         },
         {
-          "title": "A $2 Billion Reason Why Apple Stock In Focus Today",
-          "source": "GuruFocus.com",
-          "date": "Dec 09, 2026",
-          "snippet": "Apple says EU found no credible harm as it appeals App Store streaming fine"
+          "title": "Stock Market Today: Dow Sells Off 600 Points On Inflation Data; Broadcom, Nvidia Are Key Movers (Live Coverage)",
+          "source": "Investor's Business Daily",
+          "date": "Dec 10, 2026",
+          "snippet": "The Dow Jones index sells off 600 points Thursday on the CPI inflation report. Broadcom and Nvidia are key movers."
         }
       ]
     },
     "CSCO": {
-      "price": 120.58,
-      "change": 3.57,
-      "changePercent": 3.05,
-      "chg": 3.05,
+      "price": 120.46,
+      "change": -0.11,
+      "changePercent": -0.09,
+      "chg": -0.09,
       "history": [
-        111.85,
         110.81,
         110.64,
         110.67,
@@ -106,10 +105,10 @@
         119.78,
         119.77,
         118.46,
-        120.58
+        120.58,
+        120.46
       ],
       "sp": [
-        111.85,
         110.81,
         110.64,
         110.67,
@@ -126,7 +125,8 @@
         119.78,
         119.77,
         118.46,
-        120.58
+        120.58,
+        120.46
       ],
       "sd": [
         0,
@@ -151,26 +151,25 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "Big Tech AI spending on track to top $1 trillion, rivaling dot-com telecom boom: Chart of the Day",
-          "source": "Yahoo Finance",
-          "date": "Dec 09, 2026",
-          "snippet": "Telecom stocks peaked more than a year before telecom spending did, a lesson for anyone holding Big Tech now."
+          "title": "Cisco (CSCO) Must Patch Actively Exploited Email Gateway Flaw Under CISA Order",
+          "source": "Simply Wall St.",
+          "date": "Dec 10, 2026",
+          "snippet": "Cisco Systems (NasdaqGS: CSCO) products are under scrutiny after CISA ordered urgent fixes to Cisco Secure Email Gateway used by US federal agencies. The CISA directive requires federal civilian agencies to apply patches for the actively exploited vulnerability on an accelerated timetable. CISA framed the order as a response to real-world exploitation of Cisco Secure Email Gateway within government and enterprise environments. The CISA order for rapid patching of Cisco Secure Email Gateway..."
         },
         {
-          "title": "Stock Market Today: Nasdaq Reverses Higher As U.S. Shutdown Looms; Nvidia 10-Q On Watch",
+          "title": "Stock Market Today: Dow Sells Off 600 Points On Inflation Data; Broadcom, Nvidia Are Key Movers (Live Coverage)",
           "source": "Investor's Business Daily",
-          "date": "Dec 09, 2026",
-          "snippet": "The Dow Jones index falls Wednesday after the Fed raises its key interest rate."
+          "date": "Dec 10, 2026",
+          "snippet": "The Dow Jones index sells off 600 points Thursday on the CPI inflation report. Broadcom and Nvidia are key movers."
         }
       ]
     },
     "COF": {
-      "price": 173.66,
-      "change": -2.51,
-      "changePercent": -1.42,
-      "chg": -1.42,
+      "price": 172.85,
+      "change": -0.81,
+      "changePercent": -0.47,
+      "chg": -0.47,
       "history": [
-        177.84,
         177.03,
         177.29,
         177.74,
@@ -187,10 +186,10 @@
         175.78,
         173.2,
         172.93,
-        173.66
+        173.66,
+        172.85
       ],
       "sp": [
-        177.84,
         177.03,
         177.29,
         177.74,
@@ -207,7 +206,8 @@
         175.78,
         173.2,
         172.93,
-        173.66
+        173.66,
+        172.85
       ],
       "sd": [
         0,
@@ -232,26 +232,25 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "JPMorgan Explores AI Shopping: Can it Fuel Growth in Card Revenues?",
-          "source": "Zacks",
-          "date": "Dec 09, 2026",
-          "snippet": "JPM explores AI-powered shopping integrations to capture more digital spending and boost card revenues, though fraud and liability risks persist."
+          "title": "Which Dates Could Move Mastercard Stock The Most?",
+          "source": "Trefis",
+          "date": "Dec 10, 2026",
+          "snippet": "Mastercard stock has returned about 39% over the past six months, counting dividends, while the S&P 500 was roughly flat. At more than 34 times earnings, against 22 for the S&P 500, the shares are priced for years of strong growth. Management has said its first formal outlook for 2027 will come with its next quarterly report. Below are the events most likely to move Mastercard stock over the next six months."
         },
         {
-          "title": "Mastercard (MA) Is Working To Keep A Major Credit Card Partner",
-          "source": "Simply Wall St.",
-          "date": "Dec 09, 2026",
-          "snippet": "Mastercard (NYSE:MA) is working to keep Capital One\u2019s credit card business as Capital One tests moving onto the Discover network. Capital One has already shifted its debit card portfolio from Mastercard to Discover following its acquisition of Discover Financial Services. The current testing phase focuses on Capital One\u2019s credit card transactions and how they would be processed on Discover\u2019s infrastructure. The potential move of Capital One\u2019s credit card portfolio to Discover is just one..."
+          "title": "JPMorgan Explores AI Shopping: Can it Fuel Growth in Card Revenues?",
+          "source": "Zacks",
+          "date": "Dec 10, 2026",
+          "snippet": "JPM explores AI-powered shopping integrations to capture more digital spending and boost card revenues, though fraud and liability risks persist."
         }
       ]
     },
     "SCHD": {
-      "price": 35.15,
-      "change": -0.42,
-      "changePercent": -1.18,
-      "chg": -1.18,
+      "price": 34.78,
+      "change": -0.4,
+      "changePercent": -1.14,
+      "chg": -1.14,
       "history": [
-        35.56,
         35.5,
         35.47,
         35.47,
@@ -268,10 +267,10 @@
         35.13,
         34.92,
         34.85,
-        35.15
+        35.15,
+        34.78
       ],
       "sp": [
-        35.56,
         35.5,
         35.47,
         35.47,
@@ -288,7 +287,8 @@
         35.13,
         34.92,
         34.85,
-        35.15
+        35.15,
+        34.78
       ],
       "sd": [
         0,
@@ -315,24 +315,23 @@
         {
           "title": "Think Owning Both SCHD and VYM Doubles Your Dividend Safety? Look Under the Hood Before Buying Both in 2027.",
           "source": "Motley Fool",
-          "date": "Dec 09, 2026",
+          "date": "Dec 10, 2026",
           "snippet": "Two of the largest U.S. dividend ETFs share dozens of top holdings -- and their screening rules create very different concentration risks heading into next year."
         },
         {
           "title": "A Couple With $750,000 Will Split It Into Three Buckets: Cash, Bonds and Dividend Payers. Here\u2019s the Monthly Paycheck Each Bucket Delivers",
           "source": "24/7 Wall St.",
-          "date": "Dec 09, 2026",
+          "date": "Dec 10, 2026",
           "snippet": "After a market drop cost them sleep, one couple gave every dollar of their nest egg a single job. Their plan promises calm during a crash, but one hidden gap in the math could still force hard choices."
         }
       ]
     },
     "KO": {
-      "price": 96.08,
-      "change": -0.97,
-      "changePercent": -1.0,
-      "chg": -1.0,
+      "price": 94.84,
+      "change": -1.24,
+      "changePercent": -1.29,
+      "chg": -1.29,
       "history": [
-        96.46,
         96.38,
         96.29,
         96.35,
@@ -349,10 +348,10 @@
         95.6,
         95.57,
         95.86,
-        96.08
+        96.08,
+        94.84
       ],
       "sp": [
-        96.46,
         96.38,
         96.29,
         96.35,
@@ -369,7 +368,8 @@
         95.6,
         95.57,
         95.86,
-        96.08
+        96.08,
+        94.84
       ],
       "sd": [
         0,
@@ -394,26 +394,25 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "She\u2019ll Inherit $400,000 From Her Mother at 60. Here\u2019s the Monthly Dividend Paycheck It Can Add Without Touching the Principal",
-          "source": "24/7 Wall St.",
-          "date": "Dec 09, 2026",
-          "snippet": "A $400,000 inheritance sounds like a retirement plan until you ask what it can pay each month without shrinking. Chasing the biggest yield can break that rule, and six blue chips each carry a catch."
+          "title": "Has Your Coca-Cola Stock Become A Different Bet?",
+          "source": "Trefis",
+          "date": "Dec 10, 2026",
+          "snippet": "Coca-Cola stock returned about 40% with dividends over the past year, far more than the S&P 500. After that run you pay about 28 times the company's earnings, against about 22 for the S&P 500, so it's worth knowing exactly which business you're buying. About a year ago, management was making the case for selling off the company's bottling plants. On its October call, it talked up affordable drinks, zero sugar and execution. So what became of the bottling plan."
         },
         {
-          "title": "Here's How Much Income $10,000 in Coca-Cola Stock Pays Each Year",
-          "source": "Motley Fool",
-          "date": "Dec 09, 2026",
-          "snippet": "The beverage giant has raised its payout 64 years in a row, but this year's rally changed what a new buyer gets."
+          "title": "Market Chatter: Putin Says He Will Not Seize Coca-Cola's Assets in Russia",
+          "source": "MT Newswires",
+          "date": "Dec 10, 2026",
+          "snippet": "Coca-Cola's (KO) Russian assets will not be taken over by the Russian government, President Vladimir"
         }
       ]
     },
     "MSFT": {
-      "price": 457.85,
-      "change": -19.03,
-      "changePercent": -3.99,
-      "chg": -3.99,
+      "price": 459.14,
+      "change": 1.25,
+      "changePercent": 0.27,
+      "chg": 0.27,
       "history": [
-        452.1,
         452.08,
         455.45,
         458.72,
@@ -430,10 +429,10 @@
         459.17,
         454.38,
         454.46,
-        457.85
+        457.85,
+        459.14
       ],
       "sp": [
-        452.1,
         452.08,
         455.45,
         458.72,
@@ -450,7 +449,8 @@
         459.17,
         454.38,
         454.46,
-        457.85
+        457.85,
+        459.14
       ],
       "sd": [
         0,
@@ -475,26 +475,25 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "Microsoft's new workplace reality: Give 1,000% or take a buyout",
-          "source": "Yahoo Finance",
-          "date": "Dec 09, 2026",
-          "snippet": "MSFT is requiring a new level of employee commitment."
+          "title": "Billionaire David Shaw\u2019s D.E. Shaw Reported a $209 Billion 13F Portfolio, Down Less Than 1% From the Prior Quarter",
+          "source": "24/7 Wall St.",
+          "date": "Dec 10, 2026",
+          "snippet": "D.E. Shaw's portfolio barely moved on paper, but underneath, the quant giant doubled down on one chipmaker, trimmed two tech titans, and dropped a hot private bet. Here is why that headline number hides the real story."
         },
         {
-          "title": "Big Tech AI spending on track to top $1 trillion, rivaling dot-com telecom boom: Chart of the Day",
-          "source": "Yahoo Finance",
-          "date": "Dec 09, 2026",
-          "snippet": "Telecom stocks peaked more than a year before telecom spending did, a lesson for anyone holding Big Tech now."
+          "title": "Microsoft Stock Could Be Poised for a Strong Comeback in 2027",
+          "source": "24/7 Wall St.",
+          "date": "Dec 10, 2026",
+          "snippet": "Azure is surging and the backlog is enormous, yet Microsoft shares keep sliding as investors balk at the spending. One question decides whether this gap closes: what would it take for the stock to reach a price few expect?"
         }
       ]
     },
     "NVDA": {
-      "price": 132.96,
-      "change": 3.1,
-      "changePercent": 2.39,
-      "chg": 2.39,
+      "price": 131.31,
+      "change": -1.51,
+      "changePercent": -1.14,
+      "chg": -1.14,
       "history": [
-        129.73,
         129.25,
         130.02,
         130.83,
@@ -511,10 +510,10 @@
         132.34,
         130.43,
         129.65,
-        132.96
+        132.96,
+        131.31
       ],
       "sp": [
-        129.73,
         129.25,
         130.02,
         130.83,
@@ -531,7 +530,8 @@
         132.34,
         130.43,
         129.65,
-        132.96
+        132.96,
+        131.31
       ],
       "sd": [
         0,
@@ -556,26 +556,25 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "Nvidia files delayed 10-Q revealing 'multiple securities lawsuits' related to CEO Jensen Huang and Megaspeed",
+          "title": "Huang's third appearance before lawmakers Thursday will be different from the first two. Why? It's classified.",
           "source": "Yahoo Finance",
-          "date": "Dec 09, 2026",
-          "snippet": "Nvidia files delayed 10-Q report."
+          "date": "Dec 10, 2026",
+          "snippet": "The hearing is scheduled for 2 p.m. ET and appears likely to be a less time-intensive affair than the more than 11 hours of questioning Huang faced from other House members last week."
         },
         {
-          "title": "How Nvidia's chips move across the world",
+          "title": "Stock market today: Dow slides, Nasdaq rises with CPI inflation report, Jensen Huang's congressional hearing in focus",
           "source": "Yahoo Finance",
-          "date": "Dec 09, 2026",
-          "snippet": "Nvidia chips travel the world before they end up in data centers."
+          "date": "Dec 10, 2026",
+          "snippet": "Markets weighed Nvidia CEO Jensen Huang's closed-door hearing, the latest Fed outlook, and inflation data."
         }
       ]
     },
     "UAL": {
-      "price": 106.33,
-      "change": 5.27,
-      "changePercent": 5.21,
-      "chg": 5.21,
+      "price": 105.25,
+      "change": -1.07,
+      "changePercent": -1.01,
+      "chg": -1.01,
       "history": [
-        103.36,
         103.02,
         102.17,
         101.99,
@@ -592,10 +591,10 @@
         104.46,
         102.73,
         104.78,
-        106.33
+        106.33,
+        105.25
       ],
       "sp": [
-        103.36,
         103.02,
         102.17,
         101.99,
@@ -612,7 +611,8 @@
         104.46,
         102.73,
         104.78,
-        106.33
+        106.33,
+        105.25
       ],
       "sd": [
         0,
@@ -637,26 +637,25 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "Delta, United Airlines Face Troubling 2027 Forecast",
-          "source": "GuruFocus.com",
-          "date": "Dec 09, 2026",
-          "snippet": "Higher ticket prices may offer airlines surprisingly little relief."
+          "title": "One Router, 9,000 Cancellations: FAA Meltdown Could Hammer Airline Profits by $345M",
+          "source": "Benzinga",
+          "date": "Dec 10, 2026",
+          "snippet": "Quick Read Bernstein estimates the FAA\u2019s Nov. 13 ground stop could cost the four largest U.S. airlines a combined $345 million in pretax earnings. The halt lasted less than five hours, but carriers canceled about 9,000 flights that weekend as..."
         },
         {
-          "title": "Marriott Vacations Stock Has Doubled This Year With a New Way to Sell Timeshares",
-          "source": "Barrons.com",
-          "date": "Dec 09, 2026",
-          "snippet": "The timeshare operator raised its 2026 outlook and is using private concerts, cruises, and other events to sell more to existing owners."
+          "title": "How Low Can American Airlines Stock Go?",
+          "source": "Trefis",
+          "date": "Dec 10, 2026",
+          "snippet": "American Airlines shares closed on Wednesday about a third below their highest close of the past year, set on July 1. They lost about 15% over the past month, while Delta Air Lines and United Airlines fell too. That slide is not a market-wide sell-off, so if the whole market turned, any new fall would come on top of it. So how far has American stock dropped when the whole market sold off before."
         }
       ]
     },
     "GOOGL": {
-      "price": 282.64,
-      "change": -1.91,
+      "price": 280.64,
+      "change": -1.9,
       "changePercent": -0.67,
       "chg": -0.67,
       "history": [
-        289.0,
         288.27,
         287.83,
         287.76,
@@ -673,10 +672,10 @@
         281.8,
         279.52,
         279.02,
-        282.64
+        282.64,
+        280.64
       ],
       "sp": [
-        289.0,
         288.27,
         287.83,
         287.76,
@@ -693,7 +692,8 @@
         281.8,
         279.52,
         279.02,
-        282.64
+        282.64,
+        280.64
       ],
       "sd": [
         0,
@@ -718,26 +718,25 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "Broadcom gives upbeat outlook, tops revenue and earnings estimates",
+          "title": "Nvidia, AMD, and now Broadcom show how much demand there is just to run AI",
           "source": "Yahoo Finance",
-          "date": "Dec 09, 2026",
-          "snippet": "Broadcom's results are a positive note for the AI trade."
+          "date": "Dec 10, 2026",
+          "snippet": "Broadcom's (AVGO) earnings report is the latest from a chipmaker to show why a slowdown at the frontier may matter less than investors feared. There's already plenty of demand for inference, the computing that happens when an already-trained model runs to answer a chatbot question or help fix someone's code."
         },
         {
-          "title": "Google's new quantum research looks very bad for bitcoin. Here's why.",
-          "source": "Yahoo Finance Video",
-          "date": "Dec 09, 2026",
-          "snippet": "Google's (GOOG, GOOGL) quantum computing researchers now estimate that, by 2035, a group of 13 quantum computers working in tandem could crack a bitcoin security key in 21 seconds.\n\nYahoo Finance Markets and Data Editor Jared Blikre joins Deirdre Bosa Live to take a closer look at two charts illustrating Google's new findings."
+          "title": "Billionaire David Shaw\u2019s D.E. Shaw Reported a $209 Billion 13F Portfolio, Down Less Than 1% From the Prior Quarter",
+          "source": "24/7 Wall St.",
+          "date": "Dec 10, 2026",
+          "snippet": "D.E. Shaw's portfolio barely moved on paper, but underneath, the quant giant doubled down on one chipmaker, trimmed two tech titans, and dropped a hot private bet. Here is why that headline number hides the real story."
         }
       ]
     },
     "CCL": {
-      "price": 29.81,
-      "change": 0.8,
-      "changePercent": 2.76,
-      "chg": 2.76,
+      "price": 29.31,
+      "change": -0.49,
+      "changePercent": -1.64,
+      "chg": -1.64,
       "history": [
-        28.29,
         28.32,
         28.35,
         28.43,
@@ -754,10 +753,10 @@
         29.25,
         29.14,
         29.39,
-        29.81
+        29.81,
+        29.31
       ],
       "sp": [
-        28.29,
         28.32,
         28.35,
         28.43,
@@ -774,7 +773,8 @@
         29.25,
         29.14,
         29.39,
-        29.81
+        29.81,
+        29.31
       ],
       "sd": [
         0,
@@ -799,26 +799,25 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "Marriott Vacations Stock Has Doubled This Year With a New Way to Sell Timeshares",
-          "source": "Barrons.com",
-          "date": "Dec 09, 2026",
-          "snippet": "The timeshare operator raised its 2026 outlook and is using private concerts, cruises, and other events to sell more to existing owners."
+          "title": "Carnival (CCL) Heads Into Earnings With Record Bookings And An Undervalued Narrative",
+          "source": "Simply Wall St.",
+          "date": "Dec 10, 2026",
+          "snippet": "Carnival (CCL) heads into its December 18 fourth quarter earnings call with investors focused on two things: the long streak of earnings surprises and record future bookings backed by spending on modern LNG-powered ships. The recent 32.62% 90-day share price return, despite a weaker 30-day share price move, points to steadily building momentum around Carnival as investors weigh record forward bookings, LNG vessel spending and a 15.80% 1-year total shareholder return against earlier..."
         },
         {
-          "title": "Will Carnival (CCL) Beat Estimates Again in Its Next Earnings Report?",
-          "source": "Zacks",
-          "date": "Dec 09, 2026",
-          "snippet": "Carnival (CCL) has an impressive earnings surprise history and currently possesses the right combination of the two key ingredients for a likely beat in its next quarterly report."
+          "title": "Carnival (CCL) Stock Still Looks Reasonable With 42% Upside",
+          "source": "Simply Wall St.",
+          "date": "Dec 10, 2026",
+          "snippet": "Carnival has delivered a 70.1% share price gain over the past five years, which puts fresh focus on whether the current US$29.80 price is sensible when everything comes back to cash generation. With a Discounted Cash Flow (DCF) intrinsic value estimate available, the question now is how that long term share move lines up with the cash the cruise operator can realistically produce. A 70.1% return over five years means long term holders now need the company\u2019s future cash flows to justify a..."
         }
       ]
     },
     "SCLX": {
-      "price": 1.25,
-      "change": -0.08,
-      "changePercent": -6.02,
-      "chg": -6.02,
+      "price": 1.27,
+      "change": 0.02,
+      "changePercent": 1.6,
+      "chg": 1.6,
       "history": [
-        1.29,
         1.29,
         1.32,
         1.32,
@@ -835,11 +834,11 @@
         1.27,
         1.25,
         1.27,
-        1.25
+        1.25,
+        1.27
       ],
       "sp": [
         1.29,
-        1.29,
         1.32,
         1.32,
         1.31,
@@ -855,7 +854,8 @@
         1.27,
         1.25,
         1.27,
-        1.25
+        1.25,
+        1.27
       ],
       "sd": [
         0,
@@ -882,13 +882,13 @@
         {
           "title": "Datavault AI Stock Jumps 31% Even as Its Bitcoin Sits Stuck at Biconomy",
           "source": "Unchained",
-          "date": "Dec 09, 2026",
+          "date": "Dec 10, 2026",
           "snippet": "Its restatement takes every reported bitcoin off the books, including 837 BTC Scilex agreed to buy in June. No definitive deal has been disclosed."
         },
         {
           "title": "Bitcoin Treasury Datavault AI Says It Can\u2019t Access Its BTC, Stock Tanks",
           "source": "decrypt",
-          "date": "Dec 09, 2026",
+          "date": "Dec 10, 2026",
           "snippet": "Datavault AI says it has been unable to withdraw its Bitcoin from Biconomy since June and will restate four financial reports tied to a $150 million Scilex deal."
         }
       ]
