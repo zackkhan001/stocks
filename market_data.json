@@ -1,14 +1,13 @@
 {
-  "updatedAt": "2026-12-10T16:33:25.844254+00:00",
-  "updated": "2026-12-10T16:33:25.844260+00:00",
+  "updatedAt": "2026-12-10T18:07:55.505866+00:00",
+  "updated": "2026-12-10T18:07:55.505874+00:00",
   "quotes": {
     "AAPL": {
-      "price": 345.77,
-      "change": -6.5,
-      "changePercent": -1.85,
-      "chg": -1.85,
+      "price": 343.18,
+      "change": -9.09,
+      "changePercent": -2.58,
+      "chg": -2.58,
       "history": [
-        349.46,
         352.33,
         350.35,
         351.92,
@@ -25,10 +24,10 @@
         352.4,
         348.23,
         345.91,
-        345.77
+        344.39,
+        343.18
       ],
       "sp": [
-        349.46,
         352.33,
         350.35,
         351.92,
@@ -45,7 +44,8 @@
         352.4,
         348.23,
         345.91,
-        345.77
+        344.39,
+        343.18
       ],
       "sd": [
         0,
@@ -76,20 +76,19 @@
           "snippet": "Arc'teryx isn't cheap, and that's exactly the point. CEO Stuart Haselden tells Yahoo Finance Executive Editor Brian Sozzi how the Amer Sports brand turned high price tags into a growth engine: an uncompromising design process requires premium pricing for the margin structure to work, and customers keep paying for it. Haselden walks through the numbers behind the breakout hard-shell jackets"
         },
         {
-          "title": "Opinion: \u201cA 20 Trailing Multiple on 500\u201d Puts the S&P at 10,000 in 2030, per David Bianco",
-          "source": "TIKR",
+          "title": "Amazon's rocket deals show why catching up to SpaceX's Starlink will be so hard",
+          "source": "Yahoo Finance",
           "date": "Dec 10, 2026",
-          "snippet": "Key TakeawaysDWS\u2019s David Bianco expects $500 of S&P 500 earnings in 2030. At 20x trailing earnings, that puts the index at 10,000, about 38% above its Dec."
+          "snippet": "The next batch of Amazon's internet satellites is scheduled to go up on a SpaceX rocket this month. The company Amazon is trying to catch is also helping it get off the ground."
         }
       ]
     },
     "CSCO": {
-      "price": 118.46,
-      "change": -2.11,
-      "changePercent": -1.75,
-      "chg": -1.75,
+      "price": 117.77,
+      "change": -2.8,
+      "changePercent": -2.32,
+      "chg": -2.32,
       "history": [
-        110.67,
         114.65,
         117.72,
         118.13,
@@ -106,10 +105,10 @@
         120.58,
         118.23,
         118.46,
-        118.46
+        117.8,
+        117.77
       ],
       "sp": [
-        110.67,
         114.65,
         117.72,
         118.13,
@@ -126,7 +125,8 @@
         120.58,
         118.23,
         118.46,
-        118.46
+        117.8,
+        117.77
       ],
       "sd": [
         0,
@@ -165,12 +165,11 @@
       ]
     },
     "COF": {
-      "price": 170.28,
-      "change": -3.38,
-      "changePercent": -1.95,
-      "chg": -1.95,
+      "price": 169.55,
+      "change": -4.11,
+      "changePercent": -2.37,
+      "chg": -2.37,
       "history": [
-        177.74,
         176.13,
         174.27,
         174.37,
@@ -186,11 +185,11 @@
         172.93,
         173.66,
         170.76,
-        170.11,
-        170.28
+        170.1,
+        170.1,
+        169.55
       ],
       "sp": [
-        177.74,
         176.13,
         174.27,
         174.37,
@@ -206,8 +205,9 @@
         172.93,
         173.66,
         170.76,
-        170.11,
-        170.28
+        170.1,
+        170.1,
+        169.55
       ],
       "sd": [
         0,
@@ -232,26 +232,25 @@
       "anchorReturn": null,
       "headlines": [
         {
+          "title": "AXP Uses AI to Turn Travel and Dining Discovery Into New Growth Drivers",
+          "source": "Zacks",
+          "date": "Dec 10, 2026",
+          "snippet": "American Express is leveraging AI-powered travel and dining tools to personalize Card Member experiences, boost engagement and unlock new revenue opportunities."
+        },
+        {
           "title": "Affirm, Visa Among Payment Companies Poised for Growth in 2027, BofA Says",
           "source": "MT Newswires",
           "date": "Dec 10, 2026",
           "snippet": "Affirm (AFRM), Visa (V), Block (XYZ) and Capital One (COF) are well-positioned payment companies for"
-        },
-        {
-          "title": "Which Dates Could Move Mastercard Stock The Most?",
-          "source": "Trefis",
-          "date": "Dec 10, 2026",
-          "snippet": "Mastercard stock has returned about 39% over the past six months, counting dividends, while the S&P 500 was flat. At more than 34 times earnings, against 22 for the S&P 500, the shares are priced for years of strong growth. Management has said its first formal outlook for 2027 will come with its next quarterly report. Below are the events most likely to move Mastercard stock over the next six months."
         }
       ]
     },
     "SCHD": {
-      "price": 34.49,
-      "change": -0.69,
-      "changePercent": -1.96,
-      "chg": -1.96,
+      "price": 34.46,
+      "change": -0.72,
+      "changePercent": -2.05,
+      "chg": -2.05,
       "history": [
-        35.47,
         35.57,
         35.53,
         35.56,
@@ -268,10 +267,10 @@
         35.15,
         34.54,
         34.49,
-        34.49
+        34.46,
+        34.46
       ],
       "sp": [
-        35.47,
         35.57,
         35.53,
         35.56,
@@ -288,7 +287,8 @@
         35.15,
         34.54,
         34.49,
-        34.49
+        34.46,
+        34.46
       ],
       "sd": [
         0,
@@ -327,12 +327,11 @@
       ]
     },
     "KO": {
-      "price": 94.65,
-      "change": -1.43,
-      "changePercent": -1.49,
-      "chg": -1.49,
+      "price": 94.21,
+      "change": -1.87,
+      "changePercent": -1.95,
+      "chg": -1.95,
       "history": [
-        96.35,
         96.35,
         96.5,
         96.32,
@@ -349,11 +348,11 @@
         96.08,
         94.96,
         94.7,
-        94.65
+        94.09,
+        94.21
       ],
       "sp": [
         96.35,
-        96.35,
         96.5,
         96.32,
         96.43,
@@ -369,7 +368,8 @@
         96.08,
         94.96,
         94.7,
-        94.65
+        94.09,
+        94.21
       ],
       "sd": [
         0,
@@ -394,26 +394,25 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "Gifting Dividend Stocks to Grandchildren: What to Know Before the Holidays",
-          "source": "24/7 Wall St.",
+          "title": "European Stocks Close Sharply Lower Thursday Following US Rate Hike; German Inflation Slows Again",
+          "source": "MT Newswires",
           "date": "Dec 10, 2026",
-          "snippet": "A stock gift can outlast every toy under the tree, but the tax code attaches strings most grandparents never see. Cost basis, the kiddie tax, and custodial control can all change what your grandchild actually keeps."
+          "snippet": "European stock markets closed sharply lower in Thursday trading as Wednesday's move by the US Federa"
         },
         {
-          "title": "Coca-Cola Rises 8.8% in 3 Months: Should Investors Buy or Hold Now?",
-          "source": "Zacks",
+          "title": "When One Social Security Check Stops: The $350,000 Dividend Portfolio That Can Replace the Smaller Check a Widow Loses",
+          "source": "24/7 Wall St.",
           "date": "Dec 10, 2026",
-          "snippet": "KO's resilient global demand, improving volume trends, expanding margins and sustained brand investments strengthen its long-term growth prospects."
+          "snippet": "When a spouse dies, one Social Security deposit vanishes but the heating bill stays put. Six dividend stocks, each with a different job and a hidden catch, might close most of that gap, though one tax trap waits."
         }
       ]
     },
     "MSFT": {
-      "price": 450.17,
-      "change": -7.72,
-      "changePercent": -1.69,
-      "chg": -1.69,
+      "price": 445.41,
+      "change": -12.48,
+      "changePercent": -2.73,
+      "chg": -2.73,
       "history": [
-        458.72,
         468.65,
         467.92,
         470.58,
@@ -430,10 +429,10 @@
         457.85,
         455.0,
         450.86,
-        450.17
+        447.19,
+        445.41
       ],
       "sp": [
-        458.72,
         468.65,
         467.92,
         470.58,
@@ -450,7 +449,8 @@
         457.85,
         455.0,
         450.86,
-        450.17
+        447.19,
+        445.41
       ],
       "sd": [
         0,
@@ -475,26 +475,25 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "Opinion: \u201cA 20 Trailing Multiple on 500\u201d Puts the S&P at 10,000 in 2030, per David Bianco",
-          "source": "TIKR",
+          "title": "Stock market sell-off wipes $1 trillion off Wall Street as Nvidia slides and Anthropic jumps",
+          "source": "Yahoo Finance",
           "date": "Dec 10, 2026",
-          "snippet": "Key TakeawaysDWS\u2019s David Bianco expects $500 of S&P 500 earnings in 2030. At 20x trailing earnings, that puts the index at 10,000, about 38% above its Dec."
+          "snippet": "Nearly every S&P 500 stock is falling as inflation and turmoil at Nvidia weigh on Wall Street."
         },
         {
-          "title": "Opinion: At 20x Earnings, the S&P \u201cIs Going to Get to 10,000\u201d by End of Next Year: Dan Greenhaus",
-          "source": "TIKR",
+          "title": "Microsoft Quadrupled Its Anthropic Stake\u2014Now Its Own Cash Cow Is in the Crosshairs",
+          "source": "24/7 Wall St.",
           "date": "Dec 10, 2026",
-          "snippet": "Key TakeawaysDan Greenhaus said on CNBC\u2019s Closing Bell that a return to 20x earnings would take the S&P 500 to 10,000 by the end of 2027. At 20x, 10,000 needs $500 of forward earnings per share, about 18% more than the $425 he wants earnings to hold."
+          "snippet": "Microsoft bankrolls Anthropic and rents it the servers, yet Claude's agents are learning to do the work that Microsoft's lucrative per-seat software depends on. Which side of this partnership comes out ahead when the bills come due?"
         }
       ]
     },
     "NVDA": {
-      "price": 127.38,
-      "change": -5.44,
-      "changePercent": -4.1,
-      "chg": -4.1,
+      "price": 126.36,
+      "change": -6.46,
+      "changePercent": -4.86,
+      "chg": -4.86,
       "history": [
-        130.83,
         131.27,
         129.37,
         130.1,
@@ -511,10 +510,10 @@
         132.96,
         128.3,
         127.49,
-        127.38
+        127.06,
+        126.36
       ],
       "sp": [
-        130.83,
         131.27,
         129.37,
         130.1,
@@ -531,7 +530,8 @@
         132.96,
         128.3,
         127.49,
-        127.38
+        127.06,
+        126.36
       ],
       "sd": [
         0,
@@ -556,26 +556,25 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "Stock market today: CPI report weighs on Dow, Nasdaq sinks with Jensen Huang's congressional hearing in focus",
+          "title": "Stock market sell-off wipes $1 trillion off Wall Street as Nvidia slides and Anthropic jumps",
           "source": "Yahoo Finance",
           "date": "Dec 10, 2026",
-          "snippet": "Markets weighed Nvidia CEO Jensen Huang's closed-door hearing, the latest Fed outlook, and inflation data."
+          "snippet": "Nearly every S&P 500 stock is falling as inflation and turmoil at Nvidia weigh on Wall Street."
         },
         {
-          "title": "Nscale begins 'managed ramp-down' at data center Anthropic promised $45B toward",
+          "title": "What lawmakers may ask Jensen Huang at his classified hearing \u2014 starting with his security clearance",
           "source": "Yahoo Finance",
           "date": "Dec 10, 2026",
-          "snippet": "Nscale's data center pause shows how thin AI build-out finances have become."
+          "snippet": "A new line in Nvidia's delayed filing gives House Intelligence a fresh question for Jensen Huang."
         }
       ]
     },
     "UAL": {
-      "price": 104.35,
-      "change": -1.97,
-      "changePercent": -1.85,
-      "chg": -1.85,
+      "price": 103.54,
+      "change": -2.78,
+      "changePercent": -2.61,
+      "chg": -2.61,
       "history": [
-        101.99,
         100.91,
         99.86,
         100.77,
@@ -592,10 +591,10 @@
         106.33,
         105.31,
         104.38,
-        104.35
+        103.87,
+        103.54
       ],
       "sp": [
-        101.99,
         100.91,
         99.86,
         100.77,
@@ -612,7 +611,8 @@
         106.33,
         105.31,
         104.38,
-        104.35
+        103.87,
+        103.54
       ],
       "sd": [
         0,
@@ -651,12 +651,11 @@
       ]
     },
     "GOOGL": {
-      "price": 274.58,
-      "change": -7.96,
-      "changePercent": -2.82,
-      "chg": -2.82,
+      "price": 272.96,
+      "change": -9.58,
+      "changePercent": -3.39,
+      "chg": -3.39,
       "history": [
-        287.76,
         285.9,
         284.62,
         286.39,
@@ -673,10 +672,10 @@
         282.64,
         277.01,
         275.0,
-        274.58
+        273.53,
+        272.96
       ],
       "sp": [
-        287.76,
         285.9,
         284.62,
         286.39,
@@ -693,7 +692,8 @@
         282.64,
         277.01,
         275.0,
-        274.58
+        273.53,
+        272.96
       ],
       "sd": [
         0,
@@ -718,26 +718,25 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "Learn Why The Bull Case For TeraWulf (WULF) Could Change Following Google Rent Backstop",
-          "source": "Simply Wall St.",
+          "title": "Amazon's rocket deals show why catching up to SpaceX's Starlink will be so hard",
+          "source": "Yahoo Finance",
           "date": "Dec 10, 2026",
-          "snippet": "Alphabet has agreed to backstop TeraWulf's planned US$5b data center project in Hawesville, Kentucky, tied to a 20 year lease with Anthropic. The agreement includes a guarantee of Anthropic's rent until the tenant reaches investment grade credit ratings. The structure of Google's backstop, which activates only when each data hall is fully delivered and can terminate if Anthropic is upgraded, directly targets TeraWulf's financing and credit access rather than providing blanket long term cash..."
+          "snippet": "The next batch of Amazon's internet satellites is scheduled to go up on a SpaceX rocket this month. The company Amazon is trying to catch is also helping it get off the ground."
         },
         {
-          "title": "Strategy Is Down 6% Despite Google Research Showing a Bitcoin Quantum Attack Would Need 13 Machines Built on Technology That Doesn\u2019t Exist Yet",
-          "source": "24/7 Wall St.",
+          "title": "Stock market sell-off wipes $1 trillion off Wall Street as Nvidia slides and Anthropic jumps",
+          "source": "Yahoo Finance",
           "date": "Dec 10, 2026",
-          "snippet": "A quantum study sparked a one-day rally for Strategy, yet sellers returned fast. With Bitcoin sliding and the Fed tightening, the stock's rebound faces a harder test than any theoretical hack, and its peers are feeling the same pressure."
+          "snippet": "Nearly every S&P 500 stock is falling as inflation and turmoil at Nvidia weigh on Wall Street."
         }
       ]
     },
     "CCL": {
-      "price": 29.33,
-      "change": -0.47,
-      "changePercent": -1.58,
-      "chg": -1.58,
+      "price": 29.1,
+      "change": -0.7,
+      "changePercent": -2.35,
+      "chg": -2.35,
       "history": [
-        28.43,
         28.78,
         28.66,
         28.72,
@@ -754,10 +753,10 @@
         29.81,
         29.24,
         29.35,
-        29.33
+        29.24,
+        29.1
       ],
       "sp": [
-        28.43,
         28.78,
         28.66,
         28.72,
@@ -774,7 +773,8 @@
         29.81,
         29.24,
         29.35,
-        29.33
+        29.24,
+        29.1
       ],
       "sd": [
         0,
@@ -813,13 +813,11 @@
       ]
     },
     "SCLX": {
-      "price": 1.28,
-      "change": 0.03,
-      "changePercent": 2.4,
-      "chg": 2.4,
+      "price": 1.29,
+      "change": 0.04,
+      "changePercent": 3.2,
+      "chg": 3.2,
       "history": [
-        1.32,
-        1.32,
         1.31,
         1.3,
         1.31,
@@ -835,11 +833,11 @@
         1.27,
         1.25,
         1.27,
-        1.28
+        1.28,
+        1.26,
+        1.29
       ],
       "sp": [
-        1.32,
-        1.32,
         1.31,
         1.3,
         1.31,
@@ -855,7 +853,9 @@
         1.27,
         1.25,
         1.27,
-        1.28
+        1.28,
+        1.26,
+        1.29
       ],
       "sd": [
         0,
