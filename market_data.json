@@ -1,15 +1,13 @@
 {
-  "updatedAt": "2026-12-10T18:07:55.505866+00:00",
-  "updated": "2026-12-10T18:07:55.505874+00:00",
+  "updatedAt": "2026-12-10T19:52:25.418900+00:00",
+  "updated": "2026-12-10T19:52:25.418909+00:00",
   "quotes": {
     "AAPL": {
-      "price": 343.18,
-      "change": -9.09,
-      "changePercent": -2.58,
-      "chg": -2.58,
+      "price": 342.9,
+      "change": -9.37,
+      "changePercent": -2.66,
+      "chg": -2.66,
       "history": [
-        352.33,
-        350.35,
         351.92,
         352.16,
         352.34,
@@ -25,11 +23,11 @@
         348.23,
         345.91,
         344.39,
-        343.18
+        342.5,
+        343.12,
+        342.9
       ],
       "sp": [
-        352.33,
-        350.35,
         351.92,
         352.16,
         352.34,
@@ -45,7 +43,9 @@
         348.23,
         345.91,
         344.39,
-        343.18
+        342.5,
+        343.12,
+        342.9
       ],
       "sd": [
         0,
@@ -76,21 +76,19 @@
           "snippet": "Arc'teryx isn't cheap, and that's exactly the point. CEO Stuart Haselden tells Yahoo Finance Executive Editor Brian Sozzi how the Amer Sports brand turned high price tags into a growth engine: an uncompromising design process requires premium pricing for the margin structure to work, and customers keep paying for it. Haselden walks through the numbers behind the breakout hard-shell jackets"
         },
         {
-          "title": "Amazon's rocket deals show why catching up to SpaceX's Starlink will be so hard",
-          "source": "Yahoo Finance",
+          "title": "Billionaire Cliff Asness\u2019 AQR Capital Management Reported a $337 Billion 13F Portfolio, Up Nearly 18% From the Prior Quarter",
+          "source": "24/7 Wall St.",
           "date": "Dec 10, 2026",
-          "snippet": "The next batch of Amazon's internet satellites is scheduled to go up on a SpaceX rocket this month. The company Amazon is trying to catch is also helping it get off the ground."
+          "snippet": "AQR's rules-based machine spreads money across thousands of stocks, yet five AI-linked giants dominate its book. Behind the growth numbers sit steep valuations, federal investigations, and a snapshot that may already be out of date."
         }
       ]
     },
     "CSCO": {
-      "price": 117.77,
-      "change": -2.8,
-      "changePercent": -2.32,
-      "chg": -2.32,
+      "price": 116.93,
+      "change": -3.64,
+      "changePercent": -3.02,
+      "chg": -3.02,
       "history": [
-        114.65,
-        117.72,
         118.13,
         118.22,
         116.86,
@@ -106,11 +104,11 @@
         118.23,
         118.46,
         117.8,
-        117.77
+        117.37,
+        116.53,
+        116.93
       ],
       "sp": [
-        114.65,
-        117.72,
         118.13,
         118.22,
         116.86,
@@ -126,7 +124,9 @@
         118.23,
         118.46,
         117.8,
-        117.77
+        117.37,
+        116.53,
+        116.93
       ],
       "sd": [
         0,
@@ -151,27 +151,25 @@
       "anchorReturn": null,
       "headlines": [
         {
+          "title": "Own the iShares Telecom ETF? Ciena's 11% Plunge Just Hit About 2.6% of Your Fund",
+          "source": "24/7 Wall St.",
+          "date": "Dec 10, 2026",
+          "snippet": "Ciena's earnings stumble rattled a telecom ETF, but the bigger story sits elsewhere in the fund. One networking giant quietly dominates the portfolio, and it may be doubling up in your other holdings too."
+        },
+        {
           "title": "HPE Plunges 36% From Its 52-Week High: Hold or Fold the Stock?",
           "source": "Zacks",
           "date": "Dec 10, 2026",
           "snippet": "Hewlett Packard Enterprise stock plunges 35.8% from its 52-week high, despite strong AI infrastructure growth and networking momentum."
-        },
-        {
-          "title": "Cisco (CSCO) Must Patch Actively Exploited Email Gateway Flaw Under CISA Order",
-          "source": "Simply Wall St.",
-          "date": "Dec 10, 2026",
-          "snippet": "Cisco Systems (NasdaqGS: CSCO) products are under scrutiny after CISA ordered urgent fixes to Cisco Secure Email Gateway used by US federal agencies. The CISA directive requires federal civilian agencies to apply patches for the actively exploited vulnerability on an accelerated timetable. CISA framed the order as a response to real-world exploitation of Cisco Secure Email Gateway within government and enterprise environments. The CISA order for rapid patching of Cisco Secure Email Gateway..."
         }
       ]
     },
     "COF": {
-      "price": 169.55,
-      "change": -4.11,
-      "changePercent": -2.37,
-      "chg": -2.37,
+      "price": 169.41,
+      "change": -4.25,
+      "changePercent": -2.45,
+      "chg": -2.45,
       "history": [
-        176.13,
-        174.27,
         174.37,
         175.25,
         175.56,
@@ -187,11 +185,11 @@
         170.76,
         170.1,
         170.1,
-        169.55
+        170.15,
+        169.82,
+        169.41
       ],
       "sp": [
-        176.13,
-        174.27,
         174.37,
         175.25,
         175.56,
@@ -207,7 +205,9 @@
         170.76,
         170.1,
         170.1,
-        169.55
+        170.15,
+        169.82,
+        169.41
       ],
       "sd": [
         0,
@@ -246,13 +246,11 @@
       ]
     },
     "SCHD": {
-      "price": 34.46,
-      "change": -0.72,
-      "changePercent": -2.05,
-      "chg": -2.05,
+      "price": 34.41,
+      "change": -0.77,
+      "changePercent": -2.19,
+      "chg": -2.19,
       "history": [
-        35.57,
-        35.53,
         35.56,
         35.6,
         35.63,
@@ -268,11 +266,11 @@
         34.54,
         34.49,
         34.46,
-        34.46
+        34.42,
+        34.44,
+        34.41
       ],
       "sp": [
-        35.57,
-        35.53,
         35.56,
         35.6,
         35.63,
@@ -288,7 +286,9 @@
         34.54,
         34.49,
         34.46,
-        34.46
+        34.42,
+        34.44,
+        34.41
       ],
       "sd": [
         0,
@@ -327,13 +327,11 @@
       ]
     },
     "KO": {
-      "price": 94.21,
-      "change": -1.87,
-      "changePercent": -1.95,
-      "chg": -1.95,
+      "price": 94.55,
+      "change": -1.53,
+      "changePercent": -1.59,
+      "chg": -1.59,
       "history": [
-        96.35,
-        96.5,
         96.32,
         96.43,
         96.61,
@@ -349,11 +347,11 @@
         94.96,
         94.7,
         94.09,
-        94.21
+        94.36,
+        94.89,
+        94.55
       ],
       "sp": [
-        96.35,
-        96.5,
         96.32,
         96.43,
         96.61,
@@ -369,7 +367,9 @@
         94.96,
         94.7,
         94.09,
-        94.21
+        94.36,
+        94.89,
+        94.55
       ],
       "sd": [
         0,
@@ -394,27 +394,25 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "European Stocks Close Sharply Lower Thursday Following US Rate Hike; German Inflation Slows Again",
+          "title": "Sector Update: Consumer Stocks Lower in Afternoon Trading",
           "source": "MT Newswires",
           "date": "Dec 10, 2026",
-          "snippet": "European stock markets closed sharply lower in Thursday trading as Wednesday's move by the US Federa"
+          "snippet": "Consumer stocks fell Thursday afternoon with the State Street Consumer Staples Select Sector SPDR ET"
         },
         {
-          "title": "When One Social Security Check Stops: The $350,000 Dividend Portfolio That Can Replace the Smaller Check a Widow Loses",
+          "title": "Berkshire Hathaway\u2019s Chairman Howard Buffett Just Joined Coca-Cola\u2019s Board",
           "source": "24/7 Wall St.",
           "date": "Dec 10, 2026",
-          "snippet": "When a spouse dies, one Social Security deposit vanishes but the heating bill stays put. Six dividend stocks, each with a different job and a hidden catch, might close most of that gap, though one tax trap waits."
+          "snippet": "Berkshire's chairman is back in Coca-Cola's boardroom, but the release says nothing about strategy, pay, or shares. With the stock near its high, one upcoming filing could reveal whether this seat signals anything at all."
         }
       ]
     },
     "MSFT": {
-      "price": 445.41,
-      "change": -12.48,
-      "changePercent": -2.73,
-      "chg": -2.73,
+      "price": 442.58,
+      "change": -15.31,
+      "changePercent": -3.34,
+      "chg": -3.34,
       "history": [
-        468.65,
-        467.92,
         470.58,
         473.55,
         475.68,
@@ -430,11 +428,11 @@
         455.0,
         450.86,
         447.19,
-        445.41
+        444.96,
+        443.86,
+        442.58
       ],
       "sp": [
-        468.65,
-        467.92,
         470.58,
         473.55,
         475.68,
@@ -450,7 +448,9 @@
         455.0,
         450.86,
         447.19,
-        445.41
+        444.96,
+        443.86,
+        442.58
       ],
       "sd": [
         0,
@@ -475,27 +475,25 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "Stock market sell-off wipes $1 trillion off Wall Street as Nvidia slides and Anthropic jumps",
-          "source": "Yahoo Finance",
+          "title": "Fund Favorite Aramark Joins Nvidia, Amazon On Fortune AIQ 75",
+          "source": "Investor's Business Daily",
           "date": "Dec 10, 2026",
-          "snippet": "Nearly every S&P 500 stock is falling as inflation and turmoil at Nvidia weigh on Wall Street."
+          "snippet": "While Nvidia, Amazon and other tech giants joined Aramark on Fortune's AIQ 75, top funds feasted on the food services giant."
         },
         {
-          "title": "Microsoft Quadrupled Its Anthropic Stake\u2014Now Its Own Cash Cow Is in the Crosshairs",
+          "title": "Billionaire Cliff Asness\u2019 AQR Capital Management Reported a $337 Billion 13F Portfolio, Up Nearly 18% From the Prior Quarter",
           "source": "24/7 Wall St.",
           "date": "Dec 10, 2026",
-          "snippet": "Microsoft bankrolls Anthropic and rents it the servers, yet Claude's agents are learning to do the work that Microsoft's lucrative per-seat software depends on. Which side of this partnership comes out ahead when the bills come due?"
+          "snippet": "AQR's rules-based machine spreads money across thousands of stocks, yet five AI-linked giants dominate its book. Behind the growth numbers sit steep valuations, federal investigations, and a snapshot that may already be out of date."
         }
       ]
     },
     "NVDA": {
-      "price": 126.36,
-      "change": -6.46,
-      "changePercent": -4.86,
-      "chg": -4.86,
+      "price": 126.5,
+      "change": -6.32,
+      "changePercent": -4.76,
+      "chg": -4.76,
       "history": [
-        131.27,
-        129.37,
         130.1,
         130.6,
         131.4,
@@ -511,11 +509,11 @@
         128.3,
         127.49,
         127.06,
-        126.36
+        125.71,
+        126.53,
+        126.5
       ],
       "sp": [
-        131.27,
-        129.37,
         130.1,
         130.6,
         131.4,
@@ -531,7 +529,9 @@
         128.3,
         127.49,
         127.06,
-        126.36
+        125.71,
+        126.53,
+        126.5
       ],
       "sd": [
         0,
@@ -556,27 +556,25 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "Stock market sell-off wipes $1 trillion off Wall Street as Nvidia slides and Anthropic jumps",
+          "title": "Nvidia CEO Huang lays out sweeping export controls in statement to House Intelligence Committee",
+          "source": "Yahoo Finance",
+          "date": "Dec 10, 2026",
+          "snippet": "Jensen Huang has laid out new business model for Nvidia to prevent chip smuggling."
+        },
+        {
+          "title": "Stock market sell-off wipes $1.5 trillion off Wall Street as Nvidia sinks to November low",
           "source": "Yahoo Finance",
           "date": "Dec 10, 2026",
           "snippet": "Nearly every S&P 500 stock is falling as inflation and turmoil at Nvidia weigh on Wall Street."
-        },
-        {
-          "title": "What lawmakers may ask Jensen Huang at his classified hearing \u2014 starting with his security clearance",
-          "source": "Yahoo Finance",
-          "date": "Dec 10, 2026",
-          "snippet": "A new line in Nvidia's delayed filing gives House Intelligence a fresh question for Jensen Huang."
         }
       ]
     },
     "UAL": {
-      "price": 103.54,
-      "change": -2.78,
-      "changePercent": -2.61,
-      "chg": -2.61,
+      "price": 103.05,
+      "change": -3.27,
+      "changePercent": -3.08,
+      "chg": -3.08,
       "history": [
-        100.91,
-        99.86,
         100.77,
         101.09,
         100.5,
@@ -592,11 +590,11 @@
         105.31,
         104.38,
         103.87,
-        103.54
+        103.65,
+        103.11,
+        103.05
       ],
       "sp": [
-        100.91,
-        99.86,
         100.77,
         101.09,
         100.5,
@@ -612,7 +610,9 @@
         105.31,
         104.38,
         103.87,
-        103.54
+        103.65,
+        103.11,
+        103.05
       ],
       "sd": [
         0,
@@ -651,13 +651,11 @@
       ]
     },
     "GOOGL": {
-      "price": 272.96,
-      "change": -9.58,
-      "changePercent": -3.39,
-      "chg": -3.39,
+      "price": 271.95,
+      "change": -10.59,
+      "changePercent": -3.75,
+      "chg": -3.75,
       "history": [
-        285.9,
-        284.62,
         286.39,
         286.2,
         286.62,
@@ -673,11 +671,11 @@
         277.01,
         275.0,
         273.53,
-        272.96
+        272.2,
+        272.4,
+        271.95
       ],
       "sp": [
-        285.9,
-        284.62,
         286.39,
         286.2,
         286.62,
@@ -693,7 +691,9 @@
         277.01,
         275.0,
         273.53,
-        272.96
+        272.2,
+        272.4,
+        271.95
       ],
       "sd": [
         0,
@@ -718,27 +718,25 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "Amazon's rocket deals show why catching up to SpaceX's Starlink will be so hard",
-          "source": "Yahoo Finance",
+          "title": "Fund Favorite Aramark Joins Nvidia, Amazon On Fortune AIQ 75",
+          "source": "Investor's Business Daily",
           "date": "Dec 10, 2026",
-          "snippet": "The next batch of Amazon's internet satellites is scheduled to go up on a SpaceX rocket this month. The company Amazon is trying to catch is also helping it get off the ground."
+          "snippet": "While Nvidia, Amazon and other tech giants joined Aramark on Fortune's AIQ 75, top funds feasted on the food services giant."
         },
         {
-          "title": "Stock market sell-off wipes $1 trillion off Wall Street as Nvidia slides and Anthropic jumps",
-          "source": "Yahoo Finance",
+          "title": "Is Alphabet (GOOGL) Fully Valued After Its MIT Quantum Deal And Gemini Push?",
+          "source": "Simply Wall St.",
           "date": "Dec 10, 2026",
-          "snippet": "Nearly every S&P 500 stock is falling as inflation and turmoil at Nvidia weigh on Wall Street."
+          "snippet": "Alphabet (GOOGL) has moved its quantum ambitions into paying-customer territory by signing a multiyear deal to install and run an on-site quantum computer for MIT that is scheduled to start operating in 2028. The quantum deal lands at a tricky moment for Alphabet shareholders. The share price has slipped over the past quarter, with a 90 day share price return of 15.05% and a year to date decline of 10.35%. At the same time, the 3 year total shareholder return of 115.32% and 5 year total..."
         }
       ]
     },
     "CCL": {
-      "price": 29.1,
-      "change": -0.7,
-      "changePercent": -2.35,
-      "chg": -2.35,
+      "price": 29.28,
+      "change": -0.52,
+      "changePercent": -1.74,
+      "chg": -1.74,
       "history": [
-        28.78,
-        28.66,
         28.72,
         28.83,
         28.75,
@@ -754,11 +752,11 @@
         29.24,
         29.35,
         29.24,
-        29.1
+        29.08,
+        29.26,
+        29.28
       ],
       "sp": [
-        28.78,
-        28.66,
         28.72,
         28.83,
         28.75,
@@ -774,7 +772,9 @@
         29.24,
         29.35,
         29.24,
-        29.1
+        29.08,
+        29.26,
+        29.28
       ],
       "sd": [
         0,
@@ -813,13 +813,11 @@
       ]
     },
     "SCLX": {
-      "price": 1.29,
-      "change": 0.04,
-      "changePercent": 3.2,
-      "chg": 3.2,
+      "price": 1.28,
+      "change": 0.03,
+      "changePercent": 2.4,
+      "chg": 2.4,
       "history": [
-        1.31,
-        1.3,
         1.31,
         1.35,
         1.34,
@@ -835,12 +833,12 @@
         1.27,
         1.28,
         1.26,
-        1.29
+        1.29,
+        1.32,
+        1.28
       ],
       "sp": [
         1.31,
-        1.3,
-        1.31,
         1.35,
         1.34,
         1.32,
@@ -855,7 +853,9 @@
         1.27,
         1.28,
         1.26,
-        1.29
+        1.29,
+        1.32,
+        1.28
       ],
       "sd": [
         0,
