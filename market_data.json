@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-11T20:59:32.204710+00:00",
-  "updated": "2026-12-11T20:59:32.204719+00:00",
+  "updatedAt": "2026-12-11T22:07:01.612495+00:00",
+  "updated": "2026-12-11T22:07:01.612503+00:00",
   "quotes": {
     "AAPL": {
-      "price": 338.74,
-      "change": -2.69,
-      "changePercent": -0.79,
-      "chg": -0.79,
+      "price": 338.45,
+      "change": -2.98,
+      "changePercent": -0.87,
+      "chg": -0.87,
       "history": [
         351.17,
         348.31,
@@ -25,7 +25,7 @@
         340.93,
         340.98,
         339.49,
-        338.74
+        338.45
       ],
       "sp": [
         351.17,
@@ -45,7 +45,7 @@
         340.93,
         340.98,
         339.49,
-        338.74
+        338.45
       ],
       "sd": [
         0,
@@ -70,24 +70,24 @@
       "anchorReturn": null,
       "headlines": [
         {
+          "title": "Qualcomm (QCOM) Is Facing Headwinds, but a Bigger Opportunity Is Emerging",
+          "source": "TipRanks",
+          "date": "Dec 11, 2026",
+          "snippet": "Qualcomm Incorporated (QCOM) is facing significant headwinds, but I see a bigger opportunity emerging, which I will discuss in this article. Over the past five years, the chipmaker\u2019s stock has fallen roughly 17%, starkly underperforming the VanEck Semiconductor ETF (SMH), which has gained nearly 169% over the same period. This lackluster performance stems from Qualcomm\u2019s heavy reliance on smartphone shipments, Apple Inc.\u2019s (AAPL) push toward in-house chip production, and margin pressure from mas"
+        },
+        {
           "title": "Soaring prices of smartphones, laptops, and game consoles hit holiday shoppers' wallets thanks to AI",
           "source": "Yahoo Finance",
           "date": "Dec 11, 2026",
           "snippet": "Gadgets prices are higher this holiday shopping season thanks to AI."
-        },
-        {
-          "title": "Amazon makes bold move that could change how you use Alexa",
-          "source": "TheStreet",
-          "date": "Dec 11, 2026",
-          "snippet": "The retail giant is preparing to challenge a habit that millions of Americans have developed."
         }
       ]
     },
     "CSCO": {
-      "price": 117.63,
-      "change": 1.55,
-      "changePercent": 1.34,
-      "chg": 1.34,
+      "price": 117.54,
+      "change": 1.46,
+      "changePercent": 1.26,
+      "chg": 1.26,
       "history": [
         119.78,
         119.77,
@@ -106,7 +106,7 @@
         118.57,
         118.49,
         117.85,
-        117.63
+        117.54
       ],
       "sp": [
         119.78,
@@ -126,7 +126,7 @@
         118.57,
         118.49,
         117.85,
-        117.63
+        117.54
       ],
       "sd": [
         0,
@@ -157,18 +157,18 @@
           "snippet": "Key TakeawaysStoneX kept its Buy rating on NVIDIA on Dec. 11 and cut its price target to $200 from $270, still 56% above today\u2019s price."
         },
         {
-          "title": "Stock Market Today: Nasdaq Leads Charge As Tech Rebounds; Payments Name Vaults Higher (Live Coverage)",
-          "source": "Investor's Business Daily",
+          "title": "Arista Networks (ANET) Could Be 11% Above Fair Value As AI Networking Momentum Builds",
+          "source": "Simply Wall St.",
           "date": "Dec 11, 2026",
-          "snippet": "The tech-heavy Nasdaq composite turns higher Friday. Oil prices plunge. Anthropic stock rises."
+          "snippet": "Fresh attention is on Arista Networks (ANET) after a cluster of updates tied to AI infrastructure, including Meta\u2019s heavy data center spending and commentary on the firm\u2019s potential upside from scale-up networking. The share price has pulled back in the very short term, with a 1 day share price return of 3.6% lower and a 7 day share price return of 6.5% lower. Arista Networks still carries a 40.8% year to date share price return and a 3 year total shareholder return above 200%, which..."
         }
       ]
     },
     "COF": {
-      "price": 169.86,
-      "change": -0.14,
-      "changePercent": -0.08,
-      "chg": -0.08,
+      "price": 169.67,
+      "change": -0.33,
+      "changePercent": -0.19,
+      "chg": -0.19,
       "history": [
         175.78,
         173.2,
@@ -187,7 +187,7 @@
         170.26,
         169.86,
         169.47,
-        169.86
+        169.67
       ],
       "sp": [
         175.78,
@@ -207,7 +207,7 @@
         170.26,
         169.86,
         169.47,
-        169.86
+        169.67
       ],
       "sd": [
         0,
@@ -327,10 +327,10 @@
       ]
     },
     "KO": {
-      "price": 94.19,
-      "change": -0.99,
-      "changePercent": -1.04,
-      "chg": -1.04,
+      "price": 94.18,
+      "change": -1.0,
+      "changePercent": -1.05,
+      "chg": -1.05,
       "history": [
         95.6,
         95.57,
@@ -349,7 +349,7 @@
         94.58,
         94.57,
         94.62,
-        94.19
+        94.18
       ],
       "sp": [
         95.6,
@@ -369,7 +369,7 @@
         94.58,
         94.57,
         94.62,
-        94.19
+        94.18
       ],
       "sd": [
         0,
@@ -408,10 +408,10 @@
       ]
     },
     "MSFT": {
-      "price": 439.98,
-      "change": -1.62,
-      "changePercent": -0.37,
-      "chg": -0.37,
+      "price": 439.75,
+      "change": -1.85,
+      "changePercent": -0.42,
+      "chg": -0.42,
       "history": [
         459.17,
         454.38,
@@ -430,7 +430,7 @@
         441.68,
         440.86,
         440.52,
-        439.98
+        439.75
       ],
       "sp": [
         459.17,
@@ -450,7 +450,7 @@
         441.68,
         440.86,
         440.52,
-        439.98
+        439.75
       ],
       "sd": [
         0,
@@ -489,49 +489,49 @@
       ]
     },
     "NVDA": {
-      "price": 127.75,
-      "change": 2.18,
-      "changePercent": 1.74,
-      "chg": 1.74,
+      "price": 127.42,
+      "change": 1.85,
+      "changePercent": 1.47,
+      "chg": 1.47,
       "history": [
         132.34,
         130.43,
         129.65,
-        132.89,
+        132.96,
         128.3,
         127.49,
         127.06,
         125.71,
         126.53,
         126.49,
-        125.43,
+        125.51,
         125.04,
         127.02,
         126.42,
         128.13,
         128.52,
         127.69,
-        127.75
+        127.42
       ],
       "sp": [
         132.34,
         130.43,
         129.65,
-        132.89,
+        132.96,
         128.3,
         127.49,
         127.06,
         125.71,
         126.53,
         126.49,
-        125.43,
+        125.51,
         125.04,
         127.02,
         126.42,
         128.13,
         128.52,
         127.69,
-        127.75
+        127.42
       ],
       "sd": [
         0,
@@ -570,10 +570,10 @@
       ]
     },
     "UAL": {
-      "price": 113.24,
-      "change": 11.09,
-      "changePercent": 10.86,
-      "chg": 10.86,
+      "price": 113.2,
+      "change": 11.05,
+      "changePercent": 10.82,
+      "chg": 10.82,
       "history": [
         104.46,
         102.73,
@@ -592,7 +592,7 @@
         112.97,
         112.6,
         111.41,
-        113.24
+        113.2
       ],
       "sp": [
         104.46,
@@ -612,7 +612,7 @@
         112.97,
         112.6,
         111.41,
-        113.24
+        113.2
       ],
       "sd": [
         0,
@@ -637,24 +637,24 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "LATAM Airlines Soars 10%, United Up 10% as Sinking Oil Prices Lift Airline Stocks",
-          "source": "TIKR",
+          "title": "Stock Market Today: Nasdaq Posts Weekly Loss; United Airlines Soars As Price Of Oil Plummets",
+          "source": "Investor's Business Daily",
           "date": "Dec 11, 2026",
-          "snippet": "Key TakeawaysLATAM Airlines jumped 10% today with no news of its own, as falling oil prices lifted United Airlines and Delta and sank BP. Fuel was roughly 40% of LATAM\u2019s adjusted operating costs in the third quarter, so cheaper oil could push its earnings above what analysts expect."
+          "snippet": "The tech-heavy Nasdaq composite turns higher Friday. Oil prices plunge. Anthropic stock rises."
         },
         {
-          "title": "United Airlines (UAL) Stock Could Be 45% Overvalued Following NOL Plan Extension",
-          "source": "Simply Wall St.",
+          "title": "US Equity Markets Mixed Amid Drop in Crude Oil Prices",
+          "source": "MT Newswires",
           "date": "Dec 11, 2026",
-          "snippet": "United Airlines Holdings has pulled off a very strong 5 year share price performance, yet recent declines now put the focus squarely on what its cash flows really support. With the stock around US$102.15 after a weak run in recent weeks, the question for investors is whether the current market value lines up with the cash the business can generate over time. A rise of about 155.1% over 5 years means long term holders have seen a major payoff, which raises the stakes on whether that past..."
+          "snippet": "US equity indexes ended mixed Friday amid a drop in crude oil prices after a hot core inflation prin"
         }
       ]
     },
     "GOOGL": {
-      "price": 268.74,
-      "change": -3.24,
-      "changePercent": -1.19,
-      "chg": -1.19,
+      "price": 268.78,
+      "change": -3.2,
+      "changePercent": -1.18,
+      "chg": -1.18,
       "history": [
         281.8,
         279.52,
@@ -673,7 +673,7 @@
         268.06,
         267.57,
         268.13,
-        268.74
+        268.78
       ],
       "sp": [
         281.8,
@@ -693,7 +693,7 @@
         268.06,
         267.57,
         268.13,
-        268.74
+        268.78
       ],
       "sd": [
         0,
@@ -718,24 +718,24 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "Amazon makes bold move that could change how you use Alexa",
-          "source": "TheStreet",
+          "title": "US shouldn't have to choose between AI safety & competition: Fmr. assistant AG",
+          "source": "Yahoo Finance Video",
           "date": "Dec 11, 2026",
-          "snippet": "The retail giant is preparing to challenge a habit that millions of Americans have developed."
+          "snippet": "Former US Assistant Attorney General Jonathan Kanter sits down with Deirdre Bosa to discuss the careful balance that AI chip regulation must maintain in maintaining US security guardrails and allowing for healthy global competition."
         },
         {
-          "title": "Microsoft (MSFT) Has Pulled Back from Its High, and I Think It\u2019s a Buying Opportunity",
-          "source": "TipRanks",
+          "title": "OpenAI launches GPT-6.3 Astra following criticisms of prior AI model",
+          "source": "Yahoo Finance",
           "date": "Dec 11, 2026",
-          "snippet": "Microsoft (MSFT) has pulled back sharply from its early November high, when the stock traded near $556, according to TipRanks data. As of the December 10 close, MSFT trades about 21% below its 52-week high. While that drop may reflect understandable near-term concerns, I think it offers long-term investors a good buying opportunity. The tech giant behind Office and the Azure cloud platform is still growing at an impressive rate. Its Q1 FY2027 earnings result, released in October, showed revenue"
+          "snippet": "OpenAI has launched its newest frontier model, GPT-6.3 Astra."
         }
       ]
     },
     "CCL": {
-      "price": 29.43,
-      "change": 0.32,
-      "changePercent": 1.1,
-      "chg": 1.1,
+      "price": 29.47,
+      "change": 0.36,
+      "changePercent": 1.24,
+      "chg": 1.24,
       "history": [
         29.25,
         29.14,
@@ -754,7 +754,7 @@
         30.01,
         29.82,
         29.64,
-        29.43
+        29.47
       ],
       "sp": [
         29.25,
@@ -774,7 +774,7 @@
         30.01,
         29.82,
         29.64,
-        29.43
+        29.47
       ],
       "sd": [
         0,
@@ -813,10 +813,10 @@
       ]
     },
     "SCLX": {
-      "price": 1.43,
-      "change": 0.19,
-      "changePercent": 15.32,
-      "chg": 15.32,
+      "price": 1.46,
+      "change": 0.22,
+      "changePercent": 17.74,
+      "chg": 17.74,
       "history": [
         1.27,
         1.25,
@@ -835,7 +835,7 @@
         1.62,
         1.62,
         1.49,
-        1.43
+        1.46
       ],
       "sp": [
         1.27,
@@ -855,7 +855,7 @@
         1.62,
         1.62,
         1.49,
-        1.43
+        1.46
       ],
       "sd": [
         0,
