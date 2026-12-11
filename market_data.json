@@ -1,14 +1,13 @@
 {
-  "updatedAt": "2026-12-11T19:48:33.897845+00:00",
-  "updated": "2026-12-11T19:48:33.897852+00:00",
+  "updatedAt": "2026-12-11T20:59:32.204710+00:00",
+  "updated": "2026-12-11T20:59:32.204719+00:00",
   "quotes": {
     "AAPL": {
-      "price": 340.86,
-      "change": -0.57,
-      "changePercent": -0.17,
-      "chg": -0.17,
+      "price": 338.74,
+      "change": -2.69,
+      "changePercent": -0.79,
+      "chg": -0.79,
       "history": [
-        351.71,
         351.17,
         348.31,
         348.57,
@@ -25,10 +24,10 @@
         340.53,
         340.93,
         340.98,
-        340.86
+        339.49,
+        338.74
       ],
       "sp": [
-        351.71,
         351.17,
         348.31,
         348.57,
@@ -45,7 +44,8 @@
         340.53,
         340.93,
         340.98,
-        340.86
+        339.49,
+        338.74
       ],
       "sd": [
         0,
@@ -70,26 +70,25 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "Goldman Sachs Sells a Four-Factor Stock ETF for 0.09%, About What SPY Charges for the Plain S&P 500",
-          "source": "24/7 Wall St.",
+          "title": "Soaring prices of smartphones, laptops, and game consoles hit holiday shoppers' wallets thanks to AI",
+          "source": "Yahoo Finance",
           "date": "Dec 11, 2026",
-          "snippet": "A Goldman Sachs fund costs nearly the same as SPY yet reshuffles the S&P 500 using four investing traits. Before retirees switch, they should see what the plain index has done to it over five and ten years."
+          "snippet": "Gadgets prices are higher this holiday shopping season thanks to AI."
         },
         {
-          "title": "Jim Cramer Calls Intel His \u201cBiggest Investing Mistake of 2026\u201d",
-          "source": "24/7 Wall St.",
+          "title": "Amazon makes bold move that could change how you use Alexa",
+          "source": "TheStreet",
           "date": "Dec 11, 2026",
-          "snippet": "Cramer sold a stock he once trusted and moved the money to its fiercest rival, citing promises that kept slipping. Intel's data center business is booming, so why did a veteran picker still decide the turnaround story had run out of road?"
+          "snippet": "The retail giant is preparing to challenge a habit that millions of Americans have developed."
         }
       ]
     },
     "CSCO": {
-      "price": 118.68,
-      "change": 2.6,
-      "changePercent": 2.24,
-      "chg": 2.24,
+      "price": 117.63,
+      "change": 1.55,
+      "changePercent": 1.34,
+      "chg": 1.34,
       "history": [
-        119.73,
         119.78,
         119.77,
         118.46,
@@ -106,10 +105,10 @@
         119.66,
         118.57,
         118.49,
-        118.68
+        117.85,
+        117.63
       ],
       "sp": [
-        119.73,
         119.78,
         119.77,
         118.46,
@@ -126,7 +125,8 @@
         119.66,
         118.57,
         118.49,
-        118.68
+        117.85,
+        117.63
       ],
       "sd": [
         0,
@@ -151,26 +151,25 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "Stock Market Today: Nasdaq Jumps After Sell-Off; Cisco Leads Dow, Alkermes Approaches Entry (Live Coverage)",
+          "title": "56% Upside for NVIDIA? StoneX Thinks So, and Here\u2019s How",
+          "source": "TIKR",
+          "date": "Dec 11, 2026",
+          "snippet": "Key TakeawaysStoneX kept its Buy rating on NVIDIA on Dec. 11 and cut its price target to $200 from $270, still 56% above today\u2019s price."
+        },
+        {
+          "title": "Stock Market Today: Nasdaq Leads Charge As Tech Rebounds; Payments Name Vaults Higher (Live Coverage)",
           "source": "Investor's Business Daily",
           "date": "Dec 11, 2026",
           "snippet": "The tech-heavy Nasdaq composite turns higher Friday. Oil prices plunge. Anthropic stock rises."
-        },
-        {
-          "title": "Arista Networks (ANET) Could Be 11% Above Fair Value As AI Networking Momentum Builds",
-          "source": "Simply Wall St.",
-          "date": "Dec 11, 2026",
-          "snippet": "Fresh attention is on Arista Networks (ANET) after a cluster of updates tied to AI infrastructure, including Meta\u2019s heavy data center spending and commentary on the firm\u2019s potential upside from scale-up networking. The share price has pulled back in the very short term, with a 1 day share price return of 3.6% lower and a 7 day share price return of 6.5% lower. Arista Networks still carries a 40.8% year to date share price return and a 3 year total shareholder return above 200%, which..."
         }
       ]
     },
     "COF": {
-      "price": 169.99,
-      "change": -0.01,
-      "changePercent": -0.01,
-      "chg": -0.01,
+      "price": 169.86,
+      "change": -0.14,
+      "changePercent": -0.08,
+      "chg": -0.08,
       "history": [
-        176.04,
         175.78,
         173.2,
         172.93,
@@ -187,10 +186,10 @@
         170.52,
         170.26,
         169.86,
-        169.99
+        169.47,
+        169.86
       ],
       "sp": [
-        176.04,
         175.78,
         173.2,
         172.93,
@@ -207,7 +206,8 @@
         170.52,
         170.26,
         169.86,
-        169.99
+        169.47,
+        169.86
       ],
       "sd": [
         0,
@@ -231,27 +231,26 @@
       ],
       "anchorReturn": null,
       "headlines": [
+        {
+          "title": "Visa, Top Picks For 2027 With Upside To 56% \u2014 And What We Think",
+          "source": "Investor's Business Daily",
+          "date": "Dec 11, 2026",
+          "snippet": "Bank of America named its top financial picks for 2027, all tied to payments. And here's what we make of them."
+        },
         {
           "title": "Capital One Financial Nears Post-Discover Earnings Target Ahead of Schedule, CEO Says",
           "source": "MarketBeat",
           "date": "Dec 11, 2026",
           "snippet": "Capital One Financial (NYSE:COF) is approaching the earnings power it projected for after its Discover acquisition integration, Chairman and CEO Richard Fairbank said, even as the company continues to migrate customers and work to reverse a decline in the acquired card portfolio. Speaking at an inv"
-        },
-        {
-          "title": "Bank stocks are crashing. 8 of America's biggest banks are now in a bear market.",
-          "source": "Yahoo Finance",
-          "date": "Dec 11, 2026",
-          "snippet": "A brutal stretch is underway for bank stocks."
         }
       ]
     },
     "SCHD": {
-      "price": 34.17,
-      "change": -0.18,
-      "changePercent": -0.52,
-      "chg": -0.52,
+      "price": 34.01,
+      "change": -0.34,
+      "changePercent": -0.99,
+      "chg": -0.99,
       "history": [
-        35.17,
         35.13,
         34.92,
         34.85,
@@ -268,10 +267,10 @@
         34.31,
         34.29,
         34.21,
-        34.17
+        34.08,
+        34.01
       ],
       "sp": [
-        35.17,
         35.13,
         34.92,
         34.85,
@@ -288,7 +287,8 @@
         34.31,
         34.29,
         34.21,
-        34.17
+        34.08,
+        34.01
       ],
       "sd": [
         0,
@@ -313,26 +313,25 @@
       "anchorReturn": null,
       "headlines": [
         {
+          "title": "Wall Street\u2019s \u2018Cow War\u2019 Shows Cash Is Still King",
+          "source": "Barrons.com",
+          "date": "Dec 11, 2026",
+          "snippet": "Dividend and value ETFs are among the areas that still look attractive. Consumer staples and energy, not so much."
+        },
+        {
           "title": "A Couple Will Sell Their Rental House at 66 and Net $500,000. Here\u2019s the Monthly Dividend Paycheck That Replaces the Rent Without the Repair Calls",
           "source": "24/7 Wall St.",
           "date": "Dec 11, 2026",
           "snippet": "A midnight water heater call is the last one this couple plans to answer. Their $500,000 sale could buy a quieter paycheck, but the bigger check isn't always the winner, and the tax bill hides a few surprises."
-        },
-        {
-          "title": "SCHD vs. DGRO: Which of America\u2019s Favorite Dividend ETFs Is the Better Buy for 2027?",
-          "source": "24/7 Wall St.",
-          "date": "Dec 11, 2026",
-          "snippet": "Two dividend ETFs charge almost nothing, yet they hold wildly different portfolios and split sharply when rates spiked. Whether you're already retired or a few years away may decide which one deserves your money."
         }
       ]
     },
     "KO": {
-      "price": 94.57,
-      "change": -0.61,
-      "changePercent": -0.64,
-      "chg": -0.64,
+      "price": 94.19,
+      "change": -0.99,
+      "changePercent": -1.04,
+      "chg": -1.04,
       "history": [
-        95.75,
         95.6,
         95.57,
         95.86,
@@ -349,10 +348,10 @@
         94.53,
         94.58,
         94.57,
-        94.57
+        94.62,
+        94.19
       ],
       "sp": [
-        95.75,
         95.6,
         95.57,
         95.86,
@@ -369,7 +368,8 @@
         94.53,
         94.58,
         94.57,
-        94.57
+        94.62,
+        94.19
       ],
       "sd": [
         0,
@@ -408,12 +408,11 @@
       ]
     },
     "MSFT": {
-      "price": 440.39,
-      "change": -1.21,
-      "changePercent": -0.27,
-      "chg": -0.27,
+      "price": 439.98,
+      "change": -1.62,
+      "changePercent": -0.37,
+      "chg": -0.37,
       "history": [
-        457.9,
         459.17,
         454.38,
         454.46,
@@ -430,10 +429,10 @@
         441.15,
         441.68,
         440.86,
-        440.39
+        440.52,
+        439.98
       ],
       "sp": [
-        457.9,
         459.17,
         454.38,
         454.46,
@@ -450,7 +449,8 @@
         441.15,
         441.68,
         440.86,
-        440.39
+        440.52,
+        439.98
       ],
       "sd": [
         0,
@@ -475,26 +475,25 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "Goldman Sachs Sells a Four-Factor Stock ETF for 0.09%, About What SPY Charges for the Plain S&P 500",
-          "source": "24/7 Wall St.",
+          "title": "Soaring prices of smartphones, laptops, and game consoles hit holiday shoppers' wallets thanks to AI",
+          "source": "Yahoo Finance",
           "date": "Dec 11, 2026",
-          "snippet": "A Goldman Sachs fund costs nearly the same as SPY yet reshuffles the S&P 500 using four investing traits. Before retirees switch, they should see what the plain index has done to it over five and ten years."
+          "snippet": "Gadgets prices are higher this holiday shopping season thanks to AI."
         },
         {
-          "title": "Bill Gates warns Bitcoin's security is at risk",
-          "source": "TheStreet",
+          "title": "Why Est\u00e9e Lauder is building a unified data hub",
+          "source": "CIO Dive",
           "date": "Dec 11, 2026",
-          "snippet": "Bill Gates joins a growing list of people who worry Bitcoin\u2019s security is at risk."
+          "snippet": "The global beauty company wants to increase connectivity across its data foundation as it implements a growth turnaround strategy."
         }
       ]
     },
     "NVDA": {
-      "price": 128.71,
-      "change": 3.14,
-      "changePercent": 2.5,
-      "chg": 2.5,
+      "price": 127.75,
+      "change": 2.18,
+      "changePercent": 1.74,
+      "chg": 1.74,
       "history": [
-        132.63,
         132.34,
         130.43,
         129.65,
@@ -511,10 +510,10 @@
         126.42,
         128.13,
         128.52,
-        128.71
+        127.69,
+        127.75
       ],
       "sp": [
-        132.63,
         132.34,
         130.43,
         129.65,
@@ -531,7 +530,8 @@
         126.42,
         128.13,
         128.52,
-        128.71
+        127.69,
+        127.75
       ],
       "sd": [
         0,
@@ -555,27 +555,26 @@
       ],
       "anchorReturn": null,
       "headlines": [
+        {
+          "title": "AI leaders are failing, and the build-out is slow, Nvidia's role in the AI game",
+          "source": "Yahoo Finance Video",
+          "date": "Dec 11, 2026",
+          "snippet": "Market Hang Host Turney Duff and his panel of experts weigh in on the Federal Reserve's latest rate hike and why markets are swinging on every headline. Nvidia (NVDA)  CEO Jensen Huang makes another appearance before Congress, this time behind closed doors. \n\nToday's panel includes David Waddell, Coastal Bridge Advisors Chairman and Chief Investment Strategist; Bob O'Donnell, TECHnalysis Research President; and Yahoo Finance's Julie Hyman."
+        },
         {
           "title": "AI leaders are running the 'worst PR campaign I have ever seen,' analyst says",
           "source": "Yahoo Finance Video",
           "date": "Dec 11, 2026",
           "snippet": "Host Turney Duff and his panel of experts weigh in on Nvidia (NVDA) CEO Jensen Huang's appearances before Congress and the backlash facing AI throughout the country. \n\nToday's panel includes David Waddell, Coastal Bridge Advisors Chairman and Chief Investment Strategist; Bob O'Donnell, TECHnalysis Research president; and Yahoo Finance's Julie Hyman."
-        },
-        {
-          "title": "Nvidia stock pops as chip sector attempts to rebound",
-          "source": "Yahoo Finance",
-          "date": "Dec 11, 2026",
-          "snippet": "Chip stocks attempted to rebound on Friday as Nvidia shares showed signs of stabilization."
         }
       ]
     },
     "UAL": {
-      "price": 112.17,
-      "change": 10.02,
-      "changePercent": 9.81,
-      "chg": 9.81,
+      "price": 113.24,
+      "change": 11.09,
+      "changePercent": 10.86,
+      "chg": 10.86,
       "history": [
-        103.71,
         104.46,
         102.73,
         104.78,
@@ -592,10 +591,10 @@
         113.39,
         112.97,
         112.6,
-        112.17
+        111.41,
+        113.24
       ],
       "sp": [
-        103.71,
         104.46,
         102.73,
         104.78,
@@ -612,7 +611,8 @@
         113.39,
         112.97,
         112.6,
-        112.17
+        111.41,
+        113.24
       ],
       "sd": [
         0,
@@ -636,27 +636,26 @@
       ],
       "anchorReturn": null,
       "headlines": [
+        {
+          "title": "LATAM Airlines Soars 10%, United Up 10% as Sinking Oil Prices Lift Airline Stocks",
+          "source": "TIKR",
+          "date": "Dec 11, 2026",
+          "snippet": "Key TakeawaysLATAM Airlines jumped 10% today with no news of its own, as falling oil prices lifted United Airlines and Delta and sank BP. Fuel was roughly 40% of LATAM\u2019s adjusted operating costs in the third quarter, so cheaper oil could push its earnings above what analysts expect."
+        },
         {
           "title": "United Airlines (UAL) Stock Could Be 45% Overvalued Following NOL Plan Extension",
           "source": "Simply Wall St.",
           "date": "Dec 11, 2026",
           "snippet": "United Airlines Holdings has pulled off a very strong 5 year share price performance, yet recent declines now put the focus squarely on what its cash flows really support. With the stock around US$102.15 after a weak run in recent weeks, the question for investors is whether the current market value lines up with the cash the business can generate over time. A rise of about 155.1% over 5 years means long term holders have seen a major payoff, which raises the stakes on whether that past..."
-        },
-        {
-          "title": "Airline stocks surge as oil prices fall to lowest point since August",
-          "source": "Yahoo Finance",
-          "date": "Dec 11, 2026",
-          "snippet": "Optimism over the global oil supply in 2027 and a potential end to the Iran war led oil prices to fall, boosting airline stocks."
         }
       ]
     },
     "GOOGL": {
-      "price": 267.81,
-      "change": -4.17,
-      "changePercent": -1.53,
-      "chg": -1.53,
+      "price": 268.74,
+      "change": -3.24,
+      "changePercent": -1.19,
+      "chg": -1.19,
       "history": [
-        281.28,
         281.8,
         279.52,
         279.02,
@@ -673,10 +672,10 @@
         267.92,
         268.06,
         267.57,
-        267.81
+        268.13,
+        268.74
       ],
       "sp": [
-        281.28,
         281.8,
         279.52,
         279.02,
@@ -693,7 +692,8 @@
         267.92,
         268.06,
         267.57,
-        267.81
+        268.13,
+        268.74
       ],
       "sd": [
         0,
@@ -718,26 +718,25 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "Move over, humans: Waymo robotaxis have 95% fewer injury claims than human drivers, Swiss Re finds",
-          "source": "Yahoo Finance",
+          "title": "Amazon makes bold move that could change how you use Alexa",
+          "source": "TheStreet",
           "date": "Dec 11, 2026",
-          "snippet": "According to a new study from reinsurance giant Swiss Re, Alphabet's Waymo robotaxis are dramatically safer than human drivers on the road."
+          "snippet": "The retail giant is preparing to challenge a habit that millions of Americans have developed."
         },
         {
-          "title": "Apple Market Cap Hits $5 Trillion, Could Hold Top Spot For Years",
-          "source": "24/7 Wall St.",
+          "title": "Microsoft (MSFT) Has Pulled Back from Its High, and I Think It\u2019s a Buying Opportunity",
+          "source": "TipRanks",
           "date": "Dec 11, 2026",
-          "snippet": "Apple wrote off its own AI ambitions and quietly rented a rival's brain for a fraction of what others are burning. Now the company everyone called a laggard is pulling away from the pack, and the reason may unsettle Silicon Valley."
+          "snippet": "Microsoft (MSFT) has pulled back sharply from its early November high, when the stock traded near $556, according to TipRanks data. As of the December 10 close, MSFT trades about 21% below its 52-week high. While that drop may reflect understandable near-term concerns, I think it offers long-term investors a good buying opportunity. The tech giant behind Office and the Azure cloud platform is still growing at an impressive rate. Its Q1 FY2027 earnings result, released in October, showed revenue"
         }
       ]
     },
     "CCL": {
-      "price": 29.84,
-      "change": 0.73,
-      "changePercent": 2.51,
-      "chg": 2.51,
+      "price": 29.43,
+      "change": 0.32,
+      "changePercent": 1.1,
+      "chg": 1.1,
       "history": [
-        29.27,
         29.25,
         29.14,
         29.39,
@@ -754,10 +753,10 @@
         30.01,
         30.01,
         29.82,
-        29.84
+        29.64,
+        29.43
       ],
       "sp": [
-        29.27,
         29.25,
         29.14,
         29.39,
@@ -774,7 +773,8 @@
         30.01,
         30.01,
         29.82,
-        29.84
+        29.64,
+        29.43
       ],
       "sd": [
         0,
@@ -813,12 +813,11 @@
       ]
     },
     "SCLX": {
-      "price": 1.56,
-      "change": 0.32,
-      "changePercent": 25.81,
-      "chg": 25.81,
+      "price": 1.43,
+      "change": 0.19,
+      "changePercent": 15.32,
+      "chg": 15.32,
       "history": [
-        1.28,
         1.27,
         1.25,
         1.27,
@@ -835,10 +834,10 @@
         1.54,
         1.62,
         1.62,
-        1.56
+        1.49,
+        1.43
       ],
       "sp": [
-        1.28,
         1.27,
         1.25,
         1.27,
@@ -855,7 +854,8 @@
         1.54,
         1.62,
         1.62,
-        1.56
+        1.49,
+        1.43
       ],
       "sd": [
         0,
