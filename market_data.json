@@ -1,15 +1,13 @@
 {
-  "updatedAt": "2026-12-11T16:27:25.966865+00:00",
-  "updated": "2026-12-11T16:27:25.966872+00:00",
+  "updatedAt": "2026-12-11T18:03:00.078886+00:00",
+  "updated": "2026-12-11T18:03:00.078895+00:00",
   "quotes": {
     "AAPL": {
-      "price": 340.83,
-      "change": -0.6,
-      "changePercent": -0.18,
-      "chg": -0.18,
+      "price": 341.37,
+      "change": -0.06,
+      "changePercent": -0.02,
+      "chg": -0.02,
       "history": [
-        352.97,
-        354.03,
         351.8,
         352.03,
         351.71,
@@ -25,11 +23,11 @@
         341.75,
         341.39,
         339.01,
-        340.83
+        340.7,
+        340.53,
+        341.37
       ],
       "sp": [
-        352.97,
-        354.03,
         351.8,
         352.03,
         351.71,
@@ -45,7 +43,9 @@
         341.75,
         341.39,
         339.01,
-        340.83
+        340.7,
+        340.53,
+        341.37
       ],
       "sd": [
         0,
@@ -70,27 +70,25 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "Nvidia stock tests a 13-year floor at a valuation not seen since 2008",
-          "source": "Yahoo Finance",
+          "title": "Meta Stock Jumps As JPMorgan Names It Among Top Internet Picks For 2027, Muse Tops EU App Store Charts",
+          "source": "Stocktwits",
           "date": "Dec 11, 2026",
-          "snippet": "History offers both hope and a warning for Nvidia investors with the stock down nearly half from its record."
+          "snippet": "Meta's revenue could grow 23% year over year in 2027 on AI-powered gains in ad retrieval, recommendations, and ranking, according to JPMorgan."
         },
         {
-          "title": "Google puts AI on your face with new smart glasses",
-          "source": "Yahoo Finance",
+          "title": "31% of Berkshire's Portfolio Is Invested in Apple and Alphabet. Here's the Better Buy for 2027.",
+          "source": "Motley Fool",
           "date": "Dec 11, 2026",
-          "snippet": "Google is hoping AI and sleek designs will turn its smart glasses into a winner."
+          "snippet": "Apple has crushed Alphabet in 2026."
         }
       ]
     },
     "CSCO": {
-      "price": 118.17,
-      "change": 2.09,
-      "changePercent": 1.8,
-      "chg": 1.8,
+      "price": 119.18,
+      "change": 3.1,
+      "changePercent": 2.67,
+      "chg": 2.67,
       "history": [
-        117.57,
-        117.01,
         118.15,
         119.39,
         119.73,
@@ -106,11 +104,11 @@
         116.48,
         116.08,
         115.51,
-        118.17
+        118.43,
+        119.66,
+        119.18
       ],
       "sp": [
-        117.57,
-        117.01,
         118.15,
         119.39,
         119.73,
@@ -126,7 +124,9 @@
         116.48,
         116.08,
         115.51,
-        118.17
+        118.43,
+        119.66,
+        119.18
       ],
       "sd": [
         0,
@@ -150,28 +150,26 @@
       ],
       "anchorReturn": null,
       "headlines": [
+        {
+          "title": "Arista Networks (ANET) Could Be 11% Above Fair Value As AI Networking Momentum Builds",
+          "source": "Simply Wall St.",
+          "date": "Dec 11, 2026",
+          "snippet": "Fresh attention is on Arista Networks (ANET) after a cluster of updates tied to AI infrastructure, including Meta\u2019s heavy data center spending and commentary on the firm\u2019s potential upside from scale-up networking. The share price has pulled back in the very short term, with a 1 day share price return of 3.6% lower and a 7 day share price return of 6.5% lower. Arista Networks still carries a 40.8% year to date share price return and a 3 year total shareholder return above 200%, which..."
+        },
         {
           "title": "Ciena's Q4 Adjusted Gross Margin Down: Is the Pressure Temporary?",
           "source": "Zacks",
           "date": "Dec 11, 2026",
           "snippet": "CIEN's Q4 adjusted gross margin fell to 41.5% after an inventory charge. Can cost reductions and a richer product mix support a fiscal 2027 recovery?"
-        },
-        {
-          "title": "Can Arista's Advanced Cloud Networking Offerings Drive Future Growth?",
-          "source": "Zacks",
-          "date": "Dec 11, 2026",
-          "snippet": "ANET's EOS, CloudVision and CloudEOS help manage networking across data centers and cloud environments."
         }
       ]
     },
     "COF": {
-      "price": 171.7,
-      "change": 1.7,
-      "changePercent": 1.0,
-      "chg": 1.0,
+      "price": 170.22,
+      "change": 0.22,
+      "changePercent": 0.13,
+      "chg": 0.13,
       "history": [
-        176.17,
-        176.17,
         177.38,
         177.09,
         176.04,
@@ -187,11 +185,11 @@
         168.85,
         169.93,
         172.21,
-        171.7
+        171.57,
+        170.52,
+        170.22
       ],
       "sp": [
-        176.17,
-        176.17,
         177.38,
         177.09,
         176.04,
@@ -207,7 +205,9 @@
         168.85,
         169.93,
         172.21,
-        171.7
+        171.57,
+        170.52,
+        170.22
       ],
       "sd": [
         0,
@@ -251,8 +251,6 @@
       "changePercent": -0.12,
       "chg": -0.12,
       "history": [
-        35.64,
-        35.56,
         35.26,
         35.21,
         35.17,
@@ -268,11 +266,11 @@
         34.39,
         34.36,
         34.19,
+        34.31,
+        34.31,
         34.31
       ],
       "sp": [
-        35.64,
-        35.56,
         35.26,
         35.21,
         35.17,
@@ -288,6 +286,8 @@
         34.39,
         34.36,
         34.19,
+        34.31,
+        34.31,
         34.31
       ],
       "sd": [
@@ -332,8 +332,6 @@
       "changePercent": -0.46,
       "chg": -0.46,
       "history": [
-        96.93,
-        97.05,
         96.36,
         95.66,
         95.75,
@@ -349,11 +347,11 @@
         94.75,
         95.17,
         94.71,
+        94.73,
+        94.53,
         94.74
       ],
       "sp": [
-        96.93,
-        97.05,
         96.36,
         95.66,
         95.75,
@@ -369,6 +367,8 @@
         94.75,
         95.17,
         94.71,
+        94.73,
+        94.53,
         94.74
       ],
       "sd": [
@@ -394,27 +394,25 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "A Couple Will Sell Their Rental House at 66 and Net $500,000. Here\u2019s the Monthly Dividend Paycheck That Replaces the Rent Without the Repair Calls",
-          "source": "24/7 Wall St.",
+          "title": "Coca-Cola, Costco, Colgate-Palmolive, and Procter & Gamble Are Up Over 23% in 2026. Here's My Top Buy for 2027.",
+          "source": "Motley Fool",
           "date": "Dec 11, 2026",
-          "snippet": "A midnight water heater call is the last one this couple plans to answer. Their $500,000 sale could buy a quieter paycheck, but the bigger check isn't always the winner, and the tax bill hides a few surprises."
+          "snippet": "These four household names have left the S&P 500 in the dust this year."
         },
         {
-          "title": "Orci Appoints Urbina As Strategy Head",
-          "source": "MediaPost",
+          "title": "4 Dividend Stocks Warren Buffett Picked That Profit From Your Everyday Routine",
+          "source": "24/7 Wall St.",
           "date": "Dec 11, 2026",
-          "snippet": "The three-decade ad veteran previously served as Chief Strategy Officer at Dieste."
+          "snippet": "One of these Berkshire holdings cut its payout by nearly 40% and has not raised it since. Another slashed its dividend to a penny and is now rebuilding. Which pantry and oil patch picks can income investors actually trust?"
         }
       ]
     },
     "MSFT": {
-      "price": 442.64,
-      "change": 1.04,
-      "changePercent": 0.24,
-      "chg": 0.24,
+      "price": 441.44,
+      "change": -0.16,
+      "changePercent": -0.04,
+      "chg": -0.04,
       "history": [
-        476.89,
-        476.82,
         460.62,
         458.98,
         457.9,
@@ -430,11 +428,11 @@
         441.98,
         441.28,
         439.11,
-        442.64
+        442.84,
+        441.15,
+        441.44
       ],
       "sp": [
-        476.89,
-        476.82,
         460.62,
         458.98,
         457.9,
@@ -450,7 +448,9 @@
         441.98,
         441.28,
         439.11,
-        442.64
+        442.84,
+        441.15,
+        441.44
       ],
       "sd": [
         0,
@@ -475,63 +475,63 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "Fund Favorite Aramark Joins Nvidia, Amazon On Fortune AIQ 75",
-          "source": "Investor's Business Daily",
+          "title": "Goldman Sachs' Latest AI Move Could Reshape Wall Street",
+          "source": "GuruFocus.com",
           "date": "Dec 11, 2026",
-          "snippet": "While Nvidia, Amazon and other tech giants joined Aramark on Fortune's AIQ 75, top funds feasted on the food services giant."
+          "snippet": "Wall Street's expensive workforce model faces a growing challenge."
         },
         {
-          "title": "Amazon Just Signed a Deal for Over 70 Rocket Launches. What It Means for the Stock",
+          "title": "This Overlooked AI Data Stock Could Have a Much Bigger Future Than Investors Expect",
           "source": "24/7 Wall St.",
           "date": "Dec 11, 2026",
-          "snippet": "Amazon is betting on Blue Origin to put thousands of satellites into orbit, but the stock keeps sliding while AWS and a massive spending bill fight for attention. Which one will decide where shares go next?"
+          "snippet": "Snowflake missed on earnings per share, yet a different number in its latest quarter has Wall Street bulls pounding the table. Can the data platform keep growing fast enough to justify a steep premium, or will AI margins and dilution cap the rally?"
         }
       ]
     },
     "NVDA": {
-      "price": 127.0,
-      "change": 1.43,
-      "changePercent": 1.14,
-      "chg": 1.14,
+      "price": 127.56,
+      "change": 1.99,
+      "changePercent": 1.58,
+      "chg": 1.58,
       "history": [
-        129.87,
-        129.72,
         131.9,
         133.01,
         132.63,
         132.34,
         130.43,
         129.65,
-        132.89,
+        132.96,
         128.3,
         127.49,
         127.06,
         125.71,
         126.53,
         126.49,
-        125.43,
+        125.51,
         125.04,
-        127.0
+        127.02,
+        126.42,
+        127.56
       ],
       "sp": [
-        129.87,
-        129.72,
         131.9,
         133.01,
         132.63,
         132.34,
         130.43,
         129.65,
-        132.89,
+        132.96,
         128.3,
         127.49,
         127.06,
         125.71,
         126.53,
         126.49,
-        125.43,
+        125.51,
         125.04,
-        127.0
+        127.02,
+        126.42,
+        127.56
       ],
       "sd": [
         0,
@@ -555,28 +555,26 @@
       ],
       "anchorReturn": null,
       "headlines": [
+        {
+          "title": "Chicago Fed's Goolsbee warns central bank may need to hike more aggressively if inflation worsens",
+          "source": "Yahoo Finance",
+          "date": "Dec 11, 2026",
+          "snippet": "Goolsbee said progress in bringing down inflation has stalled, and that inflation is \"borderline disturbing\" in services."
+        },
         {
           "title": "Nvidia stock tests a 13-year floor at a valuation not seen since 2008",
           "source": "Yahoo Finance",
           "date": "Dec 11, 2026",
           "snippet": "History offers both hope and a warning for Nvidia investors with the stock down nearly half from its record."
-        },
-        {
-          "title": "Confidence is still key in an uncertain market: Investing 101",
-          "source": "Yahoo Finance Video",
-          "date": "Dec 11, 2026",
-          "snippet": "Yahoo Finance Executive Editor Brian Sozzi shares some of his observations on the market as investors digest earnings results, a weakening AI trade, and the Federal Reserve's latest rate hike.\n\n"
         }
       ]
     },
     "UAL": {
-      "price": 112.54,
-      "change": 10.39,
-      "changePercent": 10.17,
-      "chg": 10.17,
+      "price": 112.86,
+      "change": 10.71,
+      "changePercent": 10.48,
+      "chg": 10.48,
       "history": [
-        100.93,
-        101.05,
         104.87,
         104.08,
         103.71,
@@ -592,11 +590,11 @@
         102.32,
         102.16,
         112.17,
-        112.54
+        112.49,
+        113.39,
+        112.86
       ],
       "sp": [
-        100.93,
-        101.05,
         104.87,
         104.08,
         103.71,
@@ -612,7 +610,9 @@
         102.32,
         102.16,
         112.17,
-        112.54
+        112.49,
+        113.39,
+        112.86
       ],
       "sd": [
         0,
@@ -637,27 +637,25 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "Stock Market Today: Nasdaq Rises After Market Sell-Off; Oil Plunges, Airlines Jump (Live Coverage)",
-          "source": "Investor's Business Daily",
+          "title": "United Airlines Holdings (UAL) Moved Today, What Is Drawing Investors In?",
+          "source": "Simply Wall St.",
           "date": "Dec 11, 2026",
-          "snippet": "The tech-heavy Nasdaq composite falls Friday as oil prices plunge. Anthropic stock rallies Friday."
+          "snippet": "United Airlines Holdings (UAL) jumped after a sharp drop in international crude oil prices and easing Middle East risks reduced fuel cost pressure, helping trigger a broader rally across airline stocks. For context, United Airlines Holdings now trades at US$102.15, with the share price down 15.27% over the past month and 9.61% year to date. This comes even though the 3 year total shareholder return of 134.34% and 5 year total shareholder return of 155.06% point to strong longer run momentum..."
         },
         {
-          "title": "US Airline Shares Rise as Brent and WTI Crude Prices Fall More Than 5% Amid Middle East Developments",
-          "source": "InvestorsHub",
+          "title": "Energy Stocks Slide, Airlines Rally as Oil Prices Dip",
+          "source": "Bloomberg",
           "date": "Dec 11, 2026",
-          "snippet": "Shares of major US airlines advanced on Friday as falling crude oil prices eased concerns over fuel costs, a significant operating expense for the aviation industry. United Airlines (NASDAQ:UAL) and American Airlines (NASDAQ:AAL) each gained 5%, while Southwest Airlines (NYSE:LUV) and Delta Air Lines (NYSE:DAL) rose 4%."
+          "snippet": "A slide in oil prices Friday weighed on energy producers\u2019 shares, while lifting airlines and cruise line operators on hopes that they\u2019ll see lower fuel bills."
         }
       ]
     },
     "GOOGL": {
-      "price": 268.37,
-      "change": -3.61,
-      "changePercent": -1.33,
-      "chg": -1.33,
+      "price": 268.0,
+      "change": -3.98,
+      "changePercent": -1.46,
+      "chg": -1.46,
       "history": [
-        285.76,
-        284.52,
         282.96,
         282.12,
         281.28,
@@ -673,11 +671,11 @@
         270.73,
         271.81,
         265.24,
-        268.37
+        268.42,
+        267.92,
+        268.0
       ],
       "sp": [
-        285.76,
-        284.52,
         282.96,
         282.12,
         281.28,
@@ -693,7 +691,9 @@
         270.73,
         271.81,
         265.24,
-        268.37
+        268.42,
+        267.92,
+        268.0
       ],
       "sd": [
         0,
@@ -718,27 +718,25 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "Google puts AI on your face with new smart glasses",
-          "source": "Yahoo Finance",
+          "title": "Goldman Sachs' Latest AI Move Could Reshape Wall Street",
+          "source": "GuruFocus.com",
           "date": "Dec 11, 2026",
-          "snippet": "Google is hoping AI and sleek designs will turn its smart glasses into a winner."
+          "snippet": "Wall Street's expensive workforce model faces a growing challenge."
         },
         {
-          "title": "Fund Favorite Aramark Joins Nvidia, Amazon On Fortune AIQ 75",
-          "source": "Investor's Business Daily",
+          "title": "Alphabet Stocks Fall 3.74% With a $561 Billion Backlog and Negative Free Cash Flow",
+          "source": "GuruFocus.com",
           "date": "Dec 11, 2026",
-          "snippet": "While Nvidia, Amazon and other tech giants joined Aramark on Fortune's AIQ 75, top funds feasted on the food services giant."
+          "snippet": "Google Cloud revenue doubled last quarter while capital spending of $51.4 billion exceeded cash from operations."
         }
       ]
     },
     "CCL": {
-      "price": 30.23,
-      "change": 1.12,
-      "changePercent": 3.85,
-      "chg": 3.85,
+      "price": 29.96,
+      "change": 0.85,
+      "changePercent": 2.92,
+      "chg": 2.92,
       "history": [
-        28.87,
-        29.0,
         29.25,
         29.1,
         29.27,
@@ -754,11 +752,11 @@
         29.17,
         29.1,
         30.18,
-        30.23
+        30.2,
+        30.01,
+        29.96
       ],
       "sp": [
-        28.87,
-        29.0,
         29.25,
         29.1,
         29.27,
@@ -774,7 +772,9 @@
         29.17,
         29.1,
         30.18,
-        30.23
+        30.2,
+        30.01,
+        29.96
       ],
       "sd": [
         0,
@@ -813,13 +813,11 @@
       ]
     },
     "SCLX": {
-      "price": 1.52,
-      "change": 0.28,
-      "changePercent": 22.58,
-      "chg": 22.58,
+      "price": 1.6,
+      "change": 0.36,
+      "changePercent": 29.03,
+      "chg": 29.03,
       "history": [
-        1.32,
-        1.33,
         1.33,
         1.3,
         1.28,
@@ -835,11 +833,11 @@
         1.21,
         1.23,
         1.41,
-        1.52
+        1.52,
+        1.54,
+        1.6
       ],
       "sp": [
-        1.32,
-        1.33,
         1.33,
         1.3,
         1.28,
@@ -855,7 +853,9 @@
         1.21,
         1.23,
         1.41,
-        1.52
+        1.52,
+        1.54,
+        1.6
       ],
       "sd": [
         0,
