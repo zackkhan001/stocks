@@ -1,14 +1,13 @@
 {
-  "updatedAt": "2026-12-10T22:38:08.781562+00:00",
-  "updated": "2026-12-10T22:38:08.781571+00:00",
+  "updatedAt": "2026-12-11T14:44:20.655774+00:00",
+  "updated": "2026-12-11T14:44:20.655782+00:00",
   "quotes": {
     "AAPL": {
-      "price": 341.39,
-      "change": -10.88,
-      "changePercent": -3.09,
-      "chg": -3.09,
+      "price": 340.88,
+      "change": -0.55,
+      "changePercent": -0.16,
+      "chg": -0.16,
       "history": [
-        352.16,
         352.34,
         352.97,
         354.03,
@@ -25,10 +24,10 @@
         342.5,
         343.12,
         341.75,
-        341.39
+        341.39,
+        340.88
       ],
       "sp": [
-        352.16,
         352.34,
         352.97,
         354.03,
@@ -45,7 +44,8 @@
         342.5,
         343.12,
         341.75,
-        341.39
+        341.39,
+        340.88
       ],
       "sd": [
         0,
@@ -70,26 +70,25 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "How Arc'teryx gets people to buy $1K jackets in this economy: CEO",
-          "source": "Yahoo Finance Video",
-          "date": "Dec 10, 2026",
-          "snippet": "Arc'teryx isn't cheap, and that's exactly the point. CEO Stuart Haselden tells Yahoo Finance Executive Editor Brian Sozzi how the Amer Sports brand turned high price tags into a growth engine: an uncompromising design process requires premium pricing for the margin structure to work, and customers keep paying for it. Haselden walks through the numbers behind the breakout hard-shell jackets"
+          "title": "Billionaire Paul Marshall\u2019s Marshall Wace Reported a $114 Billion 13F Portfolio, and Nvidia Is Its Largest Individual Stock",
+          "source": "24/7 Wall St.",
+          "date": "Dec 11, 2026",
+          "snippet": "Marshall Wace's latest 13F shows a hedge fund betting big on AI, yet the biggest rows are not tech stocks at all. Here is what the filing reveals, what it hides, and why the missing short side matters."
         },
         {
-          "title": "Nvidia leads stock market sell-off, wiping $1.9 trillion off Wall Street",
-          "source": "Yahoo Finance",
-          "date": "Dec 10, 2026",
-          "snippet": "Nearly every S&P 500 stock is falling as inflation and turmoil at Nvidia weigh on Wall Street."
+          "title": "SCHD vs. DGRO: Which of America\u2019s Favorite Dividend ETFs Is the Better Buy for 2027?",
+          "source": "24/7 Wall St.",
+          "date": "Dec 11, 2026",
+          "snippet": "Two dividend ETFs charge almost nothing, yet they hold wildly different portfolios and split sharply when rates spiked. Whether you're already retired or a few years away may decide which one deserves your money."
         }
       ]
     },
     "CSCO": {
-      "price": 116.08,
-      "change": -4.49,
-      "changePercent": -3.72,
-      "chg": -3.72,
+      "price": 115.07,
+      "change": -1.01,
+      "changePercent": -0.87,
+      "chg": -0.87,
       "history": [
-        118.22,
         116.86,
         117.57,
         117.01,
@@ -106,10 +105,10 @@
         117.37,
         116.53,
         116.48,
-        116.08
+        116.08,
+        115.07
       ],
       "sp": [
-        118.22,
         116.86,
         117.57,
         117.01,
@@ -126,7 +125,8 @@
         117.37,
         116.53,
         116.48,
-        116.08
+        116.08,
+        115.07
       ],
       "sd": [
         0,
@@ -151,26 +151,25 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "Own the iShares Telecom ETF? Ciena\u2019s 11% Plunge Just Hit About 2.6% of Your Fund",
-          "source": "24/7 Wall St.",
-          "date": "Dec 10, 2026",
-          "snippet": "Ciena's earnings stumble rattled a telecom ETF, but the bigger story sits elsewhere in the fund. One networking giant quietly dominates the portfolio, and it may be doubling up in your other holdings too."
+          "title": "Where Could Cisco Stock Be A Year From Now?",
+          "source": "Trefis",
+          "date": "Dec 11, 2026",
+          "snippet": "Today's big story: Why Love The Yo-Yo Economy."
         },
         {
-          "title": "HPE Plunges 36% From Its 52-Week High: Hold or Fold the Stock?",
+          "title": "CIEN's Fiscal 2026 Revenues Grow 36%: Can the Momentum Continue?",
           "source": "Zacks",
-          "date": "Dec 10, 2026",
-          "snippet": "Hewlett Packard Enterprise stock plunges 35.8% from its 52-week high, despite strong AI infrastructure growth and networking momentum."
+          "date": "Dec 11, 2026",
+          "snippet": "Ciena's 36% fiscal 2026 revenue growth and record backlog support a higher 2027 outlook, while supply constraints remain a key hurdle."
         }
       ]
     },
     "COF": {
-      "price": 169.93,
-      "change": -3.73,
-      "changePercent": -2.15,
-      "chg": -2.15,
+      "price": 171.65,
+      "change": 1.65,
+      "changePercent": 0.97,
+      "chg": 0.97,
       "history": [
-        175.25,
         175.56,
         176.17,
         176.17,
@@ -187,10 +186,10 @@
         170.15,
         169.82,
         168.85,
-        169.93
+        169.93,
+        171.65
       ],
       "sp": [
-        175.25,
         175.56,
         176.17,
         176.17,
@@ -207,7 +206,8 @@
         170.15,
         169.82,
         168.85,
-        169.93
+        169.93,
+        171.65
       ],
       "sd": [
         0,
@@ -232,26 +232,25 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "AXP Uses AI to Turn Travel and Dining Discovery Into New Growth Drivers",
-          "source": "Zacks",
-          "date": "Dec 10, 2026",
-          "snippet": "American Express is leveraging AI-powered travel and dining tools to personalize Card Member experiences, boost engagement and unlock new revenue opportunities."
+          "title": "Bank stocks are crashing. 8 of America's biggest banks are now in a bear market.",
+          "source": "Yahoo Finance",
+          "date": "Dec 11, 2026",
+          "snippet": "A brutal stretch is underway for bank stocks."
         },
         {
-          "title": "Affirm, Visa Among Payment Companies Poised for Growth in 2027, BofA Says",
-          "source": "MT Newswires",
-          "date": "Dec 10, 2026",
-          "snippet": "Affirm (AFRM), Visa (V), Block (XYZ) and Capital One (COF) are well-positioned payment companies for"
+          "title": "AXP Uses AI to Turn Travel and Dining Discovery Into New Growth Drivers",
+          "source": "Zacks",
+          "date": "Dec 11, 2026",
+          "snippet": "American Express is leveraging AI-powered travel and dining tools to personalize Card Member experiences, boost engagement and unlock new revenue opportunities."
         }
       ]
     },
     "SCHD": {
-      "price": 34.36,
-      "change": -0.82,
-      "changePercent": -2.33,
-      "chg": -2.33,
+      "price": 34.22,
+      "change": -0.13,
+      "changePercent": -0.38,
+      "chg": -0.38,
       "history": [
-        35.6,
         35.63,
         35.64,
         35.56,
@@ -268,10 +267,10 @@
         34.42,
         34.44,
         34.39,
-        34.36
+        34.36,
+        34.22
       ],
       "sp": [
-        35.6,
         35.63,
         35.64,
         35.56,
@@ -288,7 +287,8 @@
         34.42,
         34.44,
         34.39,
-        34.36
+        34.36,
+        34.22
       ],
       "sd": [
         0,
@@ -313,26 +313,25 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "The Fed Raised Rates Again. Here\u2019s How JEPI, SCHD and Treasury Bills Stack Up for Income Now",
+          "title": "SCHD vs. DGRO: Which of America\u2019s Favorite Dividend ETFs Is the Better Buy for 2027?",
           "source": "24/7 Wall St.",
-          "date": "Dec 10, 2026",
-          "snippet": "Cash now pays more than many retirees expect, yet the biggest check is not always the best deal. One income ETF delivers fat monthly payouts while another quietly won the year, and the gap between them might change how you define income."
+          "date": "Dec 11, 2026",
+          "snippet": "Two dividend ETFs charge almost nothing, yet they hold wildly different portfolios and split sharply when rates spiked. Whether you're already retired or a few years away may decide which one deserves your money."
         },
         {
-          "title": "Which Winning Fund Sectors Can Ride Higher? Consider These.",
-          "source": "Barrons.com",
-          "date": "Dec 10, 2026",
-          "snippet": "Dividend, value, and cybersecurity ETFs are among the areas that still look attractive. Consumer staples and energy, not so much."
+          "title": "The Fed Raised Rates Again. Here\u2019s How JEPI, SCHD and Treasury Bills Stack Up for Income Now",
+          "source": "24/7 Wall St.",
+          "date": "Dec 11, 2026",
+          "snippet": "Cash now pays more than many retirees expect, yet the biggest check is not always the best deal. One income ETF delivers fat monthly payouts while another quietly won the year, and the gap between them might change how you define income."
         }
       ]
     },
     "KO": {
-      "price": 95.17,
-      "change": -0.91,
-      "changePercent": -0.95,
-      "chg": -0.95,
+      "price": 95.5,
+      "change": 0.32,
+      "changePercent": 0.34,
+      "chg": 0.34,
       "history": [
-        96.43,
         96.61,
         96.93,
         97.05,
@@ -349,10 +348,10 @@
         94.36,
         94.89,
         94.75,
-        95.17
+        95.17,
+        95.5
       ],
       "sp": [
-        96.43,
         96.61,
         96.93,
         97.05,
@@ -369,7 +368,8 @@
         94.36,
         94.89,
         94.75,
-        95.17
+        95.17,
+        95.5
       ],
       "sd": [
         0,
@@ -394,26 +394,25 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "Sector Update: Consumer Stocks Lower in Afternoon Trading",
-          "source": "MT Newswires",
-          "date": "Dec 10, 2026",
-          "snippet": "Consumer stocks fell Thursday afternoon with the State Street Consumer Staples Select Sector SPDR ET"
+          "title": "A Retiree Who Bought 1,000 Coca-Cola Shares in 2000 Now Owns 2,000 and Collects $4,240 a Year Without Selling",
+          "source": "24/7 Wall St.",
+          "date": "Dec 11, 2026",
+          "snippet": "Margaret never sold a single Coca-Cola share, and a quiet decision about her heirs may matter more than the stock's big run this year. Before you cash out an old holding, see what selling would really cost her."
         },
         {
-          "title": "Berkshire Hathaway\u2019s Chairman Howard Buffett Just Joined Coca-Cola\u2019s Board",
+          "title": "Coca-Cola Could Be More Than Just a Dividend Stock, 19% Upside Ahead",
           "source": "24/7 Wall St.",
-          "date": "Dec 10, 2026",
-          "snippet": "Berkshire's chairman is back in Coca-Cola's boardroom, but the release says nothing about strategy, pay, or shares. With the stock near its high, one upcoming filing could reveal whether this seat signals anything at all."
+          "date": "Dec 11, 2026",
+          "snippet": "Coca-Cola's stock has already run hard this year, and Wall Street sees little room left. A premium valuation and a heavy divestiture drag stand in the way, yet a few catalysts could still surprise the skeptics in 2027."
         }
       ]
     },
     "MSFT": {
-      "price": 441.28,
-      "change": -16.61,
-      "changePercent": -3.63,
-      "chg": -3.63,
+      "price": 438.31,
+      "change": -3.29,
+      "changePercent": -0.75,
+      "chg": -0.75,
       "history": [
-        473.55,
         475.68,
         476.89,
         476.82,
@@ -430,10 +429,10 @@
         444.96,
         443.86,
         441.98,
-        441.28
+        441.28,
+        438.31
       ],
       "sp": [
-        473.55,
         475.68,
         476.89,
         476.82,
@@ -450,7 +449,8 @@
         444.96,
         443.86,
         441.98,
-        441.28
+        441.28,
+        438.31
       ],
       "sd": [
         0,
@@ -475,26 +475,25 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "Could Washington's AI pushback end up hindering open-weight models?",
-          "source": "Yahoo Finance Video",
-          "date": "Dec 10, 2026",
-          "snippet": "The Nvidia-backed (NVDA) startup Baseten raised $3 billion in its latest funding round at a $30 billion valuation.\n\nBaseten CEO Tuhin Srivastava sits down with Deirdre Bosa to discuss what Washington's latest stance on the AI frontier could mean for open-weight models."
+          "title": "Is the AI Bubble About to Burst? 3 Hyperscaler Trends Investors Should Watch in 2027.",
+          "source": "Motley Fool",
+          "date": "Dec 11, 2026",
+          "snippet": "America's five leading cloud spenders are nearing $800 billion in annual capital expenditures, yet their valuation multiples look surprisingly grounded. Find out which three pressure points will test the AI trade in 2027."
         },
         {
-          "title": "Nvidia leads stock market sell-off, wiping $1.9 trillion off Wall Street",
-          "source": "Yahoo Finance",
-          "date": "Dec 10, 2026",
-          "snippet": "Nearly every S&P 500 stock is falling as inflation and turmoil at Nvidia weigh on Wall Street."
+          "title": "\u2018We Knew There Were Problems,\u2019 Says Larry Ellison of the $27 Billion VA Health Records Deal. Oracle Is Down 50% in 2026 Ahead of Earnings",
+          "source": "24/7 Wall St.",
+          "date": "Dec 11, 2026",
+          "snippet": "Larry Ellison faced Congress over a troubled veterans' health records project he calls Oracle's most important, while Wall Street weighs debt, AI spending and a record options bet. Can one earnings report settle the doubts?"
         }
       ]
     },
     "NVDA": {
-      "price": 125.43,
-      "change": -7.39,
-      "changePercent": -5.56,
-      "chg": -5.56,
+      "price": 124.87,
+      "change": -0.7,
+      "changePercent": -0.56,
+      "chg": -0.56,
       "history": [
-        130.6,
         131.4,
         129.87,
         129.72,
@@ -504,17 +503,17 @@
         132.34,
         130.43,
         129.65,
-        132.89,
+        132.96,
         128.3,
         127.49,
         127.06,
         125.71,
         126.53,
         126.49,
-        125.43
+        125.51,
+        124.87
       ],
       "sp": [
-        130.6,
         131.4,
         129.87,
         129.72,
@@ -524,14 +523,15 @@
         132.34,
         130.43,
         129.65,
-        132.89,
+        132.96,
         128.3,
         127.49,
         127.06,
         125.71,
         126.53,
         126.49,
-        125.43
+        125.51,
+        124.87
       ],
       "sd": [
         0,
@@ -556,26 +556,25 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "Palantir's Alex Karp praises Nvidia CEO Jensen Huang as a 'titan' of AI industry",
-          "source": "Yahoo Finance Video",
-          "date": "Dec 10, 2026",
-          "snippet": "Palantir (PLTR) CEO Alex Karp joins Deirdre Bosa, Live from AIPCon to discuss the state of the AI revolution, Palantir's role in shaping AI adoption in the US and abroad, and his views on Nvidia (NVDA) and its CEO, Jensen Huang. \"Jensen is an incredibly strong leader,\" said Karp."
+          "title": "Stock market today: Dow, S&P 500, Nasdaq waver as falling oil prices offset AI jitters",
+          "source": "Yahoo Finance",
+          "date": "Dec 11, 2026",
+          "snippet": "Stocks were under pressure as central bank tightening, setbacks in the AI build-out, and worries about neocloud companies spooked markets."
         },
         {
-          "title": "Could Washington's AI pushback end up hindering open-weight models?",
-          "source": "Yahoo Finance Video",
-          "date": "Dec 10, 2026",
-          "snippet": "The Nvidia-backed (NVDA) startup Baseten raised $3 billion in its latest funding round at a $30 billion valuation.\n\nBaseten CEO Tuhin Srivastava sits down with Deirdre Bosa to discuss what Washington's latest stance on the AI frontier could mean for open-weight models."
+          "title": "Nvidia stock slips as chip sector attempts to stabalize",
+          "source": "Yahoo Finance",
+          "date": "Dec 11, 2026",
+          "snippet": "Chip stocks attempted to rebound on Friday as Nvidia shares showed signs of stabilization."
         }
       ]
     },
     "UAL": {
-      "price": 102.16,
-      "change": -4.16,
-      "changePercent": -3.91,
-      "chg": -3.91,
+      "price": 108.86,
+      "change": 6.71,
+      "changePercent": 6.57,
+      "chg": 6.57,
       "history": [
-        101.09,
         100.5,
         100.93,
         101.05,
@@ -592,10 +591,10 @@
         103.65,
         103.11,
         102.32,
-        102.16
+        102.16,
+        108.86
       ],
       "sp": [
-        101.09,
         100.5,
         100.93,
         101.05,
@@ -612,7 +611,8 @@
         103.65,
         103.11,
         102.32,
-        102.16
+        102.16,
+        108.86
       ],
       "sd": [
         0,
@@ -637,26 +637,25 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "Why Did United Airlines Stock Jump?",
-          "source": "Trefis",
-          "date": "Dec 10, 2026",
-          "snippet": "United Airlines stock rose 5.2% on Wednesday, December 9, a day the S&P 500 ended flat. The earnings calendar and S&P index releases showed nothing for United from December 6 to December 9, and most other airline stocks rose about as much. This was largely a move by the whole group, and what ties United to the other carriers is fuel and fares."
+          "title": "US Airline Shares Rise as Brent and WTI Crude Prices Fall More Than 5% Amid Middle East Developments",
+          "source": "InvestorsHub",
+          "date": "Dec 11, 2026",
+          "snippet": "Shares of major US airlines advanced on Friday as falling crude oil prices eased concerns over fuel costs, a significant operating expense for the aviation industry. United Airlines (NASDAQ:UAL) and American Airlines (NASDAQ:AAL) each gained 5%, while Southwest Airlines (NYSE:LUV) and Delta Air Lines (NYSE:DAL) rose 4%."
         },
         {
-          "title": "One Router, 9,000 Cancellations: FAA Meltdown Could Hammer Airline Profits by $345M",
-          "source": "Benzinga",
-          "date": "Dec 10, 2026",
-          "snippet": "Quick Read Bernstein estimates the FAA\u2019s Nov. 13 ground stop could cost the four largest U.S. airlines a combined $345 million in pretax earnings. The halt lasted less than five hours, but carriers canceled about 9,000 flights that weekend as..."
+          "title": "Airline stocks rise as oil prices slide on easing Middle East tensions",
+          "source": "Investing.com",
+          "date": "Dec 11, 2026",
+          "snippet": "Investing.com -- Shares of major U.S. airlines rose Friday as oil prices fell sharply, reducing a key cost for carriers. United Airlines (NASDAQ:UAL) stock gained 5%, American Airlines (NASDAQ:AAL) rose 5%, Southwest Airlines (NYSE:LUV) climbed 4%, Delta Air Lines (NYSE:DAL) added 4%, and JetBlue Airways (NASDAQ:JBLU) advanced 5%."
         }
       ]
     },
     "GOOGL": {
-      "price": 271.81,
-      "change": -10.73,
-      "changePercent": -3.8,
-      "chg": -3.8,
+      "price": 265.42,
+      "change": -6.56,
+      "changePercent": -2.41,
+      "chg": -2.41,
       "history": [
-        286.2,
         286.62,
         285.76,
         284.52,
@@ -673,10 +672,10 @@
         272.2,
         272.4,
         270.73,
-        271.81
+        271.81,
+        265.42
       ],
       "sp": [
-        286.2,
         286.62,
         285.76,
         284.52,
@@ -693,7 +692,8 @@
         272.2,
         272.4,
         270.73,
-        271.81
+        271.81,
+        265.42
       ],
       "sd": [
         0,
@@ -718,26 +718,25 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "TeraWulf Sinks 9%, Applied Digital Down 11% as Nvidia Flags Funding Risks for Neocloud Partners",
-          "source": "TIKR",
-          "date": "Dec 10, 2026",
-          "snippet": "Key TakeawaysTeraWulf and Applied Digital fell after Nvidia\u2019s filing flagged funding risks for its AI cloud partners. Alphabet\u2019s Google backs the rent Anthropic will pay on TeraWulf\u2019s Kentucky campus, but only once it\u2019s delivered."
+          "title": "5 Blue-Chip Stocks Smart Money Is Buying While Retail Investors Fall for This Market Trick",
+          "source": "Insider Monkey",
+          "date": "Dec 11, 2026",
+          "snippet": "Retail investors are increasingly pulling back from the US stock market as economic uncertainty, elevated valuations, and heightened market volatility weigh on investor sentiment. After years of strong gains driven largely by artificial intelligence enthusiasm and mega-cap technology stocks, investors are becoming more cautious about how much they are willing to pay for future earnings [\u2026]"
         },
         {
-          "title": "Google's New Smart Glasses Are Worthy Rival to Meta's Ray-Bans",
-          "source": "Bloomberg",
-          "date": "Dec 10, 2026",
-          "snippet": "Alphabet Inc.'s Google and\u00a0Samsung Electronics Co.\u00a0are releasing their long-in-the-works smart glasses today, finally giving\u00a0Meta Platforms Inc.\u00a0credible competition in a category that the Facebook parent has so far dominated. The new eyewear, developed in partnership with Warby Parker and Gentle Monster, comes in a wide range of styles   all of which include a built-in camera, microphones and comprehensive artificial intelligence software features. Bloomberg's Mark Gurman joins from Los Angeles with more."
+          "title": "Walt Disney (DIS) Names Jennifer Prince Its First Head Of Commercial Partnerships",
+          "source": "Simply Wall St.",
+          "date": "Dec 11, 2026",
+          "snippet": "Walt Disney (NYSE:DIS) has created a new Head of Commercial Partnerships role and appointed Jennifer Prince to the position. Prince previously served as Chief Commercial Officer for the Los Angeles Rams and held senior roles at Twitter, Google, and YouTube. The new post centralizes global brand partnerships and monetization efforts across Disney's film, streaming, parks, and consumer businesses. Disney's decision to install Jennifer Prince as its first Head of Commercial Partnerships is an..."
         }
       ]
     },
     "CCL": {
-      "price": 29.1,
-      "change": -0.7,
-      "changePercent": -2.35,
-      "chg": -2.35,
+      "price": 30.13,
+      "change": 1.02,
+      "changePercent": 3.5,
+      "chg": 3.5,
       "history": [
-        28.83,
         28.75,
         28.87,
         29.0,
@@ -754,10 +753,10 @@
         29.08,
         29.26,
         29.17,
-        29.1
+        29.1,
+        30.13
       ],
       "sp": [
-        28.83,
         28.75,
         28.87,
         29.0,
@@ -774,7 +773,8 @@
         29.08,
         29.26,
         29.17,
-        29.1
+        29.1,
+        30.13
       ],
       "sd": [
         0,
@@ -799,26 +799,25 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "Carnival may start 2027 with cautious guidance, but UBS sees scope for upside",
-          "source": "Proactive",
-          "date": "Dec 10, 2026",
-          "snippet": "Carnival Corp (NYSE:CCL) could start 2027 with yield guidance below the 2.5% growth forecast it gave at the start of 2026, UBS said. It would not be surprised if Carnival's initial 2027 guidance for net cruise costs showed a lower rate of increase than the 3.25% forecast it gave for 2026. UBS..."
+          "title": "Sector Update: Consumer Stocks Advance Pre-Bell Friday",
+          "source": "MT Newswires",
+          "date": "Dec 11, 2026",
+          "snippet": "Consumer stocks were advancing pre-bell Friday, with the State Street Consumer Staples Select Sector"
         },
         {
-          "title": "Is Carnival Stock Increasing Your Market Risk?",
-          "source": "Trefis",
-          "date": "Dec 10, 2026",
-          "snippet": "If you own Carnival Corporation or are about to, it probably sits beside money that already follows the market, like an index fund. What matters is whether Carnival moves with the market too, and how hard. So is Carnival adding to the market risk you already carry."
+          "title": "Oil Prices Fall To Four-Month Lows On Israel, Iran News, Inventory Rebound",
+          "source": "Investor's Business Daily",
+          "date": "Dec 11, 2026",
+          "snippet": "Oil prices fall to August lows on Israel's Prime Minister switch, Congress' Iran war powers moves. U.S. oil stockpile rebounds."
         }
       ]
     },
     "SCLX": {
-      "price": 1.23,
-      "change": -0.02,
-      "changePercent": -1.6,
-      "chg": -1.6,
+      "price": 1.25,
+      "change": 0.01,
+      "changePercent": 0.81,
+      "chg": 0.81,
       "history": [
-        1.35,
         1.34,
         1.32,
         1.33,
@@ -835,10 +834,10 @@
         1.29,
         1.32,
         1.21,
-        1.23
+        1.23,
+        1.25
       ],
       "sp": [
-        1.35,
         1.34,
         1.32,
         1.33,
@@ -855,7 +854,8 @@
         1.29,
         1.32,
         1.21,
-        1.23
+        1.23,
+        1.25
       ],
       "sd": [
         0,
@@ -882,13 +882,13 @@
         {
           "title": "Datavault AI Stock Jumps 31% Even as Its Bitcoin Sits Stuck at Biconomy",
           "source": "Unchained",
-          "date": "Dec 10, 2026",
+          "date": "Dec 11, 2026",
           "snippet": "Its restatement takes every reported bitcoin off the books, including 837 BTC Scilex agreed to buy in June. No definitive deal has been disclosed."
         },
         {
           "title": "Bitcoin Treasury Datavault AI Says It Can\u2019t Access Its BTC, Stock Tanks",
           "source": "decrypt",
-          "date": "Dec 10, 2026",
+          "date": "Dec 11, 2026",
           "snippet": "Datavault AI says it has been unable to withdraw its Bitcoin from Biconomy since June and will restate four financial reports tied to a $150 million Scilex deal."
         }
       ]
