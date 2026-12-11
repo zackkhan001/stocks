@@ -1,14 +1,13 @@
 {
-  "updatedAt": "2026-12-11T14:44:20.655774+00:00",
-  "updated": "2026-12-11T14:44:20.655782+00:00",
+  "updatedAt": "2026-12-11T16:27:25.966865+00:00",
+  "updated": "2026-12-11T16:27:25.966872+00:00",
   "quotes": {
     "AAPL": {
-      "price": 340.88,
-      "change": -0.55,
-      "changePercent": -0.16,
-      "chg": -0.16,
+      "price": 340.83,
+      "change": -0.6,
+      "changePercent": -0.18,
+      "chg": -0.18,
       "history": [
-        352.34,
         352.97,
         354.03,
         351.8,
@@ -25,10 +24,10 @@
         343.12,
         341.75,
         341.39,
-        340.88
+        339.01,
+        340.83
       ],
       "sp": [
-        352.34,
         352.97,
         354.03,
         351.8,
@@ -45,7 +44,8 @@
         343.12,
         341.75,
         341.39,
-        340.88
+        339.01,
+        340.83
       ],
       "sd": [
         0,
@@ -70,26 +70,25 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "Billionaire Paul Marshall\u2019s Marshall Wace Reported a $114 Billion 13F Portfolio, and Nvidia Is Its Largest Individual Stock",
-          "source": "24/7 Wall St.",
+          "title": "Nvidia stock tests a 13-year floor at a valuation not seen since 2008",
+          "source": "Yahoo Finance",
           "date": "Dec 11, 2026",
-          "snippet": "Marshall Wace's latest 13F shows a hedge fund betting big on AI, yet the biggest rows are not tech stocks at all. Here is what the filing reveals, what it hides, and why the missing short side matters."
+          "snippet": "History offers both hope and a warning for Nvidia investors with the stock down nearly half from its record."
         },
         {
-          "title": "SCHD vs. DGRO: Which of America\u2019s Favorite Dividend ETFs Is the Better Buy for 2027?",
-          "source": "24/7 Wall St.",
+          "title": "Google puts AI on your face with new smart glasses",
+          "source": "Yahoo Finance",
           "date": "Dec 11, 2026",
-          "snippet": "Two dividend ETFs charge almost nothing, yet they hold wildly different portfolios and split sharply when rates spiked. Whether you're already retired or a few years away may decide which one deserves your money."
+          "snippet": "Google is hoping AI and sleek designs will turn its smart glasses into a winner."
         }
       ]
     },
     "CSCO": {
-      "price": 115.07,
-      "change": -1.01,
-      "changePercent": -0.87,
-      "chg": -0.87,
+      "price": 118.17,
+      "change": 2.09,
+      "changePercent": 1.8,
+      "chg": 1.8,
       "history": [
-        116.86,
         117.57,
         117.01,
         118.15,
@@ -106,10 +105,10 @@
         116.53,
         116.48,
         116.08,
-        115.07
+        115.51,
+        118.17
       ],
       "sp": [
-        116.86,
         117.57,
         117.01,
         118.15,
@@ -126,7 +125,8 @@
         116.53,
         116.48,
         116.08,
-        115.07
+        115.51,
+        118.17
       ],
       "sd": [
         0,
@@ -151,26 +151,25 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "Where Could Cisco Stock Be A Year From Now?",
-          "source": "Trefis",
-          "date": "Dec 11, 2026",
-          "snippet": "Today's big story: Why Love The Yo-Yo Economy."
-        },
-        {
-          "title": "CIEN's Fiscal 2026 Revenues Grow 36%: Can the Momentum Continue?",
+          "title": "Ciena's Q4 Adjusted Gross Margin Down: Is the Pressure Temporary?",
           "source": "Zacks",
           "date": "Dec 11, 2026",
-          "snippet": "Ciena's 36% fiscal 2026 revenue growth and record backlog support a higher 2027 outlook, while supply constraints remain a key hurdle."
+          "snippet": "CIEN's Q4 adjusted gross margin fell to 41.5% after an inventory charge. Can cost reductions and a richer product mix support a fiscal 2027 recovery?"
+        },
+        {
+          "title": "Can Arista's Advanced Cloud Networking Offerings Drive Future Growth?",
+          "source": "Zacks",
+          "date": "Dec 11, 2026",
+          "snippet": "ANET's EOS, CloudVision and CloudEOS help manage networking across data centers and cloud environments."
         }
       ]
     },
     "COF": {
-      "price": 171.65,
-      "change": 1.65,
-      "changePercent": 0.97,
-      "chg": 0.97,
+      "price": 171.7,
+      "change": 1.7,
+      "changePercent": 1.0,
+      "chg": 1.0,
       "history": [
-        175.56,
         176.17,
         176.17,
         177.38,
@@ -187,10 +186,10 @@
         169.82,
         168.85,
         169.93,
-        171.65
+        172.21,
+        171.7
       ],
       "sp": [
-        175.56,
         176.17,
         176.17,
         177.38,
@@ -207,7 +206,8 @@
         169.82,
         168.85,
         169.93,
-        171.65
+        172.21,
+        171.7
       ],
       "sd": [
         0,
@@ -246,12 +246,11 @@
       ]
     },
     "SCHD": {
-      "price": 34.22,
-      "change": -0.13,
-      "changePercent": -0.38,
-      "chg": -0.38,
+      "price": 34.31,
+      "change": -0.04,
+      "changePercent": -0.12,
+      "chg": -0.12,
       "history": [
-        35.63,
         35.64,
         35.56,
         35.26,
@@ -268,10 +267,10 @@
         34.44,
         34.39,
         34.36,
-        34.22
+        34.19,
+        34.31
       ],
       "sp": [
-        35.63,
         35.64,
         35.56,
         35.26,
@@ -288,7 +287,8 @@
         34.44,
         34.39,
         34.36,
-        34.22
+        34.19,
+        34.31
       ],
       "sd": [
         0,
@@ -312,27 +312,26 @@
       ],
       "anchorReturn": null,
       "headlines": [
+        {
+          "title": "A Couple Will Sell Their Rental House at 66 and Net $500,000. Here\u2019s the Monthly Dividend Paycheck That Replaces the Rent Without the Repair Calls",
+          "source": "24/7 Wall St.",
+          "date": "Dec 11, 2026",
+          "snippet": "A midnight water heater call is the last one this couple plans to answer. Their $500,000 sale could buy a quieter paycheck, but the bigger check isn't always the winner, and the tax bill hides a few surprises."
+        },
         {
           "title": "SCHD vs. DGRO: Which of America\u2019s Favorite Dividend ETFs Is the Better Buy for 2027?",
           "source": "24/7 Wall St.",
           "date": "Dec 11, 2026",
           "snippet": "Two dividend ETFs charge almost nothing, yet they hold wildly different portfolios and split sharply when rates spiked. Whether you're already retired or a few years away may decide which one deserves your money."
-        },
-        {
-          "title": "The Fed Raised Rates Again. Here\u2019s How JEPI, SCHD and Treasury Bills Stack Up for Income Now",
-          "source": "24/7 Wall St.",
-          "date": "Dec 11, 2026",
-          "snippet": "Cash now pays more than many retirees expect, yet the biggest check is not always the best deal. One income ETF delivers fat monthly payouts while another quietly won the year, and the gap between them might change how you define income."
         }
       ]
     },
     "KO": {
-      "price": 95.5,
-      "change": 0.32,
-      "changePercent": 0.34,
-      "chg": 0.34,
+      "price": 94.74,
+      "change": -0.44,
+      "changePercent": -0.46,
+      "chg": -0.46,
       "history": [
-        96.61,
         96.93,
         97.05,
         96.36,
@@ -349,10 +348,10 @@
         94.89,
         94.75,
         95.17,
-        95.5
+        94.71,
+        94.74
       ],
       "sp": [
-        96.61,
         96.93,
         97.05,
         96.36,
@@ -369,7 +368,8 @@
         94.89,
         94.75,
         95.17,
-        95.5
+        94.71,
+        94.74
       ],
       "sd": [
         0,
@@ -394,26 +394,25 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "A Retiree Who Bought 1,000 Coca-Cola Shares in 2000 Now Owns 2,000 and Collects $4,240 a Year Without Selling",
+          "title": "A Couple Will Sell Their Rental House at 66 and Net $500,000. Here\u2019s the Monthly Dividend Paycheck That Replaces the Rent Without the Repair Calls",
           "source": "24/7 Wall St.",
           "date": "Dec 11, 2026",
-          "snippet": "Margaret never sold a single Coca-Cola share, and a quiet decision about her heirs may matter more than the stock's big run this year. Before you cash out an old holding, see what selling would really cost her."
+          "snippet": "A midnight water heater call is the last one this couple plans to answer. Their $500,000 sale could buy a quieter paycheck, but the bigger check isn't always the winner, and the tax bill hides a few surprises."
         },
         {
-          "title": "Coca-Cola Could Be More Than Just a Dividend Stock, 19% Upside Ahead",
-          "source": "24/7 Wall St.",
+          "title": "Orci Appoints Urbina As Strategy Head",
+          "source": "MediaPost",
           "date": "Dec 11, 2026",
-          "snippet": "Coca-Cola's stock has already run hard this year, and Wall Street sees little room left. A premium valuation and a heavy divestiture drag stand in the way, yet a few catalysts could still surprise the skeptics in 2027."
+          "snippet": "The three-decade ad veteran previously served as Chief Strategy Officer at Dieste."
         }
       ]
     },
     "MSFT": {
-      "price": 438.31,
-      "change": -3.29,
-      "changePercent": -0.75,
-      "chg": -0.75,
+      "price": 442.64,
+      "change": 1.04,
+      "changePercent": 0.24,
+      "chg": 0.24,
       "history": [
-        475.68,
         476.89,
         476.82,
         460.62,
@@ -430,10 +429,10 @@
         443.86,
         441.98,
         441.28,
-        438.31
+        439.11,
+        442.64
       ],
       "sp": [
-        475.68,
         476.89,
         476.82,
         460.62,
@@ -450,7 +449,8 @@
         443.86,
         441.98,
         441.28,
-        438.31
+        439.11,
+        442.64
       ],
       "sd": [
         0,
@@ -475,26 +475,25 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "Is the AI Bubble About to Burst? 3 Hyperscaler Trends Investors Should Watch in 2027.",
-          "source": "Motley Fool",
+          "title": "Fund Favorite Aramark Joins Nvidia, Amazon On Fortune AIQ 75",
+          "source": "Investor's Business Daily",
           "date": "Dec 11, 2026",
-          "snippet": "America's five leading cloud spenders are nearing $800 billion in annual capital expenditures, yet their valuation multiples look surprisingly grounded. Find out which three pressure points will test the AI trade in 2027."
+          "snippet": "While Nvidia, Amazon and other tech giants joined Aramark on Fortune's AIQ 75, top funds feasted on the food services giant."
         },
         {
-          "title": "\u2018We Knew There Were Problems,\u2019 Says Larry Ellison of the $27 Billion VA Health Records Deal. Oracle Is Down 50% in 2026 Ahead of Earnings",
+          "title": "Amazon Just Signed a Deal for Over 70 Rocket Launches. What It Means for the Stock",
           "source": "24/7 Wall St.",
           "date": "Dec 11, 2026",
-          "snippet": "Larry Ellison faced Congress over a troubled veterans' health records project he calls Oracle's most important, while Wall Street weighs debt, AI spending and a record options bet. Can one earnings report settle the doubts?"
+          "snippet": "Amazon is betting on Blue Origin to put thousands of satellites into orbit, but the stock keeps sliding while AWS and a massive spending bill fight for attention. Which one will decide where shares go next?"
         }
       ]
     },
     "NVDA": {
-      "price": 124.87,
-      "change": -0.7,
-      "changePercent": -0.56,
-      "chg": -0.56,
+      "price": 127.0,
+      "change": 1.43,
+      "changePercent": 1.14,
+      "chg": 1.14,
       "history": [
-        131.4,
         129.87,
         129.72,
         131.9,
@@ -503,18 +502,18 @@
         132.34,
         130.43,
         129.65,
-        132.96,
+        132.89,
         128.3,
         127.49,
         127.06,
         125.71,
         126.53,
         126.49,
-        125.51,
-        124.87
+        125.43,
+        125.04,
+        127.0
       ],
       "sp": [
-        131.4,
         129.87,
         129.72,
         131.9,
@@ -523,15 +522,16 @@
         132.34,
         130.43,
         129.65,
-        132.96,
+        132.89,
         128.3,
         127.49,
         127.06,
         125.71,
         126.53,
         126.49,
-        125.51,
-        124.87
+        125.43,
+        125.04,
+        127.0
       ],
       "sd": [
         0,
@@ -556,26 +556,25 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "Stock market today: Dow, S&P 500, Nasdaq waver as falling oil prices offset AI jitters",
+          "title": "Nvidia stock tests a 13-year floor at a valuation not seen since 2008",
           "source": "Yahoo Finance",
           "date": "Dec 11, 2026",
-          "snippet": "Stocks were under pressure as central bank tightening, setbacks in the AI build-out, and worries about neocloud companies spooked markets."
+          "snippet": "History offers both hope and a warning for Nvidia investors with the stock down nearly half from its record."
         },
         {
-          "title": "Nvidia stock slips as chip sector attempts to stabalize",
-          "source": "Yahoo Finance",
+          "title": "Confidence is still key in an uncertain market: Investing 101",
+          "source": "Yahoo Finance Video",
           "date": "Dec 11, 2026",
-          "snippet": "Chip stocks attempted to rebound on Friday as Nvidia shares showed signs of stabilization."
+          "snippet": "Yahoo Finance Executive Editor Brian Sozzi shares some of his observations on the market as investors digest earnings results, a weakening AI trade, and the Federal Reserve's latest rate hike.\n\n"
         }
       ]
     },
     "UAL": {
-      "price": 108.86,
-      "change": 6.71,
-      "changePercent": 6.57,
-      "chg": 6.57,
+      "price": 112.54,
+      "change": 10.39,
+      "changePercent": 10.17,
+      "chg": 10.17,
       "history": [
-        100.5,
         100.93,
         101.05,
         104.87,
@@ -592,10 +591,10 @@
         103.11,
         102.32,
         102.16,
-        108.86
+        112.17,
+        112.54
       ],
       "sp": [
-        100.5,
         100.93,
         101.05,
         104.87,
@@ -612,7 +611,8 @@
         103.11,
         102.32,
         102.16,
-        108.86
+        112.17,
+        112.54
       ],
       "sd": [
         0,
@@ -636,27 +636,26 @@
       ],
       "anchorReturn": null,
       "headlines": [
+        {
+          "title": "Stock Market Today: Nasdaq Rises After Market Sell-Off; Oil Plunges, Airlines Jump (Live Coverage)",
+          "source": "Investor's Business Daily",
+          "date": "Dec 11, 2026",
+          "snippet": "The tech-heavy Nasdaq composite falls Friday as oil prices plunge. Anthropic stock rallies Friday."
+        },
         {
           "title": "US Airline Shares Rise as Brent and WTI Crude Prices Fall More Than 5% Amid Middle East Developments",
           "source": "InvestorsHub",
           "date": "Dec 11, 2026",
           "snippet": "Shares of major US airlines advanced on Friday as falling crude oil prices eased concerns over fuel costs, a significant operating expense for the aviation industry. United Airlines (NASDAQ:UAL) and American Airlines (NASDAQ:AAL) each gained 5%, while Southwest Airlines (NYSE:LUV) and Delta Air Lines (NYSE:DAL) rose 4%."
-        },
-        {
-          "title": "Airline stocks rise as oil prices slide on easing Middle East tensions",
-          "source": "Investing.com",
-          "date": "Dec 11, 2026",
-          "snippet": "Investing.com -- Shares of major U.S. airlines rose Friday as oil prices fell sharply, reducing a key cost for carriers. United Airlines (NASDAQ:UAL) stock gained 5%, American Airlines (NASDAQ:AAL) rose 5%, Southwest Airlines (NYSE:LUV) climbed 4%, Delta Air Lines (NYSE:DAL) added 4%, and JetBlue Airways (NASDAQ:JBLU) advanced 5%."
         }
       ]
     },
     "GOOGL": {
-      "price": 265.42,
-      "change": -6.56,
-      "changePercent": -2.41,
-      "chg": -2.41,
+      "price": 268.37,
+      "change": -3.61,
+      "changePercent": -1.33,
+      "chg": -1.33,
       "history": [
-        286.62,
         285.76,
         284.52,
         282.96,
@@ -673,10 +672,10 @@
         272.4,
         270.73,
         271.81,
-        265.42
+        265.24,
+        268.37
       ],
       "sp": [
-        286.62,
         285.76,
         284.52,
         282.96,
@@ -693,7 +692,8 @@
         272.4,
         270.73,
         271.81,
-        265.42
+        265.24,
+        268.37
       ],
       "sd": [
         0,
@@ -718,26 +718,25 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "5 Blue-Chip Stocks Smart Money Is Buying While Retail Investors Fall for This Market Trick",
-          "source": "Insider Monkey",
+          "title": "Google puts AI on your face with new smart glasses",
+          "source": "Yahoo Finance",
           "date": "Dec 11, 2026",
-          "snippet": "Retail investors are increasingly pulling back from the US stock market as economic uncertainty, elevated valuations, and heightened market volatility weigh on investor sentiment. After years of strong gains driven largely by artificial intelligence enthusiasm and mega-cap technology stocks, investors are becoming more cautious about how much they are willing to pay for future earnings [\u2026]"
+          "snippet": "Google is hoping AI and sleek designs will turn its smart glasses into a winner."
         },
         {
-          "title": "Walt Disney (DIS) Names Jennifer Prince Its First Head Of Commercial Partnerships",
-          "source": "Simply Wall St.",
+          "title": "Fund Favorite Aramark Joins Nvidia, Amazon On Fortune AIQ 75",
+          "source": "Investor's Business Daily",
           "date": "Dec 11, 2026",
-          "snippet": "Walt Disney (NYSE:DIS) has created a new Head of Commercial Partnerships role and appointed Jennifer Prince to the position. Prince previously served as Chief Commercial Officer for the Los Angeles Rams and held senior roles at Twitter, Google, and YouTube. The new post centralizes global brand partnerships and monetization efforts across Disney's film, streaming, parks, and consumer businesses. Disney's decision to install Jennifer Prince as its first Head of Commercial Partnerships is an..."
+          "snippet": "While Nvidia, Amazon and other tech giants joined Aramark on Fortune's AIQ 75, top funds feasted on the food services giant."
         }
       ]
     },
     "CCL": {
-      "price": 30.13,
-      "change": 1.02,
-      "changePercent": 3.5,
-      "chg": 3.5,
+      "price": 30.23,
+      "change": 1.12,
+      "changePercent": 3.85,
+      "chg": 3.85,
       "history": [
-        28.75,
         28.87,
         29.0,
         29.25,
@@ -754,10 +753,10 @@
         29.26,
         29.17,
         29.1,
-        30.13
+        30.18,
+        30.23
       ],
       "sp": [
-        28.75,
         28.87,
         29.0,
         29.25,
@@ -774,7 +773,8 @@
         29.26,
         29.17,
         29.1,
-        30.13
+        30.18,
+        30.23
       ],
       "sd": [
         0,
@@ -798,27 +798,26 @@
       ],
       "anchorReturn": null,
       "headlines": [
-        {
-          "title": "Sector Update: Consumer Stocks Advance Pre-Bell Friday",
-          "source": "MT Newswires",
-          "date": "Dec 11, 2026",
-          "snippet": "Consumer stocks were advancing pre-bell Friday, with the State Street Consumer Staples Select Sector"
-        },
         {
           "title": "Oil Prices Fall To Four-Month Lows On Israel, Iran News, Inventory Rebound",
           "source": "Investor's Business Daily",
           "date": "Dec 11, 2026",
           "snippet": "Oil prices fall to August lows on Israel's Prime Minister switch, Congress' Iran war powers moves. U.S. oil stockpile rebounds."
+        },
+        {
+          "title": "Sector Update: Consumer Stocks Advance Pre-Bell Friday",
+          "source": "MT Newswires",
+          "date": "Dec 11, 2026",
+          "snippet": "Consumer stocks were advancing pre-bell Friday, with the State Street Consumer Staples Select Sector"
         }
       ]
     },
     "SCLX": {
-      "price": 1.25,
-      "change": 0.01,
-      "changePercent": 0.81,
-      "chg": 0.81,
+      "price": 1.52,
+      "change": 0.28,
+      "changePercent": 22.58,
+      "chg": 22.58,
       "history": [
-        1.34,
         1.32,
         1.33,
         1.33,
@@ -835,10 +834,10 @@
         1.32,
         1.21,
         1.23,
-        1.25
+        1.41,
+        1.52
       ],
       "sp": [
-        1.34,
         1.32,
         1.33,
         1.33,
@@ -855,7 +854,8 @@
         1.32,
         1.21,
         1.23,
-        1.25
+        1.41,
+        1.52
       ],
       "sd": [
         0,
