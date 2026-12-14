@@ -1,15 +1,13 @@
 {
-  "updatedAt": "2026-12-14T18:00:45.212735+00:00",
-  "updated": "2026-12-14T18:00:45.212743+00:00",
+  "updatedAt": "2026-12-14T19:45:57.219473+00:00",
+  "updated": "2026-12-14T19:45:57.219482+00:00",
   "quotes": {
     "AAPL": {
-      "price": 332.69,
-      "change": -5.96,
-      "changePercent": -1.76,
-      "chg": -1.76,
+      "price": 332.45,
+      "change": -6.2,
+      "changePercent": -1.83,
+      "chg": -1.83,
       "history": [
-        348.23,
-        345.91,
         344.39,
         342.5,
         343.12,
@@ -25,11 +23,11 @@
         338.33,
         335.73,
         333.04,
-        332.69
+        333.44,
+        332.26,
+        332.45
       ],
       "sp": [
-        348.23,
-        345.91,
         344.39,
         342.5,
         343.12,
@@ -45,7 +43,9 @@
         338.33,
         335.73,
         333.04,
-        332.69
+        333.44,
+        332.26,
+        332.45
       ],
       "sd": [
         0,
@@ -76,21 +76,19 @@
           "snippet": "Apple CEO John Ternus says the company won't build technology for technology's sake."
         },
         {
-          "title": "Market Chatter: Apple watch import ban case turned down by US Supreme Court, Reuters Reports",
-          "source": "MT Newswires",
+          "title": "Apple Delays Controversial Watch AI Listening Features Indefinitely",
+          "source": "Bloomberg",
           "date": "Dec 14, 2026",
-          "snippet": "Apple's (AAPL) challenge to the U.S. International Trade Commission's decision to ban imports of App"
+          "snippet": "Apple Inc. is indefinitely delaying a set of artificial intelligence-based listening and conversation analysis features for its smartwatches after the technology sparked controversy over its privacy implications."
         }
       ]
     },
     "CSCO": {
-      "price": 120.33,
-      "change": 2.75,
-      "changePercent": 2.34,
-      "chg": 2.34,
+      "price": 119.97,
+      "change": 2.39,
+      "changePercent": 2.03,
+      "chg": 2.03,
       "history": [
-        118.23,
-        118.46,
         117.8,
         117.37,
         116.53,
@@ -106,11 +104,11 @@
         123.8,
         122.98,
         120.69,
-        120.33
+        120.67,
+        120.0,
+        119.97
       ],
       "sp": [
-        118.23,
-        118.46,
         117.8,
         117.37,
         116.53,
@@ -126,7 +124,9 @@
         123.8,
         122.98,
         120.69,
-        120.33
+        120.67,
+        120.0,
+        119.97
       ],
       "sd": [
         0,
@@ -151,27 +151,25 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "Stock Market Today: Dow Turns Lower As Boeing Dives; This 'Top Pick' Clears Entry (Live Coverage)",
+          "title": "Cisco Systems Sees $100 Billion Refresh Opportunity as AI and Security Drive Network Upgrades",
+          "source": "MarketBeat",
+          "date": "Dec 14, 2026",
+          "snippet": "Cisco Systems (NASDAQ:CSCO) sees a multiyear opportunity to modernize campus networks as aging equipment, artificial intelligence workloads and security concerns prompt customers to reconsider their infrastructure, an executive said during a company technology discussion. Michael Dickman, senior vi"
+        },
+        {
+          "title": "Stock Market Today: Dow Skids As Boeing Dives; This Chip Leader, Pharma Play Test Entries (Live Coverage)",
           "source": "Investor's Business Daily",
           "date": "Dec 14, 2026",
           "snippet": "The Dow Jones index falls Monday. Anthropic reverses higher on the stock market today. A couple of equities test entries."
-        },
-        {
-          "title": "Arista Networks Rises 4% as JPMorgan Adds It to Analyst Focus List With $270 Target",
-          "source": "TIKR",
-          "date": "Dec 14, 2026",
-          "snippet": "Key TakeawaysArista Networks shares rose 4% after JPMorgan put it on its Analyst Focus List with a $270 target, alongside Coherent. $270 is about 36x 2028 consensus earnings, Arista\u2019s five-year average multiple, so the target mostly needs estimates to hold."
         }
       ]
     },
     "COF": {
-      "price": 168.41,
-      "change": -1.26,
-      "changePercent": -0.74,
-      "chg": -0.74,
+      "price": 168.92,
+      "change": -0.75,
+      "changePercent": -0.44,
+      "chg": -0.44,
       "history": [
-        170.76,
-        170.1,
         170.1,
         170.15,
         169.82,
@@ -187,11 +185,11 @@
         170.77,
         170.06,
         169.0,
-        168.41
+        168.7,
+        168.65,
+        168.92
       ],
       "sp": [
-        170.76,
-        170.1,
         170.1,
         170.15,
         169.82,
@@ -207,7 +205,9 @@
         170.77,
         170.06,
         169.0,
-        168.41
+        168.7,
+        168.65,
+        168.92
       ],
       "sd": [
         0,
@@ -246,13 +246,11 @@
       ]
     },
     "SCHD": {
-      "price": 33.69,
-      "change": -0.33,
-      "changePercent": -0.97,
-      "chg": -0.97,
+      "price": 33.67,
+      "change": -0.35,
+      "changePercent": -1.03,
+      "chg": -1.03,
       "history": [
-        34.54,
-        34.49,
         34.46,
         34.42,
         34.44,
@@ -268,11 +266,11 @@
         33.92,
         33.85,
         33.65,
-        33.69
+        33.74,
+        33.69,
+        33.67
       ],
       "sp": [
-        34.54,
-        34.49,
         34.46,
         34.42,
         34.44,
@@ -288,7 +286,9 @@
         33.92,
         33.85,
         33.65,
-        33.69
+        33.74,
+        33.69,
+        33.67
       ],
       "sd": [
         0,
@@ -332,8 +332,6 @@
       "changePercent": -0.82,
       "chg": -0.82,
       "history": [
-        94.96,
-        94.7,
         94.09,
         94.36,
         94.89,
@@ -349,11 +347,11 @@
         93.77,
         93.33,
         93.04,
+        93.4,
+        93.44,
         93.41
       ],
       "sp": [
-        94.96,
-        94.7,
         94.09,
         94.36,
         94.89,
@@ -369,6 +367,8 @@
         93.77,
         93.33,
         93.04,
+        93.4,
+        93.44,
         93.41
       ],
       "sd": [
@@ -408,13 +408,11 @@
       ]
     },
     "MSFT": {
-      "price": 431.5,
-      "change": -8.41,
-      "changePercent": -1.91,
-      "chg": -1.91,
+      "price": 431.01,
+      "change": -8.9,
+      "changePercent": -2.02,
+      "chg": -2.02,
       "history": [
-        455.0,
-        450.86,
         447.19,
         444.96,
         443.86,
@@ -430,11 +428,11 @@
         437.97,
         436.46,
         432.04,
-        431.5
+        431.23,
+        431.85,
+        431.01
       ],
       "sp": [
-        455.0,
-        450.86,
         447.19,
         444.96,
         443.86,
@@ -450,7 +448,9 @@
         437.97,
         436.46,
         432.04,
-        431.5
+        431.23,
+        431.85,
+        431.01
       ],
       "sd": [
         0,
@@ -475,27 +475,25 @@
       "anchorReturn": null,
       "headlines": [
         {
+          "title": "December outages: From Principal Financial to Meta, a running list as AI hacking fears grow",
+          "source": "Yahoo Finance",
+          "date": "Dec 14, 2026",
+          "snippet": "There have been a handful of high-profile outages and cybersecurity incidents in the first half of December."
+        },
+        {
           "title": "Stocks rebound ahead of busy week, Anthropic sees new wave of buy ratings, outages for META & MSFT",
           "source": "Yahoo Finance Video",
           "date": "Dec 14, 2026",
           "snippet": "The 8:30 hosts, Julie Hyman, Jake Conley, and Pras Subramanian, tackle the day's top stories, including a market breakdown as stock futures point higher, kicking off a busy week. Earnings from Oracle (ORCL) and Micron (MU) are on deck, as the G20 summit begins today in Miami. Plus, META (META) and Microsoft (MSFT) suffer new global outages.\n\nBraidwell Co-Founders Brian Kreiter and Alex Karna join the show to chat about biotech's outlook for 2027 and how AI is being used in biotech research and deal flow."
-        },
-        {
-          "title": "Outages hit Meta and Microsoft Azure. Neither was a cyberattack.",
-          "source": "Yahoo Finance Video",
-          "date": "Dec 14, 2026",
-          "snippet": "The 8:30 hosts, Julie Hyman, Pras Subramanian, and Jake Conley, discuss outages at Meta (META) and Microsoft (MSFT) Azure caused by internal glitches and aging infrastructure, as well as the mounting real-world impact.   "
         }
       ]
     },
     "NVDA": {
-      "price": 124.91,
-      "change": -2.62,
-      "changePercent": -2.05,
-      "chg": -2.05,
+      "price": 126.14,
+      "change": -1.39,
+      "changePercent": -1.09,
+      "chg": -1.09,
       "history": [
-        128.3,
-        127.49,
         127.06,
         125.71,
         126.53,
@@ -511,11 +509,11 @@
         128.48,
         127.86,
         125.01,
-        124.91
+        125.21,
+        126.14,
+        126.14
       ],
       "sp": [
-        128.3,
-        127.49,
         127.06,
         125.71,
         126.53,
@@ -531,7 +529,9 @@
         128.48,
         127.86,
         125.01,
-        124.91
+        125.21,
+        126.14,
+        126.14
       ],
       "sd": [
         0,
@@ -562,21 +562,19 @@
           "snippet": "The 8:30 hosts, Julie Hyman, Jake Conley, and Pras Subramanian, tackle the day's top stories, including a market breakdown as stock futures point higher, kicking off a busy week. Earnings from Oracle (ORCL) and Micron (MU) are on deck, as the G20 summit begins today in Miami. Plus, META (META) and Microsoft (MSFT) suffer new global outages.\n\nBraidwell Co-Founders Brian Kreiter and Alex Karna join the show to chat about biotech's outlook for 2027 and how AI is being used in biotech research and deal flow."
         },
         {
-          "title": "Wall St erases gains as AI fears resurface; chips slide",
-          "source": "Reuters",
+          "title": "Stock market today: Dow, S&P 500, Nasdaq fall with Oracle earnings, AI trade in focus",
+          "source": "Yahoo Finance",
           "date": "Dec 14, 2026",
-          "snippet": "By Purvi Agarwal and Anjana Jayakrishnan Nair Dec 14 (Reuters) - Wall Street's main indexes retreated from early gains on Monday, in the last full trading week of the year, with AI-linked stocks under"
+          "snippet": "Stocks enter the last full week of trading before the Christmas holiday season with the AI trade in focus."
         }
       ]
     },
     "UAL": {
-      "price": 109.64,
-      "change": -3.55,
-      "changePercent": -3.14,
-      "chg": -3.14,
+      "price": 109.39,
+      "change": -3.8,
+      "changePercent": -3.36,
+      "chg": -3.36,
       "history": [
-        105.31,
-        104.38,
         103.87,
         103.65,
         103.11,
@@ -592,11 +590,11 @@
         111.06,
         111.82,
         109.79,
-        109.64
+        109.74,
+        109.37,
+        109.39
       ],
       "sp": [
-        105.31,
-        104.38,
         103.87,
         103.65,
         103.11,
@@ -612,7 +610,9 @@
         111.06,
         111.82,
         109.79,
-        109.64
+        109.74,
+        109.37,
+        109.39
       ],
       "sd": [
         0,
@@ -651,13 +651,11 @@
       ]
     },
     "GOOGL": {
-      "price": 269.48,
-      "change": 0.63,
-      "changePercent": 0.23,
-      "chg": 0.23,
+      "price": 268.65,
+      "change": -0.2,
+      "changePercent": -0.07,
+      "chg": -0.07,
       "history": [
-        277.01,
-        275.0,
         273.53,
         272.2,
         272.4,
@@ -673,11 +671,11 @@
         273.18,
         272.06,
         268.88,
-        269.48
+        269.32,
+        268.07,
+        268.65
       ],
       "sp": [
-        277.01,
-        275.0,
         273.53,
         272.2,
         272.4,
@@ -693,7 +691,9 @@
         273.18,
         272.06,
         268.88,
-        269.48
+        269.32,
+        268.07,
+        268.65
       ],
       "sd": [
         0,
@@ -724,21 +724,19 @@
           "snippet": "Google DeepMind's new AI, AlphaFold Kinome, predicts how the tiny switches inside our cells turn on and off, and the data is free for anyone to use. Host Ejaaz Ahamadeen breaks down how it works, why it could speed up cancer research and how Google, Anthropic and OpenAI are each racing to solve biology with AI."
         },
         {
-          "title": "Alphabet Stocks Rise 1.53% After JPMorgan Names It a Top 2027 Internet Pick",
-          "source": "GuruFocus.com",
+          "title": "Apple Signs Deal With German Offshore Wind Power Firm Windkraft",
+          "source": "Investor's Business Daily",
           "date": "Dec 14, 2026",
-          "snippet": "The bank forecasts 31% revenue growth at Alphabet next year while warning that six hyperscalers will spend $1.7 trillion on capital projects."
+          "snippet": "Better late than never? Apple (AAPL) inked its first offshore wind deal, a 100MW power purchase agreement with German energy giant EnBW, trailing similar moves by tech peers Microsoft (MSFT), Alphabet (GOOGL) and Amazon (AMZN) by several years. The iPhone maker's deal secures around 10% of EnBW's planned capacity at the upcoming He Dreiht farm in the North Sea to..."
         }
       ]
     },
     "CCL": {
-      "price": 28.55,
-      "change": -0.91,
-      "changePercent": -3.09,
-      "chg": -3.09,
+      "price": 28.64,
+      "change": -0.82,
+      "changePercent": -2.78,
+      "chg": -2.78,
       "history": [
-        29.24,
-        29.35,
         29.24,
         29.08,
         29.26,
@@ -754,12 +752,12 @@
         28.91,
         29.0,
         28.53,
-        28.55
+        28.59,
+        28.66,
+        28.64
       ],
       "sp": [
         29.24,
-        29.35,
-        29.24,
         29.08,
         29.26,
         29.17,
@@ -774,7 +772,9 @@
         28.91,
         29.0,
         28.53,
-        28.55
+        28.59,
+        28.66,
+        28.64
       ],
       "sd": [
         0,
@@ -813,13 +813,11 @@
       ]
     },
     "SCLX": {
-      "price": 1.1,
-      "change": -0.35,
-      "changePercent": -24.14,
-      "chg": -24.14,
+      "price": 1.07,
+      "change": -0.38,
+      "changePercent": -26.21,
+      "chg": -26.21,
       "history": [
-        1.27,
-        1.28,
         1.26,
         1.29,
         1.32,
@@ -835,11 +833,11 @@
         1.28,
         1.3,
         1.09,
-        1.1
+        1.04,
+        1.07,
+        1.07
       ],
       "sp": [
-        1.27,
-        1.28,
         1.26,
         1.29,
         1.32,
@@ -855,7 +853,9 @@
         1.28,
         1.3,
         1.09,
-        1.1
+        1.04,
+        1.07,
+        1.07
       ],
       "sd": [
         0,
