@@ -1,14 +1,13 @@
 {
-  "updatedAt": "2026-12-14T16:30:53.829849+00:00",
-  "updated": "2026-12-14T16:30:53.829873+00:00",
+  "updatedAt": "2026-12-14T18:00:45.212735+00:00",
+  "updated": "2026-12-14T18:00:45.212743+00:00",
   "quotes": {
     "AAPL": {
-      "price": 335.58,
-      "change": -3.07,
-      "changePercent": -0.91,
-      "chg": -0.91,
+      "price": 332.69,
+      "change": -5.96,
+      "changePercent": -1.76,
+      "chg": -1.76,
       "history": [
-        352.4,
         348.23,
         345.91,
         344.39,
@@ -25,10 +24,10 @@
         338.45,
         338.33,
         335.73,
-        335.58
+        333.04,
+        332.69
       ],
       "sp": [
-        352.4,
         348.23,
         345.91,
         344.39,
@@ -45,7 +44,8 @@
         338.45,
         338.33,
         335.73,
-        335.58
+        333.04,
+        332.69
       ],
       "sd": [
         0,
@@ -70,26 +70,25 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "Meta\u2019s Muse Keeps 4 in 10 New Users After a Week, About 3x Rival Apps, per Citi. Meta\u2019s AI Push Is Sticking",
-          "source": "TIKR",
+          "title": "Apple CEO John Ternus calls AI 'profoundly important,' but won't ship 'technology for technology's sake'",
+          "source": "Yahoo Finance",
           "date": "Dec 14, 2026",
-          "snippet": "Key TakeawaysCiti finds that 4 in 10 Americans who try Meta\u2019s Muse are still using it a week later, about 3x the rate of rival apps. Because people keep using Muse, Meta\u2019s AI spending looks more likely to pay off than skeptics expect."
+          "snippet": "Apple CEO John Ternus says the company won't build technology for technology's sake."
         },
         {
-          "title": "Ed Elson: Nvidia Is the \u201cCheapest Stock in the Magnificent Seven by Far.\u201d Cheap for a Reason?",
-          "source": "TIKR",
+          "title": "Market Chatter: Apple watch import ban case turned down by US Supreme Court, Reuters Reports",
+          "source": "MT Newswires",
           "date": "Dec 14, 2026",
-          "snippet": "Key TakeawaysNvidia (NVDA:NASDAQ) trades at 8. 8x forward earnings, against 36x for Apple (AAPL:NASDAQ) and 21x for Microsoft (MSFT:NASDAQ)."
+          "snippet": "Apple's (AAPL) challenge to the U.S. International Trade Commission's decision to ban imports of App"
         }
       ]
     },
     "CSCO": {
-      "price": 123.04,
-      "change": 5.46,
-      "changePercent": 4.64,
-      "chg": 4.64,
+      "price": 120.33,
+      "change": 2.75,
+      "changePercent": 2.34,
+      "chg": 2.34,
       "history": [
-        120.58,
         118.23,
         118.46,
         117.8,
@@ -106,10 +105,10 @@
         117.54,
         123.8,
         122.98,
-        123.04
+        120.69,
+        120.33
       ],
       "sp": [
-        120.58,
         118.23,
         118.46,
         117.8,
@@ -126,7 +125,8 @@
         117.54,
         123.8,
         122.98,
-        123.04
+        120.69,
+        120.33
       ],
       "sd": [
         0,
@@ -151,10 +151,10 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "Stock Market Today: Dow Up, Anthropic Reverses Higher; This 'Top Pick' Chip Stock Clears Entry (Live Coverage)",
+          "title": "Stock Market Today: Dow Turns Lower As Boeing Dives; This 'Top Pick' Clears Entry (Live Coverage)",
           "source": "Investor's Business Daily",
           "date": "Dec 14, 2026",
-          "snippet": "The Dow Jones index gains Monday. Software stocks and telecom plays show strength. Anthropic reverses higher on the stock market today."
+          "snippet": "The Dow Jones index falls Monday. Anthropic reverses higher on the stock market today. A couple of equities test entries."
         },
         {
           "title": "Arista Networks Rises 4% as JPMorgan Adds It to Analyst Focus List With $270 Target",
@@ -165,12 +165,11 @@
       ]
     },
     "COF": {
-      "price": 170.01,
-      "change": 0.34,
-      "changePercent": 0.2,
-      "chg": 0.2,
+      "price": 168.41,
+      "change": -1.26,
+      "changePercent": -0.74,
+      "chg": -0.74,
       "history": [
-        173.66,
         170.76,
         170.1,
         170.1,
@@ -186,11 +185,11 @@
         169.47,
         169.67,
         170.77,
-        170.07,
-        170.01
+        170.06,
+        169.0,
+        168.41
       ],
       "sp": [
-        173.66,
         170.76,
         170.1,
         170.1,
@@ -206,8 +205,9 @@
         169.47,
         169.67,
         170.77,
-        170.07,
-        170.01
+        170.06,
+        169.0,
+        168.41
       ],
       "sd": [
         0,
@@ -246,12 +246,11 @@
       ]
     },
     "SCHD": {
-      "price": 33.87,
-      "change": -0.15,
-      "changePercent": -0.44,
-      "chg": -0.44,
+      "price": 33.69,
+      "change": -0.33,
+      "changePercent": -0.97,
+      "chg": -0.97,
       "history": [
-        35.15,
         34.54,
         34.49,
         34.46,
@@ -268,10 +267,10 @@
         34.01,
         33.92,
         33.85,
-        33.87
+        33.65,
+        33.69
       ],
       "sp": [
-        35.15,
         34.54,
         34.49,
         34.46,
@@ -288,7 +287,8 @@
         34.01,
         33.92,
         33.85,
-        33.87
+        33.65,
+        33.69
       ],
       "sd": [
         0,
@@ -327,12 +327,11 @@
       ]
     },
     "KO": {
-      "price": 93.32,
-      "change": -0.86,
-      "changePercent": -0.91,
-      "chg": -0.91,
+      "price": 93.41,
+      "change": -0.77,
+      "changePercent": -0.82,
+      "chg": -0.82,
       "history": [
-        96.08,
         94.96,
         94.7,
         94.09,
@@ -349,10 +348,10 @@
         94.18,
         93.77,
         93.33,
-        93.32
+        93.04,
+        93.41
       ],
       "sp": [
-        96.08,
         94.96,
         94.7,
         94.09,
@@ -369,7 +368,8 @@
         94.18,
         93.77,
         93.33,
-        93.32
+        93.04,
+        93.41
       ],
       "sd": [
         0,
@@ -408,12 +408,11 @@
       ]
     },
     "MSFT": {
-      "price": 436.53,
-      "change": -3.38,
-      "changePercent": -0.77,
-      "chg": -0.77,
+      "price": 431.5,
+      "change": -8.41,
+      "changePercent": -1.91,
+      "chg": -1.91,
       "history": [
-        457.85,
         455.0,
         450.86,
         447.19,
@@ -430,10 +429,10 @@
         439.75,
         437.97,
         436.46,
-        436.53
+        432.04,
+        431.5
       ],
       "sp": [
-        457.85,
         455.0,
         450.86,
         447.19,
@@ -450,7 +449,8 @@
         439.75,
         437.97,
         436.46,
-        436.53
+        432.04,
+        431.5
       ],
       "sd": [
         0,
@@ -474,27 +474,26 @@
       ],
       "anchorReturn": null,
       "headlines": [
+        {
+          "title": "Stocks rebound ahead of busy week, Anthropic sees new wave of buy ratings, outages for META & MSFT",
+          "source": "Yahoo Finance Video",
+          "date": "Dec 14, 2026",
+          "snippet": "The 8:30 hosts, Julie Hyman, Jake Conley, and Pras Subramanian, tackle the day's top stories, including a market breakdown as stock futures point higher, kicking off a busy week. Earnings from Oracle (ORCL) and Micron (MU) are on deck, as the G20 summit begins today in Miami. Plus, META (META) and Microsoft (MSFT) suffer new global outages.\n\nBraidwell Co-Founders Brian Kreiter and Alex Karna join the show to chat about biotech's outlook for 2027 and how AI is being used in biotech research and deal flow."
+        },
         {
           "title": "Outages hit Meta and Microsoft Azure. Neither was a cyberattack.",
           "source": "Yahoo Finance Video",
           "date": "Dec 14, 2026",
           "snippet": "The 8:30 hosts, Julie Hyman, Pras Subramanian, and Jake Conley, discuss outages at Meta (META) and Microsoft (MSFT) Azure caused by internal glitches and aging infrastructure, as well as the mounting real-world impact.   "
-        },
-        {
-          "title": "Opinion: OpenAI Could Get \u201cAbsorbed by an Acquirer, Likely Microsoft,\u201d per Ed Elson. Would Microsoft Holders Want That?",
-          "source": "TIKR",
-          "date": "Dec 14, 2026",
-          "snippet": "Key TakeawaysEd Elson predicted on Prof G Markets that OpenAI may have to restructure in 2027, possibly by getting absorbed by an acquirer, most likely Microsoft (MSFT:NASDAQ). Microsoft holders should root against that deal, because OpenAI\u2019s losses would come with it."
         }
       ]
     },
     "NVDA": {
-      "price": 127.86,
-      "change": 0.33,
-      "changePercent": 0.26,
-      "chg": 0.26,
+      "price": 124.91,
+      "change": -2.62,
+      "changePercent": -2.05,
+      "chg": -2.05,
       "history": [
-        132.96,
         128.3,
         127.49,
         127.06,
@@ -511,10 +510,10 @@
         127.42,
         128.48,
         127.86,
-        127.86
+        125.01,
+        124.91
       ],
       "sp": [
-        132.96,
         128.3,
         127.49,
         127.06,
@@ -531,7 +530,8 @@
         127.42,
         128.48,
         127.86,
-        127.86
+        125.01,
+        124.91
       ],
       "sd": [
         0,
@@ -556,26 +556,25 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "Nvidia investors may be walking into a dangerous trap",
-          "source": "Yahoo Finance",
+          "title": "Stocks rebound ahead of busy week, Anthropic sees new wave of buy ratings, outages for META & MSFT",
+          "source": "Yahoo Finance Video",
           "date": "Dec 14, 2026",
-          "snippet": "It's time to debate AI trades: Nvidia vs. Broadcom."
+          "snippet": "The 8:30 hosts, Julie Hyman, Jake Conley, and Pras Subramanian, tackle the day's top stories, including a market breakdown as stock futures point higher, kicking off a busy week. Earnings from Oracle (ORCL) and Micron (MU) are on deck, as the G20 summit begins today in Miami. Plus, META (META) and Microsoft (MSFT) suffer new global outages.\n\nBraidwell Co-Founders Brian Kreiter and Alex Karna join the show to chat about biotech's outlook for 2027 and how AI is being used in biotech research and deal flow."
         },
         {
-          "title": "\u2018Big Short\u2019 Investor Steve Eisman Says \u2018The Era of Cheap Money Is Over\u2019 as Nvidia-Backed Nscale Pauses Anthropic Data Center",
-          "source": "Benzinga Prediction Markets",
+          "title": "Wall St erases gains as AI fears resurface; chips slide",
+          "source": "Reuters",
           "date": "Dec 14, 2026",
-          "snippet": "The Federal Reserve raised interest rates Wednesday, but for \"Big Short\" investor Steve Eisman, the biggest news of the week came from a construction site in West Virginia. That same day, British cloud provider Nscale said it would pause work..."
+          "snippet": "By Purvi Agarwal and Anjana Jayakrishnan Nair Dec 14 (Reuters) - Wall Street's main indexes retreated from early gains on Monday, in the last full trading week of the year, with AI-linked stocks under"
         }
       ]
     },
     "UAL": {
-      "price": 111.78,
-      "change": -1.41,
-      "changePercent": -1.25,
-      "chg": -1.25,
+      "price": 109.64,
+      "change": -3.55,
+      "changePercent": -3.14,
+      "chg": -3.14,
       "history": [
-        106.33,
         105.31,
         104.38,
         103.87,
@@ -592,10 +591,10 @@
         113.2,
         111.06,
         111.82,
-        111.78
+        109.79,
+        109.64
       ],
       "sp": [
-        106.33,
         105.31,
         104.38,
         103.87,
@@ -612,7 +611,8 @@
         113.2,
         111.06,
         111.82,
-        111.78
+        109.79,
+        109.64
       ],
       "sd": [
         0,
@@ -636,27 +636,26 @@
       ],
       "anchorReturn": null,
       "headlines": [
+        {
+          "title": "UAL Offers Exclusive Sapporo Trip With Phil Rosenthal Experience",
+          "source": "Zacks",
+          "date": "Dec 14, 2026",
+          "snippet": "United Airlines enhances its MileagePlus loyalty program with an exclusive Sapporo travel experience, combining premium travel, culinary exploration and entertainment."
+        },
         {
           "title": "Why Did United Airlines Stock Jump Friday?",
           "source": "Trefis",
           "date": "Dec 14, 2026",
           "snippet": "United Airlines stock rose 10.8% on Friday, December 11. The S&P 500 gained 0.3% the same day. The earnings calendar and S&P index releases showed nothing for United from December 8 to December 11. Oil prices fell sharply that day, and all seven other passenger airlines with a market value of $2 billion or more rose too. For owners, the question is how much fuel weighs on United's profits."
-        },
-        {
-          "title": "Copa Holdings In Buy Zone After Airline Stocks Surge On Oil Prices",
-          "source": "Investor's Business Daily",
-          "date": "Dec 14, 2026",
-          "snippet": "Copa Holdings broke out last week. The stock is up more than 30% this year."
         }
       ]
     },
     "GOOGL": {
-      "price": 272.06,
-      "change": 3.21,
-      "changePercent": 1.19,
-      "chg": 1.19,
+      "price": 269.48,
+      "change": 0.63,
+      "changePercent": 0.23,
+      "chg": 0.23,
       "history": [
-        282.64,
         277.01,
         275.0,
         273.53,
@@ -673,10 +672,10 @@
         268.78,
         273.18,
         272.06,
-        272.06
+        268.88,
+        269.48
       ],
       "sp": [
-        282.64,
         277.01,
         275.0,
         273.53,
@@ -693,7 +692,8 @@
         268.78,
         273.18,
         272.06,
-        272.06
+        268.88,
+        269.48
       ],
       "sd": [
         0,
@@ -724,20 +724,19 @@
           "snippet": "Google DeepMind's new AI, AlphaFold Kinome, predicts how the tiny switches inside our cells turn on and off, and the data is free for anyone to use. Host Ejaaz Ahamadeen breaks down how it works, why it could speed up cancer research and how Google, Anthropic and OpenAI are each racing to solve biology with AI."
         },
         {
-          "title": "Anthropic Rises 5% as Banks Initiate With Buys: Citi Calls It \u201cThe Most Attractive Investment\u201d",
-          "source": "TIKR",
+          "title": "Alphabet Stocks Rise 1.53% After JPMorgan Names It a Top 2027 Internet Pick",
+          "source": "GuruFocus.com",
           "date": "Dec 14, 2026",
-          "snippet": "Key TakeawaysAnthropic jumped 5% as the banks that ran its IPO initiated coverage with Buy ratings, led by Citi\u2019s $185 target. Index funds should buy about $12."
+          "snippet": "The bank forecasts 31% revenue growth at Alphabet next year while warning that six hyperscalers will spend $1.7 trillion on capital projects."
         }
       ]
     },
     "CCL": {
-      "price": 29.0,
-      "change": -0.46,
-      "changePercent": -1.56,
-      "chg": -1.56,
+      "price": 28.55,
+      "change": -0.91,
+      "changePercent": -3.09,
+      "chg": -3.09,
       "history": [
-        29.81,
         29.24,
         29.35,
         29.24,
@@ -754,10 +753,10 @@
         29.47,
         28.91,
         29.0,
-        29.0
+        28.53,
+        28.55
       ],
       "sp": [
-        29.81,
         29.24,
         29.35,
         29.24,
@@ -774,7 +773,8 @@
         29.47,
         28.91,
         29.0,
-        29.0
+        28.53,
+        28.55
       ],
       "sd": [
         0,
@@ -799,27 +799,25 @@
       "anchorReturn": null,
       "headlines": [
         {
+          "title": "Bank of America Makes Bold Call on Carnival Stock for 2027",
+          "source": "GuruFocus.com",
+          "date": "Dec 14, 2026",
+          "snippet": "Wall Street is looking beyond an impending earnings slump."
+        },
+        {
           "title": "Carnival Q4 Earnings Preview: What To Expect From Upcoming Report",
           "source": "GuruFocus.com",
           "date": "Dec 14, 2026",
           "snippet": "Carnival stock heads into earnings with a record deposit base"
-        },
-        {
-          "title": "Can Carnival Stock Fall 30%?",
-          "source": "Trefis",
-          "date": "Dec 14, 2026",
-          "snippet": "If you own Carnival Corporation stock, the number most worth your attention is how much the cruise company owes. At Friday's close, its debt came to about 63% of the value of all its shares, against about 20% for the S&P 500 taken as one company. Carnival has been paying it down for years, so the question is whether it can still hurt you as a shareholder."
         }
       ]
     },
     "SCLX": {
-      "price": 1.3,
-      "change": -0.15,
-      "changePercent": -10.34,
-      "chg": -10.34,
+      "price": 1.1,
+      "change": -0.35,
+      "changePercent": -24.14,
+      "chg": -24.14,
       "history": [
-        1.27,
-        1.25,
         1.27,
         1.28,
         1.26,
@@ -835,12 +833,12 @@
         1.49,
         1.46,
         1.28,
-        1.3
+        1.3,
+        1.09,
+        1.1
       ],
       "sp": [
         1.27,
-        1.25,
-        1.27,
         1.28,
         1.26,
         1.29,
@@ -855,7 +853,9 @@
         1.49,
         1.46,
         1.28,
-        1.3
+        1.3,
+        1.09,
+        1.1
       ],
       "sd": [
         0,
