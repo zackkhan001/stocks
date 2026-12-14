@@ -1,15 +1,13 @@
 {
-  "updatedAt": "2026-12-14T14:49:47.927189+00:00",
-  "updated": "2026-12-14T14:49:47.927199+00:00",
+  "updatedAt": "2026-12-14T16:30:53.829849+00:00",
+  "updated": "2026-12-14T16:30:53.829873+00:00",
   "quotes": {
     "AAPL": {
-      "price": 338.99,
-      "change": 0.34,
-      "changePercent": 0.1,
-      "chg": 0.1,
+      "price": 335.58,
+      "change": -3.07,
+      "changePercent": -0.91,
+      "chg": -0.91,
       "history": [
-        348.31,
-        348.57,
         352.4,
         348.23,
         345.91,
@@ -25,11 +23,11 @@
         340.98,
         339.49,
         338.45,
-        338.99
+        338.33,
+        335.73,
+        335.58
       ],
       "sp": [
-        348.31,
-        348.57,
         352.4,
         348.23,
         345.91,
@@ -45,7 +43,9 @@
         340.98,
         339.49,
         338.45,
-        338.99
+        338.33,
+        335.73,
+        335.58
       ],
       "sd": [
         0,
@@ -70,27 +70,25 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "Is Now a Good Time to Buy Apple (AAPL) Stock?",
-          "source": "Motley Fool",
+          "title": "Meta\u2019s Muse Keeps 4 in 10 New Users After a Week, About 3x Rival Apps, per Citi. Meta\u2019s AI Push Is Sticking",
+          "source": "TIKR",
           "date": "Dec 14, 2026",
-          "snippet": "Apple stock has made many people rich, but think about its valuation before you jump in."
+          "snippet": "Key TakeawaysCiti finds that 4 in 10 Americans who try Meta\u2019s Muse are still using it a week later, about 3x the rate of rival apps. Because people keep using Muse, Meta\u2019s AI spending looks more likely to pay off than skeptics expect."
         },
         {
-          "title": "Apple Prepares Biggest Product Overhaul Ever for 2027",
-          "source": "GuruFocus.com",
+          "title": "Ed Elson: Nvidia Is the \u201cCheapest Stock in the Magnificent Seven by Far.\u201d Cheap for a Reason?",
+          "source": "TIKR",
           "date": "Dec 14, 2026",
-          "snippet": "Apple's next growth cycle could look remarkably different."
+          "snippet": "Key TakeawaysNvidia (NVDA:NASDAQ) trades at 8. 8x forward earnings, against 36x for Apple (AAPL:NASDAQ) and 21x for Microsoft (MSFT:NASDAQ)."
         }
       ]
     },
     "CSCO": {
-      "price": 122.19,
-      "change": 4.61,
-      "changePercent": 3.92,
-      "chg": 3.92,
+      "price": 123.04,
+      "change": 5.46,
+      "changePercent": 4.64,
+      "chg": 4.64,
       "history": [
-        119.77,
-        118.46,
         120.58,
         118.23,
         118.46,
@@ -106,11 +104,11 @@
         118.49,
         117.85,
         117.54,
-        122.19
+        123.8,
+        122.98,
+        123.04
       ],
       "sp": [
-        119.77,
-        118.46,
         120.58,
         118.23,
         118.46,
@@ -126,7 +124,9 @@
         118.49,
         117.85,
         117.54,
-        122.19
+        123.8,
+        122.98,
+        123.04
       ],
       "sd": [
         0,
@@ -151,27 +151,25 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "Top AI Cybersecurity Stocks to Buy as Digital Threats Keep Rising",
-          "source": "Zacks",
+          "title": "Stock Market Today: Dow Up, Anthropic Reverses Higher; This 'Top Pick' Chip Stock Clears Entry (Live Coverage)",
+          "source": "Investor's Business Daily",
           "date": "Dec 14, 2026",
-          "snippet": "Rising cyber threats and growing AI adoption are creating new opportunities for cybersecurity companies that are integrating AI into their security platforms."
+          "snippet": "The Dow Jones index gains Monday. Software stocks and telecom plays show strength. Anthropic reverses higher on the stock market today."
         },
         {
-          "title": "Nvidia\u2019s Fall \u201cHas Already Been Steeper\u201d Than Cisco\u2019s Dot-Com Slide, per Joe Weisenthal. Is the Worst Over?",
+          "title": "Arista Networks Rises 4% as JPMorgan Adds It to Analyst Focus List With $270 Target",
           "source": "TIKR",
           "date": "Dec 14, 2026",
-          "snippet": "Key TakeawaysNvidia\u2019s forward P/E hit its five-year low of 8. 7x on Dec."
+          "snippet": "Key TakeawaysArista Networks shares rose 4% after JPMorgan put it on its Analyst Focus List with a $270 target, alongside Coherent. $270 is about 36x 2028 consensus earnings, Arista\u2019s five-year average multiple, so the target mostly needs estimates to hold."
         }
       ]
     },
     "COF": {
-      "price": 172.88,
-      "change": 3.21,
-      "changePercent": 1.89,
-      "chg": 1.89,
+      "price": 170.01,
+      "change": 0.34,
+      "changePercent": 0.2,
+      "chg": 0.2,
       "history": [
-        173.2,
-        172.93,
         173.66,
         170.76,
         170.1,
@@ -187,11 +185,11 @@
         169.86,
         169.47,
         169.67,
-        172.88
+        170.77,
+        170.07,
+        170.01
       ],
       "sp": [
-        173.2,
-        172.93,
         173.66,
         170.76,
         170.1,
@@ -207,7 +205,9 @@
         169.86,
         169.47,
         169.67,
-        172.88
+        170.77,
+        170.07,
+        170.01
       ],
       "sd": [
         0,
@@ -232,27 +232,25 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "3 Consumer Loan Stocks to Watch as Industry Challenges Mount",
-          "source": "Zacks",
+          "title": "Trump and Sanders Agree on a 10% Card Rate Cap. It\u2019s \u201cNot Something That We Would Support,\u201d Says Citi\u2019s CFO",
+          "source": "TIKR",
           "date": "Dec 14, 2026",
-          "snippet": "While weakening asset quality, higher rates for longer and macro uncertainty are headwinds, digitization and decent economic growth aid the Zacks Consumer Loans industry. So, firms like COF, ENVA and ECPG are poised to gain."
+          "snippet": "Key TakeawaysPresident Donald Trump and Sen. Bernie Sanders both want credit card interest rates capped at 10%."
         },
         {
-          "title": "Capital One (COF) Stock May Be 46% Undervalued On Capital Returns",
-          "source": "Simply Wall St.",
+          "title": "Jim Cramer Is Getting Out of Wells Fargo Stock",
+          "source": "24/7 Wall St.",
           "date": "Dec 14, 2026",
-          "snippet": "Capital One Financial has given shareholders a 36.8% gain over the past 3 years, yet the recent share price slide has put fresh focus on what the bank actually earns on the capital it deploys. The question now is whether those returns on capital are strong enough to back up where the stock trades today. A 36.8% total return over 3 years means long term holders in Capital One Financial have already banked meaningful gains, so any valuation case now leans heavily on how efficiently the..."
+          "snippet": "Wells Fargo is growing profits at a double-digit clip and trades at a bargain multiple, yet Cramer wants out before buying anything else. What does he see in the Fed's new stance that makes a cheap bank the first to go?"
         }
       ]
     },
     "SCHD": {
-      "price": 33.89,
-      "change": -0.13,
-      "changePercent": -0.38,
-      "chg": -0.38,
+      "price": 33.87,
+      "change": -0.15,
+      "changePercent": -0.44,
+      "chg": -0.44,
       "history": [
-        34.92,
-        34.85,
         35.15,
         34.54,
         34.49,
@@ -268,11 +266,11 @@
         34.21,
         34.08,
         34.01,
-        33.89
+        33.92,
+        33.85,
+        33.87
       ],
       "sp": [
-        34.92,
-        34.85,
         35.15,
         34.54,
         34.49,
@@ -288,7 +286,9 @@
         34.21,
         34.08,
         34.01,
-        33.89
+        33.92,
+        33.85,
+        33.87
       ],
       "sd": [
         0,
@@ -312,28 +312,26 @@
       ],
       "anchorReturn": null,
       "headlines": [
+        {
+          "title": "What Retirees Give Up When They Trade Dividend Growth for Higher Bond Yields",
+          "source": "24/7 Wall St.",
+          "date": "Dec 14, 2026",
+          "snippet": "A bond fund yielding nearly double a dividend ETF looks like an easy win for retirees. But coupons, tax brackets, and a fund that never matures can quietly change which paycheck actually keeps more of your money."
+        },
         {
           "title": "Why Selling SCHD Before Year-End Gets Expensive",
           "source": "Trefis",
           "date": "Dec 14, 2026",
           "snippet": "If you own the Schwab US Dividend Equity ETF (SCHD) and are wondering whether to sell before the year ends, you can take the December dividend off the list. The fund went ex-dividend on Wednesday, Dec 9, so if you owned shares before then, that payment is already yours. What selling costs now is the tax on a big gain and the income you would stop collecting, and SCHD's own record doesn't say a strong year is a reason to pay that price."
-        },
-        {
-          "title": "Want to Generate $2,000 a Month in Passive Income? This ETF Strategy Could Get You There.",
-          "source": "Motley Fool",
-          "date": "Dec 14, 2026",
-          "snippet": "Three ETFs, one simple strategy, and about $2,000 a month in passive income."
         }
       ]
     },
     "KO": {
-      "price": 93.15,
-      "change": -1.03,
-      "changePercent": -1.09,
-      "chg": -1.09,
+      "price": 93.32,
+      "change": -0.86,
+      "changePercent": -0.91,
+      "chg": -0.91,
       "history": [
-        95.57,
-        95.86,
         96.08,
         94.96,
         94.7,
@@ -349,11 +347,11 @@
         94.57,
         94.62,
         94.18,
-        93.15
+        93.77,
+        93.33,
+        93.32
       ],
       "sp": [
-        95.57,
-        95.86,
         96.08,
         94.96,
         94.7,
@@ -369,7 +367,9 @@
         94.57,
         94.62,
         94.18,
-        93.15
+        93.77,
+        93.33,
+        93.32
       ],
       "sd": [
         0,
@@ -394,27 +394,25 @@
       "anchorReturn": null,
       "headlines": [
         {
+          "title": "2 Consumer Staples Stocks Flash Overvaluation Signals After Powerful 2026 Rallies",
+          "source": "MarketBeat",
+          "date": "Dec 14, 2026",
+          "snippet": "Consumer staples stocks Coca-Cola and Est\u00e9e Lauder have rallied in 2026, but rising valuations, slowing growth forecasts, and weakening technical signals raise questions about further upside."
+        },
+        {
           "title": "CORPWATCH: Russia's Putin spares Coca-Cola bottler Multon at Trump's request",
           "source": "IntelliNews",
           "date": "Dec 14, 2026",
           "snippet": "Vladimir Putin has kept Coca-Cola's former Russian bottling business out of state hands after Donald Trump asked him to, Vedomosti reported on December 11. 'President Trump recently asked us not to place Coca-Cola's assets under external management, and we met him halfway,' Putin said during his 'Year in Review' broadcast on December 10."
-        },
-        {
-          "title": "PepsiCo Turned $10,000 Into $16,000, Far Behind Coca-Cola",
-          "source": "Trefis",
-          "date": "Dec 14, 2026",
-          "snippet": "If you own PepsiCo for its dividend, the useful question about a possible change at the top is what the next chief executive would take over. A press report on Saturday, after Friday's close, said PepsiCo's board is considering replacements for CEO Ramon Laguarta, and that he has faced pressure from investors to improve performance. The company itself has announced nothing. Whoever runs PepsiCo next inherits a wide gap to Coca-Cola in both returns and profit margins, and a dividend that is paid"
         }
       ]
     },
     "MSFT": {
-      "price": 442.1,
-      "change": 2.19,
-      "changePercent": 0.5,
-      "chg": 0.5,
+      "price": 436.53,
+      "change": -3.38,
+      "changePercent": -0.77,
+      "chg": -0.77,
       "history": [
-        454.38,
-        454.46,
         457.85,
         455.0,
         450.86,
@@ -430,11 +428,11 @@
         440.86,
         440.52,
         439.75,
-        442.1
+        437.97,
+        436.46,
+        436.53
       ],
       "sp": [
-        454.38,
-        454.46,
         457.85,
         455.0,
         450.86,
@@ -450,7 +448,9 @@
         440.86,
         440.52,
         439.75,
-        442.1
+        437.97,
+        436.46,
+        436.53
       ],
       "sd": [
         0,
@@ -481,21 +481,19 @@
           "snippet": "The 8:30 hosts, Julie Hyman, Pras Subramanian, and Jake Conley, discuss outages at Meta (META) and Microsoft (MSFT) Azure caused by internal glitches and aging infrastructure, as well as the mounting real-world impact.   "
         },
         {
-          "title": "\u201cJust Under 80 Percent\u201d of 2027\u2019s Expected 16% Earnings Growth Is Tech, per Liz Ann Sonders. Nvidia Has to Deliver",
+          "title": "Opinion: OpenAI Could Get \u201cAbsorbed by an Acquirer, Likely Microsoft,\u201d per Ed Elson. Would Microsoft Holders Want That?",
           "source": "TIKR",
           "date": "Dec 14, 2026",
-          "snippet": "Key TakeawaysSchwab\u2019s Liz Ann Sonders said analysts expect about 16% S&P 500 earnings growth in 2027, and just under 80% of it comes from the tech sector. She said about 60% of tech\u2019s share is Nvidia and Micron, so those two companies make up almost half of the index\u2019s expected growth."
+          "snippet": "Key TakeawaysEd Elson predicted on Prof G Markets that OpenAI may have to restructure in 2027, possibly by getting absorbed by an acquirer, most likely Microsoft (MSFT:NASDAQ). Microsoft holders should root against that deal, because OpenAI\u2019s losses would come with it."
         }
       ]
     },
     "NVDA": {
-      "price": 128.83,
-      "change": 1.3,
-      "changePercent": 1.02,
-      "chg": 1.02,
+      "price": 127.86,
+      "change": 0.33,
+      "changePercent": 0.26,
+      "chg": 0.26,
       "history": [
-        130.43,
-        129.65,
         132.96,
         128.3,
         127.49,
@@ -511,11 +509,11 @@
         128.52,
         127.69,
         127.42,
-        128.83
+        128.48,
+        127.86,
+        127.86
       ],
       "sp": [
-        130.43,
-        129.65,
         132.96,
         128.3,
         127.49,
@@ -531,7 +529,9 @@
         128.52,
         127.69,
         127.42,
-        128.83
+        128.48,
+        127.86,
+        127.86
       ],
       "sd": [
         0,
@@ -562,21 +562,19 @@
           "snippet": "It's time to debate AI trades: Nvidia vs. Broadcom."
         },
         {
-          "title": "AI trade set for 2 key rebuttals, Lutnick heads for Congress, G20 kicks off: What to watch this week",
-          "source": "Yahoo Finance",
+          "title": "\u2018Big Short\u2019 Investor Steve Eisman Says \u2018The Era of Cheap Money Is Over\u2019 as Nvidia-Backed Nscale Pauses Anthropic Data Center",
+          "source": "Benzinga Prediction Markets",
           "date": "Dec 14, 2026",
-          "snippet": "After yet another dramatic week filled with more Nvidia intrigue and scandal, a turbulent stock market, and a more hawkish Fed, investors go into their last full week before Christmas feeling just a little on edge."
+          "snippet": "The Federal Reserve raised interest rates Wednesday, but for \"Big Short\" investor Steve Eisman, the biggest news of the week came from a construction site in West Virginia. That same day, British cloud provider Nscale said it would pause work..."
         }
       ]
     },
     "UAL": {
-      "price": 112.82,
-      "change": -0.37,
-      "changePercent": -0.33,
-      "chg": -0.33,
+      "price": 111.78,
+      "change": -1.41,
+      "changePercent": -1.25,
+      "chg": -1.25,
       "history": [
-        102.73,
-        104.78,
         106.33,
         105.31,
         104.38,
@@ -592,11 +590,11 @@
         112.6,
         111.41,
         113.2,
-        112.82
+        111.06,
+        111.82,
+        111.78
       ],
       "sp": [
-        102.73,
-        104.78,
         106.33,
         105.31,
         104.38,
@@ -612,7 +610,9 @@
         112.6,
         111.41,
         113.2,
-        112.82
+        111.06,
+        111.82,
+        111.78
       ],
       "sd": [
         0,
@@ -651,13 +651,11 @@
       ]
     },
     "GOOGL": {
-      "price": 274.13,
-      "change": 5.28,
-      "changePercent": 1.96,
-      "chg": 1.96,
+      "price": 272.06,
+      "change": 3.21,
+      "changePercent": 1.19,
+      "chg": 1.19,
       "history": [
-        279.52,
-        279.02,
         282.64,
         277.01,
         275.0,
@@ -673,11 +671,11 @@
         267.57,
         268.13,
         268.78,
-        274.13
+        273.18,
+        272.06,
+        272.06
       ],
       "sp": [
-        279.52,
-        279.02,
         282.64,
         277.01,
         275.0,
@@ -693,7 +691,9 @@
         267.57,
         268.13,
         268.78,
-        274.13
+        273.18,
+        272.06,
+        272.06
       ],
       "sd": [
         0,
@@ -724,21 +724,19 @@
           "snippet": "Google DeepMind's new AI, AlphaFold Kinome, predicts how the tiny switches inside our cells turn on and off, and the data is free for anyone to use. Host Ejaaz Ahamadeen breaks down how it works, why it could speed up cancer research and how Google, Anthropic and OpenAI are each racing to solve biology with AI."
         },
         {
-          "title": "Google\u2019s $199.99 Plan Buys About $10,400 of Gemini a Month in Antigravity, per SemiAnalysis. Alphabet Is Paying to Win Coding",
+          "title": "Anthropic Rises 5% as Banks Initiate With Buys: Citi Calls It \u201cThe Most Attractive Investment\u201d",
           "source": "TIKR",
           "date": "Dec 14, 2026",
-          "snippet": "Key TakeawaysSemiAnalysis found that Google\u2019s $199. 99 AI Ultra plan buys about $10,400 of Gemini a month inside Antigravity, Google\u2019s own coding agent."
+          "snippet": "Key TakeawaysAnthropic jumped 5% as the banks that ran its IPO initiated coverage with Buy ratings, led by Citi\u2019s $185 target. Index funds should buy about $12."
         }
       ]
     },
     "CCL": {
-      "price": 29.27,
-      "change": -0.19,
-      "changePercent": -0.64,
-      "chg": -0.64,
+      "price": 29.0,
+      "change": -0.46,
+      "changePercent": -1.56,
+      "chg": -1.56,
       "history": [
-        29.14,
-        29.39,
         29.81,
         29.24,
         29.35,
@@ -754,11 +752,11 @@
         29.82,
         29.64,
         29.47,
-        29.27
+        28.91,
+        29.0,
+        29.0
       ],
       "sp": [
-        29.14,
-        29.39,
         29.81,
         29.24,
         29.35,
@@ -774,7 +772,9 @@
         29.82,
         29.64,
         29.47,
-        29.27
+        28.91,
+        29.0,
+        29.0
       ],
       "sd": [
         0,
@@ -813,12 +813,11 @@
       ]
     },
     "SCLX": {
-      "price": 1.35,
-      "change": -0.1,
-      "changePercent": -6.9,
-      "chg": -6.9,
+      "price": 1.3,
+      "change": -0.15,
+      "changePercent": -10.34,
+      "chg": -10.34,
       "history": [
-        1.25,
         1.27,
         1.25,
         1.27,
@@ -835,10 +834,10 @@
         1.62,
         1.49,
         1.46,
-        1.35
+        1.28,
+        1.3
       ],
       "sp": [
-        1.25,
         1.27,
         1.25,
         1.27,
@@ -855,7 +854,8 @@
         1.62,
         1.49,
         1.46,
-        1.35
+        1.28,
+        1.3
       ],
       "sd": [
         0,
