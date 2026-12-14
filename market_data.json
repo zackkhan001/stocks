@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-14T21:08:44.086838+00:00",
-  "updated": "2026-12-14T21:08:44.086847+00:00",
+  "updatedAt": "2026-12-14T22:35:17.568623+00:00",
+  "updated": "2026-12-14T22:35:17.568632+00:00",
   "quotes": {
     "AAPL": {
       "price": 332.6,
@@ -151,24 +151,24 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "Stock Market Today: Dow Skids But Oracle Rallies; Chipotle Skids Amid This AI Move (Live Coverage)",
-          "source": "Investor's Business Daily",
-          "date": "Dec 14, 2026",
-          "snippet": "The Dow Jones index falls Monday but Oracle rises. Anthropic reverses higher on the stock market today. Chipotle stock fell amid an AI move."
-        },
-        {
           "title": "Cisco Systems Sees $100 Billion Refresh Opportunity as AI and Security Drive Network Upgrades",
           "source": "MarketBeat",
           "date": "Dec 14, 2026",
           "snippet": "Cisco Systems (NASDAQ:CSCO) sees a multiyear opportunity to modernize campus networks as aging equipment, artificial intelligence workloads and security concerns prompt customers to reconsider their infrastructure, an executive said during a company technology discussion. Michael Dickman, senior vi"
+        },
+        {
+          "title": "Ciena Dropped 5% in a Week on an Inventory Charge. Evercore Sees 46% Upside From Here",
+          "source": "TIKR",
+          "date": "Dec 14, 2026",
+          "snippet": "Key TakeawaysCiena stock fell 5% in a week after an inventory charge pushed adjusted EPS to $1. 89, below the $2."
         }
       ]
     },
     "COF": {
-      "price": 168.1,
-      "change": -1.57,
-      "changePercent": -0.93,
-      "chg": -0.93,
+      "price": 168.13,
+      "change": -1.54,
+      "changePercent": -0.91,
+      "chg": -0.91,
       "history": [
         170.15,
         169.82,
@@ -187,7 +187,7 @@
         168.7,
         168.65,
         169.01,
-        168.1
+        168.13
       ],
       "sp": [
         170.15,
@@ -207,7 +207,7 @@
         168.7,
         168.65,
         169.01,
-        168.1
+        168.13
       ],
       "sd": [
         0,
@@ -327,10 +327,10 @@
       ]
     },
     "KO": {
-      "price": 93.42,
-      "change": -0.76,
-      "changePercent": -0.81,
-      "chg": -0.81,
+      "price": 93.43,
+      "change": -0.75,
+      "changePercent": -0.8,
+      "chg": -0.8,
       "history": [
         94.36,
         94.89,
@@ -349,7 +349,7 @@
         93.4,
         93.44,
         93.36,
-        93.42
+        93.43
       ],
       "sp": [
         94.36,
@@ -369,7 +369,7 @@
         93.4,
         93.44,
         93.36,
-        93.42
+        93.43
       ],
       "sd": [
         0,
@@ -394,16 +394,16 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "Who really measures AI risk? Lessons and takeaways from a recent Amodei interview",
-          "source": "Yahoo Finance Video",
+          "title": "Coca-Cola\u2019s Sales Are Growing and Jim Cramer Has a Buy Level in Mind",
+          "source": "Insider Monkey",
           "date": "Dec 14, 2026",
-          "snippet": "The Market Hang host and \"The Buy Side\" Author, Turney Duff, and his panel of experts   take a closer look at Anthropic's (ANT) upcoming share lockup release and list their takeaways from the  \"60 Minutes\" interview with CEO Dario Amodei. \n\nToday's panel includes Yahoo Finance's Julie Hyman, Semafor Tech Reporter and Newsroom AI Lead J.D. Capelouto, Roundhill Investments ETF Strategist Thomas DiFazioand GammaRoad Capital Partners CIO Jordan Rizzuto."
+          "snippet": "We just published the list of Jim Cramer on 10 Stocks After the Sell-Off and the Dips He\u2019d Buy, and The Coca-Cola Company (NYSE:KO) ranked 7th on this list. Nearly 95% of the stocks in the S&P 500 fell on Thursday, December 10, after a fresh inflation report and renewed concerns about financing for AI [\u2026]"
         },
         {
-          "title": "2 Consumer Staples Stocks Flash Overvaluation Signals After Powerful 2026 Rallies",
-          "source": "MarketBeat",
+          "title": "Procter & Gamble Is Up 20% in 2026: Is Its Dividend Still Worth Buying?",
+          "source": "TIKR",
           "date": "Dec 14, 2026",
-          "snippet": "Consumer staples stocks Coca-Cola and Est\u00e9e Lauder have rallied in 2026, but rising valuations, slowing growth forecasts, and weakening technical signals raise questions about further upside."
+          "snippet": "Key TakeawaysProcter & Gamble stock is up 20% in 2026. Nearly all of that came after its Oct."
         }
       ]
     },
@@ -556,16 +556,16 @@
       "anchorReturn": null,
       "headlines": [
         {
+          "title": "How China's DeepSeek is moving the AI goalposts",
+          "source": "Yahoo Finance Video",
+          "date": "Dec 14, 2026",
+          "snippet": "Yahoo Finance's Deirdre Bosa takes a closer look at the latest developments with China's open-source AI model DeepSeek."
+        },
+        {
           "title": "Stocks rebound ahead of busy week, Anthropic sees new wave of buy ratings, outages for META & MSFT",
           "source": "Yahoo Finance Video",
           "date": "Dec 14, 2026",
           "snippet": "The 8:30 hosts, Julie Hyman, Jake Conley, and Pras Subramanian, tackle the day's top stories, including a market breakdown as stock futures point higher, kicking off a busy week. Earnings from Oracle (ORCL) and Micron (MU) are on deck, as the G20 summit begins today in Miami. Plus, META (META) and Microsoft (MSFT) suffer new global outages.\n\nBraidwell Co-Founders Brian Kreiter and Alex Karna join the show to chat about biotech's outlook for 2027 and how AI is being used in biotech research and deal flow."
-        },
-        {
-          "title": "Stock market today: Dow, S&P 500, Nasdaq retreat as tech slides, with Oracle earnings in focus",
-          "source": "Yahoo Finance",
-          "date": "Dec 14, 2026",
-          "snippet": "Stocks enter the last full week of trading before the Christmas holiday season with the AI trade in focus."
         }
       ]
     },
@@ -724,10 +724,10 @@
           "snippet": "Google DeepMind's new AI, AlphaFold Kinome, predicts how the tiny switches inside our cells turn on and off, and the data is free for anyone to use. Host Ejaaz Ahamadeen breaks down how it works, why it could speed up cancer research and how Google, Anthropic and OpenAI are each racing to solve biology with AI."
         },
         {
-          "title": "Tesla Sets Up Supercharger Stations Exclusively For Robotaxi; Shares Jump",
-          "source": "Investor's Business Daily",
+          "title": "'Everything has a trade-off ': Quiet data centers may come at a cost to communities",
+          "source": "Yahoo Finance Video",
           "date": "Dec 14, 2026",
-          "snippet": "Tesla opened two new Supercharger stations in Austin, Texas reserved for robotaxis. The stock jumped about 4.5% on Monday, brushing off last weeks slump after calling off the SpaceX merger."
+          "snippet": "Karman Industries co-founder and CEO David Tearse joins Yahoo Finance's Deirdre Bosa to discuss the trade-offs of quieter data centers tied to on-site power generation and cooling choices. "
         }
       ]
     },
