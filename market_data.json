@@ -1,14 +1,13 @@
 {
-  "updatedAt": "2026-12-14T22:35:17.568623+00:00",
-  "updated": "2026-12-14T22:35:17.568632+00:00",
+  "updatedAt": "2026-12-15T14:45:57.591459+00:00",
+  "updated": "2026-12-15T14:45:57.591467+00:00",
   "quotes": {
     "AAPL": {
-      "price": 332.6,
-      "change": -6.05,
-      "changePercent": -1.79,
-      "chg": -1.79,
+      "price": 332.29,
+      "change": -0.38,
+      "changePercent": -0.11,
+      "chg": -0.11,
       "history": [
-        342.5,
         343.12,
         341.75,
         341.39,
@@ -25,10 +24,10 @@
         333.44,
         332.26,
         331.59,
-        332.6
+        332.6,
+        332.29
       ],
       "sp": [
-        342.5,
         343.12,
         341.75,
         341.39,
@@ -45,7 +44,8 @@
         333.44,
         332.26,
         331.59,
-        332.6
+        332.6,
+        332.29
       ],
       "sd": [
         0,
@@ -70,26 +70,25 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "Apple CEO John Ternus calls AI 'profoundly important,' but won't ship 'technology for technology's sake'",
-          "source": "Yahoo Finance",
-          "date": "Dec 14, 2026",
-          "snippet": "Apple CEO John Ternus says the company won't build technology for technology's sake."
+          "title": "Jim Cramer: Wall Street \u201cSimply Doesn\u2019t Trust Nvidia Anymore\u201d",
+          "source": "24/7 Wall St.",
+          "date": "Dec 15, 2026",
+          "snippet": "Revenue more than doubled, yet the stock trades like a business in decline. Cramer's fairy-tale theory of Goldilocks investors explains why Nvidia keeps landing in the wrong bowl, and what could win back the people who set prices."
         },
         {
-          "title": "Sector Update: Tech Stocks Fall Late Afternoon",
-          "source": "MT Newswires",
-          "date": "Dec 14, 2026",
-          "snippet": "Tech stocks were lower late Monday afternoon, with the State Street Technology Select Sector SPDR ET"
+          "title": "Today\u2019s 63-Year-Olds Hold More Stock Than Pre-Retirees Did Before the 2008 Crash",
+          "source": "24/7 Wall St.",
+          "date": "Dec 15, 2026",
+          "snippet": "Americans nearing retirement have quietly loaded up on stocks, and the market they own looks more top-heavy than ever. Run the numbers on a 2008-style crash, and you may find a gap worth tens of thousands of dollars."
         }
       ]
     },
     "CSCO": {
-      "price": 119.03,
-      "change": 1.45,
-      "changePercent": 1.23,
-      "chg": 1.23,
+      "price": 117.3,
+      "change": -1.71,
+      "changePercent": -1.44,
+      "chg": -1.44,
       "history": [
-        117.37,
         116.53,
         116.48,
         116.08,
@@ -106,10 +105,10 @@
         120.67,
         120.0,
         119.71,
-        119.03
+        119.03,
+        117.3
       ],
       "sp": [
-        117.37,
         116.53,
         116.48,
         116.08,
@@ -126,7 +125,8 @@
         120.67,
         120.0,
         119.71,
-        119.03
+        119.03,
+        117.3
       ],
       "sd": [
         0,
@@ -151,26 +151,25 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "Cisco Systems Sees $100 Billion Refresh Opportunity as AI and Security Drive Network Upgrades",
-          "source": "MarketBeat",
-          "date": "Dec 14, 2026",
-          "snippet": "Cisco Systems (NASDAQ:CSCO) sees a multiyear opportunity to modernize campus networks as aging equipment, artificial intelligence workloads and security concerns prompt customers to reconsider their infrastructure, an executive said during a company technology discussion. Michael Dickman, senior vi"
+          "title": "Stock Market Today: Dow Rises After Surprise Inflation Report; Oracle Jumps On Earnings News (Live Coverage)",
+          "source": "Investor's Business Daily",
+          "date": "Dec 15, 2026",
+          "snippet": "The Dow Jones index rises Tuesday after a surprise PPI inflation report. Oracle stock jumps on earnings."
         },
         {
-          "title": "Ciena Dropped 5% in a Week on an Inventory Charge. Evercore Sees 46% Upside From Here",
-          "source": "TIKR",
-          "date": "Dec 14, 2026",
-          "snippet": "Key TakeawaysCiena stock fell 5% in a week after an inventory charge pushed adjusted EPS to $1. 89, below the $2."
+          "title": "Wall Street Bulls Look Optimistic About Cisco (CSCO): Should You Buy?",
+          "source": "Zacks",
+          "date": "Dec 15, 2026",
+          "snippet": "According to the average brokerage recommendation (ABR), one should invest in Cisco (CSCO). It is debatable whether this highly sought-after metric is effective because Wall Street analysts' recommendations tend to be overly optimistic. Would it be worth investing in the stock?"
         }
       ]
     },
     "COF": {
-      "price": 168.13,
-      "change": -1.54,
-      "changePercent": -0.91,
-      "chg": -0.91,
+      "price": 167.09,
+      "change": -1.05,
+      "changePercent": -0.62,
+      "chg": -0.62,
       "history": [
-        170.15,
         169.82,
         168.85,
         169.93,
@@ -187,10 +186,10 @@
         168.7,
         168.65,
         169.01,
-        168.13
+        168.13,
+        167.09
       ],
       "sp": [
-        170.15,
         169.82,
         168.85,
         169.93,
@@ -207,7 +206,8 @@
         168.7,
         168.65,
         169.01,
-        168.13
+        168.13,
+        167.09
       ],
       "sd": [
         0,
@@ -232,26 +232,25 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "Trump and Sanders Agree on a 10% Card Rate Cap. It\u2019s \u201cNot Something That We Would Support,\u201d Says Citi\u2019s CFO",
-          "source": "TIKR",
-          "date": "Dec 14, 2026",
-          "snippet": "Key TakeawaysPresident Donald Trump and Sen. Bernie Sanders both want credit card interest rates capped at 10%."
+          "title": "Cyber Concerns Magnify Huntington Bank\u2019s Worst Year Since 2009",
+          "source": "Barrons.com",
+          "date": "Dec 15, 2026",
+          "snippet": "This year the stock has fallen 25%, placing it on track for its largest annual decline since 2009 and one of its worst years as a public company, according to FactSet."
         },
         {
-          "title": "Jim Cramer Is Getting Out of Wells Fargo Stock",
-          "source": "24/7 Wall St.",
-          "date": "Dec 14, 2026",
-          "snippet": "Wells Fargo is growing profits at a double-digit clip and trades at a bargain multiple, yet Cramer wants out before buying anything else. What does he see in the Fed's new stance that makes a cheap bank the first to go?"
+          "title": "Trump and Sanders Agree on a 10% Card Rate Cap. It\u2019s \u201cNot Something That We Would Support,\u201d Says Citi\u2019s CFO",
+          "source": "TIKR",
+          "date": "Dec 15, 2026",
+          "snippet": "Key TakeawaysPresident Donald Trump and Sen. Bernie Sanders both want credit card interest rates capped at 10%."
         }
       ]
     },
     "SCHD": {
-      "price": 33.62,
-      "change": -0.4,
-      "changePercent": -1.18,
-      "chg": -1.18,
+      "price": 33.54,
+      "change": -0.09,
+      "changePercent": -0.27,
+      "chg": -0.27,
       "history": [
-        34.42,
         34.44,
         34.39,
         34.36,
@@ -268,10 +267,10 @@
         33.74,
         33.69,
         33.67,
-        33.62
+        33.62,
+        33.54
       ],
       "sp": [
-        34.42,
         34.44,
         34.39,
         34.36,
@@ -288,7 +287,8 @@
         33.74,
         33.69,
         33.67,
-        33.62
+        33.62,
+        33.54
       ],
       "sd": [
         0,
@@ -313,26 +313,25 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "What Retirees Give Up When They Trade Dividend Growth for Higher Bond Yields",
-          "source": "24/7 Wall St.",
-          "date": "Dec 14, 2026",
-          "snippet": "A bond fund yielding nearly double a dividend ETF looks like an easy win for retirees. But coupons, tax brackets, and a fund that never matures can quietly change which paycheck actually keeps more of your money."
+          "title": "SCHD Just Did This for the 15th Straight Year. It Affects How You Should Approach Dividend Investing in 2027.",
+          "source": "Motley Fool",
+          "date": "Dec 15, 2026",
+          "snippet": "The Federal Reserve hiked rates again on Dec. 9 and signaled two more increases next year. That makes what a dividend fund owns matter more than what it yields."
         },
         {
-          "title": "Why Selling SCHD Before Year-End Gets Expensive",
-          "source": "Trefis",
-          "date": "Dec 14, 2026",
-          "snippet": "If you own the Schwab US Dividend Equity ETF (SCHD) and are wondering whether to sell before the year ends, you can take the December dividend off the list. The fund went ex-dividend on Wednesday, Dec 9, so if you owned shares before then, that payment is already yours. What selling costs now is the tax on a big gain and the income you would stop collecting, and SCHD's own record doesn't say a strong year is a reason to pay that price."
+          "title": "What Retirees Give Up When They Trade Dividend Growth for Higher Bond Yields",
+          "source": "24/7 Wall St.",
+          "date": "Dec 15, 2026",
+          "snippet": "A bond fund yielding nearly double a dividend ETF looks like an easy win for retirees. But coupons, tax brackets, and a fund that never matures can quietly change which paycheck actually keeps more of your money."
         }
       ]
     },
     "KO": {
-      "price": 93.43,
-      "change": -0.75,
-      "changePercent": -0.8,
-      "chg": -0.8,
+      "price": 93.51,
+      "change": 0.08,
+      "changePercent": 0.09,
+      "chg": 0.09,
       "history": [
-        94.36,
         94.89,
         94.75,
         95.17,
@@ -349,10 +348,10 @@
         93.4,
         93.44,
         93.36,
-        93.43
+        93.43,
+        93.51
       ],
       "sp": [
-        94.36,
         94.89,
         94.75,
         95.17,
@@ -369,7 +368,8 @@
         93.4,
         93.44,
         93.36,
-        93.43
+        93.43,
+        93.51
       ],
       "sd": [
         0,
@@ -394,26 +394,25 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "Coca-Cola\u2019s Sales Are Growing and Jim Cramer Has a Buy Level in Mind",
+          "title": "What Morgan Stanley Sees in Coca-Cola (KO) for 2027",
           "source": "Insider Monkey",
-          "date": "Dec 14, 2026",
-          "snippet": "We just published the list of Jim Cramer on 10 Stocks After the Sell-Off and the Dips He\u2019d Buy, and The Coca-Cola Company (NYSE:KO) ranked 7th on this list. Nearly 95% of the stocks in the S&P 500 fell on Thursday, December 10, after a fresh inflation report and renewed concerns about financing for AI [\u2026]"
+          "date": "Dec 15, 2026",
+          "snippet": "We just published a list of the 10 Boring Stocks to Buy for a Steady Income and Coca-Cola (NYSE:KO) ranked 7th on this list. The Dow Jones Industrial Average dropped by more than 1,500 points, or about 3.1%, on December 10, as sticky inflation, a hawkish Federal Reserve outlook and renewed worries about the artificial [\u2026]"
         },
         {
-          "title": "Procter & Gamble Is Up 20% in 2026: Is Its Dividend Still Worth Buying?",
-          "source": "TIKR",
-          "date": "Dec 14, 2026",
-          "snippet": "Key TakeawaysProcter & Gamble stock is up 20% in 2026. Nearly all of that came after its Oct."
+          "title": "Coca-Cola, condom brand Manforce launch \u201cmen\u2019s wellbeing\u201d drink",
+          "source": "Just Drinks",
+          "date": "Dec 15, 2026",
+          "snippet": "The brand will be launched in phases in the country, starting with Uttar Pradesh, Bihar, Uttrakhand and Delhi-NCR."
         }
       ]
     },
     "MSFT": {
-      "price": 428.23,
-      "change": -11.68,
-      "changePercent": -2.66,
-      "chg": -2.66,
+      "price": 434.09,
+      "change": 5.9,
+      "changePercent": 1.38,
+      "chg": 1.38,
       "history": [
-        444.96,
         443.86,
         441.98,
         441.28,
@@ -423,17 +422,17 @@
         441.68,
         440.86,
         440.52,
-        439.75,
+        439.78,
         437.97,
         436.46,
         432.04,
         431.23,
         431.85,
         429.22,
-        428.23
+        428.23,
+        434.09
       ],
       "sp": [
-        444.96,
         443.86,
         441.98,
         441.28,
@@ -443,14 +442,15 @@
         441.68,
         440.86,
         440.52,
-        439.75,
+        439.78,
         437.97,
         436.46,
         432.04,
         431.23,
         431.85,
         429.22,
-        428.23
+        428.23,
+        434.09
       ],
       "sd": [
         0,
@@ -477,61 +477,61 @@
         {
           "title": "December outages: From Principal Financial to Meta, a running list as AI hacking fears grow",
           "source": "Yahoo Finance",
-          "date": "Dec 14, 2026",
+          "date": "Dec 15, 2026",
           "snippet": "There have been a handful of high-profile outages and cybersecurity incidents in the first half of December."
         },
         {
-          "title": "Stocks rebound ahead of busy week, Anthropic sees new wave of buy ratings, outages for META & MSFT",
-          "source": "Yahoo Finance Video",
-          "date": "Dec 14, 2026",
-          "snippet": "The 8:30 hosts, Julie Hyman, Jake Conley, and Pras Subramanian, tackle the day's top stories, including a market breakdown as stock futures point higher, kicking off a busy week. Earnings from Oracle (ORCL) and Micron (MU) are on deck, as the G20 summit begins today in Miami. Plus, META (META) and Microsoft (MSFT) suffer new global outages.\n\nBraidwell Co-Founders Brian Kreiter and Alex Karna join the show to chat about biotech's outlook for 2027 and how AI is being used in biotech research and deal flow."
+          "title": "Today\u2019s 63-Year-Olds Hold More Stock Than Pre-Retirees Did Before the 2008 Crash",
+          "source": "24/7 Wall St.",
+          "date": "Dec 15, 2026",
+          "snippet": "Americans nearing retirement have quietly loaded up on stocks, and the market they own looks more top-heavy than ever. Run the numbers on a 2008-style crash, and you may find a gap worth tens of thousands of dollars."
         }
       ]
     },
     "NVDA": {
-      "price": 123.55,
-      "change": -3.98,
-      "changePercent": -3.12,
-      "chg": -3.12,
+      "price": 123.06,
+      "change": -0.56,
+      "changePercent": -0.45,
+      "chg": -0.45,
       "history": [
-        125.71,
         126.53,
         126.49,
-        125.51,
+        125.43,
         125.04,
         127.02,
         126.42,
         128.13,
         128.52,
         127.69,
-        127.42,
+        127.44,
         128.48,
         127.86,
         125.01,
         125.21,
         126.14,
         125.48,
-        123.55
+        123.55,
+        123.06
       ],
       "sp": [
-        125.71,
         126.53,
         126.49,
-        125.51,
+        125.43,
         125.04,
         127.02,
         126.42,
         128.13,
         128.52,
         127.69,
-        127.42,
+        127.44,
         128.48,
         127.86,
         125.01,
         125.21,
         126.14,
         125.48,
-        123.55
+        123.55,
+        123.06
       ],
       "sd": [
         0,
@@ -556,26 +556,25 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "How China's DeepSeek is moving the AI goalposts",
-          "source": "Yahoo Finance Video",
-          "date": "Dec 14, 2026",
-          "snippet": "Yahoo Finance's Deirdre Bosa takes a closer look at the latest developments with China's open-source AI model DeepSeek."
+          "title": "Chip stocks attempt comeback as Oracle earnings beat lifts AI trade",
+          "source": "Yahoo Finance",
+          "date": "Dec 15, 2026",
+          "snippet": "Chip stocks attempted to rebound on Tuesday as Oracle's strong quarterly results provided a jolt of optimism to the battered AI trade."
         },
         {
-          "title": "Stocks rebound ahead of busy week, Anthropic sees new wave of buy ratings, outages for META & MSFT",
-          "source": "Yahoo Finance Video",
-          "date": "Dec 14, 2026",
-          "snippet": "The 8:30 hosts, Julie Hyman, Jake Conley, and Pras Subramanian, tackle the day's top stories, including a market breakdown as stock futures point higher, kicking off a busy week. Earnings from Oracle (ORCL) and Micron (MU) are on deck, as the G20 summit begins today in Miami. Plus, META (META) and Microsoft (MSFT) suffer new global outages.\n\nBraidwell Co-Founders Brian Kreiter and Alex Karna join the show to chat about biotech's outlook for 2027 and how AI is being used in biotech research and deal flow."
+          "title": "Nvidia's valuation has collapsed, and this chart reveals just how brutal it has gotten",
+          "source": "Yahoo Finance",
+          "date": "Dec 15, 2026",
+          "snippet": "Nvidia's downfall, in one fascinating chart."
         }
       ]
     },
     "UAL": {
-      "price": 108.82,
-      "change": -4.37,
-      "changePercent": -3.86,
-      "chg": -3.86,
+      "price": 111.06,
+      "change": 2.22,
+      "changePercent": 2.04,
+      "chg": 2.04,
       "history": [
-        103.65,
         103.11,
         102.32,
         102.16,
@@ -592,10 +591,10 @@
         109.74,
         109.37,
         109.06,
-        108.82
+        108.82,
+        111.06
       ],
       "sp": [
-        103.65,
         103.11,
         102.32,
         102.16,
@@ -612,7 +611,8 @@
         109.74,
         109.37,
         109.06,
-        108.82
+        108.82,
+        111.06
       ],
       "sd": [
         0,
@@ -639,24 +639,23 @@
         {
           "title": "What\u2019s Moving Markets Today?",
           "source": "The Wall Street Journal",
-          "date": "Dec 14, 2026",
+          "date": "Dec 15, 2026",
           "snippet": "Major U.S. indexes gave up early gains and are now lower as investors look ahead to key artificial-intelligence catalysts."
         },
         {
           "title": "UAL Offers Exclusive Sapporo Trip With Phil Rosenthal Experience",
           "source": "Zacks",
-          "date": "Dec 14, 2026",
+          "date": "Dec 15, 2026",
           "snippet": "United Airlines enhances its MileagePlus loyalty program with an exclusive Sapporo travel experience, combining premium travel, culinary exploration and entertainment."
         }
       ]
     },
     "GOOGL": {
-      "price": 266.6,
-      "change": -2.25,
-      "changePercent": -0.84,
-      "chg": -0.84,
+      "price": 268.62,
+      "change": 2.03,
+      "changePercent": 0.76,
+      "chg": 0.76,
       "history": [
-        272.2,
         272.4,
         270.73,
         271.81,
@@ -673,10 +672,10 @@
         269.32,
         268.07,
         268.09,
-        266.6
+        266.6,
+        268.62
       ],
       "sp": [
-        272.2,
         272.4,
         270.73,
         271.81,
@@ -693,7 +692,8 @@
         269.32,
         268.07,
         268.09,
-        266.6
+        266.6,
+        268.62
       ],
       "sd": [
         0,
@@ -718,26 +718,25 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "Google's new AI predicts how our cells talk to each other",
-          "source": "Yahoo Finance Video",
-          "date": "Dec 14, 2026",
-          "snippet": "Google DeepMind's new AI, AlphaFold Kinome, predicts how the tiny switches inside our cells turn on and off, and the data is free for anyone to use. Host Ejaaz Ahamadeen breaks down how it works, why it could speed up cancer research and how Google, Anthropic and OpenAI are each racing to solve biology with AI."
+          "title": "Wall St set for higher open after Oracle results revive AI trade",
+          "source": "Reuters",
+          "date": "Dec 15, 2026",
+          "snippet": "By Purvi Agarwal and Anjana Jayakrishnan Nair Dec 15 (Reuters) - The main US stock indexes were on course to open higher on Tuesday after Oracle's upbeat revenue forecast allayed concerns over AI"
         },
         {
-          "title": "'Everything has a trade-off ': Quiet data centers may come at a cost to communities",
-          "source": "Yahoo Finance Video",
-          "date": "Dec 14, 2026",
-          "snippet": "Karman Industries co-founder and CEO David Tearse joins Yahoo Finance's Deirdre Bosa to discuss the trade-offs of quieter data centers tied to on-site power generation and cooling choices. "
+          "title": "5 Major Stocks to Buy According to Hedge Funds",
+          "source": "Insider Monkey",
+          "date": "Dec 15, 2026",
+          "snippet": "AI-linked stocks were swinging between gains and losses ahead of the opening bell on December 14 after a selloff driven by worries about how the technology will be financed. On December 11, a dip in oil prices had helped the S&P 500 and the Nasdaq close higher, pausing the decline. The S&P 500 gained 0.3% [\u2026]"
         }
       ]
     },
     "CCL": {
-      "price": 28.42,
-      "change": -1.04,
-      "changePercent": -3.53,
-      "chg": -3.53,
+      "price": 28.55,
+      "change": 0.13,
+      "changePercent": 0.46,
+      "chg": 0.46,
       "history": [
-        29.08,
         29.26,
         29.17,
         29.1,
@@ -754,10 +753,10 @@
         28.59,
         28.66,
         28.67,
-        28.42
+        28.42,
+        28.55
       ],
       "sp": [
-        29.08,
         29.26,
         29.17,
         29.1,
@@ -774,7 +773,8 @@
         28.59,
         28.66,
         28.67,
-        28.42
+        28.42,
+        28.55
       ],
       "sd": [
         0,
@@ -799,26 +799,25 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "Bank of America Makes Bold Call on Carnival Stock for 2027",
-          "source": "GuruFocus.com",
-          "date": "Dec 14, 2026",
-          "snippet": "Wall Street is looking beyond an impending earnings slump."
+          "title": "Is It Worth Investing in Carnival (CCL) Based on Wall Street's Bullish Views?",
+          "source": "Zacks",
+          "date": "Dec 15, 2026",
+          "snippet": "The average brokerage recommendation (ABR) for Carnival (CCL) is equivalent to a Buy. The overly optimistic recommendations of Wall Street analysts make the effectiveness of this highly sought-after metric questionable. So, is it worth buying the stock?"
         },
         {
-          "title": "Carnival Q4 Earnings Preview: What To Expect From Upcoming Report",
-          "source": "GuruFocus.com",
-          "date": "Dec 14, 2026",
-          "snippet": "Carnival stock heads into earnings with a record deposit base"
+          "title": "Is Carnival Stock Cheap For A Reason?",
+          "source": "Trefis",
+          "date": "Dec 15, 2026",
+          "snippet": "Carnival Corporation (CCL) stock trades at about 12 times earnings, while the middle company in the S&P 500 trades near 21. The shares have returned about 4% since December 11, 2025, against about 2% for the index. That could be a good business on sale for your portfolio. But Carnival is barely adding to its fleet, so the low price is only a bargain if it can keep raising what guests pay faster than its costs go up. Is it managing that."
         }
       ]
     },
     "SCLX": {
-      "price": 1.05,
-      "change": -0.4,
-      "changePercent": -27.59,
-      "chg": -27.59,
+      "price": 1.01,
+      "change": -0.03,
+      "changePercent": -2.88,
+      "chg": -2.88,
       "history": [
-        1.29,
         1.32,
         1.21,
         1.23,
@@ -835,10 +834,10 @@
         1.04,
         1.07,
         1.06,
-        1.05
+        1.05,
+        1.01
       ],
       "sp": [
-        1.29,
         1.32,
         1.21,
         1.23,
@@ -855,7 +854,8 @@
         1.04,
         1.07,
         1.06,
-        1.05
+        1.05,
+        1.01
       ],
       "sd": [
         0,
@@ -882,13 +882,13 @@
         {
           "title": "Datavault AI Stock Jumps 31% Even as Its Bitcoin Sits Stuck at Biconomy",
           "source": "Unchained",
-          "date": "Dec 14, 2026",
+          "date": "Dec 15, 2026",
           "snippet": "Its restatement takes every reported bitcoin off the books, including 837 BTC Scilex agreed to buy in June. No definitive deal has been disclosed."
         },
         {
           "title": "Bitcoin Treasury Datavault AI Says It Can\u2019t Access Its BTC, Stock Tanks",
           "source": "decrypt",
-          "date": "Dec 14, 2026",
+          "date": "Dec 15, 2026",
           "snippet": "Datavault AI says it has been unable to withdraw its Bitcoin from Biconomy since June and will restate four financial reports tied to a $150 million Scilex deal."
         }
       ]
