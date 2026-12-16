@@ -1,20 +1,13 @@
 {
-  "updatedAt": "2026-12-16T07:17:50.253143+00:00",
-  "updated": "2026-12-16T07:17:50.253151+00:00",
+  "updatedAt": "2026-12-16T21:31:26.832507+00:00",
+  "updated": "2026-12-16T21:31:26.832514+00:00",
   "quotes": {
     "AAPL": {
-      "price": 327.63,
-      "change": -11.02,
-      "changePercent": -3.25,
-      "chg": -3.25,
+      "price": 326.49,
+      "change": -1.19,
+      "changePercent": -0.36,
+      "chg": -0.36,
       "history": [
-        340.93,
-        340.98,
-        339.49,
-        338.45,
-        338.33,
-        335.73,
-        333.04,
         333.44,
         332.26,
         331.59,
@@ -25,16 +18,16 @@
         329.05,
         330.02,
         329.7,
-        327.63
+        327.63,
+        325.89,
+        324.31,
+        324.61,
+        326.62,
+        326.94,
+        326.58,
+        326.49
       ],
       "sp": [
-        340.93,
-        340.98,
-        339.49,
-        338.45,
-        338.33,
-        335.73,
-        333.04,
         333.44,
         332.26,
         331.59,
@@ -45,7 +38,14 @@
         329.05,
         330.02,
         329.7,
-        327.63
+        327.63,
+        325.89,
+        324.31,
+        324.61,
+        326.62,
+        326.94,
+        326.58,
+        326.49
       ],
       "sd": [
         0,
@@ -70,32 +70,25 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "OpenAI impresses with release of \"SkyDive\", AI build-out spending not over for Oracle",
-          "source": "Yahoo Finance Video",
+          "title": "This might be your last chance to buy a Vision Pro \u2014 one of Apple's biggest flops",
+          "source": "Yahoo Finance",
           "date": "Dec 16, 2026",
-          "snippet": "Yahoo Finance's Deirdre Bosa discusses the latest developments in AI and technology, including OpenAI's (OPAI.PVT) release of \"SkyDive\", which watches your Mac screen live and clicks, types, and navigates apps as you use the program. Bosa runs through a demo, showing off all the new bells and whistles. Plus, Oracle (ORCL) stock climbed higher in Tuesday's regular trading hours after topping fiscal second quarter revenue estimates, driven by cloud computing demand.\n\nFactory co-founder and CEO Matan Grinberg sits down for a 1-on-1 with Deirdre Bosa about the company's launch of \"Workstreams\", a goal-based orchestrator for fleets of AI coding agents."
+          "snippet": "Now, just a year after its release, it looks like Apple's M5 Vision Pro on the way out, too.  Bloomberg found that only three of Apple's 269 US stores offered the M5 headset for online order and pickup, and even those listed February pickup dates. Employees told Bloomberg they expect Apple to sell through its stock. Apple hasn't announced a discontinuation."
         },
         {
-          "title": "Why the creators of Apple iOS Shortcuts left to create OpenAI's Skydive",
-          "source": "Yahoo Finance Video",
+          "title": "Micron stock surges on expanded deal with Apple ahead of highly anticipated earnings",
+          "source": "Yahoo Finance",
           "date": "Dec 16, 2026",
-          "snippet": "\"In The Loop\" host Ejaaz Ahamadeen sits down with Deirdre Bosa to take a closer look at  OpenAI's (OPAI.PVT) Skydive \u2014 in particular, its connection to Apple (AAPL). "
+          "snippet": "Micron shares jumped ahead of tomorrow's earnings report as the memory chipmaker also announced a new deal with Apple."
         }
       ]
     },
     "CSCO": {
-      "price": 118.43,
-      "change": 0.85,
-      "changePercent": 0.72,
-      "chg": 0.72,
+      "price": 120.11,
+      "change": 1.67,
+      "changePercent": 1.41,
+      "chg": 1.41,
       "history": [
-        118.57,
-        118.49,
-        117.85,
-        117.54,
-        123.8,
-        122.98,
-        120.69,
         120.67,
         120.0,
         119.71,
@@ -106,16 +99,16 @@
         119.75,
         119.78,
         119.57,
-        118.43
+        118.43,
+        118.69,
+        118.62,
+        118.93,
+        118.88,
+        120.99,
+        120.85,
+        120.11
       ],
       "sp": [
-        118.57,
-        118.49,
-        117.85,
-        117.54,
-        123.8,
-        122.98,
-        120.69,
         120.67,
         120.0,
         119.71,
@@ -126,7 +119,14 @@
         119.75,
         119.78,
         119.57,
-        118.43
+        118.43,
+        118.69,
+        118.62,
+        118.93,
+        118.88,
+        120.99,
+        120.85,
+        120.11
       ],
       "sd": [
         0,
@@ -151,32 +151,25 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "What Is Cisco Systems (CSCO) Signaling With Its $9 Million Agentic AI Push?",
-          "source": "Simply Wall St.",
+          "title": "Half of all AI companies could fail in the next 5 years, former Cisco CEO warns",
+          "source": "Yahoo Finance",
           "date": "Dec 16, 2026",
-          "snippet": "Cisco Systems (NasdaqGS:CSCO) launched a US$9m Agentic AI research consortium led by Turing Award winner Dr. Richard Sutton. Dr. Sutton has been appointed Cisco's Chief AI Advisor, formalising his role in guiding the group's long term AI research agenda. Cisco highlighted an expanded role in the Open Secure AI Alliance, working on cross industry standards for secure AI development. The Agentic AI consortium and Cisco's role in the Open Secure AI Alliance sit alongside other long running..."
+          "snippet": "Embattled Nvidia isn't the tech company former Cisco CEO John Chambers is worried about."
         },
         {
-          "title": "Morgan Stanley Spots Major Growth Opportunity Beyond AI",
-          "source": "GuruFocus.com",
+          "title": "AI's next gold rush could be in cybersecurity",
+          "source": "Yahoo Finance Video",
           "date": "Dec 16, 2026",
-          "snippet": "Cisco's growth story extends well beyond the data center."
+          "snippet": "Deirdre Bosa kicks off her show by tackling a question top of mind for Wall Street: Who will drive the next wave of AI spending?\n\nBosa makes the case that the answer is hiding in plain sight \u2014 cybersecurity \u2014 as companies race to \"patch and protect\" their systems against increasingly sophisticated AI-powered cyberattacks."
         }
       ]
     },
     "COF": {
-      "price": 163.96,
-      "change": -5.71,
-      "changePercent": -3.37,
-      "chg": -3.37,
+      "price": 163.51,
+      "change": -0.45,
+      "changePercent": -0.27,
+      "chg": -0.27,
       "history": [
-        170.26,
-        169.86,
-        169.47,
-        169.67,
-        170.77,
-        170.06,
-        169.0,
         168.7,
         168.65,
         169.01,
@@ -187,16 +180,16 @@
         165.29,
         165.1,
         164.82,
-        163.96
+        163.96,
+        163.13,
+        163.17,
+        163.36,
+        162.86,
+        163.89,
+        163.34,
+        163.51
       ],
       "sp": [
-        170.26,
-        169.86,
-        169.47,
-        169.67,
-        170.77,
-        170.06,
-        169.0,
         168.7,
         168.65,
         169.01,
@@ -207,7 +200,14 @@
         165.29,
         165.1,
         164.82,
-        163.96
+        163.96,
+        163.13,
+        163.17,
+        163.36,
+        162.86,
+        163.89,
+        163.34,
+        163.51
       ],
       "sd": [
         0,
@@ -232,32 +232,25 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "Capital One (COF) Hit a One-Year Low. Is the Market Overlooking the Discover Deal?",
-          "source": "Insider Monkey",
+          "title": "SoFi Stock Is Down 63% From Its Record. Time to Buy?",
+          "source": "24/7 Wall St.",
           "date": "Dec 16, 2026",
-          "snippet": "Capital One Financial Corporation (NYSE:COF) comes in ninth on our list of the 10 Best Large Cap Undervalued Stocks to Buy Now. The cheap-money hopes of early 2026 are gone. On December 9, the Federal Reserve raised its benchmark rate by a quarter point to a range of 4.00% to 4.25% and signaled that more [\u2026]"
+          "snippet": "SoFi just raised its guidance and unveiled a bold 2027 outlook, yet the stock keeps sinking while Wall Street sees a huge upside. One hidden accounting quirk in its loan book may explain why investors refuse to believe the gap."
         },
         {
-          "title": "Zacks Industry Outlook Highlights Capital One Financial, Enova International and Encore Capital",
-          "source": "Zacks",
+          "title": "Jefferies\u2019 Top Consumer Finance Stocks For 2027",
+          "source": "Investing.com",
           "date": "Dec 16, 2026",
-          "snippet": "COF, ENVA and ECPG stand out amid consumer lending headwinds, supported by business expansion, digital innovation and strong earnings growth prospects."
+          "snippet": "Investing.com -- Jefferies has named its top picks in the U.S. consumer finance sector heading into 2027, citing stable credit fundamentals and loan growth as a backdrop while flagging regulatory uncertainty, interest rate pressures and rising competition as key themes to watch. The firm rates all four stocks as Buy."
         }
       ]
     },
     "SCHD": {
-      "price": 33.04,
-      "change": -0.98,
-      "changePercent": -2.88,
-      "chg": -2.88,
+      "price": 33.18,
+      "change": 0.14,
+      "changePercent": 0.42,
+      "chg": 0.42,
       "history": [
-        34.29,
-        34.21,
-        34.08,
-        34.01,
-        33.92,
-        33.85,
-        33.65,
         33.74,
         33.69,
         33.67,
@@ -268,16 +261,16 @@
         33.17,
         33.2,
         33.17,
-        33.04
+        33.04,
+        32.92,
+        32.97,
+        33.13,
+        33.12,
+        33.2,
+        33.21,
+        33.18
       ],
       "sp": [
-        34.29,
-        34.21,
-        34.08,
-        34.01,
-        33.92,
-        33.85,
-        33.65,
         33.74,
         33.69,
         33.67,
@@ -288,7 +281,14 @@
         33.17,
         33.2,
         33.17,
-        33.04
+        33.04,
+        32.92,
+        32.97,
+        33.13,
+        33.12,
+        33.2,
+        33.21,
+        33.18
       ],
       "sd": [
         0,
@@ -313,32 +313,25 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "This ETF Is Crushing the S&P 500 by Nearly 5X in 2026. Dividend Investors Have Wall Street\u2019s AI Obsession to Thank.",
+          "title": "A Couple With $1 Million Can Live Off Dividends or Sell a Little Each Year. Here\u2019s What Each Approach Pays a Month, and Which One Lasts",
           "source": "24/7 Wall St.",
           "date": "Dec 16, 2026",
-          "snippet": "A dividend fund with no growth stocks just embarrassed the market while Wall Street chased AI. Before you pile in, check what the payout, the decade-long record, and a quiet yearly shake-up say about how long this run can last."
+          "snippet": "One spouse refuses to sell a single share, while the other says that rule wastes money. With retirement close and $1 million at stake, the monthly gap between their plans is real, but so is a 2022-style market drop that tests both."
         },
         {
-          "title": "This Mortgage Bond ETF Yields Over 4% and Pays Monthly but Income Isn\u2019t the Whole Story",
-          "source": "24/7 Wall St.",
+          "title": "SCHD's Top Consumer Holdings Look Like Buys for 2027",
+          "source": "Motley Fool",
           "date": "Dec 16, 2026",
-          "snippet": "A monthly check from government-backed mortgages sounds safe, yet the payout swings, the share price slides when rates climb, and the IRS may tax it harder than stock dividends. Before you chase the yield, check where you plan to hold it."
+          "snippet": "P&G, Coca-Cola, and Target will hold up well even if the rest of the market crumbles."
         }
       ]
     },
     "KO": {
-      "price": 93.37,
-      "change": -0.81,
-      "changePercent": -0.86,
-      "chg": -0.86,
+      "price": 93.11,
+      "change": -0.22,
+      "changePercent": -0.24,
+      "chg": -0.24,
       "history": [
-        94.58,
-        94.57,
-        94.62,
-        94.18,
-        93.77,
-        93.33,
-        93.04,
         93.4,
         93.44,
         93.36,
@@ -349,16 +342,16 @@
         92.96,
         93.62,
         93.57,
-        93.37
+        93.37,
+        92.3,
+        93.12,
+        93.4,
+        93.02,
+        93.04,
+        93.21,
+        93.11
       ],
       "sp": [
-        94.58,
-        94.57,
-        94.62,
-        94.18,
-        93.77,
-        93.33,
-        93.04,
         93.4,
         93.44,
         93.36,
@@ -369,7 +362,14 @@
         92.96,
         93.62,
         93.57,
-        93.37
+        93.37,
+        92.3,
+        93.12,
+        93.4,
+        93.02,
+        93.04,
+        93.21,
+        93.11
       ],
       "sd": [
         0,
@@ -394,32 +394,25 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "Five Resilient Dow Jones Stocks Flash A Warning As Nvidia Hits New Low",
-          "source": "Investor's Business Daily",
-          "date": "Dec 16, 2026",
-          "snippet": "Even the resilient Dow stocks are starting to slip. The Dow Jones Industrial Average has reentered a correction, hitting an eight-month low. Take note."
-        },
-        {
-          "title": "A Retired Couple Wants Income That Keeps Up With Prices. Here\u2019s What $500,000 Split Between TIPS and Dividend Stocks Pays a Month",
+          "title": "A Couple With $1 Million Can Live Off Dividends or Sell a Little Each Year. Here\u2019s What Each Approach Pays a Month, and Which One Lasts",
           "source": "24/7 Wall St.",
           "date": "Dec 16, 2026",
-          "snippet": "Inflation-protected bonds sound like the perfect shield for retirement income, but their monthly checks can swing and shrink when prices cool. Pair them with four dividend payers, and each piece comes with its own catch."
+          "snippet": "One spouse refuses to sell a single share, while the other says that rule wastes money. With retirement close and $1 million at stake, the monthly gap between their plans is real, but so is a 2022-style market drop that tests both."
+        },
+        {
+          "title": "Berkshire Hathaway (BRK.A) Collected A $212 Million Dividend From A Core Holding",
+          "source": "Simply Wall St.",
+          "date": "Dec 16, 2026",
+          "snippet": "Berkshire Hathaway (NYSE:BRK.A) received a substantial dividend from Coca-Cola tied to its 9.3% equity stake. Howard Buffett, son of Warren Buffett, was re-elected to Coca-Cola's board of directors, maintaining his governance role at the beverage company. The combination of board representation and dividend income highlights Berkshire's influence over a long-held consumer holding. The re-election of Howard Buffett and Coca-Cola's latest payout to Berkshire should not be your only focus here..."
         }
       ]
     },
     "MSFT": {
-      "price": 422.31,
-      "change": -17.6,
-      "changePercent": -4.0,
-      "chg": -4.0,
+      "price": 421.87,
+      "change": -0.41,
+      "changePercent": -0.1,
+      "chg": -0.1,
       "history": [
-        441.68,
-        440.86,
-        440.52,
-        439.78,
-        437.97,
-        436.46,
-        432.04,
         431.23,
         431.85,
         429.22,
@@ -430,16 +423,16 @@
         422.71,
         425.79,
         424.14,
-        422.31
+        422.31,
+        420.14,
+        421.74,
+        422.92,
+        423.43,
+        424.8,
+        424.85,
+        421.87
       ],
       "sp": [
-        441.68,
-        440.86,
-        440.52,
-        439.78,
-        437.97,
-        436.46,
-        432.04,
         431.23,
         431.85,
         429.22,
@@ -450,7 +443,14 @@
         422.71,
         425.79,
         424.14,
-        422.31
+        422.31,
+        420.14,
+        421.74,
+        422.92,
+        423.43,
+        424.8,
+        424.85,
+        421.87
       ],
       "sd": [
         0,
@@ -475,32 +475,25 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "MSFT, GOOGL, CAT, MDLZ, BAC, SCHW: Analyst Says Wall Street Is Overlooking These 6 Discounted Blue-Chip Giants For 2027",
-          "source": "Stocktwits",
+          "title": "Cybersecurity experts say don't panic about recent AI announcements",
+          "source": "Yahoo Finance",
           "date": "Dec 16, 2026",
-          "snippet": "Morningstar cites wide competitive advantages, attractive valuations and earnings potential."
+          "snippet": "Cyberattacks are on the rise, but experts say not to panic."
         },
         {
-          "title": "Anthony Pompliano Says Government\u2019s Free Money Is Making College, Food, Housing Expensive",
-          "source": "Benzinga",
+          "title": "US stocks rally, powered by tech shares",
+          "source": "Reuters",
           "date": "Dec 16, 2026",
-          "snippet": "Quick Read Anthony Pompliano Says Government Financial Assistance Is Driving Up the Cost of College, Groceries and Housing. The Investor Argues That Subsidies and Other Government Interventions Can Increase Demand Without Fixing Supply Constraints, Pushing Essential Costs Higher. Paying More..."
+          "snippet": "By Chuck Mikolajczak and Purvi Agarwal NEW YORK, Dec 16 (Reuters) - US stocks closed higher on Wednesday, rallying after a choppy start to trading as semiconductor stocks strengthened, while the"
         }
       ]
     },
     "NVDA": {
-      "price": 119.13,
-      "change": -8.4,
-      "changePercent": -6.59,
-      "chg": -6.59,
+      "price": 123.06,
+      "change": 3.84,
+      "changePercent": 3.22,
+      "chg": 3.22,
       "history": [
-        128.13,
-        128.52,
-        127.69,
-        127.44,
-        128.48,
-        127.86,
-        125.01,
         125.21,
         126.14,
         125.48,
@@ -511,16 +504,16 @@
         120.8,
         121.0,
         120.03,
-        119.13
+        119.13,
+        120.25,
+        118.6,
+        119.62,
+        120.38,
+        122.42,
+        123.68,
+        123.06
       ],
       "sp": [
-        128.13,
-        128.52,
-        127.69,
-        127.44,
-        128.48,
-        127.86,
-        125.01,
         125.21,
         126.14,
         125.48,
@@ -531,7 +524,14 @@
         120.8,
         121.0,
         120.03,
-        119.13
+        119.13,
+        120.25,
+        118.6,
+        119.62,
+        120.38,
+        122.42,
+        123.68,
+        123.06
       ],
       "sd": [
         0,
@@ -556,32 +556,25 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "Nvidia stock hits lowest level since May 2025",
-          "source": "Yahoo Finance Video",
-          "date": "Dec 16, 2026",
-          "snippet": "Yahoo Finance's Deirdre Bosa reports that Nvidia (NVDA) is reportedly behind the $15.7 billion in vendor financing disclosed by Oracle (ORCL) in its latest earnings, while its stock hits its lowest close since May 2025 and slips to fourth in market cap. "
-        },
-        {
-          "title": "Nvidia stock sinks further, erases 50% of its market cap value since October peak",
+          "title": "Nvidia leads semiconductor stocks higher after China says Trump vowed to 'cooperate' in chip sector",
           "source": "Yahoo Finance",
           "date": "Dec 16, 2026",
-          "snippet": "Nvidia shares hit a new intraday low for 2026, with technical levels warning of further downside."
+          "snippet": "Chip stocks rallied on Wednesday after China signaled the US would cooperate with Beijing in the chip sector."
+        },
+        {
+          "title": "Cantor Fitzgerald releases 'fact sheet' defending its deals ahead of Lutnick's testimony",
+          "source": "Yahoo Finance",
+          "date": "Dec 16, 2026",
+          "snippet": "Cantor Fitzgerald, the financial services empire that Commerce Secretary Howard Lutnick ran for nearly three decades, is expected to feature prominently when he testifies before the Senate Banking Committee on Thursday."
         }
       ]
     },
     "UAL": {
-      "price": 108.03,
-      "change": -5.16,
-      "changePercent": -4.56,
-      "chg": -4.56,
+      "price": 104.75,
+      "change": -3.28,
+      "changePercent": -3.04,
+      "chg": -3.04,
       "history": [
-        112.97,
-        112.6,
-        111.41,
-        113.2,
-        111.06,
-        111.82,
-        109.79,
         109.74,
         109.37,
         109.06,
@@ -592,16 +585,16 @@
         109.11,
         108.48,
         108.72,
-        108.03
+        108.03,
+        105.97,
+        105.07,
+        105.05,
+        105.11,
+        105.72,
+        105.06,
+        104.75
       ],
       "sp": [
-        112.97,
-        112.6,
-        111.41,
-        113.2,
-        111.06,
-        111.82,
-        109.79,
         109.74,
         109.37,
         109.06,
@@ -612,7 +605,14 @@
         109.11,
         108.48,
         108.72,
-        108.03
+        108.03,
+        105.97,
+        105.07,
+        105.05,
+        105.11,
+        105.72,
+        105.06,
+        104.75
       ],
       "sd": [
         0,
@@ -636,33 +636,26 @@
       ],
       "anchorReturn": null,
       "headlines": [
+        {
+          "title": "Former American Airlines Exec to Oversee United Loyalty Program",
+          "source": "The Wall Street Journal",
+          "date": "Dec 16, 2026",
+          "snippet": "United Airlines has appointed former American Airlines executive Vasu Raja to lead its loyalty program, United said in a memo Wednesday."
+        },
         {
           "title": "How Savvy Travelers Find Business-Class Flights for Half the Price",
           "source": "The Wall Street Journal",
           "date": "Dec 16, 2026",
           "snippet": "With airfares soaring and frequent-flier award seats harder to come by, even seasoned business-class travelers are struggling to find bargains. That doesn\u2019t mean they don\u2019t exist."
-        },
-        {
-          "title": "What\u2019s Moving Markets Today?",
-          "source": "The Wall Street Journal",
-          "date": "Dec 16, 2026",
-          "snippet": "Major U.S. indexes gave up early gains and are now lower as investors look ahead to key artificial-intelligence catalysts."
         }
       ]
     },
     "GOOGL": {
-      "price": 262.4,
-      "change": -6.45,
-      "changePercent": -2.4,
-      "chg": -2.4,
+      "price": 265.89,
+      "change": 3.32,
+      "changePercent": 1.26,
+      "chg": 1.26,
       "history": [
-        268.06,
-        267.57,
-        268.13,
-        268.78,
-        273.18,
-        272.06,
-        268.88,
         269.32,
         268.07,
         268.09,
@@ -673,16 +666,16 @@
         264.0,
         264.24,
         263.56,
-        262.4
+        262.4,
+        261.66,
+        261.86,
+        262.47,
+        263.3,
+        266.05,
+        266.27,
+        265.89
       ],
       "sp": [
-        268.06,
-        267.57,
-        268.13,
-        268.78,
-        273.18,
-        272.06,
-        268.88,
         269.32,
         268.07,
         268.09,
@@ -693,7 +686,14 @@
         264.0,
         264.24,
         263.56,
-        262.4
+        262.4,
+        261.66,
+        261.86,
+        262.47,
+        263.3,
+        266.05,
+        266.27,
+        265.89
       ],
       "sd": [
         0,
@@ -718,32 +718,25 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "Caught Out By TeraWulf's Fall? Here's What Bears Saw",
-          "source": "Simply Wall St.",
+          "title": "Google to pay $1 billion, let schools opt out of AI mode in FTC settlement",
+          "source": "Reuters",
           "date": "Dec 16, 2026",
-          "snippet": "If you backed the AI data center story at TeraWulf off the Google partnership, Fluidstack contract and Cayuga lease pitch back in December 2025, the result has been painful. For TeraWulf shareholders, the loss over the past year was 29.1%, including dividends. If that decision point were today, how would you judge the original case that assumed rapid revenue growth, a swing to strong margins and a modest future P/E on 2028 earnings? The useful thing about a Narrative is that the reasoning is..."
+          "snippet": "Dec 16 (Reuters) - Alphabet's Google has agreed to pay $1 billion and let parents and schools use its online search engine without AI mode to settle claims by the US Federal Trade Commission, court documents filed on Wednesday showed. Google came under fire this year when it announced it would turn off AI tools by \u200cdefault on school accounts, but provided no way for schools to turn off the AI chatbot interface embedded in its search engine."
         },
         {
-          "title": "MSFT, GOOGL, CAT, MDLZ, BAC, SCHW: Analyst Says Wall Street Is Overlooking These 6 Discounted Blue-Chip Giants For 2027",
-          "source": "Stocktwits",
+          "title": "Alphabet\u2019s AI Chip Business Could Send GOOGL Stock Back Above $400",
+          "source": "TipRanks",
           "date": "Dec 16, 2026",
-          "snippet": "Morningstar cites wide competitive advantages, attractive valuations and earnings potential."
+          "snippet": "Alphabet\u2019s (GOOGL) artificial intelligence (AI) chip business could unlock a much bigger growth opportunity than investors currently appreciate. Initially, the appeal of Alphabet\u2019s custom chips was fairly straightforward. For the search and advertising giant, shaving even a fraction of a cent off the cost of answering a query would translate into substantial savings across billions of users. What I think investors still underestimate, though, is how much Google\u2019s rivals are willing to pay for th"
         }
       ]
     },
     "CCL": {
-      "price": 28.32,
-      "change": -1.14,
-      "changePercent": -3.87,
-      "chg": -3.87,
+      "price": 28.68,
+      "change": 0.37,
+      "changePercent": 1.31,
+      "chg": 1.31,
       "history": [
-        30.01,
-        29.82,
-        29.64,
-        29.47,
-        28.91,
-        29.0,
-        28.53,
         28.59,
         28.66,
         28.67,
@@ -754,16 +747,16 @@
         28.28,
         28.22,
         28.23,
-        28.32
+        28.32,
+        28.26,
+        28.31,
+        28.45,
+        28.55,
+        28.8,
+        28.68,
+        28.68
       ],
       "sp": [
-        30.01,
-        29.82,
-        29.64,
-        29.47,
-        28.91,
-        29.0,
-        28.53,
         28.59,
         28.66,
         28.67,
@@ -774,7 +767,14 @@
         28.28,
         28.22,
         28.23,
-        28.32
+        28.32,
+        28.26,
+        28.31,
+        28.45,
+        28.55,
+        28.8,
+        28.68,
+        28.68
       ],
       "sd": [
         0,
@@ -799,32 +799,25 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "How Clean Water Settlement Will Impact Carnival (CCL) Investors",
-          "source": "Simply Wall St.",
+          "title": "Jobless Claims Went From 208,000 To 6.1 Million In 4 Weeks. What Would A Bioterror Attack Do?",
+          "source": "Trefis",
           "date": "Dec 16, 2026",
-          "snippet": "Carnival reached a settlement with the U.S. EPA and DOJ over alleged multi year Clean Water Act violations, agreeing to pay a US$10.1 million civil penalty and to undertake a fleet wide remedial program that includes pausing certain wastewater discharges until vessels meet EPA effluent limits. The consent decree imposes tighter environmental controls across 88 ships in U.S. waters, which could influence Carnival's operating costs, compliance investments, and how regulators and customers..."
+          "snippet": "The series: AI and America\u2019s jobs, the 2030 map, and every marker, live, on the Jobs Tracker."
         },
         {
-          "title": "Is It Worth Investing in Carnival (CCL) Based on Wall Street's Bullish Views?",
+          "title": "Can RCL's Shorter Cruises Lift Revenue Per Guest Day in 2027?",
           "source": "Zacks",
           "date": "Dec 16, 2026",
-          "snippet": "The average brokerage recommendation (ABR) for Carnival (CCL) is equivalent to a Buy. The overly optimistic recommendations of Wall Street analysts make the effectiveness of this highly sought-after metric questionable. So, is it worth buying the stock?"
+          "snippet": "Royal Caribbean is expanding shorter itineraries to capitalize on frequent vacations and support higher revenue per guest day in 2027."
         }
       ]
     },
     "SCLX": {
-      "price": 0.79,
-      "change": -0.66,
-      "changePercent": -45.52,
-      "chg": -45.52,
+      "price": 0.7,
+      "change": -0.08,
+      "changePercent": -10.26,
+      "chg": -10.26,
       "history": [
-        1.62,
-        1.62,
-        1.49,
-        1.46,
-        1.28,
-        1.3,
-        1.09,
         1.04,
         1.07,
         1.06,
@@ -835,16 +828,16 @@
         0.78,
         0.81,
         0.78,
-        0.79
+        0.79,
+        0.75,
+        0.75,
+        0.72,
+        0.67,
+        0.65,
+        0.65,
+        0.7
       ],
       "sp": [
-        1.62,
-        1.62,
-        1.49,
-        1.46,
-        1.28,
-        1.3,
-        1.09,
         1.04,
         1.07,
         1.06,
@@ -855,7 +848,14 @@
         0.78,
         0.81,
         0.78,
-        0.79
+        0.79,
+        0.75,
+        0.75,
+        0.72,
+        0.67,
+        0.65,
+        0.65,
+        0.7
       ],
       "sd": [
         0,
