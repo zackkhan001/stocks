@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-16T21:31:26.832507+00:00",
-  "updated": "2026-12-16T21:31:26.832514+00:00",
+  "updatedAt": "2026-12-17T01:55:06.502002+00:00",
+  "updated": "2026-12-17T01:55:06.502010+00:00",
   "quotes": {
     "AAPL": {
       "price": 326.49,
-      "change": -1.19,
-      "changePercent": -0.36,
-      "chg": -0.36,
+      "change": -6.18,
+      "changePercent": -1.86,
+      "chg": -1.86,
       "history": [
         333.44,
         332.26,
@@ -72,22 +72,22 @@
         {
           "title": "This might be your last chance to buy a Vision Pro \u2014 one of Apple's biggest flops",
           "source": "Yahoo Finance",
-          "date": "Dec 16, 2026",
+          "date": "Dec 17, 2026",
           "snippet": "Now, just a year after its release, it looks like Apple's M5 Vision Pro on the way out, too.  Bloomberg found that only three of Apple's 269 US stores offered the M5 headset for online order and pickup, and even those listed February pickup dates. Employees told Bloomberg they expect Apple to sell through its stock. Apple hasn't announced a discontinuation."
         },
         {
           "title": "Micron stock surges on expanded deal with Apple ahead of highly anticipated earnings",
           "source": "Yahoo Finance",
-          "date": "Dec 16, 2026",
+          "date": "Dec 17, 2026",
           "snippet": "Micron shares jumped ahead of tomorrow's earnings report as the memory chipmaker also announced a new deal with Apple."
         }
       ]
     },
     "CSCO": {
       "price": 120.11,
-      "change": 1.67,
-      "changePercent": 1.41,
-      "chg": 1.41,
+      "change": 1.1,
+      "changePercent": 0.92,
+      "chg": 0.92,
       "history": [
         120.67,
         120.0,
@@ -153,22 +153,22 @@
         {
           "title": "Half of all AI companies could fail in the next 5 years, former Cisco CEO warns",
           "source": "Yahoo Finance",
-          "date": "Dec 16, 2026",
+          "date": "Dec 17, 2026",
           "snippet": "Embattled Nvidia isn't the tech company former Cisco CEO John Chambers is worried about."
         },
         {
-          "title": "AI's next gold rush could be in cybersecurity",
+          "title": "AI and cybersecurity are on a collision course, Anthropic investor talks cyber risks",
           "source": "Yahoo Finance Video",
-          "date": "Dec 16, 2026",
-          "snippet": "Deirdre Bosa kicks off her show by tackling a question top of mind for Wall Street: Who will drive the next wave of AI spending?\n\nBosa makes the case that the answer is hiding in plain sight \u2014 cybersecurity \u2014 as companies race to \"patch and protect\" their systems against increasingly sophisticated AI-powered cyberattacks."
+          "date": "Dec 17, 2026",
+          "snippet": "Host Deirdre Bosa asks the question top of mind for Wall Street: Who will drive the next wave of AI spending? Bosa makes the case that the answer is hiding in plain sight \u2014 cybersecurity \u2014 as companies race to \"patch and protect\" their systems against increasingly sophisticated AI-powered cyberattacks.\n\nCyberstarts founder Gili Raanan joins the show to discuss surging demand for AI-powered cybersecurity solutions and why he believes the growing threat of AI-driven cyberattacks will ultimately drive the convergence of AI and cybersecurity companies.\n\n'Deirdre Bosa Live' airs every day at 4 p.m. Tune in daily to hear how the latest developments in AI and technology are reshaping companies, industries, and the global economy."
         }
       ]
     },
     "COF": {
       "price": 163.51,
-      "change": -0.45,
-      "changePercent": -0.27,
-      "chg": -0.27,
+      "change": -4.63,
+      "changePercent": -2.75,
+      "chg": -2.75,
       "history": [
         168.7,
         168.65,
@@ -232,24 +232,24 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "SoFi Stock Is Down 63% From Its Record. Time to Buy?",
-          "source": "24/7 Wall St.",
-          "date": "Dec 16, 2026",
-          "snippet": "SoFi just raised its guidance and unveiled a bold 2027 outlook, yet the stock keeps sinking while Wall Street sees a huge upside. One hidden accounting quirk in its loan book may explain why investors refuse to believe the gap."
+          "title": "Trump Wasn't Immune To Debanking, DOJ Says. Five Banking Giants Named In Federal Probe.",
+          "source": "International Business Times",
+          "date": "Dec 17, 2026",
+          "snippet": "Federal prosecutors allege that major banks denied financial services to customers over their political or religious beliefs."
         },
         {
-          "title": "Jefferies\u2019 Top Consumer Finance Stocks For 2027",
-          "source": "Investing.com",
-          "date": "Dec 16, 2026",
-          "snippet": "Investing.com -- Jefferies has named its top picks in the U.S. consumer finance sector heading into 2027, citing stable credit fundamentals and loan growth as a backdrop while flagging regulatory uncertainty, interest rate pressures and rising competition as key themes to watch. The firm rates all four stocks as Buy."
+          "title": "Trump Officials Signal End to Debanking Probes Into JPMorgan, Other Big Banks",
+          "source": "The Wall Street Journal",
+          "date": "Dec 17, 2026",
+          "snippet": "U.S. Attorney Jeanine Pirro in a new report details instances where banks allegedly cut off customers for political or religious reasons."
         }
       ]
     },
     "SCHD": {
       "price": 33.18,
-      "change": 0.14,
-      "changePercent": 0.42,
-      "chg": 0.42,
+      "change": -0.45,
+      "changePercent": -1.34,
+      "chg": -1.34,
       "history": [
         33.74,
         33.69,
@@ -315,22 +315,22 @@
         {
           "title": "A Couple With $1 Million Can Live Off Dividends or Sell a Little Each Year. Here\u2019s What Each Approach Pays a Month, and Which One Lasts",
           "source": "24/7 Wall St.",
-          "date": "Dec 16, 2026",
+          "date": "Dec 17, 2026",
           "snippet": "One spouse refuses to sell a single share, while the other says that rule wastes money. With retirement close and $1 million at stake, the monthly gap between their plans is real, but so is a 2022-style market drop that tests both."
         },
         {
           "title": "SCHD's Top Consumer Holdings Look Like Buys for 2027",
           "source": "Motley Fool",
-          "date": "Dec 16, 2026",
+          "date": "Dec 17, 2026",
           "snippet": "P&G, Coca-Cola, and Target will hold up well even if the rest of the market crumbles."
         }
       ]
     },
     "KO": {
       "price": 93.11,
-      "change": -0.22,
-      "changePercent": -0.24,
-      "chg": -0.24,
+      "change": -0.32,
+      "changePercent": -0.34,
+      "chg": -0.34,
       "history": [
         93.4,
         93.44,
@@ -396,22 +396,22 @@
         {
           "title": "A Couple With $1 Million Can Live Off Dividends or Sell a Little Each Year. Here\u2019s What Each Approach Pays a Month, and Which One Lasts",
           "source": "24/7 Wall St.",
-          "date": "Dec 16, 2026",
+          "date": "Dec 17, 2026",
           "snippet": "One spouse refuses to sell a single share, while the other says that rule wastes money. With retirement close and $1 million at stake, the monthly gap between their plans is real, but so is a 2022-style market drop that tests both."
         },
         {
           "title": "Berkshire Hathaway (BRK.A) Collected A $212 Million Dividend From A Core Holding",
           "source": "Simply Wall St.",
-          "date": "Dec 16, 2026",
+          "date": "Dec 17, 2026",
           "snippet": "Berkshire Hathaway (NYSE:BRK.A) received a substantial dividend from Coca-Cola tied to its 9.3% equity stake. Howard Buffett, son of Warren Buffett, was re-elected to Coca-Cola's board of directors, maintaining his governance role at the beverage company. The combination of board representation and dividend income highlights Berkshire's influence over a long-held consumer holding. The re-election of Howard Buffett and Coca-Cola's latest payout to Berkshire should not be your only focus here..."
         }
       ]
     },
     "MSFT": {
       "price": 421.87,
-      "change": -0.41,
-      "changePercent": -0.1,
-      "chg": -0.1,
+      "change": -6.32,
+      "changePercent": -1.48,
+      "chg": -1.48,
       "history": [
         431.23,
         431.85,
@@ -477,22 +477,22 @@
         {
           "title": "Cybersecurity experts say don't panic about recent AI announcements",
           "source": "Yahoo Finance",
-          "date": "Dec 16, 2026",
+          "date": "Dec 17, 2026",
           "snippet": "Cyberattacks are on the rise, but experts say not to panic."
         },
         {
           "title": "US stocks rally, powered by tech shares",
           "source": "Reuters",
-          "date": "Dec 16, 2026",
+          "date": "Dec 17, 2026",
           "snippet": "By Chuck Mikolajczak and Purvi Agarwal NEW YORK, Dec 16 (Reuters) - US stocks closed higher on Wednesday, rallying after a choppy start to trading as semiconductor stocks strengthened, while the"
         }
       ]
     },
     "NVDA": {
       "price": 123.06,
-      "change": 3.84,
-      "changePercent": 3.22,
-      "chg": 3.22,
+      "change": -0.56,
+      "changePercent": -0.45,
+      "chg": -0.45,
       "history": [
         125.21,
         126.14,
@@ -556,24 +556,24 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "Nvidia leads semiconductor stocks higher after China says Trump vowed to 'cooperate' in chip sector",
+          "title": "History favors Nvidia bulls: The stock's past 50% drops all ended in recovery",
           "source": "Yahoo Finance",
-          "date": "Dec 16, 2026",
-          "snippet": "Chip stocks rallied on Wednesday after China signaled the US would cooperate with Beijing in the chip sector."
+          "date": "Dec 17, 2026",
+          "snippet": "A bone toss to the bulls: Nvidia stock has been cut in half seven times before and came back to reach an all-time high."
         },
         {
-          "title": "Cantor Fitzgerald releases 'fact sheet' defending its deals ahead of Lutnick's testimony",
-          "source": "Yahoo Finance",
-          "date": "Dec 16, 2026",
-          "snippet": "Cantor Fitzgerald, the financial services empire that Commerce Secretary Howard Lutnick ran for nearly three decades, is expected to feature prominently when he testifies before the Senate Banking Committee on Thursday."
+          "title": "AI and cybersecurity are on a collision course, Anthropic investor talks cyber risks",
+          "source": "Yahoo Finance Video",
+          "date": "Dec 17, 2026",
+          "snippet": "Host Deirdre Bosa asks the question top of mind for Wall Street: Who will drive the next wave of AI spending? Bosa makes the case that the answer is hiding in plain sight \u2014 cybersecurity \u2014 as companies race to \"patch and protect\" their systems against increasingly sophisticated AI-powered cyberattacks.\n\nCyberstarts founder Gili Raanan joins the show to discuss surging demand for AI-powered cybersecurity solutions and why he believes the growing threat of AI-driven cyberattacks will ultimately drive the convergence of AI and cybersecurity companies.\n\n'Deirdre Bosa Live' airs every day at 4 p.m. Tune in daily to hear how the latest developments in AI and technology are reshaping companies, industries, and the global economy."
         }
       ]
     },
     "UAL": {
       "price": 104.75,
-      "change": -3.28,
-      "changePercent": -3.04,
-      "chg": -3.04,
+      "change": -4.09,
+      "changePercent": -3.76,
+      "chg": -3.76,
       "history": [
         109.74,
         109.37,
@@ -637,24 +637,24 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "Former American Airlines Exec to Oversee United Loyalty Program",
-          "source": "The Wall Street Journal",
-          "date": "Dec 16, 2026",
-          "snippet": "United Airlines has appointed former American Airlines executive Vasu Raja to lead its loyalty program, United said in a memo Wednesday."
+          "title": "United Airlines (UAL) Stock Sinks As Market Gains: What You Should Know",
+          "source": "Zacks",
+          "date": "Dec 17, 2026",
+          "snippet": "United Airlines (UAL) closed at $104.83 in the latest trading session, marking a -2.96% move from the prior day."
         },
         {
-          "title": "How Savvy Travelers Find Business-Class Flights for Half the Price",
+          "title": "Former American Airlines Exec to Oversee United Loyalty Program",
           "source": "The Wall Street Journal",
-          "date": "Dec 16, 2026",
-          "snippet": "With airfares soaring and frequent-flier award seats harder to come by, even seasoned business-class travelers are struggling to find bargains. That doesn\u2019t mean they don\u2019t exist."
+          "date": "Dec 17, 2026",
+          "snippet": "United Airlines has appointed former American Airlines executive Vasu Raja to lead its loyalty program, United said in a memo Wednesday."
         }
       ]
     },
     "GOOGL": {
       "price": 265.89,
-      "change": 3.32,
-      "changePercent": 1.26,
-      "chg": 1.26,
+      "change": -0.7,
+      "changePercent": -0.26,
+      "chg": -0.26,
       "history": [
         269.32,
         268.07,
@@ -718,24 +718,24 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "Google to pay $1 billion, let schools opt out of AI mode in FTC settlement",
-          "source": "Reuters",
-          "date": "Dec 16, 2026",
-          "snippet": "Dec 16 (Reuters) - Alphabet's Google has agreed to pay $1 billion and let parents and schools use its online search engine without AI mode to settle claims by the US Federal Trade Commission, court documents filed on Wednesday showed. Google came under fire this year when it announced it would turn off AI tools by \u200cdefault on school accounts, but provided no way for schools to turn off the AI chatbot interface embedded in its search engine."
+          "title": "Google Locks In 519K SF In San Francisco Financial District Office Complex",
+          "source": "Bisnow",
+          "date": "Dec 17, 2026",
+          "snippet": "Google renews and expands its Rincon Center office lease through 2038, occupying both San Francisco towers."
         },
         {
-          "title": "Alphabet\u2019s AI Chip Business Could Send GOOGL Stock Back Above $400",
-          "source": "TipRanks",
-          "date": "Dec 16, 2026",
-          "snippet": "Alphabet\u2019s (GOOGL) artificial intelligence (AI) chip business could unlock a much bigger growth opportunity than investors currently appreciate. Initially, the appeal of Alphabet\u2019s custom chips was fairly straightforward. For the search and advertising giant, shaving even a fraction of a cent off the cost of answering a query would translate into substantial savings across billions of users. What I think investors still underestimate, though, is how much Google\u2019s rivals are willing to pay for th"
+          "title": "This Wall Street Analyst's Top 3 Picks for 2027 Are Too Good to Ignore. I'd Be Buying All 3 of These AI Stock Right Now",
+          "source": "Motley Fool",
+          "date": "Dec 17, 2026",
+          "snippet": "J.P. Morgan named Alphabet, Amazon, and Meta Platforms as its top internet stock picks for 2027."
         }
       ]
     },
     "CCL": {
       "price": 28.68,
-      "change": 0.37,
-      "changePercent": 1.31,
-      "chg": 1.31,
+      "change": 0.26,
+      "changePercent": 0.91,
+      "chg": 0.91,
       "history": [
         28.59,
         28.66,
@@ -801,22 +801,22 @@
         {
           "title": "Jobless Claims Went From 208,000 To 6.1 Million In 4 Weeks. What Would A Bioterror Attack Do?",
           "source": "Trefis",
-          "date": "Dec 16, 2026",
+          "date": "Dec 17, 2026",
           "snippet": "The series: AI and America\u2019s jobs, the 2030 map, and every marker, live, on the Jobs Tracker."
         },
         {
-          "title": "Can RCL's Shorter Cruises Lift Revenue Per Guest Day in 2027?",
-          "source": "Zacks",
-          "date": "Dec 16, 2026",
-          "snippet": "Royal Caribbean is expanding shorter itineraries to capitalize on frequent vacations and support higher revenue per guest day in 2027."
+          "title": "Dear Carnival Stock Fans, Mark Your Calendars for December 18",
+          "source": "Barchart",
+          "date": "Dec 17, 2026",
+          "snippet": "As Carnival gears up for its Q4 earnings report, investors weigh record demand against mounting cost pressures."
         }
       ]
     },
     "SCLX": {
       "price": 0.7,
-      "change": -0.08,
-      "changePercent": -10.26,
-      "chg": -10.26,
+      "change": -0.34,
+      "changePercent": -32.69,
+      "chg": -32.69,
       "history": [
         1.04,
         1.07,
@@ -882,13 +882,13 @@
         {
           "title": "Datavault AI Stock Jumps 31% Even as Its Bitcoin Sits Stuck at Biconomy",
           "source": "Unchained",
-          "date": "Dec 16, 2026",
+          "date": "Dec 17, 2026",
           "snippet": "Its restatement takes every reported bitcoin off the books, including 837 BTC Scilex agreed to buy in June. No definitive deal has been disclosed."
         },
         {
           "title": "Bitcoin Treasury Datavault AI Says It Can\u2019t Access Its BTC, Stock Tanks",
           "source": "decrypt",
-          "date": "Dec 16, 2026",
+          "date": "Dec 17, 2026",
           "snippet": "Datavault AI says it has been unable to withdraw its Bitcoin from Biconomy since June and will restate four financial reports tied to a $150 million Scilex deal."
         }
       ]
