@@ -1,17 +1,13 @@
 {
-  "updatedAt": "2026-12-17T01:55:06.502002+00:00",
-  "updated": "2026-12-17T01:55:06.502010+00:00",
+  "updatedAt": "2026-12-17T18:13:23.452483+00:00",
+  "updated": "2026-12-17T18:13:23.452491+00:00",
   "quotes": {
     "AAPL": {
-      "price": 326.49,
-      "change": -6.18,
-      "changePercent": -1.86,
-      "chg": -1.86,
+      "price": 329.82,
+      "change": 3.25,
+      "changePercent": 1.0,
+      "chg": 1.0,
       "history": [
-        333.44,
-        332.26,
-        331.59,
-        332.6,
         329.08,
         330.61,
         329.09,
@@ -25,13 +21,13 @@
         326.62,
         326.94,
         326.58,
-        326.49
+        326.49,
+        327.03,
+        327.83,
+        329.26,
+        329.82
       ],
       "sp": [
-        333.44,
-        332.26,
-        331.59,
-        332.6,
         329.08,
         330.61,
         329.09,
@@ -45,7 +41,11 @@
         326.62,
         326.94,
         326.58,
-        326.49
+        326.49,
+        327.03,
+        327.83,
+        329.26,
+        329.82
       ],
       "sd": [
         0,
@@ -70,29 +70,25 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "This might be your last chance to buy a Vision Pro \u2014 one of Apple's biggest flops",
+          "title": "Apple stock could be in serious trouble in 2027 as these risks loom",
           "source": "Yahoo Finance",
           "date": "Dec 17, 2026",
-          "snippet": "Now, just a year after its release, it looks like Apple's M5 Vision Pro on the way out, too.  Bloomberg found that only three of Apple's 269 US stores offered the M5 headset for online order and pickup, and even those listed February pickup dates. Employees told Bloomberg they expect Apple to sell through its stock. Apple hasn't announced a discontinuation."
+          "snippet": "Apple is not a perfect stock, despite current views to the contrary."
         },
         {
-          "title": "Micron stock surges on expanded deal with Apple ahead of highly anticipated earnings",
-          "source": "Yahoo Finance",
+          "title": "Micron Stocks Rise 2.01% Ahead of $61.5 Billion Quarter Test Tonight",
+          "source": "GuruFocus.com",
           "date": "Dec 17, 2026",
-          "snippet": "Micron shares jumped ahead of tomorrow's earnings report as the memory chipmaker also announced a new deal with Apple."
+          "snippet": "Fresh off an $8.5 billion Apple supply deal, the memory maker reports after the bell with expectations set above guidance."
         }
       ]
     },
     "CSCO": {
-      "price": 120.11,
-      "change": 1.1,
-      "changePercent": 0.92,
-      "chg": 0.92,
+      "price": 124.72,
+      "change": 4.57,
+      "changePercent": 3.8,
+      "chg": 3.8,
       "history": [
-        120.67,
-        120.0,
-        119.71,
-        119.03,
         117.89,
         119.22,
         119.19,
@@ -106,13 +102,13 @@
         118.88,
         120.99,
         120.85,
-        120.11
+        120.11,
+        123.86,
+        125.21,
+        124.94,
+        124.72
       ],
       "sp": [
-        120.67,
-        120.0,
-        119.71,
-        119.03,
         117.89,
         119.22,
         119.19,
@@ -126,7 +122,11 @@
         118.88,
         120.99,
         120.85,
-        120.11
+        120.11,
+        123.86,
+        125.21,
+        124.94,
+        124.72
       ],
       "sd": [
         0,
@@ -151,29 +151,25 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "Half of all AI companies could fail in the next 5 years, former Cisco CEO warns",
-          "source": "Yahoo Finance",
+          "title": "Musk: Agent Traffic \u201cBodes Well for Starlink.\u201d With Subscriber Growth Slowing, SpaceX Needs It To",
+          "source": "TIKR",
           "date": "Dec 17, 2026",
-          "snippet": "Embattled Nvidia isn't the tech company former Cisco CEO John Chambers is worried about."
+          "snippet": "Key TakeawaysElon Musk predicted AI agents will push bandwidth needs up more than 1,000x, and said that\u2019s good news for SpaceX\u2019s Starlink. Starlink\u2019s consumer additions slowed to about 280,000 in November from more than 420,000 in October, according to a tracker."
         },
         {
-          "title": "AI and cybersecurity are on a collision course, Anthropic investor talks cyber risks",
-          "source": "Yahoo Finance Video",
+          "title": "Can Nokia's Long-Term BT Deal Drive Growth in Its Networking Business?",
+          "source": "Zacks",
           "date": "Dec 17, 2026",
-          "snippet": "Host Deirdre Bosa asks the question top of mind for Wall Street: Who will drive the next wave of AI spending? Bosa makes the case that the answer is hiding in plain sight \u2014 cybersecurity \u2014 as companies race to \"patch and protect\" their systems against increasingly sophisticated AI-powered cyberattacks.\n\nCyberstarts founder Gili Raanan joins the show to discuss surging demand for AI-powered cybersecurity solutions and why he believes the growing threat of AI-driven cyberattacks will ultimately drive the convergence of AI and cybersecurity companies.\n\n'Deirdre Bosa Live' airs every day at 4 p.m. Tune in daily to hear how the latest developments in AI and technology are reshaping companies, industries, and the global economy."
+          "snippet": "NOK deepens its BT Group partnership to boost UK network capacity and resilience as AI and cloud services fuel connectivity demand."
         }
       ]
     },
     "COF": {
-      "price": 163.51,
-      "change": -4.63,
-      "changePercent": -2.75,
-      "chg": -2.75,
+      "price": 169.32,
+      "change": 5.81,
+      "changePercent": 3.55,
+      "chg": 3.55,
       "history": [
-        168.7,
-        168.65,
-        169.01,
-        168.13,
         165.32,
         164.73,
         163.92,
@@ -187,13 +183,13 @@
         162.86,
         163.89,
         163.34,
-        163.51
+        163.51,
+        167.54,
+        168.26,
+        168.94,
+        169.32
       ],
       "sp": [
-        168.7,
-        168.65,
-        169.01,
-        168.13,
         165.32,
         164.73,
         163.92,
@@ -207,7 +203,11 @@
         162.86,
         163.89,
         163.34,
-        163.51
+        163.51,
+        167.54,
+        168.26,
+        168.94,
+        169.32
       ],
       "sd": [
         0,
@@ -232,29 +232,25 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "Trump Wasn't Immune To Debanking, DOJ Says. Five Banking Giants Named In Federal Probe.",
-          "source": "International Business Times",
+          "title": "3 Consumer Finance Stocks to Watch as Credit Risks Rise Ahead of 2027",
+          "source": "Zacks",
           "date": "Dec 17, 2026",
-          "snippet": "Federal prosecutors allege that major banks denied financial services to customers over their political or religious beliefs."
+          "snippet": "COF, SYF and ENVA show improving credit quality and strong earnings growth prospects. Can these strengths help them navigate credit risks in 2027?"
         },
         {
-          "title": "Trump Officials Signal End to Debanking Probes Into JPMorgan, Other Big Banks",
-          "source": "The Wall Street Journal",
+          "title": "Bank Stocks Bleed on AI Fears & Fed Hikes",
+          "source": "Moby",
           "date": "Dec 17, 2026",
-          "snippet": "U.S. Attorney Jeanine Pirro in a new report details instances where banks allegedly cut off customers for political or religious reasons."
+          "snippet": "Capital One and other bank stocks are getting hammered in the markets right now."
         }
       ]
     },
     "SCHD": {
-      "price": 33.18,
-      "change": -0.45,
-      "changePercent": -1.34,
-      "chg": -1.34,
+      "price": 33.64,
+      "change": 0.47,
+      "changePercent": 1.42,
+      "chg": 1.42,
       "history": [
-        33.74,
-        33.69,
-        33.67,
-        33.62,
         33.38,
         33.31,
         33.15,
@@ -268,13 +264,13 @@
         33.12,
         33.2,
         33.21,
-        33.18
+        33.18,
+        33.51,
+        33.58,
+        33.59,
+        33.64
       ],
       "sp": [
-        33.74,
-        33.69,
-        33.67,
-        33.62,
         33.38,
         33.31,
         33.15,
@@ -288,7 +284,11 @@
         33.12,
         33.2,
         33.21,
-        33.18
+        33.18,
+        33.51,
+        33.58,
+        33.59,
+        33.64
       ],
       "sd": [
         0,
@@ -313,29 +313,25 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "A Couple With $1 Million Can Live Off Dividends or Sell a Little Each Year. Here\u2019s What Each Approach Pays a Month, and Which One Lasts",
-          "source": "24/7 Wall St.",
+          "title": "SCHD Dividend ETF: How Much Could a $10,000 Investment Generate by 2030?",
+          "source": "Benzinga",
           "date": "Dec 17, 2026",
-          "snippet": "One spouse refuses to sell a single share, while the other says that rule wastes money. With retirement close and $1 million at stake, the monthly gap between their plans is real, but so is a 2022-style market drop that tests both."
+          "snippet": "Quick Read At about $33.60 a share and a $1.06 annual payout, $10,000 in SCHD would generate roughly $315 a year in dividends today. With dividends reinvested, it could reach about $12,800 to $14,900 by the end of 2030. SCHD..."
         },
         {
-          "title": "SCHD's Top Consumer Holdings Look Like Buys for 2027",
-          "source": "Motley Fool",
+          "title": "JEPI Payouts And Medicare's $2,378 Cliff For Retired Couples",
+          "source": "Trefis",
           "date": "Dec 17, 2026",
-          "snippet": "P&G, Coca-Cola, and Target will hold up well even if the rest of the market crumbles."
+          "snippet": "Today's big story: Is Google\u2019s $1.2 Trillion Off-Balance-Sheet Bill Alarming."
         }
       ]
     },
     "KO": {
-      "price": 93.11,
-      "change": -0.32,
-      "changePercent": -0.34,
-      "chg": -0.34,
+      "price": 92.8,
+      "change": -0.34,
+      "changePercent": -0.37,
+      "chg": -0.37,
       "history": [
-        93.4,
-        93.44,
-        93.36,
-        93.43,
         93.47,
         93.28,
         93.21,
@@ -349,13 +345,13 @@
         93.02,
         93.04,
         93.21,
-        93.11
+        93.11,
+        92.74,
+        92.76,
+        92.76,
+        92.8
       ],
       "sp": [
-        93.4,
-        93.44,
-        93.36,
-        93.43,
         93.47,
         93.28,
         93.21,
@@ -369,7 +365,11 @@
         93.02,
         93.04,
         93.21,
-        93.11
+        93.11,
+        92.74,
+        92.76,
+        92.76,
+        92.8
       ],
       "sd": [
         0,
@@ -394,29 +394,25 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "A Couple With $1 Million Can Live Off Dividends or Sell a Little Each Year. Here\u2019s What Each Approach Pays a Month, and Which One Lasts",
-          "source": "24/7 Wall St.",
+          "title": "Here's who gets paid when Avengers: Doomsday hits theaters",
+          "source": "Yahoo Finance Video",
           "date": "Dec 17, 2026",
-          "snippet": "One spouse refuses to sell a single share, while the other says that rule wastes money. With retirement close and $1 million at stake, the monthly gap between their plans is real, but so is a 2022-style market drop that tests both."
+          "snippet": "Avengers: Doomsday is the first Avengers movie in more than seven years, and Yahoo Finance Senior Reporter Pras Subramanian follows the money: from Marvel's original $525 million loan to Robert Downey Jr.'s reported nine-figure payday, the theaters' cut, Dunkin's Doom drinks, Hasbro's toy bump, and why Dune: Part Three just stole Marvel's IMAX screens."
         },
         {
-          "title": "Berkshire Hathaway (BRK.A) Collected A $212 Million Dividend From A Core Holding",
-          "source": "Simply Wall St.",
+          "title": "I Bonds Offer Their Highest Fixed Rate in 20 Years but Dividend Stocks Have a Different Advantage",
+          "source": "24/7 Wall St.",
           "date": "Dec 17, 2026",
-          "snippet": "Berkshire Hathaway (NYSE:BRK.A) received a substantial dividend from Coca-Cola tied to its 9.3% equity stake. Howard Buffett, son of Warren Buffett, was re-elected to Coca-Cola's board of directors, maintaining his governance role at the beverage company. The combination of board representation and dividend income highlights Berkshire's influence over a long-held consumer holding. The re-election of Howard Buffett and Coca-Cola's latest payout to Berkshire should not be your only focus here..."
+          "snippet": "A government-backed bond now out-yields Coca-Cola, Exxon, and PepsiCo, yet yield is only one test of retirement income. Safety, taxes, and a 30-year inflation fight may point retirees toward a different choice."
         }
       ]
     },
     "MSFT": {
-      "price": 421.87,
-      "change": -6.32,
-      "changePercent": -1.48,
-      "chg": -1.48,
+      "price": 441.17,
+      "change": 18.88,
+      "changePercent": 4.47,
+      "chg": 4.47,
       "history": [
-        431.23,
-        431.85,
-        429.22,
-        428.23,
         429.95,
         427.23,
         423.86,
@@ -430,13 +426,13 @@
         423.43,
         424.8,
         424.85,
-        421.87
+        421.87,
+        437.03,
+        440.42,
+        439.88,
+        441.17
       ],
       "sp": [
-        431.23,
-        431.85,
-        429.22,
-        428.23,
         429.95,
         427.23,
         423.86,
@@ -450,7 +446,11 @@
         423.43,
         424.8,
         424.85,
-        421.87
+        421.87,
+        437.03,
+        440.42,
+        439.88,
+        441.17
       ],
       "sd": [
         0,
@@ -475,29 +475,25 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "Cybersecurity experts say don't panic about recent AI announcements",
-          "source": "Yahoo Finance",
+          "title": "Forget Oracle: IREN Has More to Lose If Microsoft Keeps Handing Back GPUs",
+          "source": "TIKR",
           "date": "Dec 17, 2026",
-          "snippet": "Cyberattacks are on the rise, but experts say not to panic."
+          "snippet": "Key TakeawaysOn its Dec. 14 earnings call, Oracle said Microsoft didn\u2019t renew a GPU cluster, and Oracle resold it at a 12% premium."
         },
         {
-          "title": "US stocks rally, powered by tech shares",
-          "source": "Reuters",
+          "title": "Bought a \u201cGrowth\u201d ETF for Retirement? 37 Cents of Every Dollar Rides on Just 3 Stocks",
+          "source": "24/7 Wall St.",
           "date": "Dec 17, 2026",
-          "snippet": "By Chuck Mikolajczak and Purvi Agarwal NEW YORK, Dec 16 (Reuters) - US stocks closed higher on Wednesday, rallying after a choppy start to trading as semiconductor stocks strengthened, while the"
+          "snippet": "Two of the biggest holdings in a popular retirement fund have already tumbled into bear markets, and owning a second fund may not protect you. Find out what your account really holds and why timing matters more once withdrawals begin."
         }
       ]
     },
     "NVDA": {
-      "price": 123.06,
-      "change": -0.56,
-      "changePercent": -0.45,
-      "chg": -0.45,
+      "price": 137.13,
+      "change": 13.85,
+      "changePercent": 11.23,
+      "chg": 11.23,
       "history": [
-        125.21,
-        126.14,
-        125.48,
-        123.55,
         121.09,
         121.51,
         121.02,
@@ -511,13 +507,13 @@
         120.38,
         122.42,
         123.68,
-        123.06
+        123.06,
+        132.89,
+        135.5,
+        135.68,
+        137.13
       ],
       "sp": [
-        125.21,
-        126.14,
-        125.48,
-        123.55,
         121.09,
         121.51,
         121.02,
@@ -531,7 +527,11 @@
         120.38,
         122.42,
         123.68,
-        123.06
+        123.06,
+        132.89,
+        135.5,
+        135.68,
+        137.13
       ],
       "sd": [
         0,
@@ -556,29 +556,25 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "History favors Nvidia bulls: The stock's past 50% drops all ended in recovery",
-          "source": "Yahoo Finance",
-          "date": "Dec 17, 2026",
-          "snippet": "A bone toss to the bulls: Nvidia stock has been cut in half seven times before and came back to reach an all-time high."
-        },
-        {
-          "title": "AI and cybersecurity are on a collision course, Anthropic investor talks cyber risks",
+          "title": "Attorney General Blanche unaware of immediate Alice Huang charges",
           "source": "Yahoo Finance Video",
           "date": "Dec 17, 2026",
-          "snippet": "Host Deirdre Bosa asks the question top of mind for Wall Street: Who will drive the next wave of AI spending? Bosa makes the case that the answer is hiding in plain sight \u2014 cybersecurity \u2014 as companies race to \"patch and protect\" their systems against increasingly sophisticated AI-powered cyberattacks.\n\nCyberstarts founder Gili Raanan joins the show to discuss surging demand for AI-powered cybersecurity solutions and why he believes the growing threat of AI-driven cyberattacks will ultimately drive the convergence of AI and cybersecurity companies.\n\n'Deirdre Bosa Live' airs every day at 4 p.m. Tune in daily to hear how the latest developments in AI and technology are reshaping companies, industries, and the global economy."
+          "snippet": "Yahoo Finance\u2019s Brooke DiPalma, Pras Subramanian, Julie Hyman, and Jake Conley discuss Attorney General Todd Blanche telling reporters he is not aware of any immediate charges against former Megaspeed executive Alice Huang after Commerce Secretary Howard Lutnick's comments in his Senate Banking Committee testimony.  "
+        },
+        {
+          "title": "Lutnick: Nvidia and AMD can't be let 'off the hook' over chip exports",
+          "source": "Yahoo Finance Video",
+          "date": "Dec 17, 2026",
+          "snippet": "Commerce Secretary Howard Lutnick agreed with Sen. Bernie Moreno (R-Ohio) during his testimony before the Senate Banking Committee that chip makers Nvidia (NVDA) and AMD (AMD) should face tough penalties over chip smuggling into China."
         }
       ]
     },
     "UAL": {
-      "price": 104.75,
-      "change": -4.09,
-      "changePercent": -3.76,
-      "chg": -3.76,
+      "price": 105.36,
+      "change": 0.61,
+      "changePercent": 0.58,
+      "chg": 0.58,
       "history": [
-        109.74,
-        109.37,
-        109.06,
-        108.82,
         109.12,
         109.56,
         109.25,
@@ -592,13 +588,13 @@
         105.11,
         105.72,
         105.06,
-        104.75
+        104.75,
+        104.65,
+        104.46,
+        105.02,
+        105.36
       ],
       "sp": [
-        109.74,
-        109.37,
-        109.06,
-        108.82,
         109.12,
         109.56,
         109.25,
@@ -612,7 +608,11 @@
         105.11,
         105.72,
         105.06,
-        104.75
+        104.75,
+        104.65,
+        104.46,
+        105.02,
+        105.36
       ],
       "sd": [
         0,
@@ -637,29 +637,25 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "United Airlines (UAL) Stock Sinks As Market Gains: What You Should Know",
+          "title": "Do Delta's Fuel-Saving Initiatives Make the Stock a Buy?",
           "source": "Zacks",
           "date": "Dec 17, 2026",
-          "snippet": "United Airlines (UAL) closed at $104.83 in the latest trading session, marking a -2.96% move from the prior day."
+          "snippet": "DAL's fuel-saving initiatives generated an estimated $306 million in value in 2026, but persistent cost pressures and premium valuation warrant caution."
         },
         {
-          "title": "Former American Airlines Exec to Oversee United Loyalty Program",
-          "source": "The Wall Street Journal",
+          "title": "These U.S. airline stocks lead Deutsche Bank\u2019s 2027 top picks list",
+          "source": "Investing.com",
           "date": "Dec 17, 2026",
-          "snippet": "United Airlines has appointed former American Airlines executive Vasu Raja to lead its loyalty program, United said in a memo Wednesday."
+          "snippet": "Investing.com - U.S. airline stocks faced a turbulent 2026, as a Middle East conflict drove jet fuel prices sharply higher, compounding the demand pressures that had already weighed on the sector in 2025. Despite those headwinds, Deutsche Bank says several carriers demonstrated the financial and operational flexibility needed to maintain healthy margins and returns above their cost of capital."
         }
       ]
     },
     "GOOGL": {
-      "price": 265.89,
-      "change": -0.7,
-      "changePercent": -0.26,
-      "chg": -0.26,
+      "price": 278.16,
+      "change": 12.16,
+      "changePercent": 4.57,
+      "chg": 4.57,
       "history": [
-        269.32,
-        268.07,
-        268.09,
-        266.6,
         266.35,
         266.34,
         265.17,
@@ -673,13 +669,13 @@
         263.3,
         266.05,
         266.27,
-        265.89
+        265.89,
+        275.95,
+        278.09,
+        277.79,
+        278.16
       ],
       "sp": [
-        269.32,
-        268.07,
-        268.09,
-        266.6,
         266.35,
         266.34,
         265.17,
@@ -693,7 +689,11 @@
         263.3,
         266.05,
         266.27,
-        265.89
+        265.89,
+        275.95,
+        278.09,
+        277.79,
+        278.16
       ],
       "sd": [
         0,
@@ -718,29 +718,25 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "Google Locks In 519K SF In San Francisco Financial District Office Complex",
-          "source": "Bisnow",
+          "title": "TeraWulf Rises 3% on $5.25 Billion Anthropic-Backed Bond Pricing: \u201cSignificant Positive\u201d",
+          "source": "TIKR",
           "date": "Dec 17, 2026",
-          "snippet": "Google renews and expands its Rincon Center office lease through 2038, occupying both San Francisco towers."
+          "snippet": "Key TakeawaysTeraWulf shares rose 3% after the company priced $5. 25 billion of 10."
         },
         {
-          "title": "This Wall Street Analyst's Top 3 Picks for 2027 Are Too Good to Ignore. I'd Be Buying All 3 of These AI Stock Right Now",
-          "source": "Motley Fool",
+          "title": "Oracle Stocks Rise 5.6% as Chip Export Relief Revives the AI Cloud Trade",
+          "source": "GuruFocus.com",
           "date": "Dec 17, 2026",
-          "snippet": "J.P. Morgan named Alphabet, Amazon, and Meta Platforms as its top internet stock picks for 2027."
+          "snippet": "Record cloud contracts and a $638 billion backlog give the AI rally a foothold, but negative free cash flow keeps the risk high."
         }
       ]
     },
     "CCL": {
-      "price": 28.68,
-      "change": 0.26,
-      "changePercent": 0.91,
-      "chg": 0.91,
+      "price": 29.05,
+      "change": 0.37,
+      "changePercent": 1.29,
+      "chg": 1.29,
       "history": [
-        28.59,
-        28.66,
-        28.67,
-        28.42,
         28.38,
         28.25,
         28.2,
@@ -754,13 +750,13 @@
         28.55,
         28.8,
         28.68,
-        28.68
+        28.68,
+        28.79,
+        28.85,
+        29.03,
+        29.05
       ],
       "sp": [
-        28.59,
-        28.66,
-        28.67,
-        28.42,
         28.38,
         28.25,
         28.2,
@@ -774,7 +770,11 @@
         28.55,
         28.8,
         28.68,
-        28.68
+        28.68,
+        28.79,
+        28.85,
+        29.03,
+        29.05
       ],
       "sd": [
         0,
@@ -798,30 +798,26 @@
       ],
       "anchorReturn": null,
       "headlines": [
+        {
+          "title": "Can NCLH's Earlier Booking Push Lift Occupancy and Pricing in 2027?",
+          "source": "Zacks",
+          "date": "Dec 17, 2026",
+          "snippet": "Norwegian Cruise is targeting stronger occupancy, pricing and customer retention through earlier bookings, with net yields projected to rise 1%-2% in 2027."
+        },
         {
           "title": "Jobless Claims Went From 208,000 To 6.1 Million In 4 Weeks. What Would A Bioterror Attack Do?",
           "source": "Trefis",
           "date": "Dec 17, 2026",
           "snippet": "The series: AI and America\u2019s jobs, the 2030 map, and every marker, live, on the Jobs Tracker."
-        },
-        {
-          "title": "Dear Carnival Stock Fans, Mark Your Calendars for December 18",
-          "source": "Barchart",
-          "date": "Dec 17, 2026",
-          "snippet": "As Carnival gears up for its Q4 earnings report, investors weigh record demand against mounting cost pressures."
         }
       ]
     },
     "SCLX": {
-      "price": 0.7,
-      "change": -0.34,
-      "changePercent": -32.69,
-      "chg": -32.69,
+      "price": 0.64,
+      "change": -0.05,
+      "changePercent": -7.24,
+      "chg": -7.24,
       "history": [
-        1.04,
-        1.07,
-        1.06,
-        1.05,
         0.78,
         0.76,
         0.81,
@@ -835,13 +831,13 @@
         0.67,
         0.65,
         0.65,
-        0.7
+        0.7,
+        0.69,
+        0.67,
+        0.65,
+        0.64
       ],
       "sp": [
-        1.04,
-        1.07,
-        1.06,
-        1.05,
         0.78,
         0.76,
         0.81,
@@ -855,7 +851,11 @@
         0.67,
         0.65,
         0.65,
-        0.7
+        0.7,
+        0.69,
+        0.67,
+        0.65,
+        0.64
       ],
       "sd": [
         0,
