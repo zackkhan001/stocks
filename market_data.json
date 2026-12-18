@@ -1,16 +1,13 @@
 {
-  "updatedAt": "2026-12-18T17:59:15.336947+00:00",
-  "updated": "2026-12-18T17:59:15.336957+00:00",
+  "updatedAt": "2026-12-18T21:50:23.837628+00:00",
+  "updated": "2026-12-18T21:50:23.837638+00:00",
   "quotes": {
     "AAPL": {
-      "price": 337.3,
-      "change": 8.57,
-      "changePercent": 2.61,
-      "chg": 2.61,
+      "price": 338.03,
+      "change": 9.3,
+      "changePercent": 2.83,
+      "chg": 2.83,
       "history": [
-        325.89,
-        324.31,
-        324.61,
         326.62,
         326.94,
         326.58,
@@ -25,12 +22,12 @@
         334.45,
         338.03,
         338.03,
-        337.3
+        337.63,
+        337.95,
+        337.11,
+        338.03
       ],
       "sp": [
-        325.89,
-        324.31,
-        324.61,
         326.62,
         326.94,
         326.58,
@@ -45,7 +42,10 @@
         334.45,
         338.03,
         338.03,
-        337.3
+        337.63,
+        337.95,
+        337.11,
+        338.03
       ],
       "sd": [
         0,
@@ -70,28 +70,25 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "Wall Street stocks rally rolls on",
-          "source": "AFP",
+          "title": "If Apple and Nvidia Traded at the Same P/E Valuation, This Is How Much Nvidia's Stock Would Be Worth",
+          "source": "Motley Fool",
           "date": "Dec 18, 2026",
-          "snippet": "A global stocks rally rolled on Friday, a day after reassuring news on the AI front sent Wall Street surging following several turbulent sessions.Asia markets largely tracked the Thursday rally on Wall Street, which saw the Nasdaq surge over four percent."
+          "snippet": "Apple currently trades at a premium valuation, while Nvidia does not."
         },
         {
-          "title": "Alphabet Stock: What Is Behind Thursday's Move?",
-          "source": "Trefis",
+          "title": "US Equity Indexes Rise This Week as Santa Rally in Big Tech Defies Higher Treasury Yields, Dollar's 21-Month High",
+          "source": "MT Newswires",
           "date": "Dec 18, 2026",
-          "snippet": "Today's big story: Congress Just Voted To Ban Chinese Cars. Tesla Has $21 Billion Riding On China's Answer."
+          "snippet": "US equity indexes rose this week as a flood of Big Tech announcements boosted investor sentiment, ki"
         }
       ]
     },
     "CSCO": {
-      "price": 130.72,
-      "change": 5.5,
-      "changePercent": 4.39,
-      "chg": 4.39,
+      "price": 130.98,
+      "change": 5.76,
+      "changePercent": 4.6,
+      "chg": 4.6,
       "history": [
-        118.69,
-        118.62,
-        118.93,
         118.88,
         120.99,
         120.85,
@@ -106,12 +103,12 @@
         130.13,
         131.76,
         132.22,
-        130.72
+        130.84,
+        131.53,
+        130.75,
+        130.98
       ],
       "sp": [
-        118.69,
-        118.62,
-        118.93,
         118.88,
         120.99,
         120.85,
@@ -126,7 +123,10 @@
         130.13,
         131.76,
         132.22,
-        130.72
+        130.84,
+        131.53,
+        130.75,
+        130.98
       ],
       "sd": [
         0,
@@ -151,7 +151,7 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "Stock Market Today: Dow Jumps 800 Points As IBM Nears Entry; Palantir Follows Through (Live Coverage)",
+          "title": "Stock Market Today: Dow Jumps 600 Points As Cisco Hits New High; BlackBerry, Carnival Surge (Live Coverage)",
           "source": "Investor's Business Daily",
           "date": "Dec 18, 2026",
           "snippet": "The Dow Jones index rises Friday after the release of a key inflation survey. Micron stock dives on earnings just after the market open."
@@ -165,14 +165,11 @@
       ]
     },
     "COF": {
-      "price": 171.66,
-      "change": 2.39,
-      "changePercent": 1.41,
-      "chg": 1.41,
+      "price": 170.94,
+      "change": 1.67,
+      "changePercent": 0.99,
+      "chg": 0.99,
       "history": [
-        163.13,
-        163.17,
-        163.36,
         162.86,
         163.89,
         163.34,
@@ -187,12 +184,12 @@
         170.42,
         172.07,
         172.11,
-        171.66
+        171.29,
+        171.09,
+        171.77,
+        170.94
       ],
       "sp": [
-        163.13,
-        163.17,
-        163.36,
         162.86,
         163.89,
         163.34,
@@ -207,7 +204,10 @@
         170.42,
         172.07,
         172.11,
-        171.66
+        171.29,
+        171.09,
+        171.77,
+        170.94
       ],
       "sd": [
         0,
@@ -232,16 +232,16 @@
       "anchorReturn": null,
       "headlines": [
         {
+          "title": "Credit Card Delinquencies Are Falling but These 3 Lender Dividend Stocks Have Gotten Cheaper",
+          "source": "24/7 Wall St.",
+          "date": "Dec 18, 2026",
+          "snippet": "Borrowers are paying on time, yet Capital One, Synchrony, and Ally have all been marked down. One of these three lenders has slashed its dividend before, so which payout can retirees actually trust?"
+        },
+        {
           "title": "Citigroup Has Slid for Six Months: Why J.P. Morgan Still Sees 25% Upside",
           "source": "TIKR",
           "date": "Dec 18, 2026",
           "snippet": "Key TakeawaysJ. P. Morgan cut its Citigroup price target to $135."
-        },
-        {
-          "title": "Bank Stocks Bleed on AI Fears & Fed Hikes",
-          "source": "Moby",
-          "date": "Dec 18, 2026",
-          "snippet": "Capital One and other bank stocks are getting hammered in the markets right now."
         }
       ]
     },
@@ -251,9 +251,6 @@
       "changePercent": 1.54,
       "chg": 1.54,
       "history": [
-        32.92,
-        32.97,
-        33.13,
         33.12,
         33.2,
         33.21,
@@ -268,12 +265,12 @@
         34.03,
         34.29,
         34.33,
+        34.21,
+        34.17,
+        34.2,
         34.21
       ],
       "sp": [
-        32.92,
-        32.97,
-        33.13,
         33.12,
         33.2,
         33.21,
@@ -288,6 +285,9 @@
         34.03,
         34.29,
         34.33,
+        34.21,
+        34.17,
+        34.2,
         34.21
       ],
       "sd": [
@@ -313,28 +313,25 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "Her Divorce Settlement Left Her $450,000 at 61. Turning It Into a Monthly Check Comes Down to Three Choices",
-          "source": "24/7 Wall St.",
-          "date": "Dec 18, 2026",
-          "snippet": "Three portfolios can turn the same settlement into very different monthly checks, and the biggest one is not the safest. Before choosing, she has to weigh falling rates, flat payouts, and a gap before Medicare begins."
-        },
-        {
-          "title": "$400,000 In Nvidia At 62: What Are The Choices?",
+          "title": "QQQ Beat SPY In Five Years Despite 35% Fall",
           "source": "Trefis",
           "date": "Dec 18, 2026",
           "snippet": "Today's big story: Congress Just Voted To Ban Chinese Cars. Tesla Has $21 Billion Riding On China's Answer."
+        },
+        {
+          "title": "Schwab's Dividend ETF's 2026 Payout Increase Was Its Smallest Ever. Here's My Take on the Fund Now.",
+          "source": "Motley Fool",
+          "date": "Dec 18, 2026",
+          "snippet": "This year's raise came to less than a penny a share, leaving new buyers to rely on the yield."
         }
       ]
     },
     "KO": {
-      "price": 93.54,
-      "change": 0.75,
-      "changePercent": 0.81,
-      "chg": 0.81,
+      "price": 93.39,
+      "change": 0.6,
+      "changePercent": 0.65,
+      "chg": 0.65,
       "history": [
-        92.3,
-        93.12,
-        93.4,
         93.02,
         93.04,
         93.21,
@@ -349,12 +346,12 @@
         93.17,
         94.01,
         93.86,
-        93.54
+        93.35,
+        93.34,
+        93.26,
+        93.39
       ],
       "sp": [
-        92.3,
-        93.12,
-        93.4,
         93.02,
         93.04,
         93.21,
@@ -369,7 +366,10 @@
         93.17,
         94.01,
         93.86,
-        93.54
+        93.35,
+        93.34,
+        93.26,
+        93.39
       ],
       "sd": [
         0,
@@ -400,22 +400,19 @@
           "snippet": "Yahoo Finance Executive Editor Brian Sozzi runs down the market stories of the day, including Coca-Cola (KO) paying out its dividend this week, sending another large check to Berkshire Hathaway (BRK-A) (BRK-B), and explains why that shows the lasting legacy of Warren Buffett's buy-and-hold approach."
         },
         {
-          "title": "20 Years On Wall Street Taught Me: 5 Large-Cap High-Yield Consumer Staples Giants You Never Sell",
-          "source": "24/7 Wall St.",
+          "title": "Coca-Cola (KO) Proposed Nordic Bottling Shift Makes It Sole Regional Franchisor",
+          "source": "Simply Wall St.",
           "date": "Dec 18, 2026",
-          "snippet": "Soda, snacks, tissues, and tobacco sell in booms and busts alike. A former Wall Street stockbroker screens five consumer staples giants for payout safety first, and one of them runs dangerously thin coverage."
+          "snippet": "Coca-Cola (NYSE:KO) and Coca-Cola Europacific Partners agreed on a proposed transition of bottling franchise rights across parts of the Nordic region. Under the proposal, Coca-Cola Europacific Partners would become the sole bottler for Denmark, Finland, Greenland, and the Faroe Islands. The contemplated franchise transition would align these territories with CCEP\u2019s existing responsibilities across the rest of the Nordic countries through at least 2029. The proposed handover of Nordic..."
         }
       ]
     },
     "MSFT": {
-      "price": 448.42,
-      "change": 9.22,
-      "changePercent": 2.1,
-      "chg": 2.1,
+      "price": 452.74,
+      "change": 13.54,
+      "changePercent": 3.08,
+      "chg": 3.08,
       "history": [
-        420.14,
-        421.74,
-        422.92,
         423.43,
         424.8,
         424.85,
@@ -430,12 +427,12 @@
         448.77,
         449.96,
         450.1,
-        448.42
+        447.97,
+        451.41,
+        452.96,
+        452.74
       ],
       "sp": [
-        420.14,
-        421.74,
-        422.92,
         423.43,
         424.8,
         424.85,
@@ -450,7 +447,10 @@
         448.77,
         449.96,
         450.1,
-        448.42
+        447.97,
+        451.41,
+        452.96,
+        452.74
       ],
       "sd": [
         0,
@@ -475,28 +475,25 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "Microsoft Stock Named Top Large-Cap Pick For 2027",
-          "source": "Investor's Business Daily",
+          "title": "IREN Stock\u2019s Massive Sell-Off May Be Overlooking One Key Detail",
+          "source": "TipRanks",
           "date": "Dec 18, 2026",
-          "snippet": "Investment bank Morgan Stanley has named Microsoft stock as its \"top pick\" among large-cap enterprise software names for 2027."
+          "snippet": "IREN (IREN) stock\u2019s massive sell-off may be overlooking an important detail about how the company funds its expansion. Shares of the Sydney, Australia-based neocloud have plunged roughly 83% from their 52-week high of $70.71, down as much as 84.3% at their December 14 low of $11.07 \u2014 including a brutal 72.8% collapse in just 10 weeks from $40.65 on October 1, according to TipRanks market data. Tightening credit conditions following the Federal Reserve\u2019s December 9 rate hike to 4.00%\u20134.25% also r"
         },
         {
-          "title": "Why Call Centers Are the New AI Trade",
-          "source": "Barrons.com",
+          "title": "\u201cI\u2019m Taking the Under\u201d on $1.6 Trillion of AI Capex, Says Marathon\u2019s CEO. Nvidia Has the Most to Lose",
+          "source": "TIKR",
           "date": "Dec 18, 2026",
-          "snippet": "It\u2019s worth taking a breather to reconsider just what AI could mean for companies and stocks."
+          "snippet": "Key TakeawaysBruce Richards, head of CVC Marathon, said he doesn\u2019t think capital markets can fund $1. 6 trillion to $1."
         }
       ]
     },
     "NVDA": {
-      "price": 138.73,
-      "change": 0.96,
-      "changePercent": 0.7,
-      "chg": 0.7,
+      "price": 141.23,
+      "change": 3.46,
+      "changePercent": 2.51,
+      "chg": 2.51,
       "history": [
-        120.25,
-        118.6,
-        119.62,
         120.38,
         122.42,
         123.68,
@@ -511,12 +508,12 @@
         136.33,
         137.44,
         139.45,
-        138.73
+        139.16,
+        139.2,
+        140.1,
+        141.23
       ],
       "sp": [
-        120.25,
-        118.6,
-        119.62,
         120.38,
         122.42,
         123.68,
@@ -531,7 +528,10 @@
         136.33,
         137.44,
         139.45,
-        138.73
+        139.16,
+        139.2,
+        140.1,
+        141.23
       ],
       "sd": [
         0,
@@ -556,28 +556,25 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "Nvidia reportedly upping chip compliance controls amid smuggling scandal",
-          "source": "Yahoo Finance",
+          "title": "Nvidia board talked to administration on Huang return day after removal: NYT",
+          "source": "Yahoo Finance Video",
           "date": "Dec 18, 2026",
-          "snippet": "Nvidia is increasing its export control efforts."
+          "snippet": "Yahoo Finance Senior Reporter Brooke DiPalma and Breaking Business News Reporter Jake Conley discuss New York Times reporting that Nvidia's (NVDA) board began talks with the Trump administration about bringing Jensen Huang back the day after his removal, days before chairman Harvey C. Jones said Huang would not return."
         },
         {
-          "title": "Micron's disappointing guidance drags down Nvidia, Sandisk, and other chip stocks",
-          "source": "Yahoo Finance",
+          "title": "Wall Street isn't buying Micron's earnings, Anthropic setting pace for AI model revenues",
+          "source": "Yahoo Finance Video",
           "date": "Dec 18, 2026",
-          "snippet": "Chip stocks moved lower on Friday after Micron's earnings failed to impress Wall Street."
+          "snippet": "Market Hang host and SlateStone Wealth chief market strategist Kenny Polcari, along with his panel of experts, weigh in on how Anthropic (ANT) could be setting the pace for AI model revenues across the broader ecosystem. Plus, the team discusses the Micron (MU) results: Revenue is up 366% year over year; they raised forward guidance and announced stock buybacks, yet the stock is in the red.\n\nToday's panel includes Yahoo Finance's Senior Business Reporter Brooke DiPalma, Futurum CEO Daniel Newman, Barron's Reporter Jacob Sonenshine, and VistaShares Co-Founder and CEO Adam Patti."
         }
       ]
     },
     "UAL": {
-      "price": 107.4,
-      "change": 2.2,
-      "changePercent": 2.09,
-      "chg": 2.09,
+      "price": 106.84,
+      "change": 1.64,
+      "changePercent": 1.56,
+      "chg": 1.56,
       "history": [
-        105.97,
-        105.07,
-        105.05,
         105.11,
         105.72,
         105.06,
@@ -592,12 +589,12 @@
         105.55,
         106.57,
         107.18,
-        107.4
+        107.3,
+        107.03,
+        107.44,
+        106.84
       ],
       "sp": [
-        105.97,
-        105.07,
-        105.05,
         105.11,
         105.72,
         105.06,
@@ -612,7 +609,10 @@
         105.55,
         106.57,
         107.18,
-        107.4
+        107.3,
+        107.03,
+        107.44,
+        106.84
       ],
       "sd": [
         0,
@@ -637,28 +637,25 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "UAL Introduces Premium CRJ450 to Elevate Regional Travel Experience",
-          "source": "Zacks",
+          "title": "United Airlines (UAL) Launches Coastliner A321 And Debuts Premium CRJ450",
+          "source": "Simply Wall St.",
           "date": "Dec 18, 2026",
-          "snippet": "United Airlines introduces its premium CRJ450 regional jet, featuring upgraded cabin amenities and enhanced connectivity to strengthen its presence in smaller markets."
+          "snippet": "United Airlines Holdings (NasdaqGS:UAL) has introduced a new Airbus A321 \"Coastliner\" product for US coast to coast routes. The Coastliner A321 layout focuses on a premium cabin and upgraded onboard experience for long haul domestic passengers. United is also rolling out a CRJ450 regional jet concept that targets a private jet style feel on shorter routes. The Coastliner A321 launch and CRJ450 debut come as fresh data points within a wider pattern our research has uncovered. Ask Charlie what..."
         },
         {
-          "title": "Is United Airlines Stock Underperforming the S&P 500?",
-          "source": "Barchart",
+          "title": "3 Airline Stocks to Buy for 2027, According to Goldman Sachs",
+          "source": "TipRanks",
           "date": "Dec 18, 2026",
-          "snippet": "United Airlines has trailed the broader market over the past year, and analysts are highly bullish on its future potential."
+          "snippet": "Goldman Sachs (GS) has picked Delta Air Lines (DAL), Allegiant Travel (ALGT), and United Airlines (UAL) as its top airline stocks for 2027. The bank expects lower fuel prices and easing costs to help airlines improve profits next year. Why Goldman Is Bullish Goldman estimates that higher jet fuel prices following the start of the Iran war will cause airline industry profits to fall 40% year-over-year in 2026. Still, airlines have managed to handle higher fuel costs better than expected. They hav"
         }
       ]
     },
     "GOOGL": {
-      "price": 282.55,
-      "change": 2.63,
-      "changePercent": 0.94,
-      "chg": 0.94,
+      "price": 282.58,
+      "change": 2.66,
+      "changePercent": 0.95,
+      "chg": 0.95,
       "history": [
-        261.66,
-        261.86,
-        262.47,
         263.3,
         266.05,
         266.27,
@@ -673,12 +670,12 @@
         279.6,
         281.64,
         282.26,
-        282.55
+        282.32,
+        283.02,
+        282.89,
+        282.58
       ],
       "sp": [
-        261.66,
-        261.86,
-        262.47,
         263.3,
         266.05,
         266.27,
@@ -693,7 +690,10 @@
         279.6,
         281.64,
         282.26,
-        282.55
+        282.32,
+        283.02,
+        282.89,
+        282.58
       ],
       "sd": [
         0,
@@ -718,28 +718,25 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "Google reverses major AI policy in $1 billion settlement",
+          "title": "Anthropic is helping pay a Bitcoin miner's interest bill",
           "source": "TheStreet",
           "date": "Dec 18, 2026",
-          "snippet": "The record settlement with federal regulators will give parents and schools greater control over the use of AI."
+          "snippet": "The AI company has agreed to cover part of the interest on a $5.25 billion bond tied to the data center campus it rents."
         },
         {
-          "title": "Why Call Centers Are the New AI Trade",
-          "source": "Barrons.com",
+          "title": "\u201cI\u2019m Taking the Under\u201d on $1.6 Trillion of AI Capex, Says Marathon\u2019s CEO. Nvidia Has the Most to Lose",
+          "source": "TIKR",
           "date": "Dec 18, 2026",
-          "snippet": "It\u2019s worth taking a breather to reconsider just what AI could mean for companies and stocks."
+          "snippet": "Key TakeawaysBruce Richards, head of CVC Marathon, said he doesn\u2019t think capital markets can fund $1. 6 trillion to $1."
         }
       ]
     },
     "CCL": {
-      "price": 31.48,
-      "change": 2.14,
-      "changePercent": 7.29,
-      "chg": 7.29,
+      "price": 31.25,
+      "change": 1.91,
+      "changePercent": 6.51,
+      "chg": 6.51,
       "history": [
-        28.26,
-        28.31,
-        28.45,
         28.55,
         28.8,
         28.68,
@@ -754,12 +751,12 @@
         31.19,
         31.32,
         31.38,
-        31.48
+        31.45,
+        31.35,
+        31.56,
+        31.25
       ],
       "sp": [
-        28.26,
-        28.31,
-        28.45,
         28.55,
         28.8,
         28.68,
@@ -774,7 +771,10 @@
         31.19,
         31.32,
         31.38,
-        31.48
+        31.45,
+        31.35,
+        31.56,
+        31.25
       ],
       "sd": [
         0,
@@ -799,10 +799,10 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "Stock market today: Dow, S&P 500, Nasdaq rise after Micron earnings",
-          "source": "Yahoo Finance",
+          "title": "Dow Jones Futures: Stock Market Keeps Running; CrowdStrike, Tesla, SpaceX Among 17 Buys",
+          "source": "Investor's Business Daily",
           "date": "Dec 18, 2026",
-          "snippet": "Stocks pulled back on Friday after a blistering rally as investors likely took some profits."
+          "snippet": "The market has had a powerful three-day advance. CrowdStrike, Tesla and SpaceX lead 17 stocks in buy zones."
         },
         {
           "title": "Carnival Rallies As Demand Fuels Record Revenue, Analyst Shifts Airline Ratings",
@@ -813,14 +813,11 @@
       ]
     },
     "SCLX": {
-      "price": 0.63,
-      "change": -0.0,
-      "changePercent": -0.0,
-      "chg": -0.0,
+      "price": 0.68,
+      "change": 0.05,
+      "changePercent": 7.92,
+      "chg": 7.92,
       "history": [
-        0.75,
-        0.75,
-        0.72,
         0.67,
         0.65,
         0.65,
@@ -835,12 +832,12 @@
         0.63,
         0.62,
         0.62,
-        0.63
+        0.63,
+        0.64,
+        0.64,
+        0.68
       ],
       "sp": [
-        0.75,
-        0.75,
-        0.72,
         0.67,
         0.65,
         0.65,
@@ -855,7 +852,10 @@
         0.63,
         0.62,
         0.62,
-        0.63
+        0.63,
+        0.64,
+        0.64,
+        0.68
       ],
       "sd": [
         0,
