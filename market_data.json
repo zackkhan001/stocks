@@ -1,20 +1,13 @@
 {
-  "updatedAt": "2026-12-18T21:50:23.837628+00:00",
-  "updated": "2026-12-18T21:50:23.837638+00:00",
+  "updatedAt": "2026-12-21T21:27:59.450721+00:00",
+  "updated": "2026-12-21T21:27:59.450732+00:00",
   "quotes": {
     "AAPL": {
-      "price": 338.03,
-      "change": 9.3,
-      "changePercent": 2.83,
-      "chg": 2.83,
+      "price": 341.91,
+      "change": 4.15,
+      "changePercent": 1.23,
+      "chg": 1.23,
       "history": [
-        326.62,
-        326.94,
-        326.58,
-        326.49,
-        327.03,
-        327.83,
-        329.26,
         329.52,
         328.71,
         328.93,
@@ -25,16 +18,16 @@
         337.63,
         337.95,
         337.11,
-        338.03
+        338.03,
+        340.79,
+        340.93,
+        339.36,
+        341.03,
+        340.87,
+        341.61,
+        341.91
       ],
       "sp": [
-        326.62,
-        326.94,
-        326.58,
-        326.49,
-        327.03,
-        327.83,
-        329.26,
         329.52,
         328.71,
         328.93,
@@ -45,7 +38,14 @@
         337.63,
         337.95,
         337.11,
-        338.03
+        338.03,
+        340.79,
+        340.93,
+        339.36,
+        341.03,
+        340.87,
+        341.61,
+        341.91
       ],
       "sd": [
         0,
@@ -70,32 +70,25 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "If Apple and Nvidia Traded at the Same P/E Valuation, This Is How Much Nvidia's Stock Would Be Worth",
-          "source": "Motley Fool",
-          "date": "Dec 18, 2026",
-          "snippet": "Apple currently trades at a premium valuation, while Nvidia does not."
+          "title": "Stock markets rise on AI bounceback as US mulls export controls",
+          "source": "AFP",
+          "date": "Dec 21, 2026",
+          "snippet": "Stock markets rose Monday at the start of a holiday-shortened week as AI sentiment recovered after recent volatility, while investors brushed off US moves to restrict chip exports.\"Last week's moves demonstrated again how AI sentiment has been the dominant market driver for almost every asset class,\" said Deutsche Bank managing director Jim Reid."
         },
         {
-          "title": "US Equity Indexes Rise This Week as Santa Rally in Big Tech Defies Higher Treasury Yields, Dollar's 21-Month High",
-          "source": "MT Newswires",
-          "date": "Dec 18, 2026",
-          "snippet": "US equity indexes rose this week as a flood of Big Tech announcements boosted investor sentiment, ki"
+          "title": "Apple CEO John Ternus Just Made an $8.5 Billion Deal With Micron. Is Apple Stock a Buy in December?",
+          "source": "Motley Fool",
+          "date": "Dec 21, 2026",
+          "snippet": "Securing a critical component years in advance is smart, but it might not help shareholders anytime soon."
         }
       ]
     },
     "CSCO": {
-      "price": 130.98,
-      "change": 5.76,
-      "changePercent": 4.6,
-      "chg": 4.6,
+      "price": 131.49,
+      "change": 0.52,
+      "changePercent": 0.4,
+      "chg": 0.4,
       "history": [
-        118.88,
-        120.99,
-        120.85,
-        120.11,
-        123.86,
-        125.21,
-        124.94,
         124.66,
         125.33,
         125.26,
@@ -106,16 +99,16 @@
         130.84,
         131.53,
         130.75,
-        130.98
+        130.98,
+        130.09,
+        130.93,
+        131.45,
+        131.67,
+        132.22,
+        132.06,
+        131.49
       ],
       "sp": [
-        118.88,
-        120.99,
-        120.85,
-        120.11,
-        123.86,
-        125.21,
-        124.94,
         124.66,
         125.33,
         125.26,
@@ -126,7 +119,14 @@
         130.84,
         131.53,
         130.75,
-        130.98
+        130.98,
+        130.09,
+        130.93,
+        131.45,
+        131.67,
+        132.22,
+        132.06,
+        131.49
       ],
       "sd": [
         0,
@@ -151,32 +151,25 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "Stock Market Today: Dow Jumps 600 Points As Cisco Hits New High; BlackBerry, Carnival Surge (Live Coverage)",
-          "source": "Investor's Business Daily",
-          "date": "Dec 18, 2026",
-          "snippet": "The Dow Jones index rises Friday after the release of a key inflation survey. Micron stock dives on earnings just after the market open."
+          "title": "Why Is SpaceX Worth 34 Times Paccar?",
+          "source": "Trefis",
+          "date": "Dec 21, 2026",
+          "snippet": "At Friday\u2019s close SpaceX (SPCX) was worth $1.84 trillion on $32 billion of sales over the last 12 months, about 57 times sales and 34 times the value of truck maker Paccar, which sells about as much. Of four giants worth $500 billion or more that traded above 25 times sales, Cisco, Microsoft and Tesla fell 65% to 89%, while Nvidia grew into its price as its sales rose 14-fold. Analysts expect SpaceX\u2019s sales to reach $165 billion in 2027 and $341 billion in 2028."
         },
         {
-          "title": "Nokia Is Up 31% in a Year but 53% Off Its June High. Jim Cramer: \u201cA Buy Right Here\u201d",
-          "source": "TIKR",
-          "date": "Dec 18, 2026",
-          "snippet": "Key TakeawaysNokia stock is up 31% over the past year, but it\u2019s 53% below its June 3 high after a third-quarter cash flow cut and AI-stock selloffs. Nokia\u2019s AI and cloud orders reached \u20ac5."
+          "title": "Cybersecurity Spending Set to Hit $362B in 2027: 3 Stocks to Watch",
+          "source": "Zacks",
+          "date": "Dec 21, 2026",
+          "snippet": "AI-driven cyber threats, rising security budgets & government initiatives could fuel cybersecurity growth next year. Here, we present three stocks to watch in 2027."
         }
       ]
     },
     "COF": {
-      "price": 170.94,
-      "change": 1.67,
-      "changePercent": 0.99,
-      "chg": 0.99,
+      "price": 170.37,
+      "change": -0.58,
+      "changePercent": -0.34,
+      "chg": -0.34,
       "history": [
-        162.86,
-        163.89,
-        163.34,
-        163.51,
-        167.54,
-        168.26,
-        168.94,
         169.33,
         169.01,
         169.2,
@@ -187,16 +180,16 @@
         171.29,
         171.09,
         171.77,
-        170.94
+        170.94,
+        170.2,
+        170.8,
+        170.7,
+        170.8,
+        170.74,
+        170.28,
+        170.37
       ],
       "sp": [
-        162.86,
-        163.89,
-        163.34,
-        163.51,
-        167.54,
-        168.26,
-        168.94,
         169.33,
         169.01,
         169.2,
@@ -207,7 +200,14 @@
         171.29,
         171.09,
         171.77,
-        170.94
+        170.94,
+        170.2,
+        170.8,
+        170.7,
+        170.8,
+        170.74,
+        170.28,
+        170.37
       ],
       "sd": [
         0,
@@ -232,32 +232,25 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "Credit Card Delinquencies Are Falling but These 3 Lender Dividend Stocks Have Gotten Cheaper",
-          "source": "24/7 Wall St.",
-          "date": "Dec 18, 2026",
-          "snippet": "Borrowers are paying on time, yet Capital One, Synchrony, and Ally have all been marked down. One of these three lenders has slashed its dividend before, so which payout can retirees actually trust?"
+          "title": "Capital One makes a $993 million bet it can change how Americans buy cars",
+          "source": "Yahoo Finance",
+          "date": "Dec 21, 2026",
+          "snippet": "Credit card giant Capital One is making a nearly $1 billion bet that it will change how Americans shop and finance cars, saying Monday it has agreed to acquire online auto marketplace Car.com for approximately $993 million in cash."
         },
         {
-          "title": "Citigroup Has Slid for Six Months: Why J.P. Morgan Still Sees 25% Upside",
-          "source": "TIKR",
-          "date": "Dec 18, 2026",
-          "snippet": "Key TakeawaysJ. P. Morgan cut its Citigroup price target to $135."
+          "title": "Capital One Financial to Buy Cars.com in $993 Million Deal",
+          "source": "MT Newswires",
+          "date": "Dec 21, 2026",
+          "snippet": "Capital One Financial (COF) agreed to acquire Cars.com (CARS) for $17 per share in cash, or a total"
         }
       ]
     },
     "SCHD": {
-      "price": 34.21,
-      "change": 0.52,
-      "changePercent": 1.54,
-      "chg": 1.54,
+      "price": 34.19,
+      "change": 0.0,
+      "changePercent": 0.0,
+      "chg": 0.0,
       "history": [
-        33.12,
-        33.2,
-        33.21,
-        33.18,
-        33.51,
-        33.58,
-        33.59,
         33.65,
         33.58,
         33.66,
@@ -268,16 +261,16 @@
         34.21,
         34.17,
         34.2,
-        34.21
+        34.21,
+        34.05,
+        34.16,
+        34.1,
+        34.15,
+        34.18,
+        34.21,
+        34.19
       ],
       "sp": [
-        33.12,
-        33.2,
-        33.21,
-        33.18,
-        33.51,
-        33.58,
-        33.59,
         33.65,
         33.58,
         33.66,
@@ -288,7 +281,14 @@
         34.21,
         34.17,
         34.2,
-        34.21
+        34.21,
+        34.05,
+        34.16,
+        34.1,
+        34.15,
+        34.18,
+        34.21,
+        34.19
       ],
       "sd": [
         0,
@@ -313,32 +313,25 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "QQQ Beat SPY In Five Years Despite 35% Fall",
-          "source": "Trefis",
-          "date": "Dec 18, 2026",
-          "snippet": "Today's big story: Congress Just Voted To Ban Chinese Cars. Tesla Has $21 Billion Riding On China's Answer."
+          "title": "Why Verizon\u2019s Risks Could Look Smaller Inside 3 ETFs",
+          "source": "Simply Wall St.",
+          "date": "Dec 21, 2026",
+          "snippet": "If you like Verizon Communications and its role in your phone bill, it can still feel uncomfortable to own only that stock. Simply Wall St flags that Verizon has a high level of debt, so putting all your capital into that single business concentrates that specific balance sheet risk in your portfolio. Holding Verizon inside a fund that owns many companies spreads out how much that risk can move your overall results, and also limits how much Verizon alone can lift them. Right now the company..."
         },
         {
-          "title": "Schwab's Dividend ETF's 2026 Payout Increase Was Its Smallest Ever. Here's My Take on the Fund Now.",
-          "source": "Motley Fool",
-          "date": "Dec 18, 2026",
-          "snippet": "This year's raise came to less than a penny a share, leaving new buyers to rely on the yield."
+          "title": "Which Of These 3 ETFs Softens Amgen Specific Risk Best?",
+          "source": "Simply Wall St.",
+          "date": "Dec 21, 2026",
+          "snippet": "Owning Amgen directly means you carry its specific problems by yourself. One highlighted by Simply Wall St is that Amgen has a high level of debt. Simply Wall St also flags growing investor concern about how its heart and obesity treatments might develop. Holding Amgen through a fund that also owns other businesses spreads how much those issues can move your portfolio, and trims how much Amgen\u2019s success alone can lift it. News now matters. Amgen has agreed a proposed collaboration with..."
         }
       ]
     },
     "KO": {
-      "price": 93.39,
-      "change": 0.6,
-      "changePercent": 0.65,
-      "chg": 0.65,
+      "price": 92.77,
+      "change": -0.61,
+      "changePercent": -0.65,
+      "chg": -0.65,
       "history": [
-        93.02,
-        93.04,
-        93.21,
-        93.11,
-        92.74,
-        92.76,
-        92.76,
         92.75,
         92.85,
         92.96,
@@ -349,16 +342,16 @@
         93.35,
         93.34,
         93.26,
-        93.39
+        93.39,
+        92.18,
+        92.59,
+        92.67,
+        92.7,
+        92.86,
+        92.89,
+        92.77
       ],
       "sp": [
-        93.02,
-        93.04,
-        93.21,
-        93.11,
-        92.74,
-        92.76,
-        92.76,
         92.75,
         92.85,
         92.96,
@@ -369,7 +362,14 @@
         93.35,
         93.34,
         93.26,
-        93.39
+        93.39,
+        92.18,
+        92.59,
+        92.67,
+        92.7,
+        92.86,
+        92.89,
+        92.77
       ],
       "sd": [
         0,
@@ -394,32 +394,25 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "Market rundown: Coke pays Berkshire, Anthropic stock leaps, and Micron disappoints",
-          "source": "Yahoo Finance Video",
-          "date": "Dec 18, 2026",
-          "snippet": "Yahoo Finance Executive Editor Brian Sozzi runs down the market stories of the day, including Coca-Cola (KO) paying out its dividend this week, sending another large check to Berkshire Hathaway (BRK-A) (BRK-B), and explains why that shows the lasting legacy of Warren Buffett's buy-and-hold approach."
+          "title": "Here\u2019s What $300,000 in Coca-Cola, Johnson & Johnson and PepsiCo Pays Retirees Each Month",
+          "source": "24/7 Wall St.",
+          "date": "Dec 21, 2026",
+          "snippet": "One of these three dividend staples pays roughly half the income, while another holds a rare AAA credit rating. Before you split your nest egg evenly, see which risks hide behind each familiar brand and why the checks arrive in clusters."
         },
         {
-          "title": "Coca-Cola (KO) Proposed Nordic Bottling Shift Makes It Sole Regional Franchisor",
-          "source": "Simply Wall St.",
-          "date": "Dec 18, 2026",
-          "snippet": "Coca-Cola (NYSE:KO) and Coca-Cola Europacific Partners agreed on a proposed transition of bottling franchise rights across parts of the Nordic region. Under the proposal, Coca-Cola Europacific Partners would become the sole bottler for Denmark, Finland, Greenland, and the Faroe Islands. The contemplated franchise transition would align these territories with CCEP\u2019s existing responsibilities across the rest of the Nordic countries through at least 2029. The proposed handover of Nordic..."
+          "title": "PepsiCo's Snacks Earned Twice What Its Drinks Did",
+          "source": "Trefis",
+          "date": "Dec 21, 2026",
+          "snippet": "PepsiCo is a snack company with a drinks business attached: in 2025 its North American snacks and Quaker earned $6.5 billion before one-off charges, 39% of its segment profit and twice the $3.3 billion its drinks there earned. Each $1 of those snack sales kept about 24 cents of profit, against about 12 cents for drinks, so if weight-loss drugs, which PepsiCo names as a risk, shrink appetites, the hit lands on the part that earns the most. North American snack profit fell 8.1% in the first 36 wee"
         }
       ]
     },
     "MSFT": {
-      "price": 452.74,
-      "change": 13.54,
-      "changePercent": 3.08,
-      "chg": 3.08,
+      "price": 458.82,
+      "change": 6.67,
+      "changePercent": 1.48,
+      "chg": 1.48,
       "history": [
-        423.43,
-        424.8,
-        424.85,
-        421.87,
-        437.03,
-        440.42,
-        439.88,
         440.95,
         439.11,
         440.29,
@@ -430,16 +423,16 @@
         447.97,
         451.41,
         452.96,
-        452.74
+        452.74,
+        464.82,
+        465.27,
+        461.15,
+        459.86,
+        459.25,
+        459.45,
+        458.82
       ],
       "sp": [
-        423.43,
-        424.8,
-        424.85,
-        421.87,
-        437.03,
-        440.42,
-        439.88,
         440.95,
         439.11,
         440.29,
@@ -450,7 +443,14 @@
         447.97,
         451.41,
         452.96,
-        452.74
+        452.74,
+        464.82,
+        465.27,
+        461.15,
+        459.86,
+        459.25,
+        459.45,
+        458.82
       ],
       "sd": [
         0,
@@ -475,32 +475,25 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "IREN Stock\u2019s Massive Sell-Off May Be Overlooking One Key Detail",
-          "source": "TipRanks",
-          "date": "Dec 18, 2026",
-          "snippet": "IREN (IREN) stock\u2019s massive sell-off may be overlooking an important detail about how the company funds its expansion. Shares of the Sydney, Australia-based neocloud have plunged roughly 83% from their 52-week high of $70.71, down as much as 84.3% at their December 14 low of $11.07 \u2014 including a brutal 72.8% collapse in just 10 weeks from $40.65 on October 1, according to TipRanks market data. Tightening credit conditions following the Federal Reserve\u2019s December 9 rate hike to 4.00%\u20134.25% also r"
+          "title": "Nvidia's $952 billion day leads the year that rewrote the record book for one-day stock swings: Chart of the Day",
+          "source": "Yahoo Finance",
+          "date": "Dec 21, 2026",
+          "snippet": "From Nvidia to newcomer SpaceX, 2026's biggest stocks swung by record amounts in a single day."
         },
         {
-          "title": "\u201cI\u2019m Taking the Under\u201d on $1.6 Trillion of AI Capex, Says Marathon\u2019s CEO. Nvidia Has the Most to Lose",
-          "source": "TIKR",
-          "date": "Dec 18, 2026",
-          "snippet": "Key TakeawaysBruce Richards, head of CVC Marathon, said he doesn\u2019t think capital markets can fund $1. 6 trillion to $1."
+          "title": "Wall St posts fourth day of gains as Alphabet, Meta climb",
+          "source": "Reuters",
+          "date": "Dec 21, 2026",
+          "snippet": "By Saeed Azhar, Purvi Agarwal and Anjana Jayakrishnan Nair NEW YORK, Dec 21 (Reuters) - The S&P 500 and the Nasdaq posted a fourth straight session of gains on Monday at the start of a holiday-"
         }
       ]
     },
     "NVDA": {
-      "price": 141.23,
-      "change": 3.46,
-      "changePercent": 2.51,
-      "chg": 2.51,
+      "price": 141.48,
+      "change": 0.26,
+      "changePercent": 0.18,
+      "chg": 0.18,
       "history": [
-        120.38,
-        122.42,
-        123.68,
-        123.06,
-        132.89,
-        135.5,
-        135.68,
         138.14,
         137.62,
         138.24,
@@ -511,16 +504,16 @@
         139.16,
         139.2,
         140.1,
-        141.23
+        141.23,
+        142.97,
+        141.62,
+        141.49,
+        141.84,
+        140.67,
+        141.16,
+        141.48
       ],
       "sp": [
-        120.38,
-        122.42,
-        123.68,
-        123.06,
-        132.89,
-        135.5,
-        135.68,
         138.14,
         137.62,
         138.24,
@@ -531,7 +524,14 @@
         139.16,
         139.2,
         140.1,
-        141.23
+        141.23,
+        142.97,
+        141.62,
+        141.49,
+        141.84,
+        140.67,
+        141.16,
+        141.48
       ],
       "sd": [
         0,
@@ -556,32 +556,25 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "Nvidia board talked to administration on Huang return day after removal: NYT",
+          "title": "Stocks close higher to start the holiday week",
           "source": "Yahoo Finance Video",
-          "date": "Dec 18, 2026",
-          "snippet": "Yahoo Finance Senior Reporter Brooke DiPalma and Breaking Business News Reporter Jake Conley discuss New York Times reporting that Nvidia's (NVDA) board began talks with the Trump administration about bringing Jensen Huang back the day after his removal, days before chairman Harvey C. Jones said Huang would not return."
+          "date": "Dec 21, 2026",
+          "snippet": "Stocks close higher Monday, kicking off the holiday-shortened trading week on a positive note as Wall Street's Santa Claus rally gains momentum.\n\nYahoo Finance Senior Business Reporter Brooke DiPalma and Senior Autos Reporter Pras Subramanian break down the day's biggest market movers and the key catalysts fueling the continued rally."
         },
         {
-          "title": "Wall Street isn't buying Micron's earnings, Anthropic setting pace for AI model revenues",
-          "source": "Yahoo Finance Video",
-          "date": "Dec 18, 2026",
-          "snippet": "Market Hang host and SlateStone Wealth chief market strategist Kenny Polcari, along with his panel of experts, weigh in on how Anthropic (ANT) could be setting the pace for AI model revenues across the broader ecosystem. Plus, the team discusses the Micron (MU) results: Revenue is up 366% year over year; they raised forward guidance and announced stock buybacks, yet the stock is in the red.\n\nToday's panel includes Yahoo Finance's Senior Business Reporter Brooke DiPalma, Futurum CEO Daniel Newman, Barron's Reporter Jacob Sonenshine, and VistaShares Co-Founder and CEO Adam Patti."
+          "title": "Nvidia CEO Jensen Huang apologizes again, says he's 'all in' with year-end message to employees",
+          "source": "Yahoo Finance",
+          "date": "Dec 21, 2026",
+          "snippet": "Nvidia CEO Jensen Huang sent a letter to employees ahead of the holidays, acknowledging his mistakes and saying he's 'all in' on the company."
         }
       ]
     },
     "UAL": {
-      "price": 106.84,
-      "change": 1.64,
-      "changePercent": 1.56,
-      "chg": 1.56,
+      "price": 106.48,
+      "change": -0.34,
+      "changePercent": -0.32,
+      "chg": -0.32,
       "history": [
-        105.11,
-        105.72,
-        105.06,
-        104.75,
-        104.65,
-        104.46,
-        105.02,
         105.26,
         104.7,
         104.78,
@@ -592,16 +585,16 @@
         107.3,
         107.03,
         107.44,
-        106.84
+        106.84,
+        107.36,
+        106.89,
+        106.18,
+        106.08,
+        105.99,
+        105.9,
+        106.48
       ],
       "sp": [
-        105.11,
-        105.72,
-        105.06,
-        104.75,
-        104.65,
-        104.46,
-        105.02,
         105.26,
         104.7,
         104.78,
@@ -612,7 +605,14 @@
         107.3,
         107.03,
         107.44,
-        106.84
+        106.84,
+        107.36,
+        106.89,
+        106.18,
+        106.08,
+        105.99,
+        105.9,
+        106.48
       ],
       "sd": [
         0,
@@ -637,32 +637,25 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "United Airlines (UAL) Launches Coastliner A321 And Debuts Premium CRJ450",
-          "source": "Simply Wall St.",
-          "date": "Dec 18, 2026",
-          "snippet": "United Airlines Holdings (NasdaqGS:UAL) has introduced a new Airbus A321 \"Coastliner\" product for US coast to coast routes. The Coastliner A321 layout focuses on a premium cabin and upgraded onboard experience for long haul domestic passengers. United is also rolling out a CRJ450 regional jet concept that targets a private jet style feel on shorter routes. The Coastliner A321 launch and CRJ450 debut come as fresh data points within a wider pattern our research has uncovered. Ask Charlie what..."
+          "title": "Southwest's Last Christmas Storm Cost About $1.3 Billion",
+          "source": "Trefis",
+          "date": "Dec 21, 2026",
+          "snippet": "Southwest\u2019s 2022 Christmas meltdown cost it about $1.3 billion before tax, about 93% of its operating profit over the last 12 months. Its stock fell 12.0% in the storm week but was down only 1.8% by January 31, 2023, while Delta and United flew through the same storm. Today American has the thinnest cushion: a bill that size would be 124% of its last-12-month operating profit."
         },
         {
-          "title": "3 Airline Stocks to Buy for 2027, According to Goldman Sachs",
-          "source": "TipRanks",
-          "date": "Dec 18, 2026",
-          "snippet": "Goldman Sachs (GS) has picked Delta Air Lines (DAL), Allegiant Travel (ALGT), and United Airlines (UAL) as its top airline stocks for 2027. The bank expects lower fuel prices and easing costs to help airlines improve profits next year. Why Goldman Is Bullish Goldman estimates that higher jet fuel prices following the start of the Iran war will cause airline industry profits to fall 40% year-over-year in 2026. Still, airlines have managed to handle higher fuel costs better than expected. They hav"
+          "title": "Berkshire Hathaway now owns 10% of Delta Air Lines",
+          "source": "Yahoo Finance",
+          "date": "Dec 21, 2026",
+          "snippet": "Why did Berkshire Hathaway by over 3 million shares of the airline last week?"
         }
       ]
     },
     "GOOGL": {
-      "price": 282.58,
-      "change": 2.66,
-      "changePercent": 0.95,
-      "chg": 0.95,
+      "price": 290.11,
+      "change": 7.62,
+      "changePercent": 2.7,
+      "chg": 2.7,
       "history": [
-        263.3,
-        266.05,
-        266.27,
-        265.89,
-        275.95,
-        278.09,
-        277.79,
         278.63,
         279.58,
         280.26,
@@ -673,16 +666,16 @@
         282.32,
         283.02,
         282.89,
-        282.58
+        282.58,
+        295.5,
+        292.08,
+        289.34,
+        289.91,
+        289.25,
+        289.8,
+        290.11
       ],
       "sp": [
-        263.3,
-        266.05,
-        266.27,
-        265.89,
-        275.95,
-        278.09,
-        277.79,
         278.63,
         279.58,
         280.26,
@@ -693,7 +686,14 @@
         282.32,
         283.02,
         282.89,
-        282.58
+        282.58,
+        295.5,
+        292.08,
+        289.34,
+        289.91,
+        289.25,
+        289.8,
+        290.11
       ],
       "sd": [
         0,
@@ -718,32 +718,25 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "Anthropic is helping pay a Bitcoin miner's interest bill",
-          "source": "TheStreet",
-          "date": "Dec 18, 2026",
-          "snippet": "The AI company has agreed to cover part of the interest on a $5.25 billion bond tied to the data center campus it rents."
+          "title": "Stocks close higher to start the holiday week",
+          "source": "Yahoo Finance Video",
+          "date": "Dec 21, 2026",
+          "snippet": "Stocks close higher Monday, kicking off the holiday-shortened trading week on a positive note as Wall Street's Santa Claus rally gains momentum.\n\nYahoo Finance Senior Business Reporter Brooke DiPalma and Senior Autos Reporter Pras Subramanian break down the day's biggest market movers and the key catalysts fueling the continued rally."
         },
         {
-          "title": "\u201cI\u2019m Taking the Under\u201d on $1.6 Trillion of AI Capex, Says Marathon\u2019s CEO. Nvidia Has the Most to Lose",
-          "source": "TIKR",
-          "date": "Dec 18, 2026",
-          "snippet": "Key TakeawaysBruce Richards, head of CVC Marathon, said he doesn\u2019t think capital markets can fund $1. 6 trillion to $1."
+          "title": "Wall St posts fourth day of gains as Alphabet, Meta climb",
+          "source": "Reuters",
+          "date": "Dec 21, 2026",
+          "snippet": "By Saeed Azhar, Purvi Agarwal and Anjana Jayakrishnan Nair NEW YORK, Dec 21 (Reuters) - The S&P 500 and the Nasdaq posted a fourth straight session of gains on Monday at the start of a holiday-"
         }
       ]
     },
     "CCL": {
-      "price": 31.25,
-      "change": 1.91,
-      "changePercent": 6.51,
-      "chg": 6.51,
+      "price": 31.11,
+      "change": -0.14,
+      "changePercent": -0.45,
+      "chg": -0.45,
       "history": [
-        28.55,
-        28.8,
-        28.68,
-        28.68,
-        28.79,
-        28.85,
-        29.03,
         29.08,
         29.11,
         29.03,
@@ -754,16 +747,16 @@
         31.45,
         31.35,
         31.56,
-        31.25
+        31.25,
+        31.41,
+        31.35,
+        31.36,
+        31.25,
+        31.38,
+        31.48,
+        31.11
       ],
       "sp": [
-        28.55,
-        28.8,
-        28.68,
-        28.68,
-        28.79,
-        28.85,
-        29.03,
         29.08,
         29.11,
         29.03,
@@ -774,7 +767,14 @@
         31.45,
         31.35,
         31.56,
-        31.25
+        31.25,
+        31.41,
+        31.35,
+        31.36,
+        31.25,
+        31.38,
+        31.48,
+        31.11
       ],
       "sd": [
         0,
@@ -799,32 +799,25 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "Dow Jones Futures: Stock Market Keeps Running; CrowdStrike, Tesla, SpaceX Among 17 Buys",
-          "source": "Investor's Business Daily",
-          "date": "Dec 18, 2026",
-          "snippet": "The market has had a powerful three-day advance. CrowdStrike, Tesla and SpaceX lead 17 stocks in buy zones."
+          "title": "Carnival's Profit Is Back, Its Stock Price Is Not",
+          "source": "Trefis",
+          "date": "Dec 21, 2026",
+          "snippet": "If you own Carnival Corporation and are waiting for it to get back to where it stood before 2020, Friday's results show what stands in the way. The stock rose about 6.5% on the day Carnival reported, yet at $31.25 it still sits about 39% below its last close of 2019. The cruise company now earns about what it did in 2019, but it came out of the shutdown with far more debt and far more shares. Paying down the debt helps, but on its own it gets the stock only part of the way back."
         },
         {
-          "title": "Carnival Rallies As Demand Fuels Record Revenue, Analyst Shifts Airline Ratings",
-          "source": "Investor's Business Daily",
-          "date": "Dec 18, 2026",
-          "snippet": "Carnival stock bolted higher following its Friday results. Raymond James upgrades American Airlines, downgrades Alaska Air."
+          "title": "Carnival Stock Climbs 40% in 3 Months: Buy Now or Wait for a Pullback?",
+          "source": "Zacks",
+          "date": "Dec 21, 2026",
+          "snippet": "CCL's 40.3% rally reflects record bookings and stronger pricing, but debt and near-term cost pressures support a measured stance."
         }
       ]
     },
     "SCLX": {
-      "price": 0.68,
-      "change": 0.05,
-      "changePercent": 7.92,
-      "chg": 7.92,
+      "price": 0.59,
+      "change": -0.08,
+      "changePercent": -11.94,
+      "chg": -11.94,
       "history": [
-        0.67,
-        0.65,
-        0.65,
-        0.7,
-        0.69,
-        0.67,
-        0.65,
         0.65,
         0.64,
         0.63,
@@ -835,16 +828,16 @@
         0.63,
         0.64,
         0.64,
-        0.68
+        0.68,
+        0.59,
+        0.59,
+        0.59,
+        0.6,
+        0.6,
+        0.59,
+        0.59
       ],
       "sp": [
-        0.67,
-        0.65,
-        0.65,
-        0.7,
-        0.69,
-        0.67,
-        0.65,
         0.65,
         0.64,
         0.63,
@@ -855,7 +848,14 @@
         0.63,
         0.64,
         0.64,
-        0.68
+        0.68,
+        0.59,
+        0.59,
+        0.59,
+        0.6,
+        0.6,
+        0.59,
+        0.59
       ],
       "sd": [
         0,
@@ -882,13 +882,13 @@
         {
           "title": "Datavault AI Stock Jumps 31% Even as Its Bitcoin Sits Stuck at Biconomy",
           "source": "Unchained",
-          "date": "Dec 18, 2026",
+          "date": "Dec 21, 2026",
           "snippet": "Its restatement takes every reported bitcoin off the books, including 837 BTC Scilex agreed to buy in June. No definitive deal has been disclosed."
         },
         {
           "title": "Bitcoin Treasury Datavault AI Says It Can\u2019t Access Its BTC, Stock Tanks",
           "source": "decrypt",
-          "date": "Dec 18, 2026",
+          "date": "Dec 21, 2026",
           "snippet": "Datavault AI says it has been unable to withdraw its Bitcoin from Biconomy since June and will restate four financial reports tied to a $150 million Scilex deal."
         }
       ]
@@ -962,21 +962,21 @@
       "headlines": []
     },
     "FDGRX": {
-      "price": 53.69,
-      "change": 2.21,
-      "changePercent": 4.29,
-      "chg": 4.29,
+      "price": 54.45,
+      "change": 0.76,
+      "changePercent": 1.42,
+      "chg": 1.42,
       "history": [
-        50.98,
         50.55,
         51.48,
-        53.69
+        53.69,
+        54.45
       ],
       "sp": [
-        50.98,
         50.55,
         51.48,
-        53.69
+        53.69,
+        54.45
       ],
       "sd": [
         0,
@@ -984,32 +984,32 @@
         2,
         3
       ],
-      "anchorReturn": 1.6279,
+      "anchorReturn": 3.0664,
       "headlines": [
         {
           "title": "Is Fidelity Growth Company (FDGRX) a Strong Mutual Fund Pick Right Now?",
           "source": "Zacks",
-          "date": "Dec 18, 2026",
+          "date": "Dec 21, 2026",
           "snippet": "Mutual Fund Report for FDGRX"
         }
       ]
     },
     "VTHRX": {
-      "price": 43.93,
-      "change": 0.57,
-      "changePercent": 1.31,
-      "chg": 1.31,
+      "price": 44.16,
+      "change": 0.23,
+      "changePercent": 0.52,
+      "chg": 0.52,
       "history": [
-        43.49,
         43.2,
         43.36,
-        43.93
+        43.93,
+        44.16
       ],
       "sp": [
-        43.49,
         43.2,
         43.36,
-        43.93
+        43.93,
+        44.16
       ],
       "sd": [
         0,
@@ -1017,12 +1017,12 @@
         2,
         3
       ],
-      "anchorReturn": -0.5208,
+      "anchorReturn": 0.0,
       "headlines": [
         {
           "title": "Is Vanguard Target Retirement 2030 Fund (VTHRX) a Strong Mutual Fund Pick Right Now?",
           "source": "Zacks",
-          "date": "Dec 18, 2026",
+          "date": "Dec 21, 2026",
           "snippet": "Mutual Fund Report for VTHRX"
         }
       ]
