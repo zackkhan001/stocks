@@ -1,19 +1,13 @@
 {
-  "updatedAt": "2026-12-22T02:51:45.074018+00:00",
-  "updated": "2026-12-22T02:51:45.074028+00:00",
+  "updatedAt": "2026-12-22T19:49:40.206173+00:00",
+  "updated": "2026-12-22T19:49:40.206181+00:00",
   "quotes": {
     "AAPL": {
-      "price": 341.91,
-      "change": 4.15,
-      "changePercent": 1.23,
-      "chg": 1.23,
+      "price": 341.74,
+      "change": -0.27,
+      "changePercent": -0.08,
+      "chg": -0.08,
       "history": [
-        329.52,
-        328.71,
-        328.93,
-        328.7,
-        334.45,
-        338.03,
         338.03,
         337.63,
         337.95,
@@ -25,15 +19,15 @@
         341.03,
         340.87,
         341.61,
-        341.91
+        341.91,
+        344.31,
+        341.39,
+        340.86,
+        341.82,
+        341.42,
+        341.74
       ],
       "sp": [
-        329.52,
-        328.71,
-        328.93,
-        328.7,
-        334.45,
-        338.03,
         338.03,
         337.63,
         337.95,
@@ -45,7 +39,13 @@
         341.03,
         340.87,
         341.61,
-        341.91
+        341.91,
+        344.31,
+        341.39,
+        340.86,
+        341.82,
+        341.42,
+        341.74
       ],
       "sd": [
         0,
@@ -70,31 +70,25 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "Buffett Named Vanguard for His 90/10 Plan. 2 iShares ETFs Do It for $180 a Year on $500,000",
-          "source": "24/7 Wall St.",
+          "title": "Apple Stock At $337.76: Own More Than You Think?",
+          "source": "Trefis",
           "date": "Dec 22, 2026",
-          "snippet": "Buffett's famous one-sentence portfolio came with a brand name attached, but the two funds that copy it here carry a quirk he never mentioned. One sleeve is shorter than he described, and the other rides almost entirely on stocks."
+          "snippet": "Apple closed at $337.76 on Friday, December 18, about 10.3 times its sales, and services drive that price: they were 25.8% of Apple's fiscal 2026 sales but 40.2% of its gross profit. Four times since 2012, when sales growth stalled, the stock fell 30% to 44%. Many investors also own more Apple than they think, because it is 7.79% of the iShares Core S&P 500 fund."
         },
         {
-          "title": "With Services Growth Slowing, Apple Is Capping Free Siri AI Usage to Push iCloud+ Upgrades. Will It Pay Off?",
-          "source": "Motley Fool",
+          "title": "Apple (AAPL): iPhone, Wearables, and Mac Sales Beat Expectations Ahead of Major Launch Cycle",
+          "source": "Insider Monkey",
           "date": "Dec 22, 2026",
-          "snippet": "Apple may be moving in the right direction, but it could be too early."
+          "snippet": "Silvant Capital Management, an institutional asset management company, released its third-quarter 2026 investor letter for Silvant Large Cap Core Growth Strategy. The letter can be downloaded here. The composite fell 0.7% (gross) in the quarter, underperforming the S&P 500 Index\u2019s +2.30%. Negative impacts came from sectors like information technology and energy, though some lower relative [\u2026]"
         }
       ]
     },
     "CSCO": {
-      "price": 131.49,
-      "change": 0.52,
-      "changePercent": 0.4,
-      "chg": 0.4,
+      "price": 129.53,
+      "change": -1.97,
+      "changePercent": -1.5,
+      "chg": -1.5,
       "history": [
-        124.66,
-        125.33,
-        125.26,
-        125.26,
-        130.13,
-        131.76,
         132.22,
         130.84,
         131.53,
@@ -106,15 +100,15 @@
         131.67,
         132.22,
         132.06,
-        131.49
+        131.49,
+        130.76,
+        129.5,
+        129.52,
+        129.56,
+        129.52,
+        129.53
       ],
       "sp": [
-        124.66,
-        125.33,
-        125.26,
-        125.26,
-        130.13,
-        131.76,
         132.22,
         130.84,
         131.53,
@@ -126,7 +120,13 @@
         131.67,
         132.22,
         132.06,
-        131.49
+        131.49,
+        130.76,
+        129.5,
+        129.52,
+        129.56,
+        129.52,
+        129.53
       ],
       "sd": [
         0,
@@ -151,35 +151,29 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "Cisco Systems (CSCO) Files Shelf Registration, Is The Stock Still Cheap?",
+          "title": "Is Cisco Systems (CSCO) Facing A Slower AI Data Center Buildout?",
           "source": "Simply Wall St.",
           "date": "Dec 22, 2026",
-          "snippet": "Cisco Systems (CSCO) has put a small shelf registration in place, covering roughly 266,000 common shares tied to an employee stock ownership plan, giving investors a fresh data point on potential dilution and internal equity use. Cisco Systems\u2019 share price has been on a strong run, with a 44.49% 1 month share price return and 72.24% year to date, while the 3 year total shareholder return of 182.07% points to momentum that has been building over a longer stretch. Spot 54 AI infrastructure..."
+          "snippet": "Cisco Systems (NasdaqGS:CSCO) CEO warned that AI data center projects face funding and timing risks from supply chain and financing pressures. Management highlighted that higher borrowing costs are affecting large customers' ability to commit to multi year AI infrastructure buildouts. The company flagged political pushback on power hungry data centers as an added obstacle for future AI capacity expansion plans. Cisco's warning on AI data center funding strain is important, but investors..."
         },
         {
-          "title": "Best Blue-Chip Dividend Stocks to Buy for 2027 and Beyond",
-          "source": "Kiplinger",
+          "title": "The AI Boom Could Put Cisco Back in the Spotlight",
+          "source": "24/7 Wall St.",
           "date": "Dec 22, 2026",
-          "snippet": "Wall Street's top-rated blue-chip dividend stocks are well positioned to generate income and deliver outperformance."
+          "snippet": "Cisco has surged more than 70% this year, yet one rival still commands a far richer multiple and another sits at a steep discount. Where the networking giant lands between them, and what could break the rally, decides whether the run has legs."
         }
       ]
     },
     "COF": {
-      "price": 170.37,
-      "change": -0.58,
-      "changePercent": -0.34,
-      "chg": -0.34,
+      "price": 168.68,
+      "change": -1.69,
+      "changePercent": -0.99,
+      "chg": -0.99,
       "history": [
-        169.33,
-        169.01,
-        169.2,
-        169.24,
-        170.42,
-        172.07,
         172.11,
         171.29,
         171.09,
-        171.78,
+        171.77,
         170.94,
         170.2,
         170.8,
@@ -187,19 +181,19 @@
         170.8,
         170.74,
         170.28,
-        170.37
+        170.37,
+        169.13,
+        169.1,
+        168.32,
+        168.61,
+        168.77,
+        168.68
       ],
       "sp": [
-        169.33,
-        169.01,
-        169.2,
-        169.24,
-        170.42,
-        172.07,
         172.11,
         171.29,
         171.09,
-        171.78,
+        171.77,
         170.94,
         170.2,
         170.8,
@@ -207,7 +201,13 @@
         170.8,
         170.74,
         170.28,
-        170.37
+        170.37,
+        169.13,
+        169.1,
+        168.32,
+        168.61,
+        168.77,
+        168.68
       ],
       "sd": [
         0,
@@ -232,31 +232,25 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "Capital One makes a $993 million bet it can change how Americans buy cars",
-          "source": "Yahoo Finance",
+          "title": "Capital One to buy auto retailer Cars.com for nearly $1B in all-cash deal",
+          "source": "Wards Auto",
           "date": "Dec 22, 2026",
-          "snippet": "Credit card giant Capital One is making a nearly $1 billion bet that it will change how Americans shop and finance cars, saying Monday it has agreed to acquire online auto marketplace Car.com for approximately $993 million in cash."
+          "snippet": "The deal gives the automotive lending giant a comprehensive set of marketplace and finance products for both car buyers and dealers."
         },
         {
-          "title": "Best Stocks to Buy Now",
-          "source": "Kiplinger",
+          "title": "Will the Cars.com Buyout Give COF a Competitive Edge in Auto Lending?",
+          "source": "Zacks",
           "date": "Dec 22, 2026",
-          "snippet": "When compiling our list of the best stocks to buy now, we look for high-quality companies that are poised to benefit over the next 12 months."
+          "snippet": "Capital One's $993M Cars.com deal could connect 24M monthly visitors with financing, expanding its reach among vehicle shoppers and nearly 20,000 dealers."
         }
       ]
     },
     "SCHD": {
-      "price": 34.19,
-      "change": 0.0,
-      "changePercent": 0.0,
-      "chg": 0.0,
+      "price": 34.28,
+      "change": 0.09,
+      "changePercent": 0.26,
+      "chg": 0.26,
       "history": [
-        33.65,
-        33.58,
-        33.66,
-        33.69,
-        34.03,
-        34.29,
         34.33,
         34.21,
         34.17,
@@ -268,15 +262,15 @@
         34.15,
         34.18,
         34.21,
-        34.19
+        34.19,
+        34.33,
+        34.31,
+        34.26,
+        34.28,
+        34.26,
+        34.28
       ],
       "sp": [
-        33.65,
-        33.58,
-        33.66,
-        33.69,
-        34.03,
-        34.29,
         34.33,
         34.21,
         34.17,
@@ -288,7 +282,13 @@
         34.15,
         34.18,
         34.21,
-        34.19
+        34.19,
+        34.33,
+        34.31,
+        34.26,
+        34.28,
+        34.26,
+        34.28
       ],
       "sd": [
         0,
@@ -313,31 +313,25 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "Why Verizon\u2019s Risks Could Look Smaller Inside 3 ETFs",
-          "source": "Simply Wall St.",
+          "title": "That 10% Distribution Might Be Partly Your Own Money Coming Back. What a $400,000 Income Portfolio Should Look Like Instead",
+          "source": "24/7 Wall St.",
           "date": "Dec 22, 2026",
-          "snippet": "If you like Verizon Communications and its role in your phone bill, it can still feel uncomfortable to own only that stock. Simply Wall St flags that Verizon has a high level of debt, so putting all your capital into that single business concentrates that specific balance sheet risk in your portfolio. Holding Verizon inside a fund that owns many companies spreads out how much that risk can move your overall results, and also limits how much Verizon alone can lift them. Right now the company..."
+          "snippet": "A 10% payout on $400,000 looks like the end of your income worries, until the tax form arrives. Learn what box 3 reveals, and how six holdings with a lower yield can still outlast the flashy fund."
         },
         {
-          "title": "Which Of These 3 ETFs Softens Amgen Specific Risk Best?",
-          "source": "Simply Wall St.",
+          "title": "A Retiree With $500,000 in This Little-Known Monthly Dividend ETF Would Collect About $2,100 a Month",
+          "source": "24/7 Wall St.",
           "date": "Dec 22, 2026",
-          "snippet": "Owning Amgen directly means you carry its specific problems by yourself. One highlighted by Simply Wall St is that Amgen has a high level of debt. Simply Wall St also flags growing investor concern about how its heart and obesity treatments might develop. Holding Amgen through a fund that also owns other businesses spreads how much those issues can move your portfolio, and trims how much Amgen\u2019s success alone can lift it. News now matters. Amgen has agreed a proposed collaboration with..."
+          "snippet": "This small dividend fund sends retirees a check every month and out-yields the popular SCHD. But a closer look at its fees, holdings, and track record reveals why far fewer investors own it."
         }
       ]
     },
     "KO": {
-      "price": 92.77,
-      "change": -0.61,
-      "changePercent": -0.65,
-      "chg": -0.65,
+      "price": 93.26,
+      "change": 0.48,
+      "changePercent": 0.52,
+      "chg": 0.52,
       "history": [
-        92.75,
-        92.85,
-        92.96,
-        92.81,
-        93.17,
-        94.01,
         93.86,
         93.35,
         93.34,
@@ -349,15 +343,15 @@
         92.7,
         92.86,
         92.89,
-        92.77
+        92.77,
+        92.96,
+        93.15,
+        93.18,
+        93.18,
+        93.16,
+        93.26
       ],
       "sp": [
-        92.75,
-        92.85,
-        92.96,
-        92.81,
-        93.17,
-        94.01,
         93.86,
         93.35,
         93.34,
@@ -369,7 +363,13 @@
         92.7,
         92.86,
         92.89,
-        92.77
+        92.77,
+        92.96,
+        93.15,
+        93.18,
+        93.18,
+        93.16,
+        93.26
       ],
       "sd": [
         0,
@@ -394,31 +394,25 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "What Is Coca-Cola (KO) Planning With Its New Exclusive Sprite Launch?",
-          "source": "Simply Wall St.",
+          "title": "PepsiCo Has Lost Its Fizz\u2014Can a 4% Dividend and Activist Pressure Bring It Back?",
+          "source": "MarketBeat",
           "date": "Dec 22, 2026",
-          "snippet": "Coca-Cola (NYSE: KO) and Jack in the Box are launching Sprite Chill Smashberry as an exclusive fountain drink across the chain. The new Sprite Chill Smashberry flavor is scheduled to become a permanent Jack in the Box menu item nationwide starting in January. This partnership gives Sprite a branded flavor available only through a quick-service restaurant system rather than retail channels. The Sprite Chill Smashberry rollout at Jack in the Box comes alongside broader shifts in how Coca-Cola..."
+          "snippet": "Elliott Management is pressuring PepsiCo with potential board nominations as margin pressure overshadows sales growth, prompting cost cuts, a trimmed product lineup, and scrutiny of its North American bottling operations."
         },
         {
-          "title": "Best Blue-Chip Dividend Stocks to Buy for 2027 and Beyond",
-          "source": "Kiplinger",
+          "title": "Kimberly-Clark vs. Coca-Cola: Which Consumer Staples Company Is Seeing a Better Revenue Trend?",
+          "source": "Motley Fool",
           "date": "Dec 22, 2026",
-          "snippet": "Wall Street's top-rated blue-chip dividend stocks are well positioned to generate income and deliver outperformance."
+          "snippet": "Kimberly-Clark's revenue fell in five of seven sequential quarters, while Coca-Cola's peaked in the quarter ended July."
         }
       ]
     },
     "MSFT": {
-      "price": 458.82,
-      "change": 6.67,
-      "changePercent": 1.48,
-      "chg": 1.48,
+      "price": 457.53,
+      "change": -1.23,
+      "changePercent": -0.27,
+      "chg": -0.27,
       "history": [
-        440.95,
-        439.11,
-        440.29,
-        439.51,
-        448.77,
-        449.96,
         450.1,
         447.97,
         451.41,
@@ -430,15 +424,15 @@
         459.86,
         459.25,
         459.45,
-        458.82
+        458.82,
+        461.7,
+        457.17,
+        456.09,
+        458.13,
+        457.4,
+        457.53
       ],
       "sp": [
-        440.95,
-        439.11,
-        440.29,
-        439.51,
-        448.77,
-        449.96,
         450.1,
         447.97,
         451.41,
@@ -450,7 +444,13 @@
         459.86,
         459.25,
         459.45,
-        458.82
+        458.82,
+        461.7,
+        457.17,
+        456.09,
+        458.13,
+        457.4,
+        457.53
       ],
       "sd": [
         0,
@@ -475,31 +475,25 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "Nvidia's $952 billion day leads the year that rewrote the record book for one-day stock swings: Chart of the Day",
+          "title": "Big Tech's AI spending kept growing this year: Chart",
           "source": "Yahoo Finance",
           "date": "Dec 22, 2026",
-          "snippet": "From Nvidia to newcomer SpaceX, 2026's biggest stocks swung by record amounts in a single day."
+          "snippet": "Big Tech's AI spending big started off the year bigger than ever \u2014 and it managed to grow even bigger over the course of the year, adding $55 billion to an already huge bill."
         },
         {
-          "title": "How Investors Are Reacting To Microsoft (MSFT) AI Cyber Threat Warning",
-          "source": "Simply Wall St.",
+          "title": "2026 laid bare the race between the US and China for AI dominance",
+          "source": "Yahoo Finance",
           "date": "Dec 22, 2026",
-          "snippet": "In recent days, Microsoft CEO Satya Nadella has warned that AI driven cyberattacks are raising security costs, calling this a potential permanent tax on businesses and urging tighter controls on powerful models alongside earlier access for defenders. These comments spotlight Microsoft\u2019s effort to fuse its AI investments with its security portfolio, positioning the company as both a provider of cyber defense tools and a central voice in emerging AI safety rules. We will look at how..."
+          "snippet": "2026 laid bare the race between the world's two largest economies to control the future of AI."
         }
       ]
     },
     "NVDA": {
-      "price": 141.48,
-      "change": 0.26,
-      "changePercent": 0.18,
-      "chg": 0.18,
+      "price": 135.31,
+      "change": -6.13,
+      "changePercent": -4.33,
+      "chg": -4.33,
       "history": [
-        138.14,
-        137.62,
-        138.24,
-        137.97,
-        136.33,
-        137.44,
         139.45,
         139.16,
         139.2,
@@ -511,15 +505,15 @@
         141.84,
         140.67,
         141.16,
-        141.48
+        141.48,
+        135.99,
+        135.41,
+        134.1,
+        135.06,
+        135.37,
+        135.31
       ],
       "sp": [
-        138.14,
-        137.62,
-        138.24,
-        137.97,
-        136.33,
-        137.44,
         139.45,
         139.16,
         139.2,
@@ -531,7 +525,13 @@
         141.84,
         140.67,
         141.16,
-        141.48
+        141.48,
+        135.99,
+        135.41,
+        134.1,
+        135.06,
+        135.37,
+        135.31
       ],
       "sd": [
         0,
@@ -556,31 +556,25 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "Stocks close higher to start the holiday week",
-          "source": "Yahoo Finance Video",
-          "date": "Dec 22, 2026",
-          "snippet": "Stocks close higher Monday, kicking off the holiday-shortened trading week on a positive note as Wall Street's Santa Claus rally gains momentum.\n\nYahoo Finance Senior Business Reporter Brooke DiPalma and Senior Autos Reporter Pras Subramanian break down the day's biggest market movers and the key catalysts fueling the continued rally."
-        },
-        {
-          "title": "Nvidia CEO Jensen Huang apologizes again, says he's 'all in' with year-end message to employees",
+          "title": "2026 laid bare the race between the US and China for AI dominance",
           "source": "Yahoo Finance",
           "date": "Dec 22, 2026",
-          "snippet": "Nvidia CEO Jensen Huang sent a letter to employees ahead of the holidays, acknowledging his mistakes and saying he's 'all in' on the company."
+          "snippet": "2026 laid bare the race between the world's two largest economies to control the future of AI."
+        },
+        {
+          "title": "Mohamed El-Erian has a warning for Jensen Huang as the Nvidia CEO returns to the spotlight",
+          "source": "Yahoo Finance",
+          "date": "Dec 22, 2026",
+          "snippet": "Nvidia CEO Jensen Huang has a long road ahead to repair his credibility with a lot of parties."
         }
       ]
     },
     "UAL": {
-      "price": 106.48,
-      "change": -0.34,
-      "changePercent": -0.32,
-      "chg": -0.32,
+      "price": 104.98,
+      "change": -1.53,
+      "changePercent": -1.44,
+      "chg": -1.44,
       "history": [
-        105.26,
-        104.7,
-        104.78,
-        105.24,
-        105.55,
-        106.57,
         107.18,
         107.3,
         107.03,
@@ -592,15 +586,15 @@
         106.08,
         105.99,
         105.9,
-        106.48
+        106.48,
+        103.71,
+        104.0,
+        103.85,
+        104.63,
+        105.23,
+        104.98
       ],
       "sp": [
-        105.26,
-        104.7,
-        104.78,
-        105.24,
-        105.55,
-        106.57,
         107.18,
         107.3,
         107.03,
@@ -612,7 +606,13 @@
         106.08,
         105.99,
         105.9,
-        106.48
+        106.48,
+        103.71,
+        104.0,
+        103.85,
+        104.63,
+        105.23,
+        104.98
       ],
       "sd": [
         0,
@@ -637,31 +637,25 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "Southwest's Last Christmas Storm Cost About $1.3 Billion",
-          "source": "Trefis",
+          "title": "UAL Debuts New Coastliner Aircraft to Elevate Transcontinental Travel",
+          "source": "Zacks",
           "date": "Dec 22, 2026",
-          "snippet": "Southwest\u2019s 2022 Christmas meltdown cost it about $1.3 billion before tax, about 93% of its operating profit over the last 12 months. Its stock fell 12.0% in the storm week but was down only 1.8% by January 31, 2023, while Delta and United flew through the same storm. Today American has the thinnest cushion: a bill that size would be 124% of its last-12-month operating profit."
+          "snippet": "United Airlines' new Coastliner A321 brings upgraded cabins and free Wi-Fi to New York-California routes as the airline expands its premium travel offerings."
         },
         {
-          "title": "Berkshire Hathaway now owns 10% of Delta Air Lines",
-          "source": "Yahoo Finance",
+          "title": "Berkshire Now Owns More Than 10% of Delta. Is It Rewriting Buffett\u2019s Airline Playbook?",
+          "source": "TIKR",
           "date": "Dec 22, 2026",
-          "snippet": "Why did Berkshire Hathaway by over 3 million shares of the airline last week?"
+          "snippet": "Key TakeawaysBerkshire Hathaway bought 3. 8 million more Delta Air Lines shares from Dec."
         }
       ]
     },
     "GOOGL": {
-      "price": 290.11,
-      "change": 7.62,
-      "changePercent": 2.7,
-      "chg": 2.7,
+      "price": 289.44,
+      "change": -0.72,
+      "changePercent": -0.25,
+      "chg": -0.25,
       "history": [
-        278.63,
-        279.58,
-        280.26,
-        279.85,
-        279.6,
-        281.64,
         282.26,
         282.32,
         283.02,
@@ -673,15 +667,15 @@
         289.91,
         289.25,
         289.8,
-        290.11
+        290.11,
+        290.03,
+        288.55,
+        287.23,
+        288.88,
+        289.53,
+        289.44
       ],
       "sp": [
-        278.63,
-        279.58,
-        280.26,
-        279.85,
-        279.6,
-        281.64,
         282.26,
         282.32,
         283.02,
@@ -693,7 +687,13 @@
         289.91,
         289.25,
         289.8,
-        290.11
+        290.11,
+        290.03,
+        288.55,
+        287.23,
+        288.88,
+        289.53,
+        289.44
       ],
       "sd": [
         0,
@@ -718,31 +718,25 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "Is Alphabet Stock a Buy After Google's Gemini Tied Claude Opus on an AI Test at About a Third of the Cost?",
-          "source": "Motley Fool",
+          "title": "JPMorgan Cuts S&P 500 Target, but Says These 2 Stocks Are Top Picks for 2027",
+          "source": "TipRanks",
           "date": "Dec 22, 2026",
-          "snippet": "The search giant's new AI model makes Gemini a more compelling choice for businesses, but its spending plans are still a concern."
+          "snippet": "Hindsight is 20/20, and it\u2019s clear now that the runaway bull market of recent years is slowing down. The S&P 500 index is down from its peak, and the Fed is turning hawkish; the FOMC this month initiated another 0.25% bump in interest rates. With the central bank putting a priority on fighting inflation rather than goosing short-term growth, investors are starting to worry that the good days are behind us. Slower growth, however, does not mean no growth. The analysts at JPMorgan, led by Dubravko"
         },
         {
-          "title": "Primoris Services (PRIM) Stock Looks Reasonable Despite A 44% Cash Flow Gap",
-          "source": "Simply Wall St.",
+          "title": "Should Google's $200 Billion AI Bill Make You Sell?",
+          "source": "Trefis",
           "date": "Dec 22, 2026",
-          "snippet": "Primoris Services has seen sharp swings in recent years, and the current share price now raises a clear question for investors who care most about cash flows. After such a volatile run, the issue is whether the cash the business can generate over time lines up with where the stock trades today. Over the past 5 years the stock has gained 215.8%, which puts a lot of weight on whether the underlying cash generation can support that kind of value creation. Primoris Services has been linked to..."
+          "snippet": "If you own Alphabet or are thinking of buying it, the worry is probably the size of its AI spending. The stock closed at about $290 on Monday, Dec 21, roughly 28% below its May high, and the company plans to spend about $200 billion on servers and data centers in 2026. Alphabet's own history gives a steadier answer than that number suggests. It has spent ahead of its sales before, and owners were not punished for the spending itself. Whether sales keep growing is what to watch now."
         }
       ]
     },
     "CCL": {
-      "price": 31.11,
-      "change": -0.14,
-      "changePercent": -0.45,
-      "chg": -0.45,
+      "price": 30.74,
+      "change": -0.35,
+      "changePercent": -1.13,
+      "chg": -1.13,
       "history": [
-        29.08,
-        29.11,
-        29.03,
-        29.34,
-        31.19,
-        31.32,
         31.38,
         31.45,
         31.35,
@@ -754,15 +748,15 @@
         31.25,
         31.38,
         31.48,
-        31.11
+        31.11,
+        30.6,
+        30.75,
+        30.75,
+        30.78,
+        30.82,
+        30.74
       ],
       "sp": [
-        29.08,
-        29.11,
-        29.03,
-        29.34,
-        31.19,
-        31.32,
         31.38,
         31.45,
         31.35,
@@ -774,7 +768,13 @@
         31.25,
         31.38,
         31.48,
-        31.11
+        31.11,
+        30.6,
+        30.75,
+        30.75,
+        30.78,
+        30.82,
+        30.74
       ],
       "sd": [
         0,
@@ -799,31 +799,25 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "Carnival announces nearly two-thirds of 2027 cruises already sold \u2014 despite \u2018historic high prices\u2019",
-          "source": "NY Post",
+          "title": "Carnival CEO sends a clear message about cruise prices",
+          "source": "TheStreet",
           "date": "Dec 22, 2026",
-          "snippet": "Demand for cruises is going through the roof -- with Carnival Cruise Lines reporting record bookings for the next two years despite \"historic high prices,\" according to the company's chief executive."
+          "snippet": "Carnival\u2019s latest update raises an important question for travelers deciding when to book their next cruise."
         },
         {
-          "title": "Carnival's Profit Is Back, Its Stock Price Is Not",
-          "source": "Trefis",
+          "title": "Carnival Can Grow Without Building a Single New Ship",
+          "source": "Motley Fool",
           "date": "Dec 22, 2026",
-          "snippet": "If you own Carnival Corporation and are waiting for it to get back to where it stood before 2020, Friday's results show what stands in the way. The stock rose about 6.5% on the day Carnival reported, yet at $31.25 it still sits about 39% below its last close of 2019. The cruise company now earns about what it did in 2019, but it came out of the shutdown with far more debt and far more shares. Paying down the debt helps, but on its own it gets the stock only part of the way back."
+          "snippet": "Carnival already sells nearly 40% of its onboard revenue before guests ever set foot on a ship."
         }
       ]
     },
     "SCLX": {
       "price": 0.59,
-      "change": -0.08,
-      "changePercent": -11.94,
-      "chg": -11.94,
+      "change": 0.0,
+      "changePercent": 0.0,
+      "chg": 0.0,
       "history": [
-        0.65,
-        0.64,
-        0.63,
-        0.63,
-        0.63,
-        0.62,
         0.62,
         0.63,
         0.64,
@@ -835,15 +829,15 @@
         0.6,
         0.6,
         0.59,
+        0.59,
+        0.57,
+        0.58,
+        0.68,
+        0.61,
+        0.61,
         0.59
       ],
       "sp": [
-        0.65,
-        0.64,
-        0.63,
-        0.63,
-        0.63,
-        0.62,
         0.62,
         0.63,
         0.64,
@@ -855,6 +849,12 @@
         0.6,
         0.6,
         0.59,
+        0.59,
+        0.57,
+        0.58,
+        0.68,
+        0.61,
+        0.61,
         0.59
       ],
       "sd": [
@@ -967,14 +967,12 @@
       "changePercent": 0.73,
       "chg": 0.73,
       "history": [
-        50.55,
         51.48,
         53.69,
         54.45,
         54.85
       ],
       "sp": [
-        50.55,
         51.48,
         53.69,
         54.45,
@@ -984,8 +982,7 @@
         0,
         1,
         2,
-        3,
-        4
+        3
       ],
       "anchorReturn": 3.8236,
       "headlines": [
@@ -1003,14 +1000,12 @@
       "changePercent": 0.34,
       "chg": 0.34,
       "history": [
-        43.2,
         43.36,
         43.93,
         44.16,
         44.31
       ],
       "sp": [
-        43.2,
         43.36,
         43.93,
         44.16,
@@ -1020,8 +1015,7 @@
         0,
         1,
         2,
-        3,
-        4
+        3
       ],
       "anchorReturn": 0.3397,
       "headlines": [
