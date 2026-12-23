@@ -1,15 +1,13 @@
 {
-  "updatedAt": "2026-12-23T19:27:57.409890+00:00",
-  "updated": "2026-12-23T19:27:57.409900+00:00",
+  "updatedAt": "2026-12-23T23:50:57.168069+00:00",
+  "updated": "2026-12-23T23:50:57.168078+00:00",
   "quotes": {
     "AAPL": {
-      "price": 342.85,
-      "change": 0.84,
-      "changePercent": 0.25,
-      "chg": 0.25,
+      "price": 342.34,
+      "change": 0.33,
+      "changePercent": 0.1,
+      "chg": 0.1,
       "history": [
-        340.93,
-        339.36,
         341.03,
         340.87,
         341.61,
@@ -25,11 +23,11 @@
         341.29,
         341.64,
         342.34,
-        342.85
+        342.94,
+        342.28,
+        342.34
       ],
       "sp": [
-        340.93,
-        339.36,
         341.03,
         340.87,
         341.61,
@@ -45,7 +43,9 @@
         341.29,
         341.64,
         342.34,
-        342.85
+        342.94,
+        342.28,
+        342.34
       ],
       "sd": [
         0,
@@ -70,27 +70,25 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "ASML Reportedly Lobbying Congress To Soften MATCH Act Enforcement After Chip Bill Passes",
-          "source": "Stocktwits",
+          "title": "Jim Cramer\u2019s 5 Stocks to Gift a Child for the Next 10 to 20 Years",
+          "source": "24/7 Wall St.",
           "date": "Dec 23, 2026",
-          "snippet": "A 150-day window would open for Washington, the Netherlands and Japan to align on enforcement, once President Donald Trump approves the package."
+          "snippet": "Jim Cramer says to split a child's gift evenly across five stocks, but two of them have never turned a profit and one just stumbled on day one. Which picks carry the real risk for the next two decades?"
         },
         {
-          "title": "Here\u2019s What Fueled Apple\u2019s (AAPL) Outperformance in Q3",
-          "source": "Insider Monkey",
+          "title": "Wall St ends higher on Nvidia but trade choppy as inflation data spurs caution",
+          "source": "Reuters",
           "date": "Dec 23, 2026",
-          "snippet": "Brown Brothers Harriman, an investment management firm, released its Q3 2026 institutional quarterly strategy update for the BBH U.S. Large Cap Equity \u2013 Core Select Institutional Strategy. The letter can be downloaded here. During the quarter, the Strategy generated a gross total return of 0.19%, compared to the S&P 500 Index\u2019s 2.3% return. Year-to-date, the [\u2026]"
+          "snippet": "By Saeed Azhar, Purvi Agarwal and Anjana Jayakrishnan Nair NEW YORK, Dec 23 (Reuters) - Wall Street's main indexes ended higher on Wednesday, fueled by gains in chipmakers led by Nvidia, but the"
         }
       ]
     },
     "CSCO": {
-      "price": 131.43,
-      "change": -0.07,
-      "changePercent": -0.05,
-      "chg": -0.05,
+      "price": 131.06,
+      "change": -0.44,
+      "changePercent": -0.33,
+      "chg": -0.33,
       "history": [
-        130.93,
-        131.45,
         131.67,
         132.22,
         132.06,
@@ -106,11 +104,11 @@
         131.78,
         132.01,
         131.54,
-        131.43
+        131.48,
+        131.82,
+        131.06
       ],
       "sp": [
-        130.93,
-        131.45,
         131.67,
         132.22,
         132.06,
@@ -126,7 +124,9 @@
         131.78,
         132.01,
         131.54,
-        131.43
+        131.48,
+        131.82,
+        131.06
       ],
       "sd": [
         0,
@@ -165,13 +165,11 @@
       ]
     },
     "COF": {
-      "price": 170.49,
-      "change": 0.12,
-      "changePercent": 0.07,
-      "chg": 0.07,
+      "price": 170.81,
+      "change": 0.44,
+      "changePercent": 0.26,
+      "chg": 0.26,
       "history": [
-        170.8,
-        170.7,
         170.8,
         170.74,
         170.28,
@@ -187,12 +185,12 @@
         169.41,
         169.7,
         170.31,
-        170.49
+        170.45,
+        170.53,
+        170.81
       ],
       "sp": [
         170.8,
-        170.7,
-        170.8,
         170.74,
         170.28,
         170.37,
@@ -207,7 +205,9 @@
         169.41,
         169.7,
         170.31,
-        170.49
+        170.45,
+        170.53,
+        170.81
       ],
       "sd": [
         0,
@@ -232,27 +232,25 @@
       "anchorReturn": null,
       "headlines": [
         {
+          "title": "5 Stocks More Popular Than Tesla Among Hedge Funds Heading Into 2027",
+          "source": "Insider Monkey",
+          "date": "Dec 23, 2026",
+          "snippet": "At the end of September, hedge funds held $21.91 billion in the electric carmaker and $9.05 billion in a ride-hailing rival. How did the rival outrank the carmaker with $12.86 billion less? The ride-hailing stock appeared in 149 portfolios. The carmaker had 114 hedge fund holders. In our quarterly ranking of the most popular stocks [\u2026]"
+        },
+        {
           "title": "Why Your Next Car Search Could Be Big Business for Capital One",
           "source": "MarketBeat",
           "date": "Dec 23, 2026",
           "snippet": "Capital One agreed to acquire Cars.com for $17 per share, about $993 million, aiming to expand its digital auto lending strategy and reach borrowers earlier in the vehicle-buying process."
-        },
-        {
-          "title": "Carvana Is the Real Loser in Capital One\u2019s $993 Million Cars.com Deal",
-          "source": "TIKR",
-          "date": "Dec 23, 2026",
-          "snippet": "Key TakeawaysCapital One (COF:NYSE) agreed to buy Cars. com for $17 a share in cash, about $993 million, and Cars."
         }
       ]
     },
     "SCHD": {
-      "price": 34.49,
-      "change": 0.3,
-      "changePercent": 0.88,
-      "chg": 0.88,
+      "price": 34.52,
+      "change": 0.33,
+      "changePercent": 0.97,
+      "chg": 0.97,
       "history": [
-        34.16,
-        34.1,
         34.15,
         34.18,
         34.21,
@@ -268,11 +266,11 @@
         34.49,
         34.51,
         34.52,
-        34.49
+        34.47,
+        34.47,
+        34.52
       ],
       "sp": [
-        34.16,
-        34.1,
         34.15,
         34.18,
         34.21,
@@ -288,7 +286,9 @@
         34.49,
         34.51,
         34.52,
-        34.49
+        34.47,
+        34.47,
+        34.52
       ],
       "sd": [
         0,
@@ -327,13 +327,11 @@
       ]
     },
     "KO": {
-      "price": 93.5,
-      "change": 0.72,
-      "changePercent": 0.78,
-      "chg": 0.78,
+      "price": 93.59,
+      "change": 0.81,
+      "changePercent": 0.87,
+      "chg": 0.87,
       "history": [
-        92.59,
-        92.67,
         92.7,
         92.86,
         92.89,
@@ -349,11 +347,11 @@
         93.67,
         93.8,
         93.64,
-        93.5
+        93.49,
+        93.57,
+        93.59
       ],
       "sp": [
-        92.59,
-        92.67,
         92.7,
         92.86,
         92.89,
@@ -369,7 +367,9 @@
         93.67,
         93.8,
         93.64,
-        93.5
+        93.49,
+        93.57,
+        93.59
       ],
       "sd": [
         0,
@@ -408,13 +408,11 @@
       ]
     },
     "MSFT": {
-      "price": 458.73,
-      "change": -0.03,
-      "changePercent": -0.01,
-      "chg": -0.01,
+      "price": 460.1,
+      "change": 1.34,
+      "changePercent": 0.29,
+      "chg": 0.29,
       "history": [
-        465.27,
-        461.15,
         459.86,
         459.25,
         459.45,
@@ -430,11 +428,11 @@
         457.26,
         457.44,
         458.61,
-        458.73
+        458.96,
+        458.93,
+        460.1
       ],
       "sp": [
-        465.27,
-        461.15,
         459.86,
         459.25,
         459.45,
@@ -450,7 +448,9 @@
         457.26,
         457.44,
         458.61,
-        458.73
+        458.96,
+        458.93,
+        460.1
       ],
       "sd": [
         0,
@@ -475,27 +475,25 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "EXCLUSIVE: Microsoft-Backed Chip CEO Says US Is \u2018Hamstringing\u2019 Itself on AI Data Centers in Race With China",
-          "source": "Benzinga Prediction Markets",
+          "title": "ChatGPT faces backlash over a change to its $20 subscription",
+          "source": "TheStreet",
           "date": "Dec 23, 2026",
-          "snippet": "The U.S. is \u201chamstringing\u201d itself in the AI race with China by worrying about chip sales to Beijing while resisting the data centers it needs, Neurophos CEO Patrick Bowen told Benzinga on Monday. \u201cEveryone\u2019s extremely alarmed about selling chips to..."
+          "snippet": "Frustrated subscribers are questioning what they\u2019re paying for."
         },
         {
-          "title": "Azure Cloud Strength and AI Adoption Propel Microsoft (MSFT) to Top Portfolio Contributor",
-          "source": "Insider Monkey",
+          "title": "Stock Market Today, Dec. 23: Anthropic Rises on Bullish Sentiment from Wall Street Analysts",
+          "source": "Motley Fool",
           "date": "Dec 23, 2026",
-          "snippet": "Brown Brothers Harriman, an investment management firm, released its Q3 2026 institutional quarterly strategy update for the BBH U.S. Large Cap Equity \u2013 Core Select Institutional Strategy. The letter can be downloaded here. During the quarter, the Strategy generated a gross total return of 0.19%, compared to the S&P 500 Index\u2019s 2.3% return. Year-to-date, the [\u2026]"
+          "snippet": "Dan Ives was among the analysts backing Anthropic as the shares gained ground in the session, today, Dec. 23, 2026."
         }
       ]
     },
     "NVDA": {
-      "price": 138.6,
-      "change": -2.84,
-      "changePercent": -2.01,
-      "chg": -2.01,
+      "price": 140.72,
+      "change": -0.72,
+      "changePercent": -0.51,
+      "chg": -0.51,
       "history": [
-        141.62,
-        141.49,
         141.84,
         140.67,
         141.16,
@@ -511,11 +509,11 @@
         135.83,
         136.58,
         138.62,
-        138.6
+        138.74,
+        139.7,
+        140.72
       ],
       "sp": [
-        141.62,
-        141.49,
         141.84,
         140.67,
         141.16,
@@ -531,7 +529,9 @@
         135.83,
         136.58,
         138.62,
-        138.6
+        138.74,
+        139.7,
+        140.72
       ],
       "sd": [
         0,
@@ -555,28 +555,26 @@
       ],
       "anchorReturn": null,
       "headlines": [
+        {
+          "title": "First quarter red flags, cheap stocks winning out, Jensen Huang apology tour",
+          "source": "Yahoo Finance Video",
+          "date": "Dec 23, 2026",
+          "snippet": "Yahoo Finance's Executive Editor Brian Sozzi and today's Market Hang panel discuss Nvidia (NVDA) CEO Jensen Huang's apology tour and whether it will lead to meaningful change at the company and restore investor confidence. Today's Market Hang panel includes  StockBrokers.com Director of Investor Research Jessica Inskip,  The Technology Letter Editor Tiernan Ray, Barron\u2019s Reporter Jacob Sonenshine, and Ritholtz Wealth Management Research Associate and Exhibit A Co-Founder Matt Cerminaro."
+        },
         {
           "title": "Which cheap chip stocks are winning out",
           "source": "Yahoo Finance Video",
           "date": "Dec 23, 2026",
           "snippet": "Host Brian Sozzi and his panel of experts weigh in on whether ultra-low P/E ratios in chip stocks signal bargains or warning signs.\n\nToday's panel includes Jessica Inskip, StockBrokers.com Director of Investor Research; Tiernan Ray, The Technology Letter Editor; Jacob Sonenshine, Barron's Reporter; and Matt Cerminaro, Ritholtz Wealth Management Research Associate and Exhibit A co-founder."
-        },
-        {
-          "title": "Why Jensen Huang's apology tour doesn't matter",
-          "source": "Yahoo Finance Video",
-          "date": "Dec 23, 2026",
-          "snippet": "Yahoo Finance's Executive Editor Brian Sozzi welcomes his panelists to look beyond Nvidia (NVDA) CEO Jensen Huang's apology tour to discuss whether it will lead to meaningful change at the company or do little to restore investor confidence.\n\nToday's Market Hang panel includes  StockBrokers.com Director of Investor Research Jessica Inskip,  The Technology Letter Editor Tiernan Ray, Barron\u2019s Reporter Jacob Sonenshine, and Ritholtz Wealth Management Research Associate; Exhibit A Co-Founder Matt Cerminaro,"
         }
       ]
     },
     "UAL": {
-      "price": 106.45,
-      "change": -0.06,
-      "changePercent": -0.06,
-      "chg": -0.06,
+      "price": 107.32,
+      "change": 0.81,
+      "changePercent": 0.76,
+      "chg": 0.76,
       "history": [
-        106.89,
-        106.18,
         106.08,
         105.99,
         105.9,
@@ -592,11 +590,11 @@
         105.45,
         105.93,
         106.47,
-        106.45
+        106.43,
+        106.78,
+        107.32
       ],
       "sp": [
-        106.89,
-        106.18,
         106.08,
         105.99,
         105.9,
@@ -612,7 +610,9 @@
         105.45,
         105.93,
         106.47,
-        106.45
+        106.43,
+        106.78,
+        107.32
       ],
       "sd": [
         0,
@@ -651,13 +651,11 @@
       ]
     },
     "GOOGL": {
-      "price": 289.0,
-      "change": -1.16,
-      "changePercent": -0.4,
-      "chg": -0.4,
+      "price": 289.36,
+      "change": -0.8,
+      "changePercent": -0.28,
+      "chg": -0.28,
       "history": [
-        292.08,
-        289.34,
         289.91,
         289.25,
         289.8,
@@ -673,11 +671,11 @@
         288.15,
         288.18,
         288.77,
-        289.0
+        289.25,
+        288.79,
+        289.36
       ],
       "sp": [
-        292.08,
-        289.34,
         289.91,
         289.25,
         289.8,
@@ -693,7 +691,9 @@
         288.15,
         288.18,
         288.77,
-        289.0
+        289.25,
+        288.79,
+        289.36
       ],
       "sd": [
         0,
@@ -718,27 +718,25 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "California Deals Alphabet's Waymo an Unexpected Blow",
-          "source": "GuruFocus.com",
+          "title": "Stock Market Today, Dec. 23: Anthropic Rises on Bullish Sentiment from Wall Street Analysts",
+          "source": "Motley Fool",
           "date": "Dec 23, 2026",
-          "snippet": "Waymo's rapid expansion faces an overlooked commercial challenge."
+          "snippet": "Dan Ives was among the analysts backing Anthropic as the shares gained ground in the session, today, Dec. 23, 2026."
         },
         {
-          "title": "Sector Update: Consumer Stocks Advance in Afternoon Trading",
-          "source": "MT Newswires",
+          "title": "How Solid Is First Solar's 58% Margin?",
+          "source": "Trefis",
           "date": "Dec 23, 2026",
-          "snippet": "Consumer stocks were advancing Wednesday afternoon, with the State Street Consumer Staples Select Se"
+          "snippet": "First Solar is selling a higher share of panels made in its U.S. factories, and that has lifted its gross margin, the share of sales left after production costs, to about 58% in the three months to September. Yet the stock has lost about 46% over the past year, and sales fell 23% in that quarter. So how solid is that margin gain."
         }
       ]
     },
     "CCL": {
-      "price": 30.36,
-      "change": -0.73,
-      "changePercent": -2.35,
-      "chg": -2.35,
+      "price": 30.41,
+      "change": -0.68,
+      "changePercent": -2.19,
+      "chg": -2.19,
       "history": [
-        31.35,
-        31.36,
         31.25,
         31.38,
         31.48,
@@ -754,11 +752,11 @@
         30.36,
         30.46,
         30.5,
-        30.36
+        30.35,
+        30.4,
+        30.41
       ],
       "sp": [
-        31.35,
-        31.36,
         31.25,
         31.38,
         31.48,
@@ -774,7 +772,9 @@
         30.36,
         30.46,
         30.5,
-        30.36
+        30.35,
+        30.4,
+        30.41
       ],
       "sd": [
         0,
@@ -798,28 +798,26 @@
       ],
       "anchorReturn": null,
       "headlines": [
+        {
+          "title": "Carnival Stock Has Hit 20 New 52-Week Lows in 2026: If You Want to Buy the CCL Dip, Read This First",
+          "source": "Barchart",
+          "date": "Dec 23, 2026",
+          "snippet": "Fuel costs and interest-rate headwinds weighed on Carnival stock in 2026. While Royal Caribbean\u2019s return on assets and return on capital are higher, sticky demand, high barriers to entry, and a reasonable valuation support gains in 2027."
+        },
         {
           "title": "This Top Cruise Operator Just Declared a 33% Dividend Raise. Is It a Buy?",
           "source": "Motley Fool",
           "date": "Dec 23, 2026",
           "snippet": "The company had previously suspended the payout for almost six years."
-        },
-        {
-          "title": "Carnival CEO sends a clear message about cruise prices",
-          "source": "TheStreet",
-          "date": "Dec 23, 2026",
-          "snippet": "Carnival\u2019s latest update raises an important question for travelers deciding when to book their next cruise."
         }
       ]
     },
     "SCLX": {
-      "price": 0.58,
-      "change": -0.01,
-      "changePercent": -1.69,
-      "chg": -1.69,
+      "price": 0.66,
+      "change": 0.07,
+      "changePercent": 11.86,
+      "chg": 11.86,
       "history": [
-        0.59,
-        0.59,
         0.6,
         0.6,
         0.59,
@@ -835,11 +833,11 @@
         0.58,
         0.58,
         0.58,
-        0.58
+        0.58,
+        0.61,
+        0.66
       ],
       "sp": [
-        0.59,
-        0.59,
         0.6,
         0.6,
         0.59,
@@ -855,7 +853,9 @@
         0.58,
         0.58,
         0.58,
-        0.58
+        0.58,
+        0.61,
+        0.66
       ],
       "sd": [
         0,
