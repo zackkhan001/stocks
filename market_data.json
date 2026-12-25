@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-25T19:12:52.200116+00:00",
-  "updated": "2026-12-25T19:12:52.200126+00:00",
+  "updatedAt": "2026-12-25T23:28:08.112619+00:00",
+  "updated": "2026-12-25T23:28:08.112629+00:00",
   "quotes": {
     "AAPL": {
       "price": 344.97,
@@ -15,7 +15,7 @@
         341.82,
         341.42,
         341.7,
-        341.6,
+        341.55,
         341.17,
         341.29,
         341.64,
@@ -35,7 +35,7 @@
         341.82,
         341.42,
         341.7,
-        341.6,
+        341.55,
         341.17,
         341.29,
         341.64,
@@ -70,16 +70,16 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "The Best 4 Stocks to Own for 2027 That Aren't Nvidia",
-          "source": "Motley Fool",
+          "title": "Billionaire George Soros\u2019 Fund Increased Its Stake in One Magnificent Seven Stock by 596% While Cutting Another by 26%",
+          "source": "24/7 Wall St.",
           "date": "Dec 25, 2026",
-          "snippet": "Netflix, Apple, Verizon, and American Express are all worth owning going into 2027, but I think one is the most attractive of the four."
+          "snippet": "Soros Fund Management quietly rebalanced two giants of the AI trade last quarter, loading up on one and trimming the other. The numbers behind the shift reveal a growth-versus-price bet, and a catch that every follower should weigh."
         },
         {
-          "title": "Elon Musk Tops The List Of CEOs Companies Can Least Afford To Lose. Here Are The Others.",
-          "source": "International Business Times",
+          "title": "Every S&P 500 Sector Is Up This Quarter Except Tech, and It\u2019s Dragging the Whole Market Down",
+          "source": "24/7 Wall St.",
           "date": "Dec 25, 2026",
-          "snippet": "From billion-dollar personal stakes to overwhelming voting power, new research explores how executive ownership, corporate control and unexpected leadership changes could shape investors' fortunes."
+          "snippet": "Ten of eleven sectors are climbing, yet the index is sinking, and a handful of chip stocks hold the blame. Inside one popular tech fund, the real culprit may not be what most holders think they own."
         }
       ]
     },
@@ -394,16 +394,16 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "Market Volatility Is Accelerating as the Year Nears a Close. 3 Consumer Stocks That Have What It Takes to Weather the Storm.",
-          "source": "Motley Fool",
-          "date": "Dec 25, 2026",
-          "snippet": "The major market indexes have all dipped into correction territory over the last three months, hinting that caution is warranted."
-        },
-        {
           "title": "Michael Burry Is Now Short Costco and Apple. Wall Street\u2019s Safest Stocks Have a Valuation Problem",
           "source": "TIKR",
           "date": "Dec 25, 2026",
           "snippet": "Key TakeawaysMichael Burry has disclosed short positions in Costco, Apple and Coca-Cola, three of the widely owned stocks he calls the market\u2019s \u201cGenerals. \u201dCostco trades at 46x forward earnings, about 22% above its 10-year average, while analysts expect revenue growth of about 9% in fiscal 2027."
+        },
+        {
+          "title": "Here's How Many Shares of Coca-Cola You'd Need for $10,000 in Yearly Dividends",
+          "source": "Motley Fool",
+          "date": "Dec 25, 2026",
+          "snippet": "The industry-leading beverage company's surging share price has made its reliable income stream more expensive to buy."
         }
       ]
     },
@@ -475,10 +475,10 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "Opinion: AI\u2019s Capex Boom Will Probably \u201cCrest\u201d by End of 2027, per Gary Gensler. That\u2019s a Warning for Nvidia Holders",
-          "source": "TIKR",
+          "title": "Is Microsoft (MSFT) Fully Valued Following Its Bosch AI Partnership?",
+          "source": "Simply Wall St.",
           "date": "Dec 25, 2026",
-          "snippet": "Key TakeawaysFormer SEC Chair Gary Gensler said the AI spending boom will probably crest by the end of 2027, and that stock markets usually crest before the spending does. Analysts still expect Nvidia\u2019s revenue to grow 27% in its year ending January 2029, which comes right after the crest Gensler sees."
+          "snippet": "Event-driven interest in Microsoft stock Microsoft (MSFT) has expanded its work with Robert Bosch GmbH to push artificial intelligence deeper into vehicles through Bosch\u2019s Ally.Cockpit assistant, tying in-car functions directly to the tech group\u2019s cloud and productivity tools. The collaboration links Microsoft\u2019s generative AI and data platforms with Bosch\u2019s cockpit computing, infotainment and driver assistance systems, creating a single conversational interface that can interact with both..."
         },
         {
           "title": "Hold AMD Near $480: Export Headlines Keep Volatility High\u2014Here\u2019s What I Need to See to Add More",
@@ -504,7 +504,7 @@
         134.91,
         135.58,
         135.83,
-        136.59,
+        136.58,
         138.62,
         138.74,
         139.7,
@@ -524,7 +524,7 @@
         134.91,
         135.58,
         135.83,
-        136.59,
+        136.58,
         138.62,
         138.74,
         139.7,
@@ -562,10 +562,10 @@
           "snippet": "Stay focused on the numbers."
         },
         {
-          "title": "The 3 Best Stocks to Buy Before the New Year",
+          "title": "Here's What $10,000 in NextEra Energy Would Pay You in Dividends in 2027",
           "source": "Motley Fool",
           "date": "Dec 25, 2026",
-          "snippet": "The AI trade should come roaring back in 2027."
+          "snippet": "Offering a solid yield and consistent dividend growth, NextEra remains a standout among utility stocks."
         }
       ]
     },
@@ -582,7 +582,7 @@
         104.63,
         105.23,
         104.86,
-        105.06,
+        105.05,
         105.66,
         105.45,
         105.93,
@@ -602,7 +602,7 @@
         104.63,
         105.23,
         104.86,
-        105.06,
+        105.05,
         105.66,
         105.45,
         105.93,
@@ -663,7 +663,7 @@
         288.88,
         289.53,
         289.43,
-        289.9,
+        289.89,
         287.86,
         288.15,
         288.18,
@@ -683,7 +683,7 @@
         288.88,
         289.53,
         289.43,
-        289.9,
+        289.89,
         287.86,
         288.15,
         288.18,
@@ -799,16 +799,16 @@
       "anchorReturn": null,
       "headlines": [
         {
+          "title": "Billionaire Daniel Sundheim Bought 4 Million Shares of a Cruise Company That Already Sold 68% of Its 2027 Capacity",
+          "source": "24/7 Wall St.",
+          "date": "Dec 25, 2026",
+          "snippet": "D1 Capital quietly built a nine-figure stake in a cruise line just as analysts started cutting forecasts and a river ran dry. What does the fund see in Viking that the earnings misses hide?"
+        },
+        {
           "title": "If You'd Invested $1,000 in Carnival Stock at Its 2020 Low, Here's What You'd Have Today",
           "source": "Motley Fool",
           "date": "Dec 25, 2026",
           "snippet": "Record bookings and a bigger dividend make this cruise giant look cheap, as long as fuel prices cooperate."
-        },
-        {
-          "title": "3 Trending Stocks Analysts Are Watching Today and Why, Dec. 24",
-          "source": "TipRanks",
-          "date": "Dec 25, 2026",
-          "snippet": "Darden Restaurants (DRI), Carnival Corp. (CCL), and KB Home (KBH) are among the stocks gaining the most analyst attention, following their latest earnings reports. While Darden and Carnival delivered mixed quarterly results, KB Home faced weaker housing demand and declining home orders. TipRanks\u2019 Trending Stocks tool allows users to filter activity over the past 30 days, seven days, or even the last 72 hours to see which stocks are drawing the most attention. Checking this page regularly can hel"
         }
       ]
     },
