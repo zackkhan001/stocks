@@ -1,20 +1,21 @@
 {
-  "updatedAt": "2026-12-24T23:46:09.162804+00:00",
-  "updated": "2026-12-24T23:46:09.162809+00:00",
+  "updatedAt": "2026-12-25T19:12:52.200116+00:00",
+  "updated": "2026-12-25T19:12:52.200126+00:00",
   "quotes": {
     "AAPL": {
-      "price": 345.74,
-      "change": 3.31,
-      "changePercent": 0.97,
-      "chg": 0.97,
+      "price": 344.97,
+      "change": 2.54,
+      "changePercent": 0.74,
+      "chg": 0.74,
       "history": [
+        341.91,
         344.31,
         341.39,
         340.86,
         341.82,
         341.42,
         341.7,
-        341.55,
+        341.6,
         341.17,
         341.29,
         341.64,
@@ -24,17 +25,17 @@
         342.34,
         344.6,
         344.86,
-        344.97,
-        345.74
+        344.97
       ],
       "sp": [
+        341.91,
         344.31,
         341.39,
         340.86,
         341.82,
         341.42,
         341.7,
-        341.55,
+        341.6,
         341.17,
         341.29,
         341.64,
@@ -44,8 +45,7 @@
         342.34,
         344.6,
         344.86,
-        344.97,
-        345.74
+        344.97
       ],
       "sd": [
         0,
@@ -70,25 +70,26 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "Apple reclaims title as most valuable company, re-approaches $5T",
-          "source": "Yahoo Finance Video",
-          "date": "Dec 24, 2026",
-          "snippet": "Apple (AAPL) is back at the top as the most valuable company in the world, as its market cap nears $5 trillion.\n\nYahoo Finance Executive Editor Brian Sozzi assesses the tech giant's latest stock moves and performance."
+          "title": "The Best 4 Stocks to Own for 2027 That Aren't Nvidia",
+          "source": "Motley Fool",
+          "date": "Dec 25, 2026",
+          "snippet": "Netflix, Apple, Verizon, and American Express are all worth owning going into 2027, but I think one is the most attractive of the four."
         },
         {
-          "title": "DOW back above 50K, Huang returns to the public eye, bridging the gap between AI and Main St.",
-          "source": "Yahoo Finance Video",
-          "date": "Dec 24, 2026",
-          "snippet": "Yahoo Finance Executive Editor Brian Sozzi breaks down what the market may be trying to tell investors as indexes continue to defy the odds. Plus, Nvidia (NVDA) CEO Jensen Huang returns to the public eye after taking interviews and appearing on podcasts; Sozzi weighs in on what the embattled AI leader should be doing as he works to regain public trust.\n\nSozzi sits down with Beacon Holdings CEO Nilam Ganenthiran about how his company helps smaller businesses adopt and integrate AI platforms into their workflows.\n\n"
+          "title": "Elon Musk Tops The List Of CEOs Companies Can Least Afford To Lose. Here Are The Others.",
+          "source": "International Business Times",
+          "date": "Dec 25, 2026",
+          "snippet": "From billion-dollar personal stakes to overwhelming voting power, new research explores how executive ownership, corporate control and unexpected leadership changes could shape investors' fortunes."
         }
       ]
     },
     "CSCO": {
-      "price": 133.22,
-      "change": 2.13,
-      "changePercent": 1.62,
-      "chg": 1.62,
+      "price": 132.79,
+      "change": 1.7,
+      "changePercent": 1.3,
+      "chg": 1.3,
       "history": [
+        131.49,
         130.76,
         129.5,
         129.52,
@@ -105,10 +106,10 @@
         131.06,
         133.21,
         133.06,
-        132.79,
-        133.22
+        132.79
       ],
       "sp": [
+        131.49,
         130.76,
         129.5,
         129.52,
@@ -125,8 +126,7 @@
         131.06,
         133.21,
         133.06,
-        132.79,
-        133.22
+        132.79
       ],
       "sd": [
         0,
@@ -151,25 +151,26 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "Wow, it's the Dow back above 50K \u2014 what investors should glean from this rally",
-          "source": "Yahoo Finance Video",
-          "date": "Dec 24, 2026",
-          "snippet": "The Dow Jones Industrial Average (^DJI) closed above 50,000 for the first time since December 9 on Wednesday.\n\nYahoo Finance Executive Editor Brian Sozzi breaks down what the market may be trying to tell investors as indexes continue to defy the odds."
+          "title": "Selling AI Servers Beat Owning Nvidia in 2026: HPE, Dell and Cisco Crushed Nvidia",
+          "source": "24/7 Wall St.",
+          "date": "Dec 25, 2026",
+          "snippet": "Nvidia built the chips that launched the AI boom, yet three companies that assemble and connect them left it far behind this year. One of them still looks cheap, and its CFO just warned about a margin squeeze."
         },
         {
-          "title": "Former CFTC Chair: Nothing you do with money is private anymore",
-          "source": "Yahoo Finance Video",
-          "date": "Dec 24, 2026",
-          "snippet": "Former CFTC Chairman J. Christopher Giancarlo breaks down to Yahoo Finance Executive Editor Brian Sozzi why the Binance hack doesn't scare him, how the Jensen Huang saga will become a political football for both parties, and why lawmakers trading stocks is \"outrageous.\""
+          "title": "Cisco (CSCO) Commits CAD 9 Million To Agentic AI Research Consortium",
+          "source": "Simply Wall St.",
+          "date": "Dec 25, 2026",
+          "snippet": "Cisco Systems (NasdaqGS:CSCO) is funding a new Cisco University of Alberta Consortium for Agentic Research with a CAD 9 million commitment. The CUACAR partnership centers on agentic AI that can independently pursue goals in complex real world environments. Cisco appointed Turing Award winner Dr. Richard Sutton as Chief AI Advisor to guide this program and broader AI efforts. The CUACAR launch and Dr. Sutton's appointment only capture one piece of Cisco's wider AI infrastructure story. Take a..."
         }
       ]
     },
     "COF": {
-      "price": 171.71,
-      "change": 0.88,
-      "changePercent": 0.52,
-      "chg": 0.52,
+      "price": 171.77,
+      "change": 0.94,
+      "changePercent": 0.55,
+      "chg": 0.55,
       "history": [
+        170.37,
         169.13,
         169.1,
         168.32,
@@ -186,10 +187,10 @@
         170.81,
         171.73,
         171.7,
-        171.77,
-        171.71
+        171.77
       ],
       "sp": [
+        170.37,
         169.13,
         169.1,
         168.32,
@@ -206,8 +207,7 @@
         170.81,
         171.73,
         171.7,
-        171.77,
-        171.71
+        171.77
       ],
       "sd": [
         0,
@@ -232,16 +232,16 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "Capital One\u2019s Discover Deal Is Paying Off, So Why Is the Stock Struggling?",
-          "source": "MarketBeat",
-          "date": "Dec 24, 2026",
-          "snippet": "Capital One's card charge-offs rose in November on Discover integration costs, hitting a 52-week stock low, but analysts still see nearly 50% upside with a Moderate Buy rating."
+          "title": "A $12 Billion Fund Has 22% of Its Stock Portfolio in Mastercard. Shares Have Climbed 24% Since Sept. 30",
+          "source": "TIKR",
+          "date": "Dec 25, 2026",
+          "snippet": "Key TakeawaysA $12 billion fund had 22% of its US stock holdings in Mastercard at Sept. 30, making it the fund\u2019s biggest holding by far."
         },
         {
-          "title": "Jim Cramer Says He May Have to Buy Capital One After Its Discover Deal Adds 24 Million Cardholders",
-          "source": "24/7 Wall St.",
-          "date": "Dec 24, 2026",
-          "snippet": "Jim Cramer admits he hasn't bought Capital One yet, but the stock's steep slide and a thin dividend raise a harder question for retirees. Can a payout this small justify waiting on the Discover story?"
+          "title": "5 Best Long-Term Stocks To Buy According to English Capital Management",
+          "source": "Insider Monkey",
+          "date": "Dec 25, 2026",
+          "snippet": "Riley English reported the same stake in Arrow Electronics in four straight quarterly reports. At the end of December 2025, Arrow was the third-largest position in his firm\u2019s public stock portfolio. By September 2026, it was worth $17.9 million, nearly twice the size of the next holding. English Capital Management reported 78,875 shares both times [\u2026]"
         }
       ]
     },
@@ -251,6 +251,7 @@
       "changePercent": 0.93,
       "chg": 0.93,
       "history": [
+        34.19,
         34.33,
         34.31,
         34.26,
@@ -267,10 +268,10 @@
         34.52,
         34.78,
         34.8,
-        34.83,
         34.83
       ],
       "sp": [
+        34.19,
         34.33,
         34.31,
         34.26,
@@ -287,7 +288,6 @@
         34.52,
         34.78,
         34.8,
-        34.83,
         34.83
       ],
       "sd": [
@@ -313,25 +313,26 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "A Married Couple Over 65 With Average Social Security Checks Can Add About $9,700 a Month in Qualified Dividends in 2027 and Owe $0 in Federal Tax",
+          "title": "He Held JEPQ in a Brokerage Account and SCHD in His Roth. Trading Their Places Kept His Paycheck the Same and Cut His Tax Bill About $7,100 a Year",
           "source": "24/7 Wall St.",
-          "date": "Dec 24, 2026",
-          "snippet": "A retired couple can collect six figures in dividends and send the IRS nothing, but only if the portfolio behind it is the right size and the payouts are the right kind. Popular high-yield funds may quietly break the rules."
+          "date": "Dec 25, 2026",
+          "snippet": "A retiree's income covers every bill, yet his tax bill keeps climbing because two popular ETFs sit in the wrong accounts. One quiet rearrangement changes who the IRS can touch, though a catch could still trip him up."
         },
         {
-          "title": "$600,000 Split Evenly Across SCHD, JEPQ and O at the End of 2022 Has Paid Out About $183,000. It\u2019s Still Worth About $726,000",
+          "title": "The Average Social Security Check Rises to $2,170 in January. Matching It Takes About $845,000 in SCHD, $318,000 in JEPI or $202,000 in JEPQ",
           "source": "24/7 Wall St.",
-          "date": "Dec 24, 2026",
-          "snippet": "A retiree's monthly checks from three income holdings grew far faster than expected, but the start date quietly did a lot of the work. Before copying this mix, see which hidden factors and tax bills could change your own result."
+          "date": "Dec 25, 2026",
+          "snippet": "Replacing a Social Security check with your own portfolio sounds simple until you see how far apart the price tags land. The cheapest fund hides a catch that could quietly shrink your income while the government's check keeps rising."
         }
       ]
     },
     "KO": {
-      "price": 94.14,
-      "change": 0.55,
-      "changePercent": 0.59,
-      "chg": 0.59,
+      "price": 94.07,
+      "change": 0.48,
+      "changePercent": 0.51,
+      "chg": 0.51,
       "history": [
+        92.77,
         92.96,
         93.15,
         93.18,
@@ -348,10 +349,10 @@
         93.59,
         93.99,
         93.92,
-        94.07,
-        94.14
+        94.07
       ],
       "sp": [
+        92.77,
         92.96,
         93.15,
         93.18,
@@ -368,8 +369,7 @@
         93.59,
         93.99,
         93.92,
-        94.07,
-        94.14
+        94.07
       ],
       "sd": [
         0,
@@ -394,25 +394,26 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "Here's How Many Shares of Coca-Cola You'd Need for $10,000 in Yearly Dividends",
+          "title": "Market Volatility Is Accelerating as the Year Nears a Close. 3 Consumer Stocks That Have What It Takes to Weather the Storm.",
           "source": "Motley Fool",
-          "date": "Dec 24, 2026",
-          "snippet": "The industry-leading beverage company's surging share price has made its reliable income stream more expensive to buy."
+          "date": "Dec 25, 2026",
+          "snippet": "The major market indexes have all dipped into correction territory over the last three months, hinting that caution is warranted."
         },
         {
-          "title": "The Ultimate Set-It-and-Forget-It Dividend Stock for 2027",
-          "source": "Motley Fool",
-          "date": "Dec 24, 2026",
-          "snippet": "Coca-Cola has raised its dividend for 64 straight years. Here's why the streak looks safe for 2027, and what to watch just to be sure."
+          "title": "Michael Burry Is Now Short Costco and Apple. Wall Street\u2019s Safest Stocks Have a Valuation Problem",
+          "source": "TIKR",
+          "date": "Dec 25, 2026",
+          "snippet": "Key TakeawaysMichael Burry has disclosed short positions in Costco, Apple and Coca-Cola, three of the widely owned stocks he calls the market\u2019s \u201cGenerals. \u201dCostco trades at 46x forward earnings, about 22% above its 10-year average, while analysts expect revenue growth of about 9% in fiscal 2027."
         }
       ]
     },
     "MSFT": {
-      "price": 466.81,
-      "change": 6.6,
-      "changePercent": 1.43,
-      "chg": 1.43,
+      "price": 463.93,
+      "change": 3.72,
+      "changePercent": 0.81,
+      "chg": 0.81,
       "history": [
+        458.82,
         461.7,
         457.17,
         456.09,
@@ -429,10 +430,10 @@
         460.1,
         463.89,
         463.83,
-        463.93,
-        466.81
+        463.93
       ],
       "sp": [
+        458.82,
         461.7,
         457.17,
         456.09,
@@ -449,8 +450,7 @@
         460.1,
         463.89,
         463.83,
-        463.93,
-        466.81
+        463.93
       ],
       "sd": [
         0,
@@ -475,25 +475,26 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "Magnificent 7 stocks need this to go right in 2027 to get their magic back",
-          "source": "Yahoo Finance Video",
-          "date": "Dec 24, 2026",
-          "snippet": "Yahoo Finance Executive Editor Brian Sozzi lays out three things that the Magnificent Seven needs in 2027 to turn it around after badly lagging the equal-weight S&amp;P 500 in the fourth quarter."
+          "title": "Opinion: AI\u2019s Capex Boom Will Probably \u201cCrest\u201d by End of 2027, per Gary Gensler. That\u2019s a Warning for Nvidia Holders",
+          "source": "TIKR",
+          "date": "Dec 25, 2026",
+          "snippet": "Key TakeawaysFormer SEC Chair Gary Gensler said the AI spending boom will probably crest by the end of 2027, and that stock markets usually crest before the spending does. Analysts still expect Nvidia\u2019s revenue to grow 27% in its year ending January 2029, which comes right after the crest Gensler sees."
         },
         {
-          "title": "Dan Ives Calls Chip Selloff Overdone Relative To AI Buildout Strength \u2014 Says Hyperscaler Capex Is The Next Catalyst",
-          "source": "Stocktwits",
-          "date": "Dec 24, 2026",
-          "snippet": "\u201cI think chip stocks are way oversold relative to our view of where fundamentals and the AI buildout is going to be,\u201d Ives said in an appearance on CNBC."
+          "title": "Hold AMD Near $480: Export Headlines Keep Volatility High\u2014Here\u2019s What I Need to See to Add More",
+          "source": "24/7 Wall St.",
+          "date": "Dec 25, 2026",
+          "snippet": "AMD's data center business is booming, yet a unanimous House vote and a Commerce Secretary's warning put its China revenue in the crosshairs. Three specific milestones could decide whether this volatile stock earns a bigger position or a hard second look."
         }
       ]
     },
     "NVDA": {
-      "price": 141.83,
-      "change": 1.02,
-      "changePercent": 0.72,
-      "chg": 0.72,
+      "price": 142.37,
+      "change": 1.56,
+      "changePercent": 1.11,
+      "chg": 1.11,
       "history": [
+        141.48,
         135.99,
         135.41,
         134.1,
@@ -503,17 +504,17 @@
         134.91,
         135.58,
         135.83,
-        136.58,
+        136.59,
         138.62,
         138.74,
         139.7,
         140.72,
         142.57,
         143.18,
-        142.37,
-        141.83
+        142.37
       ],
       "sp": [
+        141.48,
         135.99,
         135.41,
         134.1,
@@ -523,15 +524,14 @@
         134.91,
         135.58,
         135.83,
-        136.58,
+        136.59,
         138.62,
         138.74,
         139.7,
         140.72,
         142.57,
         143.18,
-        142.37,
-        141.83
+        142.37
       ],
       "sd": [
         0,
@@ -556,32 +556,33 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "Investors shouldn't obsess over CEOs. Look at Nvidia and American Express.",
-          "source": "Yahoo Finance Video",
-          "date": "Dec 24, 2026",
-          "snippet": "Yahoo Finance Executive Editor Brian Sozzi warns investors to stop falling for celebrity CEOs - pointing to Nvidia (NVDA) CEO Jensen Huang and American Express (AXP) CEO Stephen Squeri's lawsuit as cautionary examples - and to focus on business fundamentals instead."
+          "title": "My Christmas message to investors: Jensen Huang isn't your investment strategy",
+          "source": "Yahoo Finance",
+          "date": "Dec 25, 2026",
+          "snippet": "Stay focused on the numbers."
         },
         {
-          "title": "Will Nvidia be able to hold on to its growth narrative in 2027?",
-          "source": "Yahoo Finance Video",
-          "date": "Dec 24, 2026",
-          "snippet": "Constellation Research founder and principal analyst R \"Ray\" Wang sits down with Yahoo Finance Executive Editor Brian Sozzi to look ahead to 2027 and whether Nvidia (NVDA) will maintain its growth narrative in the new year despite the recent scandals surrounding CEO Jensen Huang."
+          "title": "The 3 Best Stocks to Buy Before the New Year",
+          "source": "Motley Fool",
+          "date": "Dec 25, 2026",
+          "snippet": "The AI trade should come roaring back in 2027."
         }
       ]
     },
     "UAL": {
-      "price": 108.29,
-      "change": 0.99,
-      "changePercent": 0.92,
-      "chg": 0.92,
+      "price": 108.42,
+      "change": 1.12,
+      "changePercent": 1.04,
+      "chg": 1.04,
       "history": [
+        106.48,
         103.71,
         104.0,
         103.85,
         104.63,
         105.23,
         104.86,
-        105.05,
+        105.06,
         105.66,
         105.45,
         105.93,
@@ -591,17 +592,17 @@
         107.32,
         108.5,
         108.85,
-        108.42,
-        108.29
+        108.42
       ],
       "sp": [
+        106.48,
         103.71,
         104.0,
         103.85,
         104.63,
         105.23,
         104.86,
-        105.05,
+        105.06,
         105.66,
         105.45,
         105.93,
@@ -611,8 +612,7 @@
         107.32,
         108.5,
         108.85,
-        108.42,
-        108.29
+        108.42
       ],
       "sd": [
         0,
@@ -637,32 +637,33 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "Musk: Starship Will Carry \u201c~100Tb/Flight in 2028.\u201d Its Latest Starlink V3 Flight Added Up to 24 Terabits",
-          "source": "TIKR",
-          "date": "Dec 24, 2026",
-          "snippet": "Key TakeawaysSpaceX\u2019s Starship put 24 Starlink V3 satellites in orbit on Dec. 21, adding up to 24 terabits of capacity."
+          "title": "Some Loyalty Programs Will Hand a Late Parent\u2019s Airline Miles to the Family With a Death Certificate. Others Erase Them, So the Terms Are Worth Reading Now",
+          "source": "24/7 Wall St.",
+          "date": "Dec 25, 2026",
+          "snippet": "A parent's frequent-flyer balance can look like an inheritance, but the airline's contract may treat it as nothing at all. One careless login or a missed one-year deadline could cost the family everything before anyone reads the fine print."
         },
         {
-          "title": "American Airlines Expands Community Outreach: Is AAL Stock a Hold Now?",
-          "source": "Zacks",
-          "date": "Dec 24, 2026",
-          "snippet": "AAL's community outreach and revenue growth offer support, but rising fuel costs and weakening earnings estimates cloud its investment outlook."
+          "title": "United, Delta, and American are slashing economy seats as wealthy flyers now generate half of airline revenue",
+          "source": "Moneywise",
+          "date": "Dec 25, 2026",
+          "snippet": "Airlines are cutting back on economy seats as more Americans struggle to afford a basic flight. But how long can they count on wealthy travelers to keep splurging?"
         }
       ]
     },
     "GOOGL": {
-      "price": 292.99,
-      "change": 3.57,
-      "changePercent": 1.23,
-      "chg": 1.23,
+      "price": 292.62,
+      "change": 3.2,
+      "changePercent": 1.11,
+      "chg": 1.11,
       "history": [
+        290.11,
         290.03,
         288.55,
         287.23,
         288.88,
         289.53,
         289.43,
-        289.89,
+        289.9,
         287.86,
         288.15,
         288.18,
@@ -672,17 +673,17 @@
         289.36,
         291.91,
         293.14,
-        292.62,
-        292.99
+        292.62
       ],
       "sp": [
+        290.11,
         290.03,
         288.55,
         287.23,
         288.88,
         289.53,
         289.43,
-        289.89,
+        289.9,
         287.86,
         288.15,
         288.18,
@@ -692,8 +693,7 @@
         289.36,
         291.91,
         293.14,
-        292.62,
-        292.99
+        292.62
       ],
       "sd": [
         0,
@@ -718,25 +718,26 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "Magnificent 7 stocks need this to go right in 2027 to get their magic back",
-          "source": "Yahoo Finance Video",
-          "date": "Dec 24, 2026",
-          "snippet": "Yahoo Finance Executive Editor Brian Sozzi lays out three things that the Magnificent Seven needs in 2027 to turn it around after badly lagging the equal-weight S&amp;P 500 in the fourth quarter."
+          "title": "Michael Burry is buying a chip supplier to Google",
+          "source": "TheStreet",
+          "date": "Dec 25, 2026",
+          "snippet": "Burry\u2019s latest buy works behind the scenes for some of tech\u2019s biggest spenders. He thinks the market is missing where its sales are headed."
         },
         {
-          "title": "Stock Market Today, Dec. 24: Anthropic Stock Hits Record High, Putting Its $2 Trillion Valuation in Focus",
+          "title": "Forget Alphabet: Berkshire Hathaway's Biggest AI Opportunity Might Be Hiding in Plain Sight",
           "source": "Motley Fool",
-          "date": "Dec 24, 2026",
-          "snippet": "Anthropic's remarkable run on Wall Street continued Thursday, with shares reaching fresh highs as investors weighed the company's rapid rise and extraordinary valuation."
+          "date": "Dec 25, 2026",
+          "snippet": "One of Berkshire\u2019s core businesses could help it capitalize on the AI boom."
         }
       ]
     },
     "CCL": {
-      "price": 30.5,
-      "change": 0.1,
-      "changePercent": 0.33,
-      "chg": 0.33,
+      "price": 30.58,
+      "change": 0.18,
+      "changePercent": 0.59,
+      "chg": 0.59,
       "history": [
+        31.11,
         30.6,
         30.75,
         30.75,
@@ -753,10 +754,10 @@
         30.41,
         30.8,
         30.78,
-        30.58,
-        30.5
+        30.58
       ],
       "sp": [
+        31.11,
         30.6,
         30.75,
         30.75,
@@ -773,8 +774,7 @@
         30.41,
         30.8,
         30.78,
-        30.58,
-        30.5
+        30.58
       ],
       "sd": [
         0,
@@ -799,25 +799,26 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "3 Trending Stocks Analysts Are Watching Today and Why, Dec. 24",
-          "source": "TipRanks",
-          "date": "Dec 24, 2026",
-          "snippet": "Darden Restaurants (DRI), Carnival Corp. (CCL), and KB Home (KBH) are among the stocks gaining the most analyst attention, following their latest earnings reports. While Darden and Carnival delivered mixed quarterly results, KB Home faced weaker housing demand and declining home orders. TipRanks\u2019 Trending Stocks tool allows users to filter activity over the past 30 days, seven days, or even the last 72 hours to see which stocks are drawing the most attention. Checking this page regularly can hel"
+          "title": "If You'd Invested $1,000 in Carnival Stock at Its 2020 Low, Here's What You'd Have Today",
+          "source": "Motley Fool",
+          "date": "Dec 25, 2026",
+          "snippet": "Record bookings and a bigger dividend make this cruise giant look cheap, as long as fuel prices cooperate."
         },
         {
-          "title": "Carnival (CCL) Stock Could Be Mispriced Against Its Cash Flow Outlook",
-          "source": "Simply Wall St.",
-          "date": "Dec 24, 2026",
-          "snippet": "Carnival Corporation has delivered a strong multi\u2011year share price rebound, and recent headlines around record financial performance have pulled fresh attention to what investors are really paying for. The open question now is whether the current US$30.40 price tag is in line with the cash flows that the business can generate over time. Carnival has returned about 67.5% over the past 3 years, which puts a lot of weight on whether that recovery is grounded in sustainable cash generation. The..."
+          "title": "3 Trending Stocks Analysts Are Watching Today and Why, Dec. 24",
+          "source": "TipRanks",
+          "date": "Dec 25, 2026",
+          "snippet": "Darden Restaurants (DRI), Carnival Corp. (CCL), and KB Home (KBH) are among the stocks gaining the most analyst attention, following their latest earnings reports. While Darden and Carnival delivered mixed quarterly results, KB Home faced weaker housing demand and declining home orders. TipRanks\u2019 Trending Stocks tool allows users to filter activity over the past 30 days, seven days, or even the last 72 hours to see which stocks are drawing the most attention. Checking this page regularly can hel"
         }
       ]
     },
     "SCLX": {
-      "price": 0.74,
-      "change": 0.1,
-      "changePercent": 15.5,
-      "chg": 15.5,
+      "price": 0.75,
+      "change": 0.11,
+      "changePercent": 17.05,
+      "chg": 17.05,
       "history": [
+        0.59,
         0.57,
         0.58,
         0.68,
@@ -834,10 +835,10 @@
         0.66,
         0.65,
         0.79,
-        0.75,
-        0.74
+        0.75
       ],
       "sp": [
+        0.59,
         0.57,
         0.58,
         0.68,
@@ -854,8 +855,7 @@
         0.66,
         0.65,
         0.79,
-        0.75,
-        0.74
+        0.75
       ],
       "sd": [
         0,
@@ -882,13 +882,13 @@
         {
           "title": "Datavault AI Stock Jumps 31% Even as Its Bitcoin Sits Stuck at Biconomy",
           "source": "Unchained",
-          "date": "Dec 24, 2026",
+          "date": "Dec 25, 2026",
           "snippet": "Its restatement takes every reported bitcoin off the books, including 837 BTC Scilex agreed to buy in June. No definitive deal has been disclosed."
         },
         {
           "title": "Bitcoin Treasury Datavault AI Says It Can\u2019t Access Its BTC, Stock Tanks",
           "source": "decrypt",
-          "date": "Dec 24, 2026",
+          "date": "Dec 25, 2026",
           "snippet": "Datavault AI says it has been unable to withdraw its Bitcoin from Biconomy since June and will restate four financial reports tied to a $150 million Scilex deal."
         }
       ]
@@ -962,67 +962,73 @@
       "headlines": []
     },
     "FDGRX": {
-      "price": 54.88,
-      "change": 0.69,
-      "changePercent": 1.27,
-      "chg": 1.27,
+      "price": 55.18,
+      "change": 0.3,
+      "changePercent": 0.55,
+      "chg": 0.55,
       "history": [
         54.45,
         54.85,
         54.19,
-        54.88
+        54.88,
+        55.18
       ],
       "sp": [
         54.45,
         54.85,
         54.19,
-        54.88
+        54.88,
+        55.18
       ],
       "sd": [
         0,
         1,
         2,
-        3
+        3,
+        4
       ],
-      "anchorReturn": 3.8804,
+      "anchorReturn": 4.4482,
       "headlines": [
         {
           "title": "Is Fidelity Growth Company (FDGRX) a Strong Mutual Fund Pick Right Now?",
           "source": "Zacks",
-          "date": "Dec 24, 2026",
+          "date": "Dec 25, 2026",
           "snippet": "Mutual Fund Report for FDGRX"
         }
       ]
     },
     "VTHRX": {
-      "price": 41.76,
-      "change": -2.45,
-      "changePercent": -5.54,
-      "chg": -5.54,
+      "price": 41.89,
+      "change": 0.13,
+      "changePercent": 0.31,
+      "chg": 0.31,
       "history": [
         44.16,
         44.31,
         44.21,
-        41.76
+        41.76,
+        41.89
       ],
       "sp": [
         44.16,
         44.31,
         44.21,
-        41.76
+        41.76,
+        41.89
       ],
       "sd": [
         0,
         1,
         2,
-        3
+        3,
+        4
       ],
-      "anchorReturn": -5.4348,
+      "anchorReturn": -5.1404,
       "headlines": [
         {
           "title": "Is Vanguard Target Retirement 2030 Fund (VTHRX) a Strong Mutual Fund Pick Right Now?",
           "source": "Zacks",
-          "date": "Dec 24, 2026",
+          "date": "Dec 25, 2026",
           "snippet": "Mutual Fund Report for VTHRX"
         }
       ]
