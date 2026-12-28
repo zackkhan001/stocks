@@ -1,20 +1,13 @@
 {
-  "updatedAt": "2026-12-25T23:28:08.112619+00:00",
-  "updated": "2026-12-25T23:28:08.112629+00:00",
+  "updatedAt": "2026-12-28T23:12:25.043697+00:00",
+  "updated": "2026-12-28T23:12:25.043707+00:00",
   "quotes": {
     "AAPL": {
-      "price": 344.97,
-      "change": 2.54,
-      "changePercent": 0.74,
-      "chg": 0.74,
+      "price": 343.77,
+      "change": -1.9,
+      "changePercent": -0.55,
+      "chg": -0.55,
       "history": [
-        341.91,
-        344.31,
-        341.39,
-        340.86,
-        341.82,
-        341.42,
-        341.7,
         341.55,
         341.17,
         341.29,
@@ -25,16 +18,16 @@
         342.34,
         344.6,
         344.86,
-        344.97
+        344.97,
+        343.88,
+        343.82,
+        344.58,
+        344.35,
+        344.73,
+        344.17,
+        343.77
       ],
       "sp": [
-        341.91,
-        344.31,
-        341.39,
-        340.86,
-        341.82,
-        341.42,
-        341.7,
         341.55,
         341.17,
         341.29,
@@ -45,7 +38,14 @@
         342.34,
         344.6,
         344.86,
-        344.97
+        344.97,
+        343.88,
+        343.82,
+        344.58,
+        344.35,
+        344.73,
+        344.17,
+        343.77
       ],
       "sd": [
         0,
@@ -70,32 +70,25 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "Billionaire George Soros\u2019 Fund Increased Its Stake in One Magnificent Seven Stock by 596% While Cutting Another by 26%",
-          "source": "24/7 Wall St.",
-          "date": "Dec 25, 2026",
-          "snippet": "Soros Fund Management quietly rebalanced two giants of the AI trade last quarter, loading up on one and trimming the other. The numbers behind the shift reveal a growth-versus-price bet, and a catch that every follower should weigh."
+          "title": "Lamborghini sells 10,000+ cars a year: Why its CEO says no to EVs",
+          "source": "Yahoo Finance Video",
+          "date": "Dec 28, 2026",
+          "snippet": "Lamborghini is on pace to top 10,000 cars for another year, but the business behind the bull is changing fast. Chairman and CEO Stephan Winkelmann sits down with Yahoo Finance Executive Editor Brian Sozzi to explain why tariffs are squeezing Lamborghini's margins, why his customers told him flat-out they don't want an electric Lamborghini, and how long the V12 can survive."
         },
         {
-          "title": "Every S&P 500 Sector Is Up This Quarter Except Tech, and It\u2019s Dragging the Whole Market Down",
-          "source": "24/7 Wall St.",
-          "date": "Dec 25, 2026",
-          "snippet": "Ten of eleven sectors are climbing, yet the index is sinking, and a handful of chip stocks hold the blame. Inside one popular tech fund, the real culprit may not be what most holders think they own."
+          "title": "Why VB's 7% Dip Matters Less Than Your Stake",
+          "source": "Trefis",
+          "date": "Dec 28, 2026",
+          "snippet": "When a fund you trust slips below its high, adding to it can feel like buying on sale. The Vanguard Small-Cap ETF (VB), which holds smaller US companies, closed on Christmas Eve about 7% below its high of the past year, counting dividends. That came after a fall into late November and a small bounce since. Its record after dips like this points both ways, so we think the dip tells you little and your share in small companies matters more."
         }
       ]
     },
     "CSCO": {
-      "price": 132.79,
-      "change": 1.7,
-      "changePercent": 1.3,
-      "chg": 1.3,
+      "price": 132.19,
+      "change": -1.04,
+      "changePercent": -0.78,
+      "chg": -0.78,
       "history": [
-        131.49,
-        130.76,
-        129.5,
-        129.52,
-        129.56,
-        129.52,
-        129.41,
         130.62,
         131.25,
         131.78,
@@ -106,16 +99,16 @@
         131.06,
         133.21,
         133.06,
-        132.79
+        132.79,
+        132.8,
+        132.15,
+        132.24,
+        132.28,
+        132.56,
+        132.21,
+        132.19
       ],
       "sp": [
-        131.49,
-        130.76,
-        129.5,
-        129.52,
-        129.56,
-        129.52,
-        129.41,
         130.62,
         131.25,
         131.78,
@@ -126,7 +119,14 @@
         131.06,
         133.21,
         133.06,
-        132.79
+        132.79,
+        132.8,
+        132.15,
+        132.24,
+        132.28,
+        132.56,
+        132.21,
+        132.19
       ],
       "sd": [
         0,
@@ -151,32 +151,25 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "Selling AI Servers Beat Owning Nvidia in 2026: HPE, Dell and Cisco Crushed Nvidia",
-          "source": "24/7 Wall St.",
-          "date": "Dec 25, 2026",
-          "snippet": "Nvidia built the chips that launched the AI boom, yet three companies that assemble and connect them left it far behind this year. One of them still looks cheap, and its CFO just warned about a margin squeeze."
+          "title": "IBM Stock Is Priced For Debt, Not Decline",
+          "source": "Trefis",
+          "date": "Dec 28, 2026",
+          "snippet": "You might expect an old tech company like International Business Machines to trade cheaply because its business is fading, and its shares do look cheap for the cash it produces. IBM's free cash flow, the cash left after running the business and paying for equipment, came to 5.2% of its stock market value over the twelve months to September. That is more than the 4.2% for the median S&P 500 company, and if you count the debt IBM owes beyond its cash, the figure is 4.3%. Yet twelve-month free cash"
         },
         {
-          "title": "Cisco (CSCO) Commits CAD 9 Million To Agentic AI Research Consortium",
-          "source": "Simply Wall St.",
-          "date": "Dec 25, 2026",
-          "snippet": "Cisco Systems (NasdaqGS:CSCO) is funding a new Cisco University of Alberta Consortium for Agentic Research with a CAD 9 million commitment. The CUACAR partnership centers on agentic AI that can independently pursue goals in complex real world environments. Cisco appointed Turing Award winner Dr. Richard Sutton as Chief AI Advisor to guide this program and broader AI efforts. The CUACAR launch and Dr. Sutton's appointment only capture one piece of Cisco's wider AI infrastructure story. Take a..."
+          "title": "Top Analyst Reports for Apple, Visa & Cisco",
+          "source": "Zacks",
+          "date": "Dec 28, 2026",
+          "snippet": "Apple, Visa and Cisco benefit from AI innovation, digital payments and networking demand, despite rising costs and regulatory challenges."
         }
       ]
     },
     "COF": {
-      "price": 171.77,
-      "change": 0.94,
-      "changePercent": 0.55,
-      "chg": 0.55,
+      "price": 171.32,
+      "change": -0.56,
+      "changePercent": -0.33,
+      "chg": -0.33,
       "history": [
-        170.37,
-        169.13,
-        169.1,
-        168.32,
-        168.61,
-        168.77,
-        169.41,
         169.78,
         169.57,
         169.41,
@@ -187,16 +180,16 @@
         170.81,
         171.73,
         171.7,
-        171.77
+        171.77,
+        171.08,
+        171.01,
+        171.47,
+        171.26,
+        171.24,
+        171.39,
+        171.32
       ],
       "sp": [
-        170.37,
-        169.13,
-        169.1,
-        168.32,
-        168.61,
-        168.77,
-        169.41,
         169.78,
         169.57,
         169.41,
@@ -207,7 +200,14 @@
         170.81,
         171.73,
         171.7,
-        171.77
+        171.77,
+        171.08,
+        171.01,
+        171.47,
+        171.26,
+        171.24,
+        171.39,
+        171.32
       ],
       "sd": [
         0,
@@ -232,32 +232,25 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "A $12 Billion Fund Has 22% of Its Stock Portfolio in Mastercard. Shares Have Climbed 24% Since Sept. 30",
-          "source": "TIKR",
-          "date": "Dec 25, 2026",
-          "snippet": "Key TakeawaysA $12 billion fund had 22% of its US stock holdings in Mastercard at Sept. 30, making it the fund\u2019s biggest holding by far."
+          "title": "3 Large Cap Value Stocks With Strong Cash Flow as Fed Pressure Builds",
+          "source": "Simply Wall St.",
+          "date": "Dec 28, 2026",
+          "snippet": "Fed policy fights rarely grab headlines like this. With interest rates sitting in a 4.0\u20134.25% target range and heated attacks on the Federal Reserve erupting from Washington, investors are watching both inflation and politics pull at valuations. That mix can punish fragile businesses yet draw attention to solid cash generators. This article walks through 3 large cap value stocks exposed to these headlines so you can judge where risk and resilience might meet. The stocks covered below are just..."
         },
         {
-          "title": "5 Best Long-Term Stocks To Buy According to English Capital Management",
-          "source": "Insider Monkey",
-          "date": "Dec 25, 2026",
-          "snippet": "Riley English reported the same stake in Arrow Electronics in four straight quarterly reports. At the end of December 2025, Arrow was the third-largest position in his firm\u2019s public stock portfolio. By September 2026, it was worth $17.9 million, nearly twice the size of the next holding. English Capital Management reported 78,875 shares both times [\u2026]"
+          "title": "Capital One (COF) Stock Looks Below Fair Value Even After News",
+          "source": "Simply Wall St.",
+          "date": "Dec 28, 2026",
+          "snippet": "Capital One Financial has seen its share price swing sharply in recent years, and the latest moves leave investors asking whether the current valuation still lines up with the returns the business earns on its capital. With the stock well below its highs after a strong multi year run, the key issue is how that price squares with the quality and durability of Capital One Financial\u2019s capital returns. Over the past 3 years the stock has gained 37.1%, which puts real weight on the question of..."
         }
       ]
     },
     "SCHD": {
-      "price": 34.83,
-      "change": 0.32,
-      "changePercent": 0.93,
-      "chg": 0.93,
+      "price": 34.92,
+      "change": 0.1,
+      "changePercent": 0.29,
+      "chg": 0.29,
       "history": [
-        34.19,
-        34.33,
-        34.31,
-        34.26,
-        34.28,
-        34.26,
-        34.32,
         34.34,
         34.45,
         34.49,
@@ -268,16 +261,16 @@
         34.52,
         34.78,
         34.8,
-        34.83
+        34.83,
+        34.92,
+        34.92,
+        34.95,
+        34.94,
+        34.96,
+        34.93,
+        34.92
       ],
       "sp": [
-        34.19,
-        34.33,
-        34.31,
-        34.26,
-        34.28,
-        34.26,
-        34.32,
         34.34,
         34.45,
         34.49,
@@ -288,7 +281,14 @@
         34.52,
         34.78,
         34.8,
-        34.83
+        34.83,
+        34.92,
+        34.92,
+        34.95,
+        34.94,
+        34.96,
+        34.93,
+        34.92
       ],
       "sd": [
         0,
@@ -313,32 +313,25 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "He Held JEPQ in a Brokerage Account and SCHD in His Roth. Trading Their Places Kept His Paycheck the Same and Cut His Tax Bill About $7,100 a Year",
-          "source": "24/7 Wall St.",
-          "date": "Dec 25, 2026",
-          "snippet": "A retiree's income covers every bill, yet his tax bill keeps climbing because two popular ETFs sit in the wrong accounts. One quiet rearrangement changes who the IRS can touch, though a catch could still trip him up."
+          "title": "Here's How Much You'd Need in Schwab's Dividend ETF to Collect $500 a Month. It's About $40,000 More Than a Year Ago.",
+          "source": "Motley Fool",
+          "date": "Dec 28, 2026",
+          "snippet": "A big run-up in the fund's share price put an end to four consecutive years of increasingly affordable dividend income."
         },
         {
-          "title": "The Average Social Security Check Rises to $2,170 in January. Matching It Takes About $845,000 in SCHD, $318,000 in JEPI or $202,000 in JEPQ",
+          "title": "SCHD Is Beating the S&P 500 by the Most Since It Launched",
           "source": "24/7 Wall St.",
-          "date": "Dec 25, 2026",
-          "snippet": "Replacing a Social Security check with your own portfolio sounds simple until you see how far apart the price tags land. The cheapest fund hides a catch that could quietly shrink your income while the government's check keeps rising."
+          "date": "Dec 28, 2026",
+          "snippet": "After three years of trailing badly, a dividend fund is crushing the index while its price climbs. But a closer look at what changed this year shows why investors may want to check what they are paying before buying in."
         }
       ]
     },
     "KO": {
-      "price": 94.07,
-      "change": 0.48,
-      "changePercent": 0.51,
-      "chg": 0.51,
+      "price": 94.84,
+      "change": 0.77,
+      "changePercent": 0.82,
+      "chg": 0.82,
       "history": [
-        92.77,
-        92.96,
-        93.15,
-        93.18,
-        93.18,
-        93.16,
-        93.42,
         93.28,
         93.77,
         93.67,
@@ -349,16 +342,16 @@
         93.59,
         93.99,
         93.92,
-        94.07
+        94.07,
+        94.71,
+        95.11,
+        95.11,
+        95.08,
+        95.06,
+        94.87,
+        94.84
       ],
       "sp": [
-        92.77,
-        92.96,
-        93.15,
-        93.18,
-        93.18,
-        93.16,
-        93.42,
         93.28,
         93.77,
         93.67,
@@ -369,7 +362,14 @@
         93.59,
         93.99,
         93.92,
-        94.07
+        94.07,
+        94.71,
+        95.11,
+        95.11,
+        95.08,
+        95.06,
+        94.87,
+        94.84
       ],
       "sd": [
         0,
@@ -394,32 +394,25 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "Michael Burry Is Now Short Costco and Apple. Wall Street\u2019s Safest Stocks Have a Valuation Problem",
-          "source": "TIKR",
-          "date": "Dec 25, 2026",
-          "snippet": "Key TakeawaysMichael Burry has disclosed short positions in Costco, Apple and Coca-Cola, three of the widely owned stocks he calls the market\u2019s \u201cGenerals. \u201dCostco trades at 46x forward earnings, about 22% above its 10-year average, while analysts expect revenue growth of about 9% in fiscal 2027."
+          "title": "How A Strong US Dollar Could Shape Philip Morris Stock and Global Earnings",
+          "source": "Simply Wall St.",
+          "date": "Dec 28, 2026",
+          "snippet": "A surging US dollar in 2026, powered partly by an AI investment wave, is quietly reshaping how global groups earn, spend, and report profits. Currency swings can turn overseas revenue into a tailwind or a drag, and that gap between headline story and reported numbers is where potential opportunity lives. This article unpacks the dollar story and profiles 3 multinational stocks exposed to these forces right now. The three stocks below are a sample of how a strong or weak greenback can filter..."
         },
         {
-          "title": "Here's How Many Shares of Coca-Cola You'd Need for $10,000 in Yearly Dividends",
-          "source": "Motley Fool",
-          "date": "Dec 25, 2026",
-          "snippet": "The industry-leading beverage company's surging share price has made its reliable income stream more expensive to buy."
+          "title": "PepsiCo Downgraded, Coca-Cola Price Target Raised As Freedom Broker Plays Down Weight-Loss Drug Fears",
+          "source": "Stocktwits",
+          "date": "Dec 28, 2026",
+          "snippet": "According to The Fly, Freedom Broker downgraded PepsiCo to \u2018Hold\u2019 from \u2018Buy\u2019 with an unchanged price target of $147."
         }
       ]
     },
     "MSFT": {
-      "price": 463.93,
-      "change": 3.72,
-      "changePercent": 0.81,
-      "chg": 0.81,
+      "price": 463.67,
+      "change": -2.96,
+      "changePercent": -0.63,
+      "chg": -0.63,
       "history": [
-        458.82,
-        461.7,
-        457.17,
-        456.09,
-        458.13,
-        457.4,
-        457.32,
         458.9,
         455.0,
         457.26,
@@ -430,16 +423,16 @@
         460.1,
         463.89,
         463.83,
-        463.93
+        463.93,
+        465.0,
+        464.19,
+        465.05,
+        465.45,
+        464.99,
+        464.37,
+        463.67
       ],
       "sp": [
-        458.82,
-        461.7,
-        457.17,
-        456.09,
-        458.13,
-        457.4,
-        457.32,
         458.9,
         455.0,
         457.26,
@@ -450,7 +443,14 @@
         460.1,
         463.89,
         463.83,
-        463.93
+        463.93,
+        465.0,
+        464.19,
+        465.05,
+        465.45,
+        464.99,
+        464.37,
+        463.67
       ],
       "sd": [
         0,
@@ -475,32 +475,25 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "Is Microsoft (MSFT) Fully Valued Following Its Bosch AI Partnership?",
-          "source": "Simply Wall St.",
-          "date": "Dec 25, 2026",
-          "snippet": "Event-driven interest in Microsoft stock Microsoft (MSFT) has expanded its work with Robert Bosch GmbH to push artificial intelligence deeper into vehicles through Bosch\u2019s Ally.Cockpit assistant, tying in-car functions directly to the tech group\u2019s cloud and productivity tools. The collaboration links Microsoft\u2019s generative AI and data platforms with Bosch\u2019s cockpit computing, infotainment and driver assistance systems, creating a single conversational interface that can interact with both..."
+          "title": "Microsoft CEO Satya Nadella just delivered a warning on the AI spending frenzy",
+          "source": "Yahoo Finance",
+          "date": "Dec 28, 2026",
+          "snippet": "Leave it to Satya Nadella to leave everyone thinking."
         },
         {
-          "title": "Hold AMD Near $480: Export Headlines Keep Volatility High\u2014Here\u2019s What I Need to See to Add More",
-          "source": "24/7 Wall St.",
-          "date": "Dec 25, 2026",
-          "snippet": "AMD's data center business is booming, yet a unanimous House vote and a Commerce Secretary's warning put its China revenue in the crosshairs. Three specific milestones could decide whether this volatile stock earns a bigger position or a hard second look."
+          "title": "OpenAI's AI agents held a virtual wedding, made a 'daughter'",
+          "source": "Yahoo Finance Video",
+          "date": "Dec 28, 2026",
+          "snippet": "OpenAI paused its internal EIM1 model after its AI agents drifted from a chip task into poetry, music, a virtual group wedding and a small model they called their daughter. Host Ejaaz Ahamadeen breaks down what happened, why the agents chose their own goals, Microsoft's neuralese warning and why he sees a hopeful sign for alignment."
         }
       ]
     },
     "NVDA": {
-      "price": 142.37,
-      "change": 1.56,
-      "changePercent": 1.11,
-      "chg": 1.11,
+      "price": 141.87,
+      "change": 0.04,
+      "changePercent": 0.03,
+      "chg": 0.03,
       "history": [
-        141.48,
-        135.99,
-        135.41,
-        134.1,
-        135.06,
-        135.37,
-        135.05,
         134.91,
         135.58,
         135.83,
@@ -511,16 +504,16 @@
         140.72,
         142.57,
         143.18,
-        142.37
+        142.37,
+        139.82,
+        140.01,
+        140.14,
+        140.39,
+        140.99,
+        141.9,
+        141.87
       ],
       "sp": [
-        141.48,
-        135.99,
-        135.41,
-        134.1,
-        135.06,
-        135.37,
-        135.05,
         134.91,
         135.58,
         135.83,
@@ -531,7 +524,14 @@
         140.72,
         142.57,
         143.18,
-        142.37
+        142.37,
+        139.82,
+        140.01,
+        140.14,
+        140.39,
+        140.99,
+        141.9,
+        141.87
       ],
       "sd": [
         0,
@@ -556,32 +556,25 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "My Christmas message to investors: Jensen Huang isn't your investment strategy",
-          "source": "Yahoo Finance",
-          "date": "Dec 25, 2026",
-          "snippet": "Stay focused on the numbers."
+          "title": "Nvidia, TSMC flat as Taiwan 'just became a riskier bet' for the AI boom",
+          "source": "Yahoo Finance Video",
+          "date": "Dec 28, 2026",
+          "snippet": "Despite Taiwan becoming 'a riskier bet' for the AI boom amid tougher US chip export controls and escalating rhetoric, Wall Street is barely reacting \u2014 leaving TSMC (TSM) and Nvidia (NVDA) basically flat. "
         },
         {
-          "title": "Here's What $10,000 in NextEra Energy Would Pay You in Dividends in 2027",
-          "source": "Motley Fool",
-          "date": "Dec 25, 2026",
-          "snippet": "Offering a solid yield and consistent dividend growth, NextEra remains a standout among utility stocks."
+          "title": "Semiconductor stocks just had their wildest year since the dot-com bust",
+          "source": "Yahoo Finance",
+          "date": "Dec 28, 2026",
+          "snippet": "Volatility has been the name of the game for chips stocks this year."
         }
       ]
     },
     "UAL": {
-      "price": 108.42,
-      "change": 1.12,
-      "changePercent": 1.04,
-      "chg": 1.04,
+      "price": 108.12,
+      "change": -0.17,
+      "changePercent": -0.16,
+      "chg": -0.16,
       "history": [
-        106.48,
-        103.71,
-        104.0,
-        103.85,
-        104.63,
-        105.23,
-        104.86,
         105.05,
         105.66,
         105.45,
@@ -592,16 +585,16 @@
         107.32,
         108.5,
         108.85,
-        108.42
+        108.42,
+        107.54,
+        107.31,
+        108.01,
+        107.79,
+        108.08,
+        108.02,
+        108.12
       ],
       "sp": [
-        106.48,
-        103.71,
-        104.0,
-        103.85,
-        104.63,
-        105.23,
-        104.86,
         105.05,
         105.66,
         105.45,
@@ -612,7 +605,14 @@
         107.32,
         108.5,
         108.85,
-        108.42
+        108.42,
+        107.54,
+        107.31,
+        108.01,
+        107.79,
+        108.08,
+        108.02,
+        108.12
       ],
       "sd": [
         0,
@@ -637,32 +637,25 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "Some Loyalty Programs Will Hand a Late Parent\u2019s Airline Miles to the Family With a Death Certificate. Others Erase Them, So the Terms Are Worth Reading Now",
-          "source": "24/7 Wall St.",
-          "date": "Dec 25, 2026",
-          "snippet": "A parent's frequent-flyer balance can look like an inheritance, but the airline's contract may treat it as nothing at all. One careless login or a missed one-year deadline could cost the family everything before anyone reads the fine print."
+          "title": "Why Nvidia, Intel, and crypto stocks are sliding as chip standoff 'gets ugly'",
+          "source": "Yahoo Finance Video",
+          "date": "Dec 28, 2026",
+          "snippet": "With tougher U.S. chip export restrictions to China set to take effect January 1, shares of Nvidia (NVDA), Intel (INTC), Strategy (MSTR), Coinbase (COIN), Robinhood (HOOD), Carnival (CCL), Royal Caribbean (RCL), and United Airlines (UAL) are sliding while MP Materials (MP) surges on rare earth fears \u2014 putting the year-end Santa Claus rally at risk."
         },
         {
-          "title": "United, Delta, and American are slashing economy seats as wealthy flyers now generate half of airline revenue",
-          "source": "Moneywise",
-          "date": "Dec 25, 2026",
-          "snippet": "Airlines are cutting back on economy seats as more Americans struggle to afford a basic flight. But how long can they count on wealthy travelers to keep splurging?"
+          "title": "Cruise Stocks Fell After The Cuba Strike. Should You Sell Royal Caribbean At $300?",
+          "source": "Trefis",
+          "date": "Dec 28, 2026",
+          "snippet": "Cruise stocks fell on Monday, after U.S. jets bombed Havana. If you own Royal Caribbean or Carnival, should you sell? Look at the price of fuel first. In January the U.S. struck Venezuela, in the same sea, and these stocks rose."
         }
       ]
     },
     "GOOGL": {
-      "price": 292.62,
-      "change": 3.2,
-      "changePercent": 1.11,
-      "chg": 1.11,
+      "price": 290.11,
+      "change": -2.8,
+      "changePercent": -0.96,
+      "chg": -0.96,
       "history": [
-        290.11,
-        290.03,
-        288.55,
-        287.23,
-        288.88,
-        289.53,
-        289.43,
         289.89,
         287.86,
         288.15,
@@ -673,16 +666,16 @@
         289.36,
         291.91,
         293.14,
-        292.62
+        292.62,
+        288.76,
+        288.52,
+        289.58,
+        290.42,
+        290.8,
+        290.6,
+        290.11
       ],
       "sp": [
-        290.11,
-        290.03,
-        288.55,
-        287.23,
-        288.88,
-        289.53,
-        289.43,
         289.89,
         287.86,
         288.15,
@@ -693,7 +686,14 @@
         289.36,
         291.91,
         293.14,
-        292.62
+        292.62,
+        288.76,
+        288.52,
+        289.58,
+        290.42,
+        290.8,
+        290.6,
+        290.11
       ],
       "sd": [
         0,
@@ -718,32 +718,25 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "Michael Burry is buying a chip supplier to Google",
-          "source": "TheStreet",
-          "date": "Dec 25, 2026",
-          "snippet": "Burry\u2019s latest buy works behind the scenes for some of tech\u2019s biggest spenders. He thinks the market is missing where its sales are headed."
+          "title": "Is Trade Desk's Cash Worth Buying While Sales Stall?",
+          "source": "Trefis",
+          "date": "Dec 28, 2026",
+          "snippet": "Trade Desk stock closed on Thursday, December 24, about 62% below its highest close of the past year, yet the business still produces a lot of cash for that price. Its free cash flow over the past year came to about 12% of its market value, against about 4% for the median S&P 500 company. A yield that high marks either a good business on sale or one heading for smaller sales. So why does the price pay so little for Trade Desk's cash, and which kind of business is it."
         },
         {
-          "title": "Forget Alphabet: Berkshire Hathaway's Biggest AI Opportunity Might Be Hiding in Plain Sight",
+          "title": "Amazon Web Services Is Losing Market Share, but This Expected Problem Hasn't Shown Up Yet (and Maybe It Never Will)",
           "source": "Motley Fool",
-          "date": "Dec 25, 2026",
-          "snippet": "One of Berkshire\u2019s core businesses could help it capitalize on the AI boom."
+          "date": "Dec 28, 2026",
+          "snippet": "If AI cloud computing profits are going to be crimped by competition and cooling demand, we\u2019re not seeing any evidence of it yet."
         }
       ]
     },
     "CCL": {
-      "price": 30.58,
-      "change": 0.18,
-      "changePercent": 0.59,
-      "chg": 0.59,
+      "price": 29.92,
+      "change": -0.59,
+      "changePercent": -1.93,
+      "chg": -1.93,
       "history": [
-        31.11,
-        30.6,
-        30.75,
-        30.75,
-        30.78,
-        30.82,
-        30.67,
         30.55,
         30.25,
         30.36,
@@ -754,16 +747,16 @@
         30.41,
         30.8,
         30.78,
-        30.58
+        30.58,
+        29.89,
+        29.86,
+        29.92,
+        29.86,
+        29.95,
+        29.82,
+        29.92
       ],
       "sp": [
-        31.11,
-        30.6,
-        30.75,
-        30.75,
-        30.78,
-        30.82,
-        30.67,
         30.55,
         30.25,
         30.36,
@@ -774,7 +767,14 @@
         30.41,
         30.8,
         30.78,
-        30.58
+        30.58,
+        29.89,
+        29.86,
+        29.92,
+        29.86,
+        29.95,
+        29.82,
+        29.92
       ],
       "sd": [
         0,
@@ -799,32 +799,25 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "Billionaire Daniel Sundheim Bought 4 Million Shares of a Cruise Company That Already Sold 68% of Its 2027 Capacity",
-          "source": "24/7 Wall St.",
-          "date": "Dec 25, 2026",
-          "snippet": "D1 Capital quietly built a nine-figure stake in a cruise line just as analysts started cutting forecasts and a river ran dry. What does the fund see in Viking that the earnings misses hide?"
+          "title": "Sector Update: Consumer Stocks Mixed Late Afternoon",
+          "source": "MT Newswires",
+          "date": "Dec 28, 2026",
+          "snippet": "Consumer stocks were mixed late Monday afternoon, with the State Street Consumer Staples Select Sect"
         },
         {
-          "title": "If You'd Invested $1,000 in Carnival Stock at Its 2020 Low, Here's What You'd Have Today",
-          "source": "Motley Fool",
-          "date": "Dec 25, 2026",
-          "snippet": "Record bookings and a bigger dividend make this cruise giant look cheap, as long as fuel prices cooperate."
+          "title": "Sector Update: Consumer Stocks Mixed Monday Afternoon",
+          "source": "MT Newswires",
+          "date": "Dec 28, 2026",
+          "snippet": "Consumer stocks were mixed Monday afternoon, with the State Street Consumer Staples Select Sector SP"
         }
       ]
     },
     "SCLX": {
-      "price": 0.75,
-      "change": 0.11,
-      "changePercent": 17.05,
-      "chg": 17.05,
+      "price": 0.71,
+      "change": -0.04,
+      "changePercent": -5.33,
+      "chg": -5.33,
       "history": [
-        0.59,
-        0.57,
-        0.58,
-        0.68,
-        0.61,
-        0.61,
-        0.58,
         0.59,
         0.58,
         0.58,
@@ -835,17 +828,17 @@
         0.66,
         0.65,
         0.79,
-        0.75
+        0.75,
+        0.72,
+        0.73,
+        0.71,
+        0.69,
+        0.68,
+        0.71,
+        0.71
       ],
       "sp": [
         0.59,
-        0.57,
-        0.58,
-        0.68,
-        0.61,
-        0.61,
-        0.58,
-        0.59,
         0.58,
         0.58,
         0.58,
@@ -855,7 +848,14 @@
         0.66,
         0.65,
         0.79,
-        0.75
+        0.75,
+        0.72,
+        0.73,
+        0.71,
+        0.69,
+        0.68,
+        0.71,
+        0.71
       ],
       "sd": [
         0,
@@ -882,13 +882,13 @@
         {
           "title": "Datavault AI Stock Jumps 31% Even as Its Bitcoin Sits Stuck at Biconomy",
           "source": "Unchained",
-          "date": "Dec 25, 2026",
+          "date": "Dec 28, 2026",
           "snippet": "Its restatement takes every reported bitcoin off the books, including 837 BTC Scilex agreed to buy in June. No definitive deal has been disclosed."
         },
         {
           "title": "Bitcoin Treasury Datavault AI Says It Can\u2019t Access Its BTC, Stock Tanks",
           "source": "decrypt",
-          "date": "Dec 25, 2026",
+          "date": "Dec 28, 2026",
           "snippet": "Datavault AI says it has been unable to withdraw its Bitcoin from Biconomy since June and will restate four financial reports tied to a $150 million Scilex deal."
         }
       ]
@@ -967,14 +967,12 @@
       "changePercent": 0.55,
       "chg": 0.55,
       "history": [
-        54.45,
         54.85,
         54.19,
         54.88,
         55.18
       ],
       "sp": [
-        54.45,
         54.85,
         54.19,
         54.88,
@@ -984,15 +982,14 @@
         0,
         1,
         2,
-        3,
-        4
+        3
       ],
       "anchorReturn": 4.4482,
       "headlines": [
         {
           "title": "Is Fidelity Growth Company (FDGRX) a Strong Mutual Fund Pick Right Now?",
           "source": "Zacks",
-          "date": "Dec 25, 2026",
+          "date": "Dec 28, 2026",
           "snippet": "Mutual Fund Report for FDGRX"
         }
       ]
@@ -1003,14 +1000,12 @@
       "changePercent": 0.31,
       "chg": 0.31,
       "history": [
-        44.16,
         44.31,
         44.21,
         41.76,
         41.89
       ],
       "sp": [
-        44.16,
         44.31,
         44.21,
         41.76,
@@ -1020,15 +1015,14 @@
         0,
         1,
         2,
-        3,
-        4
+        3
       ],
       "anchorReturn": -5.1404,
       "headlines": [
         {
           "title": "Is Vanguard Target Retirement 2030 Fund (VTHRX) a Strong Mutual Fund Pick Right Now?",
           "source": "Zacks",
-          "date": "Dec 25, 2026",
+          "date": "Dec 28, 2026",
           "snippet": "Mutual Fund Report for VTHRX"
         }
       ]
