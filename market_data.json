@@ -1,19 +1,13 @@
 {
-  "updatedAt": "2026-12-30T01:37:17.232803+00:00",
-  "updated": "2026-12-30T01:37:17.232814+00:00",
+  "updatedAt": "2026-12-30T20:04:09.268484+00:00",
+  "updated": "2026-12-30T20:04:09.268492+00:00",
   "quotes": {
     "AAPL": {
-      "price": 343.38,
-      "change": -2.29,
-      "changePercent": -0.66,
-      "chg": -0.66,
+      "price": 338.74,
+      "change": -4.66,
+      "changePercent": -1.36,
+      "chg": -1.36,
       "history": [
-        342.34,
-        344.6,
-        344.86,
-        344.97,
-        343.88,
-        343.82,
         344.58,
         344.35,
         344.73,
@@ -25,15 +19,15 @@
         343.43,
         343.19,
         343.12,
-        343.38
+        343.41,
+        341.67,
+        339.91,
+        340.02,
+        338.34,
+        338.48,
+        338.74
       ],
       "sp": [
-        342.34,
-        344.6,
-        344.86,
-        344.97,
-        343.88,
-        343.82,
         344.58,
         344.35,
         344.73,
@@ -45,7 +39,13 @@
         343.43,
         343.19,
         343.12,
-        343.38
+        343.41,
+        341.67,
+        339.91,
+        340.02,
+        338.34,
+        338.48,
+        338.74
       ],
       "sd": [
         0,
@@ -70,31 +70,25 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "HPQ Owners Should Watch Profit Per Share, Not P/E",
-          "source": "Trefis",
+          "title": "Does the AI risk feel 'more existential' for the first time?",
+          "source": "Yahoo Finance Video",
           "date": "Dec 30, 2026",
-          "snippet": "When a stock trails a rival for five years, owners tend to assume investors stopped paying up for it. HP Inc. (HPQ) shows the opposite. Over the past five years, HP stock returned about 5% with dividends counted, while Apple Inc. (AAPL), in the same hardware industry, returned nearly 97%. Yet investors pay more for each dollar of HP's profit than in 2021. HP fell behind because its profit per share shrank."
+          "snippet": "Yahoo Finance's Jake Conley and his panel of experts consider whether AI's rapid gains now suggest an \"existential\" risk for the first time, threatening jobs such as accounting, while AI-driven cyberattack risks emerge in banking.\n\nToday's panel includes Mike Rode, FAS Wealth Partners Chief Investment Strategist; Thomas DiFazio, Roundhill Investments ETF Strategist; Ethan Feller, Zacks Investment Research Stock Strategist; and Hope King, Macro Talk News Founder."
         },
         {
-          "title": "Tim Cook Was Told He\u2019d Be \u2018a Fool\u2019 to Leave Compaq for Apple in 1998. Apple Promised to Buy Back His Stock Options for $3 Million if He Wanted Out. He Cashed Them In Early, and They Would Be Worth $27 Billion Today",
-          "source": "24/7 Wall St.",
+          "title": "Apple's memory costs are surging \u2014 why that's a warning for Micron and Samsung",
+          "source": "Yahoo Finance",
           "date": "Dec 30, 2026",
-          "snippet": "A CEO told Tim Cook he would be a fool to leave Compaq for Apple in 1998. Apple's old proxy filings show the $3 million guarantee he took with the job, what he did with his first stock options, and what they would be worth now."
+          "snippet": "Apple is paying up and stockpiling parts. The last time its inventory jumped like this, Micron's stock was cut in half."
         }
       ]
     },
     "CSCO": {
-      "price": 134.96,
-      "change": 1.73,
-      "changePercent": 1.3,
-      "chg": 1.3,
+      "price": 136.97,
+      "change": 2.02,
+      "changePercent": 1.5,
+      "chg": 1.5,
       "history": [
-        131.06,
-        133.21,
-        133.06,
-        132.79,
-        132.8,
-        132.15,
         132.24,
         132.28,
         132.56,
@@ -106,15 +100,15 @@
         134.91,
         134.34,
         134.99,
-        134.96
+        134.96,
+        139.71,
+        138.82,
+        138.79,
+        137.98,
+        136.85,
+        136.97
       ],
       "sp": [
-        131.06,
-        133.21,
-        133.06,
-        132.79,
-        132.8,
-        132.15,
         132.24,
         132.28,
         132.56,
@@ -126,7 +120,13 @@
         134.91,
         134.34,
         134.99,
-        134.96
+        134.96,
+        139.71,
+        138.82,
+        138.79,
+        137.98,
+        136.85,
+        136.97
       ],
       "sd": [
         0,
@@ -151,31 +151,25 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "Stock Market Today, Dec. 29: Nasdaq Slides as Micron Leads Tech Sell-Off and Treasury Yields Rise",
-          "source": "Motley Fool",
+          "title": "Cisco Stock Hits Record High \u2013 Is More Upside Ahead in 2027?",
+          "source": "TipRanks",
           "date": "Dec 30, 2026",
-          "snippet": "Geopolitical tensions and renewed pressure on technology stocks rattled Wall Street as investors reassessed the outlook for equities heading into 2027."
+          "snippet": "Cisco Systems (CSCO) stock rose 2% in Tuesday\u2019s regular trading, hitting a new all-time high. The stock is up another 1.5% in premarket trading today. The gain came as cybersecurity stocks rallied after Alphabet (GOOGL) disclosed that an unauthorized party had obtained copies of code from two Gemini AI models. Heading into 2027, analysts have a Moderate Buy consensus on CSCO stock, with an average price target of $127.75. This implies 5.3% downside from its December 29 closing price of $134.95."
         },
         {
-          "title": "Google's Gemini breach: Can AI labs protect their most valuable asset?",
-          "source": "Yahoo Finance Video",
+          "title": "Cisco Earns Top Dow Stock of 2026 Status, By Far",
+          "source": "Schaeffer's Investment Research",
           "date": "Dec 30, 2026",
-          "snippet": "Google (GOOG) said a hacker copied code from two of its Gemini 4 models over the holiday, exploiting a vulnerability involving an employee credential. Deirdre Bosa argues that this is more than another corporate cyber headline: if it can happen at Google (GOOG), every company guarding frontier models is at risk, a scenario Anthropic (ANT) warned about in its S-1 before going public. Patrick Moorhead, founder, CEO, and chief analyst at Moor Insights &amp; Strategy, joins to discuss."
+          "snippet": "Cisco stock relied on a massive post-earnings pop and technical support in the fall"
         }
       ]
     },
     "COF": {
-      "price": 169.58,
-      "change": -2.3,
-      "changePercent": -1.34,
-      "chg": -1.34,
+      "price": 167.18,
+      "change": -2.4,
+      "changePercent": -1.42,
+      "chg": -1.42,
       "history": [
-        170.81,
-        171.73,
-        171.7,
-        171.77,
-        171.08,
-        171.01,
         171.47,
         171.26,
         171.24,
@@ -187,15 +181,15 @@
         169.71,
         169.79,
         169.82,
-        169.58
+        169.58,
+        169.21,
+        168.02,
+        167.69,
+        167.77,
+        167.37,
+        167.18
       ],
       "sp": [
-        170.81,
-        171.73,
-        171.7,
-        171.77,
-        171.08,
-        171.01,
         171.47,
         171.26,
         171.24,
@@ -207,7 +201,13 @@
         169.71,
         169.79,
         169.82,
-        169.58
+        169.58,
+        169.21,
+        168.02,
+        167.69,
+        167.77,
+        167.37,
+        167.18
       ],
       "sd": [
         0,
@@ -232,31 +232,25 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "Could Credit Card Rate Cap Derail JPMorgan's NII Growth?",
-          "source": "Zacks",
+          "title": "Why Capital One\u2019s (COF) U.S. Credit Card Write-Off Rate Rose From 4.02% to 4.64% in November",
+          "source": "Insider Monkey",
           "date": "Dec 30, 2026",
-          "snippet": "JPM's NII growth could face headwinds from a proposed 10% credit card rate cap, which may compress lending yields and restrict loan growth."
+          "snippet": "Capital One Financial Corporation (NYSE:COF) ranks tenth on our list of 10 Hedge Fund Favorites With the Most Upside if They Return to Their 2026 Highs in 2027. Suppose a stock falls 60% and then gains 60%. An investor who started with $10,000 would be down to $4,000 after the slide and back up to [\u2026]"
         },
         {
-          "title": "3 Large Cap Value Stocks With Strong Cash Flow as Fed Pressure Builds",
-          "source": "Simply Wall St.",
+          "title": "$100,000 In American Express Became $474,000 In A Decade",
+          "source": "Trefis",
           "date": "Dec 30, 2026",
-          "snippet": "Fed policy fights rarely grab headlines like this. With interest rates sitting in a 4.0\u20134.25% target range and heated attacks on the Federal Reserve erupting from Washington, investors are watching both inflation and politics pull at valuations. That mix can punish fragile businesses yet draw attention to solid cash generators. This article walks through 3 large cap value stocks exposed to these headlines so you can judge where risk and resilience might meet. The stocks covered below are just..."
+          "snippet": "American Express is the kind of stock people buy and keep for decades, for its famous card and its rising dividend. Over the past ten years it beat the market. But owning it has also meant two waits of about five years to get back to even. We think it has been a good long-term stock, and that those waits matter more the sooner you will live on the money."
         }
       ]
     },
     "SCHD": {
-      "price": 34.97,
-      "change": 0.15,
-      "changePercent": 0.43,
-      "chg": 0.43,
+      "price": 34.69,
+      "change": -0.28,
+      "changePercent": -0.8,
+      "chg": -0.8,
       "history": [
-        34.52,
-        34.78,
-        34.8,
-        34.83,
-        34.92,
-        34.92,
         34.95,
         34.94,
         34.96,
@@ -268,15 +262,15 @@
         34.91,
         34.9,
         34.97,
-        34.97
+        34.97,
+        34.92,
+        34.83,
+        34.79,
+        34.77,
+        34.71,
+        34.69
       ],
       "sp": [
-        34.52,
-        34.78,
-        34.8,
-        34.83,
-        34.92,
-        34.92,
         34.95,
         34.94,
         34.96,
@@ -288,7 +282,13 @@
         34.91,
         34.9,
         34.97,
-        34.97
+        34.97,
+        34.92,
+        34.83,
+        34.79,
+        34.77,
+        34.71,
+        34.69
       ],
       "sd": [
         0,
@@ -313,31 +313,25 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "5 Dividend ETFs Beating the S&P 500 in 2026, With Higher Yields",
-          "source": "Zacks",
-          "date": "Dec 30, 2026",
-          "snippet": "SCHD, VYM, LVHI, FDL and SPYD have topped the S&P 500 in 2026 while paying higher yields."
-        },
-        {
-          "title": "Need $8,000 A Month? $2 Million In Funds SCHD And SGOV Falls $2,400 Short",
+          "title": "SCHD And Social Security: A Couple Owes $350 In Tax, The Survivor $6,729. Move Money To A Roth Now?",
           "source": "Trefis",
           "date": "Dec 30, 2026",
-          "snippet": "Say you retire with $2 million. You need $8,000 a month to live on."
+          "snippet": "You and your spouse live on two things. One is the dividends from SCHD, a fund of large US companies that pay steady dividends. The other is two Social Security checks. SCHD sends you $80,000 a year. Hardly any of your income goes to tax."
+        },
+        {
+          "title": "Same Cash For 10 Years: Dividend Fund SCHD Left $434,000 Less Than An S&P 500 Fund",
+          "source": "Trefis",
+          "date": "Dec 30, 2026",
+          "snippet": "Say you stop working with $1 million, and you want it to pay you. Many people pick SCHD. It owns about a hundred US companies that pay steady dividends, such as Procter & Gamble and Coca-Cola."
         }
       ]
     },
     "KO": {
-      "price": 94.71,
-      "change": 0.64,
-      "changePercent": 0.68,
-      "chg": 0.68,
+      "price": 94.19,
+      "change": -0.51,
+      "changePercent": -0.54,
+      "chg": -0.54,
       "history": [
-        93.59,
-        93.99,
-        93.92,
-        94.07,
-        94.71,
-        95.11,
         95.11,
         95.08,
         95.06,
@@ -349,15 +343,15 @@
         94.64,
         94.7,
         94.75,
-        94.71
+        94.71,
+        94.34,
+        94.46,
+        94.17,
+        94.22,
+        94.22,
+        94.19
       ],
       "sp": [
-        93.59,
-        93.99,
-        93.92,
-        94.07,
-        94.71,
-        95.11,
         95.11,
         95.08,
         95.06,
@@ -369,7 +363,13 @@
         94.64,
         94.7,
         94.75,
-        94.71
+        94.71,
+        94.34,
+        94.46,
+        94.17,
+        94.22,
+        94.22,
+        94.19
       ],
       "sd": [
         0,
@@ -394,31 +394,25 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "These 3 Dividend Kings Have Given Investors a Raise Every Year for More Than Half a Century",
-          "source": "24/7 Wall St.",
+          "title": "5 Stocks From Warren Buffett\u2019s Final Portfolio as CEO That Beat Coca-Cola on Dividend Growth",
+          "source": "Insider Monkey",
           "date": "Dec 30, 2026",
-          "snippet": "Three blue chips have hiked payouts through recessions, inflation spikes and rate cycles for over 60 years. Each hides a different risk, from soaring input costs to a tax fight and a talc settlement, that could shape the next raise."
+          "snippet": "Suppose you owned 100 shares of each of the two fastest dividend growers in Warren Buffett\u2019s final portfolio as CEO. In the third quarter of 2026, their combined dividends still fell short of the $53 you\u2019d have collected from 100 shares of Buffett\u2019s longtime soft drink holding. All five stocks on this list more than [\u2026]"
         },
         {
-          "title": "All 30 Dow Jones Stocks Ranked: Buy, Sell or Hold?",
-          "source": "Kiplinger",
+          "title": "How to Build a $100-a-Month Dividend Portfolio in 2027 With 3 Stocks That Pay Quarterly",
+          "source": "Motley Fool",
           "date": "Dec 30, 2026",
-          "snippet": "Amazon, Microsoft and Alphabet lead the list of Wall Street's top Dow Jones stocks to buy now. Some other names might surprise you."
+          "snippet": "Getting a dividend payment every month is surprisingly easy, but one of these stocks makes it fairly expensive."
         }
       ]
     },
     "MSFT": {
-      "price": 461.84,
-      "change": -4.79,
-      "changePercent": -1.03,
-      "chg": -1.03,
+      "price": 459.57,
+      "change": -2.27,
+      "changePercent": -0.49,
+      "chg": -0.49,
       "history": [
-        460.1,
-        463.89,
-        463.83,
-        463.93,
-        465.0,
-        464.19,
         465.05,
         465.45,
         464.99,
@@ -430,15 +424,15 @@
         459.72,
         460.6,
         461.39,
-        461.84
+        461.84,
+        465.64,
+        462.76,
+        462.86,
+        460.3,
+        458.57,
+        459.57
       ],
       "sp": [
-        460.1,
-        463.89,
-        463.83,
-        463.93,
-        465.0,
-        464.19,
         465.05,
         465.45,
         464.99,
@@ -450,7 +444,13 @@
         459.72,
         460.6,
         461.39,
-        461.84
+        461.84,
+        465.64,
+        462.76,
+        462.86,
+        460.3,
+        458.57,
+        459.57
       ],
       "sd": [
         0,
@@ -475,31 +475,25 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "Can Oracle survive its massive AI bet?",
+          "title": "Microsoft's AI chief makes 15 bold predictions for 2027",
           "source": "Yahoo Finance Video",
           "date": "Dec 30, 2026",
-          "snippet": "Yahoo Finance's Brian Sozzi and his panel of experts take a deep dive into Oracle's (ORCL) balance sheet to assess the company's financial health and whether it can deliver on its AI ambitions or is headed for serious financial trouble.\n\nToday's panel includes Laura Rippy, Alumni Ventures Managing Partner; Daniel Newman, Futurum CEO; and Mark DeCambre, MarketWatch Editor-in-Chief."
+          "snippet": "Microsoft (MSFT) AI CEO Mustafa Suleyman has unveiled his 15 Predictions for AI in 2027, forecasting a year defined by AI systems outsmarting humans, major medical breakthroughs, widespread automation of white-collar tasks, and escalating cybersecurity risks.\n\nThe 8:30 hosts, Julie Hyman and Jake Conley, welcome Interactive Brokers Chief Strategist Steve Sosnick to break down Suleyman's predictions and explore what they could mean for businesses, workers, and investors."
         },
         {
-          "title": "AI isn't triggering mass layoffs. It's quietly freezing out new grads.",
-          "source": "Yahoo Finance Video",
+          "title": "AI threats send CrowdStrike, Okta, and other cybersecurity stocks higher",
+          "source": "Yahoo Finance",
           "date": "Dec 30, 2026",
-          "snippet": "Drew Pettit, Roundhill Investments Chief Investment Strategist, joins Yahoo Finance's Brooke DiPalma and Jake Conley to discuss research from MIT and Microsoft (MSFT) suggesting AI is hurting the job market most for early-career workers, mainly through reduced hiring and stagnant or falling wages rather than sweeping layoffs."
+          "snippet": "AI now enables attacks \"on an industrial scale,\" France's prime minister warned. Cybersecurity stocks are jumping."
         }
       ]
     },
     "NVDA": {
-      "price": 140.1,
-      "change": -1.73,
-      "changePercent": -1.22,
-      "chg": -1.22,
+      "price": 135.91,
+      "change": -4.2,
+      "changePercent": -3.0,
+      "chg": -3.0,
       "history": [
-        140.72,
-        142.57,
-        143.18,
-        142.37,
-        139.82,
-        140.01,
         140.14,
         140.39,
         140.99,
@@ -511,15 +505,15 @@
         139.71,
         139.53,
         139.89,
-        140.1
+        140.1,
+        137.98,
+        137.09,
+        137.0,
+        136.68,
+        135.51,
+        135.91
       ],
       "sp": [
-        140.72,
-        142.57,
-        143.18,
-        142.37,
-        139.82,
-        140.01,
         140.14,
         140.39,
         140.99,
@@ -531,7 +525,13 @@
         139.71,
         139.53,
         139.89,
-        140.1
+        140.1,
+        137.98,
+        137.09,
+        137.0,
+        136.68,
+        135.51,
+        135.91
       ],
       "sd": [
         0,
@@ -556,31 +556,25 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "Google's Gemini breach: Can AI labs protect their most valuable asset?",
+          "title": "In a record year for inflows, who were 2026's biggest ETF winners?",
           "source": "Yahoo Finance Video",
           "date": "Dec 30, 2026",
-          "snippet": "Google (GOOG) said a hacker copied code from two of its Gemini 4 models over the holiday, exploiting a vulnerability involving an employee credential. Deirdre Bosa argues that this is more than another corporate cyber headline: if it can happen at Google (GOOG), every company guarding frontier models is at risk, a scenario Anthropic (ANT) warned about in its S-1 before going public. Patrick Moorhead, founder, CEO, and chief analyst at Moor Insights &amp; Strategy, joins to discuss."
+          "snippet": "As part of this week's ETF Report, Interactive Brokers chief strategist Steve Sosnick joins Julie Hyman and Jake Conley on The 8:30 to look back on the record net inflows that ETFs reached in 2026, eyeing the year's biggest ETF winners and losers."
         },
         {
-          "title": "New Year's investing resolutions, OpenAI revenue problems, and Disney's healthcare cuts",
+          "title": "Broadcom reportedly lending Oracle $15.7B to buy OpenAI chips",
           "source": "Yahoo Finance Video",
           "date": "Dec 30, 2026",
-          "snippet": "Yahoo Finance Executive Editor Brian Sozzi and his expert panel share their New Year's investing resolutions as the market heads into 2027.  Plus, the panel weighs in on Disney's (DIS) decision to cut healthcare coverage for some spouses and whether other companies should follow suit.Today's Market Hang panel consists of Futurum Group CEO Daniel Newman, Alumni Ventures Managing Partner Laura Rippy, and MarketWatch Editor-in-Chief Mark DeCambre.\n\n\n\n"
+          "snippet": "Yahoo Finance's Julie Hyman and Jake Conley welcome Interactive Brokers Chief Strategist Steve Sosnick to \"The 8:30\" to discuss The Information reporting that Broadcom (AVGO) is the lender behind the $15.7 billion Oracle (ORCL) is borrowing to buy OpenAI (OPAI.PVT)-designed chips."
         }
       ]
     },
     "UAL": {
-      "price": 107.86,
-      "change": -0.43,
-      "changePercent": -0.4,
-      "chg": -0.4,
+      "price": 110.23,
+      "change": 2.35,
+      "changePercent": 2.18,
+      "chg": 2.18,
       "history": [
-        107.32,
-        108.5,
-        108.85,
-        108.42,
-        107.54,
-        107.31,
         108.01,
         107.79,
         108.08,
@@ -592,15 +586,15 @@
         107.13,
         107.09,
         107.37,
-        107.86
+        107.86,
+        111.24,
+        111.03,
+        109.95,
+        109.88,
+        110.13,
+        110.23
       ],
       "sp": [
-        107.32,
-        108.5,
-        108.85,
-        108.42,
-        107.54,
-        107.31,
         108.01,
         107.79,
         108.08,
@@ -612,7 +606,13 @@
         107.13,
         107.09,
         107.37,
-        107.86
+        107.86,
+        111.24,
+        111.03,
+        109.95,
+        109.88,
+        110.13,
+        110.23
       ],
       "sd": [
         0,
@@ -637,31 +637,25 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "United Airlines Holdings (UAL) Names A New IAM Director, Is It Still Below Fair Value?",
-          "source": "Simply Wall St.",
+          "title": "LATAM Airlines Eyes Higher Margins: Is LTM Stock Worth Holding?",
+          "source": "Zacks",
           "date": "Dec 30, 2026",
-          "snippet": "IAM board seat changes and what they mean for United Airlines Holdings United Airlines Holdings (UAL) is reshaping its labor linked board representation after IAM director Richard Johnsen decided to step down and the union selected Michael Klemm to take his place. Johnsen has held the IAM designated director role since July 6, 2021. He informed United on December 15, 2026, that he will resign from the board effective December 31, 2026, and the airline stated that his departure is not related..."
+          "snippet": "LTM's premium growth and margin goals support its outlook, but fuel volatility and weaker 2027 earnings revisions warrant caution."
         },
         {
-          "title": "United Airlines (UAL) Stock Still Trades At A Discount After A 162% Run",
-          "source": "Simply Wall St.",
+          "title": "U.S. Strikes on Cuba Rattle Travel Stocks, But Cruise Lines May Have an Edge",
+          "source": "MarketBeat",
           "date": "Dec 30, 2026",
-          "snippet": "United Airlines Holdings has delivered very strong share price gains over the past few years, and that kind of run naturally raises the question of whether today's valuation is still supported by the earnings the business is generating. With the stock recently closing at US$108.10, the issue for you is how much of the airline's profit profile is already reflected in that figure. Over the past 3 years the stock has gained about 162%, which puts a lot of weight on the idea that United's..."
+          "snippet": "After U.S. strikes near Havana triggered airspace restrictions, airlines like Delta face rerouting costs, while cruise lines like Carnival show fewer disruptions and strong forward bookings."
         }
       ]
     },
     "GOOGL": {
-      "price": 285.49,
-      "change": -7.42,
-      "changePercent": -2.53,
-      "chg": -2.53,
+      "price": 281.02,
+      "change": -4.53,
+      "changePercent": -1.59,
+      "chg": -1.59,
       "history": [
-        289.36,
-        291.91,
-        293.14,
-        292.62,
-        288.76,
-        288.52,
         289.58,
         290.42,
         290.8,
@@ -673,15 +667,15 @@
         285.52,
         284.89,
         285.93,
-        285.49
+        285.49,
+        283.32,
+        281.4,
+        281.98,
+        280.99,
+        280.12,
+        281.02
       ],
       "sp": [
-        289.36,
-        291.91,
-        293.14,
-        292.62,
-        288.76,
-        288.52,
         289.58,
         290.42,
         290.8,
@@ -693,7 +687,13 @@
         285.52,
         284.89,
         285.93,
-        285.49
+        285.49,
+        283.32,
+        281.4,
+        281.98,
+        280.99,
+        280.12,
+        281.02
       ],
       "sd": [
         0,
@@ -718,31 +718,25 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "Asia shares stumble, dollar steady ahead of Fed minutes",
-          "source": "Reuters",
+          "title": "Why Okta Stock Rallied on Wednesday",
+          "source": "Motley Fool",
           "date": "Dec 30, 2026",
-          "snippet": "By Rae Wee SINGAPORE, Dec 30 (Reuters) - Asian share markets fell on Wednesday, led by weakness in technology stocks as a spate of cyberattacks around the world stoked concerns over the durability of"
+          "snippet": "The ongoing wave of cyberattacks and intrusions claimed another high-profile victim, pushing the identity and access management specialist higher."
         },
         {
-          "title": "U.S. stock futures muted after Wall St ends lower; Fed mins awaited",
-          "source": "Investing.com",
+          "title": "YouTube TV delivers bad news to sports fans ahead of March Madness",
+          "source": "TheStreet",
           "date": "Dec 30, 2026",
-          "snippet": "Investing.com-- U.S. stock futures were little changed on Tuesday evening after Wall Street ended lower for a second consecutive session, while investors looked ahead to fresh signals on the Federal Reserve\u2019s interest-rate outlook."
+          "snippet": "A popular streaming feature is disappearing from select devices just as subscribers prepare to pay another $84 a year."
         }
       ]
     },
     "CCL": {
-      "price": 29.88,
-      "change": -0.63,
-      "changePercent": -2.06,
-      "chg": -2.06,
+      "price": 30.0,
+      "change": 0.15,
+      "changePercent": 0.5,
+      "chg": 0.5,
       "history": [
-        30.41,
-        30.8,
-        30.78,
-        30.58,
-        29.89,
-        29.86,
         29.92,
         29.86,
         29.95,
@@ -754,15 +748,15 @@
         29.59,
         29.67,
         29.77,
-        29.88
+        29.88,
+        29.85,
+        29.81,
+        29.67,
+        29.72,
+        29.64,
+        30.0
       ],
       "sp": [
-        30.41,
-        30.8,
-        30.78,
-        30.58,
-        29.89,
-        29.86,
         29.92,
         29.86,
         29.95,
@@ -774,7 +768,13 @@
         29.59,
         29.67,
         29.77,
-        29.88
+        29.88,
+        29.85,
+        29.81,
+        29.67,
+        29.72,
+        29.64,
+        30.0
       ],
       "sd": [
         0,
@@ -799,31 +799,25 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "Carnival Just Raised Its Dividend 33%. Trump\u2019s Military Strikes in Cuba Could Give Income Investors a Cheaper Entry Point",
-          "source": "24/7 Wall St.",
+          "title": "Cuba strikes hit cruise line stocks as ships change course",
+          "source": "TheStreet",
           "date": "Dec 30, 2026",
-          "snippet": "Cruise stocks sank when U.S. airstrikes hit Cuba, but the Caribbean may not be the real danger to Carnival's fresh payout boost. A less obvious cost is squeezing the profit behind it, and one price level could change the story."
+          "snippet": "Carnival, Royal Caribbean, and Norwegian passengers are still sailing, but investors are looking at a different map."
         },
         {
-          "title": "Can Carnival's DELTA Savings Support Margin Expansion Through 2029?",
-          "source": "Zacks",
+          "title": "Wells Fargo Spots a Surprise Opportunity in 3 Cruise Stocks",
+          "source": "GuruFocus.com",
           "date": "Dec 30, 2026",
-          "snippet": "CCL's DELTA program seeks efficiencies across nearly $8 billion in non-fuel cruise costs to support sustained margin expansion."
+          "snippet": "Caribbean travel uncertainty could conceal a longer-term growth opportunity."
         }
       ]
     },
     "SCLX": {
-      "price": 0.65,
-      "change": -0.1,
-      "changePercent": -13.33,
-      "chg": -13.33,
+      "price": 0.55,
+      "change": -0.11,
+      "changePercent": -16.77,
+      "chg": -16.77,
       "history": [
-        0.66,
-        0.65,
-        0.79,
-        0.75,
-        0.72,
-        0.73,
         0.71,
         0.69,
         0.68,
@@ -832,18 +826,18 @@
         0.67,
         0.66,
         0.65,
-        0.65,
+        0.66,
         0.65,
         0.66,
-        0.65
+        0.65,
+        0.61,
+        0.55,
+        0.54,
+        0.54,
+        0.56,
+        0.55
       ],
       "sp": [
-        0.66,
-        0.65,
-        0.79,
-        0.75,
-        0.72,
-        0.73,
         0.71,
         0.69,
         0.68,
@@ -852,10 +846,16 @@
         0.67,
         0.66,
         0.65,
-        0.65,
+        0.66,
         0.65,
         0.66,
-        0.65
+        0.65,
+        0.61,
+        0.55,
+        0.54,
+        0.54,
+        0.56,
+        0.55
       ],
       "sd": [
         0,
@@ -962,21 +962,21 @@
       "headlines": []
     },
     "FDGRX": {
-      "price": 49.25,
-      "change": -5.93,
-      "changePercent": -10.75,
-      "chg": -10.75,
+      "price": 48.97,
+      "change": -0.28,
+      "changePercent": -0.57,
+      "chg": -0.57,
       "history": [
-        54.19,
         54.88,
         55.18,
-        49.25
+        49.25,
+        48.97
       ],
       "sp": [
-        54.19,
         54.88,
         55.18,
-        49.25
+        49.25,
+        48.97
       ],
       "sd": [
         0,
@@ -984,7 +984,7 @@
         2,
         3
       ],
-      "anchorReturn": -6.7765,
+      "anchorReturn": -7.3065,
       "headlines": [
         {
           "title": "Is Fidelity Growth Company (FDGRX) a Strong Mutual Fund Pick Right Now?",
@@ -995,21 +995,21 @@
       ]
     },
     "VTHRX": {
-      "price": 41.84,
-      "change": -0.05,
-      "changePercent": -0.12,
-      "chg": -0.12,
+      "price": 41.76,
+      "change": -0.08,
+      "changePercent": -0.19,
+      "chg": -0.19,
       "history": [
-        44.21,
         41.76,
         41.89,
-        41.84
+        41.84,
+        41.76
       ],
       "sp": [
-        44.21,
         41.76,
         41.89,
-        41.84
+        41.84,
+        41.76
       ],
       "sd": [
         0,
@@ -1017,7 +1017,7 @@
         2,
         3
       ],
-      "anchorReturn": -5.2536,
+      "anchorReturn": -5.4348,
       "headlines": [
         {
           "title": "Is Vanguard Target Retirement 2030 Fund (VTHRX) a Strong Mutual Fund Pick Right Now?",
