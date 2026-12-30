@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-29T20:38:32.415129+00:00",
-  "updated": "2026-12-29T20:38:32.415140+00:00",
+  "updatedAt": "2026-12-30T01:37:17.232803+00:00",
+  "updated": "2026-12-30T01:37:17.232814+00:00",
   "quotes": {
     "AAPL": {
-      "price": 343.26,
-      "change": -0.5,
-      "changePercent": -0.15,
-      "chg": -0.15,
+      "price": 343.38,
+      "change": -2.29,
+      "changePercent": -0.66,
+      "chg": -0.66,
       "history": [
         342.34,
         344.6,
@@ -25,7 +25,7 @@
         343.43,
         343.19,
         343.12,
-        343.26
+        343.38
       ],
       "sp": [
         342.34,
@@ -45,7 +45,7 @@
         343.43,
         343.19,
         343.12,
-        343.26
+        343.38
       ],
       "sd": [
         0,
@@ -70,24 +70,24 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "Qualcomm Looks Cheap at 13x, Until You Strip Out the Tax Benefit",
+          "title": "HPQ Owners Should Watch Profit Per Share, Not P/E",
           "source": "Trefis",
-          "date": "Dec 29, 2026",
-          "snippet": "The case for buying Qualcomm stock usually starts with its price. On the surface, Qualcomm trades at about 13 times trailing GAAP profit, well below the S&P 500 median of about 22 times. However, a one-off $5.7 billion tax benefit accounts for nearly all of that gap - stripping it out puts the normalized GAAP multiple near 22 times, while Non-GAAP earnings imply a more modest 15.6 times. With operating profit sliding for three straight quarters, buying here is less a deep-value discount and more"
+          "date": "Dec 30, 2026",
+          "snippet": "When a stock trails a rival for five years, owners tend to assume investors stopped paying up for it. HP Inc. (HPQ) shows the opposite. Over the past five years, HP stock returned about 5% with dividends counted, while Apple Inc. (AAPL), in the same hardware industry, returned nearly 97%. Yet investors pay more for each dollar of HP's profit than in 2021. HP fell behind because its profit per share shrank."
         },
         {
-          "title": "Alphabet vs. Apple: Which AI Stock Is the Better Buy for 2027 and Beyond?",
-          "source": "Motley Fool",
-          "date": "Dec 29, 2026",
-          "snippet": "One of these stocks trades at nearly twice the earnings multiple of the other, even though its revenue is growing far more slowly."
+          "title": "Tim Cook Was Told He\u2019d Be \u2018a Fool\u2019 to Leave Compaq for Apple in 1998. Apple Promised to Buy Back His Stock Options for $3 Million if He Wanted Out. He Cashed Them In Early, and They Would Be Worth $27 Billion Today",
+          "source": "24/7 Wall St.",
+          "date": "Dec 30, 2026",
+          "snippet": "A CEO told Tim Cook he would be a fool to leave Compaq for Apple in 1998. Apple's old proxy filings show the $3 million guarantee he took with the job, what he did with his first stock options, and what they would be worth now."
         }
       ]
     },
     "CSCO": {
-      "price": 135.23,
-      "change": 3.03,
-      "changePercent": 2.29,
-      "chg": 2.29,
+      "price": 134.96,
+      "change": 1.73,
+      "changePercent": 1.3,
+      "chg": 1.3,
       "history": [
         131.06,
         133.21,
@@ -106,7 +106,7 @@
         134.91,
         134.34,
         134.99,
-        135.23
+        134.96
       ],
       "sp": [
         131.06,
@@ -126,7 +126,7 @@
         134.91,
         134.34,
         134.99,
-        135.23
+        134.96
       ],
       "sd": [
         0,
@@ -151,24 +151,24 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "Cisco Stock Hits a Record as AI Sales Head Toward $9 Billion",
-          "source": "GuruFocus.com",
-          "date": "Dec 29, 2026",
-          "snippet": "Shares gain 1.70% while the hardware driving Cisco's growth leaves it with thinner margins on its products."
+          "title": "Stock Market Today, Dec. 29: Nasdaq Slides as Micron Leads Tech Sell-Off and Treasury Yields Rise",
+          "source": "Motley Fool",
+          "date": "Dec 30, 2026",
+          "snippet": "Geopolitical tensions and renewed pressure on technology stocks rattled Wall Street as investors reassessed the outlook for equities heading into 2027."
         },
         {
-          "title": "All 30 Dow Jones Stocks Ranked: Buy, Sell or Hold?",
-          "source": "Kiplinger",
-          "date": "Dec 29, 2026",
-          "snippet": "Amazon, Microsoft and Alphabet lead the list of Wall Street's top Dow Jones stocks to buy now. Some other names might surprise you."
+          "title": "Google's Gemini breach: Can AI labs protect their most valuable asset?",
+          "source": "Yahoo Finance Video",
+          "date": "Dec 30, 2026",
+          "snippet": "Google (GOOG) said a hacker copied code from two of its Gemini 4 models over the holiday, exploiting a vulnerability involving an employee credential. Deirdre Bosa argues that this is more than another corporate cyber headline: if it can happen at Google (GOOG), every company guarding frontier models is at risk, a scenario Anthropic (ANT) warned about in its S-1 before going public. Patrick Moorhead, founder, CEO, and chief analyst at Moor Insights &amp; Strategy, joins to discuss."
         }
       ]
     },
     "COF": {
-      "price": 169.78,
-      "change": -1.55,
-      "changePercent": -0.9,
-      "chg": -0.9,
+      "price": 169.58,
+      "change": -2.3,
+      "changePercent": -1.34,
+      "chg": -1.34,
       "history": [
         170.81,
         171.73,
@@ -186,8 +186,8 @@
         170.11,
         169.71,
         169.79,
-        169.83,
-        169.78
+        169.82,
+        169.58
       ],
       "sp": [
         170.81,
@@ -206,8 +206,8 @@
         170.11,
         169.71,
         169.79,
-        169.83,
-        169.78
+        169.82,
+        169.58
       ],
       "sd": [
         0,
@@ -234,22 +234,22 @@
         {
           "title": "Could Credit Card Rate Cap Derail JPMorgan's NII Growth?",
           "source": "Zacks",
-          "date": "Dec 29, 2026",
+          "date": "Dec 30, 2026",
           "snippet": "JPM's NII growth could face headwinds from a proposed 10% credit card rate cap, which may compress lending yields and restrict loan growth."
         },
         {
           "title": "3 Large Cap Value Stocks With Strong Cash Flow as Fed Pressure Builds",
           "source": "Simply Wall St.",
-          "date": "Dec 29, 2026",
+          "date": "Dec 30, 2026",
           "snippet": "Fed policy fights rarely grab headlines like this. With interest rates sitting in a 4.0\u20134.25% target range and heated attacks on the Federal Reserve erupting from Washington, investors are watching both inflation and politics pull at valuations. That mix can punish fragile businesses yet draw attention to solid cash generators. This article walks through 3 large cap value stocks exposed to these headlines so you can judge where risk and resilience might meet. The stocks covered below are just..."
         }
       ]
     },
     "SCHD": {
       "price": 34.97,
-      "change": 0.04,
-      "changePercent": 0.11,
-      "chg": 0.11,
+      "change": 0.15,
+      "changePercent": 0.43,
+      "chg": 0.43,
       "history": [
         34.52,
         34.78,
@@ -315,22 +315,22 @@
         {
           "title": "5 Dividend ETFs Beating the S&P 500 in 2026, With Higher Yields",
           "source": "Zacks",
-          "date": "Dec 29, 2026",
+          "date": "Dec 30, 2026",
           "snippet": "SCHD, VYM, LVHI, FDL and SPYD have topped the S&P 500 in 2026 while paying higher yields."
         },
         {
           "title": "Need $8,000 A Month? $2 Million In Funds SCHD And SGOV Falls $2,400 Short",
           "source": "Trefis",
-          "date": "Dec 29, 2026",
+          "date": "Dec 30, 2026",
           "snippet": "Say you retire with $2 million. You need $8,000 a month to live on."
         }
       ]
     },
     "KO": {
-      "price": 94.74,
-      "change": -0.12,
-      "changePercent": -0.13,
-      "chg": -0.13,
+      "price": 94.71,
+      "change": 0.64,
+      "changePercent": 0.68,
+      "chg": 0.68,
       "history": [
         93.59,
         93.99,
@@ -348,8 +348,8 @@
         94.62,
         94.64,
         94.7,
-        94.74,
-        94.74
+        94.75,
+        94.71
       ],
       "sp": [
         93.59,
@@ -368,8 +368,8 @@
         94.62,
         94.64,
         94.7,
-        94.74,
-        94.74
+        94.75,
+        94.71
       ],
       "sd": [
         0,
@@ -396,22 +396,22 @@
         {
           "title": "These 3 Dividend Kings Have Given Investors a Raise Every Year for More Than Half a Century",
           "source": "24/7 Wall St.",
-          "date": "Dec 29, 2026",
+          "date": "Dec 30, 2026",
           "snippet": "Three blue chips have hiked payouts through recessions, inflation spikes and rate cycles for over 60 years. Each hides a different risk, from soaring input costs to a tax fight and a talc settlement, that could shape the next raise."
         },
         {
           "title": "All 30 Dow Jones Stocks Ranked: Buy, Sell or Hold?",
           "source": "Kiplinger",
-          "date": "Dec 29, 2026",
+          "date": "Dec 30, 2026",
           "snippet": "Amazon, Microsoft and Alphabet lead the list of Wall Street's top Dow Jones stocks to buy now. Some other names might surprise you."
         }
       ]
     },
     "MSFT": {
-      "price": 461.37,
-      "change": -2.36,
-      "changePercent": -0.51,
-      "chg": -0.51,
+      "price": 461.84,
+      "change": -4.79,
+      "changePercent": -1.03,
+      "chg": -1.03,
       "history": [
         460.1,
         463.89,
@@ -430,7 +430,7 @@
         459.72,
         460.6,
         461.39,
-        461.37
+        461.84
       ],
       "sp": [
         460.1,
@@ -450,7 +450,7 @@
         459.72,
         460.6,
         461.39,
-        461.37
+        461.84
       ],
       "sd": [
         0,
@@ -477,22 +477,22 @@
         {
           "title": "Can Oracle survive its massive AI bet?",
           "source": "Yahoo Finance Video",
-          "date": "Dec 29, 2026",
+          "date": "Dec 30, 2026",
           "snippet": "Yahoo Finance's Brian Sozzi and his panel of experts take a deep dive into Oracle's (ORCL) balance sheet to assess the company's financial health and whether it can deliver on its AI ambitions or is headed for serious financial trouble.\n\nToday's panel includes Laura Rippy, Alumni Ventures Managing Partner; Daniel Newman, Futurum CEO; and Mark DeCambre, MarketWatch Editor-in-Chief."
         },
         {
           "title": "AI isn't triggering mass layoffs. It's quietly freezing out new grads.",
           "source": "Yahoo Finance Video",
-          "date": "Dec 29, 2026",
+          "date": "Dec 30, 2026",
           "snippet": "Drew Pettit, Roundhill Investments Chief Investment Strategist, joins Yahoo Finance's Brooke DiPalma and Jake Conley to discuss research from MIT and Microsoft (MSFT) suggesting AI is hurting the job market most for early-career workers, mainly through reduced hiring and stagnant or falling wages rather than sweeping layoffs."
         }
       ]
     },
     "NVDA": {
-      "price": 140.05,
-      "change": -1.8,
-      "changePercent": -1.27,
-      "chg": -1.27,
+      "price": 140.1,
+      "change": -1.73,
+      "changePercent": -1.22,
+      "chg": -1.22,
       "history": [
         140.72,
         142.57,
@@ -511,7 +511,7 @@
         139.71,
         139.53,
         139.89,
-        140.05
+        140.1
       ],
       "sp": [
         140.72,
@@ -531,7 +531,7 @@
         139.71,
         139.53,
         139.89,
-        140.05
+        140.1
       ],
       "sd": [
         0,
@@ -556,24 +556,24 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "New Year's investing resolutions, OpenAI revenue problems, and Disney's healthcare cuts",
+          "title": "Google's Gemini breach: Can AI labs protect their most valuable asset?",
           "source": "Yahoo Finance Video",
-          "date": "Dec 29, 2026",
-          "snippet": "Yahoo Finance Executive Editor Brian Sozzi and his expert panel share their New Year's investing resolutions as the market heads into 2027.  Plus, the panel weighs in on Disney's (DIS) decision to cut healthcare coverage for some spouses and whether other companies should follow suit.Today's Market Hang panel consists of Futurum Group CEO Daniel Newman, Alumni Ventures Managing Partner Laura Rippy, and MarketWatch Editor-in-Chief Mark DeCambre.\n\n\n\n"
+          "date": "Dec 30, 2026",
+          "snippet": "Google (GOOG) said a hacker copied code from two of its Gemini 4 models over the holiday, exploiting a vulnerability involving an employee credential. Deirdre Bosa argues that this is more than another corporate cyber headline: if it can happen at Google (GOOG), every company guarding frontier models is at risk, a scenario Anthropic (ANT) warned about in its S-1 before going public. Patrick Moorhead, founder, CEO, and chief analyst at Moor Insights &amp; Strategy, joins to discuss."
         },
         {
-          "title": "What should your New Year's investing resolutions be?",
+          "title": "New Year's investing resolutions, OpenAI revenue problems, and Disney's healthcare cuts",
           "source": "Yahoo Finance Video",
-          "date": "Dec 29, 2026",
-          "snippet": "Yahoo Finance Executive Editor Brian Sozzi and his expert panel share their New Year's investing resolutions as the market heads into 2027.\n\nToday's Market Hang panel consists of Futurum Group CEO Daniel Newman, Alumni Ventures managing partner Laura Rippy, and MarketWatch editor-in-chief Mark DeCambre.\n\n"
+          "date": "Dec 30, 2026",
+          "snippet": "Yahoo Finance Executive Editor Brian Sozzi and his expert panel share their New Year's investing resolutions as the market heads into 2027.  Plus, the panel weighs in on Disney's (DIS) decision to cut healthcare coverage for some spouses and whether other companies should follow suit.Today's Market Hang panel consists of Futurum Group CEO Daniel Newman, Alumni Ventures Managing Partner Laura Rippy, and MarketWatch Editor-in-Chief Mark DeCambre.\n\n\n\n"
         }
       ]
     },
     "UAL": {
-      "price": 107.68,
-      "change": -0.42,
-      "changePercent": -0.39,
-      "chg": -0.39,
+      "price": 107.86,
+      "change": -0.43,
+      "changePercent": -0.4,
+      "chg": -0.4,
       "history": [
         107.32,
         108.5,
@@ -592,7 +592,7 @@
         107.13,
         107.09,
         107.37,
-        107.68
+        107.86
       ],
       "sp": [
         107.32,
@@ -612,7 +612,7 @@
         107.13,
         107.09,
         107.37,
-        107.68
+        107.86
       ],
       "sd": [
         0,
@@ -639,22 +639,22 @@
         {
           "title": "United Airlines Holdings (UAL) Names A New IAM Director, Is It Still Below Fair Value?",
           "source": "Simply Wall St.",
-          "date": "Dec 29, 2026",
+          "date": "Dec 30, 2026",
           "snippet": "IAM board seat changes and what they mean for United Airlines Holdings United Airlines Holdings (UAL) is reshaping its labor linked board representation after IAM director Richard Johnsen decided to step down and the union selected Michael Klemm to take his place. Johnsen has held the IAM designated director role since July 6, 2021. He informed United on December 15, 2026, that he will resign from the board effective December 31, 2026, and the airline stated that his departure is not related..."
         },
         {
           "title": "United Airlines (UAL) Stock Still Trades At A Discount After A 162% Run",
           "source": "Simply Wall St.",
-          "date": "Dec 29, 2026",
+          "date": "Dec 30, 2026",
           "snippet": "United Airlines Holdings has delivered very strong share price gains over the past few years, and that kind of run naturally raises the question of whether today's valuation is still supported by the earnings the business is generating. With the stock recently closing at US$108.10, the issue for you is how much of the airline's profit profile is already reflected in that figure. Over the past 3 years the stock has gained about 162%, which puts a lot of weight on the idea that United's..."
         }
       ]
     },
     "GOOGL": {
-      "price": 286.09,
-      "change": -4.07,
-      "changePercent": -1.4,
-      "chg": -1.4,
+      "price": 285.49,
+      "change": -7.42,
+      "changePercent": -2.53,
+      "chg": -2.53,
       "history": [
         289.36,
         291.91,
@@ -673,7 +673,7 @@
         285.52,
         284.89,
         285.93,
-        286.09
+        285.49
       ],
       "sp": [
         289.36,
@@ -693,7 +693,7 @@
         285.52,
         284.89,
         285.93,
-        286.09
+        285.49
       ],
       "sd": [
         0,
@@ -718,24 +718,24 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "Alphabet Discloses Cyber Breach at Google Cloud Testing Environment Hosting Gemini AI Models",
-          "source": "MT Newswires",
-          "date": "Dec 29, 2026",
-          "snippet": "Alphabet (GOOG, GOOGL) said Tuesday its Google unit last week experienced a breach of a standalone c"
+          "title": "Asia shares stumble, dollar steady ahead of Fed minutes",
+          "source": "Reuters",
+          "date": "Dec 30, 2026",
+          "snippet": "By Rae Wee SINGAPORE, Dec 30 (Reuters) - Asian share markets fell on Wednesday, led by weakness in technology stocks as a spate of cyberattacks around the world stoked concerns over the durability of"
         },
         {
-          "title": "Europe's Quantum Rule Puts D-Wave Machine Sales At Risk",
-          "source": "Trefis",
-          "date": "Dec 29, 2026",
-          "snippet": "The usual worry about D-Wave Quantum is whether its quantum computers will work well enough, soon enough. On its November 10 call, management raised a more down-to-earth problem: in Europe, government money for quantum computing has started to go only to European companies. We think that rule is the risk to watch, because machine sales are the part of D-Wave that management expects to matter more."
+          "title": "U.S. stock futures muted after Wall St ends lower; Fed mins awaited",
+          "source": "Investing.com",
+          "date": "Dec 30, 2026",
+          "snippet": "Investing.com-- U.S. stock futures were little changed on Tuesday evening after Wall Street ended lower for a second consecutive session, while investors looked ahead to fresh signals on the Federal Reserve\u2019s interest-rate outlook."
         }
       ]
     },
     "CCL": {
-      "price": 29.81,
-      "change": -0.11,
-      "changePercent": -0.37,
-      "chg": -0.37,
+      "price": 29.88,
+      "change": -0.63,
+      "changePercent": -2.06,
+      "chg": -2.06,
       "history": [
         30.41,
         30.8,
@@ -754,7 +754,7 @@
         29.59,
         29.67,
         29.77,
-        29.81
+        29.88
       ],
       "sp": [
         30.41,
@@ -774,7 +774,7 @@
         29.59,
         29.67,
         29.77,
-        29.81
+        29.88
       ],
       "sd": [
         0,
@@ -801,22 +801,22 @@
         {
           "title": "Carnival Just Raised Its Dividend 33%. Trump\u2019s Military Strikes in Cuba Could Give Income Investors a Cheaper Entry Point",
           "source": "24/7 Wall St.",
-          "date": "Dec 29, 2026",
+          "date": "Dec 30, 2026",
           "snippet": "Cruise stocks sank when U.S. airstrikes hit Cuba, but the Caribbean may not be the real danger to Carnival's fresh payout boost. A less obvious cost is squeezing the profit behind it, and one price level could change the story."
         },
         {
           "title": "Can Carnival's DELTA Savings Support Margin Expansion Through 2029?",
           "source": "Zacks",
-          "date": "Dec 29, 2026",
+          "date": "Dec 30, 2026",
           "snippet": "CCL's DELTA program seeks efficiencies across nearly $8 billion in non-fuel cruise costs to support sustained margin expansion."
         }
       ]
     },
     "SCLX": {
-      "price": 0.66,
-      "change": -0.07,
-      "changePercent": -9.6,
-      "chg": -9.6,
+      "price": 0.65,
+      "change": -0.1,
+      "changePercent": -13.33,
+      "chg": -13.33,
       "history": [
         0.66,
         0.65,
@@ -832,10 +832,10 @@
         0.67,
         0.66,
         0.65,
-        0.66,
+        0.65,
         0.65,
         0.66,
-        0.66
+        0.65
       ],
       "sp": [
         0.66,
@@ -852,10 +852,10 @@
         0.67,
         0.66,
         0.65,
-        0.66,
+        0.65,
         0.65,
         0.66,
-        0.66
+        0.65
       ],
       "sd": [
         0,
@@ -882,13 +882,13 @@
         {
           "title": "Datavault AI Stock Jumps 31% Even as Its Bitcoin Sits Stuck at Biconomy",
           "source": "Unchained",
-          "date": "Dec 29, 2026",
+          "date": "Dec 30, 2026",
           "snippet": "Its restatement takes every reported bitcoin off the books, including 837 BTC Scilex agreed to buy in June. No definitive deal has been disclosed."
         },
         {
           "title": "Bitcoin Treasury Datavault AI Says It Can\u2019t Access Its BTC, Stock Tanks",
           "source": "decrypt",
-          "date": "Dec 29, 2026",
+          "date": "Dec 30, 2026",
           "snippet": "Datavault AI says it has been unable to withdraw its Bitcoin from Biconomy since June and will restate four financial reports tied to a $150 million Scilex deal."
         }
       ]
@@ -989,7 +989,7 @@
         {
           "title": "Is Fidelity Growth Company (FDGRX) a Strong Mutual Fund Pick Right Now?",
           "source": "Zacks",
-          "date": "Dec 29, 2026",
+          "date": "Dec 30, 2026",
           "snippet": "Mutual Fund Report for FDGRX"
         }
       ]
@@ -1022,7 +1022,7 @@
         {
           "title": "Is Vanguard Target Retirement 2030 Fund (VTHRX) a Strong Mutual Fund Pick Right Now?",
           "source": "Zacks",
-          "date": "Dec 29, 2026",
+          "date": "Dec 30, 2026",
           "snippet": "Mutual Fund Report for VTHRX"
         }
       ]
