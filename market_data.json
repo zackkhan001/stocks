@@ -1,14 +1,13 @@
 {
-  "updatedAt": "2026-12-30T20:04:09.268484+00:00",
-  "updated": "2026-12-30T20:04:09.268492+00:00",
+  "updatedAt": "2026-12-31T01:07:45.350328+00:00",
+  "updated": "2026-12-31T01:07:45.350335+00:00",
   "quotes": {
     "AAPL": {
-      "price": 338.74,
-      "change": -4.66,
-      "changePercent": -1.36,
-      "chg": -1.36,
+      "price": 339.81,
+      "change": -3.95,
+      "changePercent": -1.15,
+      "chg": -1.15,
       "history": [
-        344.58,
         344.35,
         344.73,
         344.17,
@@ -19,16 +18,16 @@
         343.43,
         343.19,
         343.12,
-        343.41,
+        343.38,
         341.67,
         339.91,
         340.02,
         338.34,
         338.48,
-        338.74
+        339.27,
+        339.81
       ],
       "sp": [
-        344.58,
         344.35,
         344.73,
         344.17,
@@ -39,13 +38,14 @@
         343.43,
         343.19,
         343.12,
-        343.41,
+        343.38,
         341.67,
         339.91,
         340.02,
         338.34,
         338.48,
-        338.74
+        339.27,
+        339.81
       ],
       "sd": [
         0,
@@ -72,24 +72,23 @@
         {
           "title": "Does the AI risk feel 'more existential' for the first time?",
           "source": "Yahoo Finance Video",
-          "date": "Dec 30, 2026",
+          "date": "Dec 31, 2026",
           "snippet": "Yahoo Finance's Jake Conley and his panel of experts consider whether AI's rapid gains now suggest an \"existential\" risk for the first time, threatening jobs such as accounting, while AI-driven cyberattack risks emerge in banking.\n\nToday's panel includes Mike Rode, FAS Wealth Partners Chief Investment Strategist; Thomas DiFazio, Roundhill Investments ETF Strategist; Ethan Feller, Zacks Investment Research Stock Strategist; and Hope King, Macro Talk News Founder."
         },
         {
           "title": "Apple's memory costs are surging \u2014 why that's a warning for Micron and Samsung",
           "source": "Yahoo Finance",
-          "date": "Dec 30, 2026",
+          "date": "Dec 31, 2026",
           "snippet": "Apple is paying up and stockpiling parts. The last time its inventory jumped like this, Micron's stock was cut in half."
         }
       ]
     },
     "CSCO": {
-      "price": 136.97,
-      "change": 2.02,
-      "changePercent": 1.5,
-      "chg": 1.5,
+      "price": 137.33,
+      "change": 5.13,
+      "changePercent": 3.88,
+      "chg": 3.88,
       "history": [
-        132.24,
         132.28,
         132.56,
         132.21,
@@ -106,10 +105,10 @@
         138.79,
         137.98,
         136.85,
-        136.97
+        136.88,
+        137.33
       ],
       "sp": [
-        132.24,
         132.28,
         132.56,
         132.21,
@@ -126,7 +125,8 @@
         138.79,
         137.98,
         136.85,
-        136.97
+        136.88,
+        137.33
       ],
       "sd": [
         0,
@@ -151,26 +151,25 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "Cisco Stock Hits Record High \u2013 Is More Upside Ahead in 2027?",
-          "source": "TipRanks",
-          "date": "Dec 30, 2026",
-          "snippet": "Cisco Systems (CSCO) stock rose 2% in Tuesday\u2019s regular trading, hitting a new all-time high. The stock is up another 1.5% in premarket trading today. The gain came as cybersecurity stocks rallied after Alphabet (GOOGL) disclosed that an unauthorized party had obtained copies of code from two Gemini AI models. Heading into 2027, analysts have a Moderate Buy consensus on CSCO stock, with an average price target of $127.75. This implies 5.3% downside from its December 29 closing price of $134.95."
+          "title": "Cisco Systems (CSCO) Sees Fresh Cybersecurity Demand From AI Security Concerns",
+          "source": "Simply Wall St.",
+          "date": "Dec 31, 2026",
+          "snippet": "Cisco Systems (NasdaqGS:CSCO) is seeing stronger cybersecurity inquiries after a Google AI breach exposed sensitive model training data in December 2026. Enterprise clients are requesting combined networking and security reviews from Cisco that cover AI data centers and model access controls. Channel partners report fresh interest in Cisco zero trust and workload protection tools specifically for AI development and inference environments. The surge in cybersecurity demand for Cisco following..."
         },
         {
-          "title": "Cisco Earns Top Dow Stock of 2026 Status, By Far",
-          "source": "Schaeffer's Investment Research",
-          "date": "Dec 30, 2026",
-          "snippet": "Cisco stock relied on a massive post-earnings pop and technical support in the fall"
+          "title": "Why Cisco Stock Bumped Higher Today",
+          "source": "Motley Fool",
+          "date": "Dec 31, 2026",
+          "snippet": "There were reports of major hacking incidents against Google and Anthropic."
         }
       ]
     },
     "COF": {
-      "price": 167.18,
-      "change": -2.4,
-      "changePercent": -1.42,
-      "chg": -1.42,
+      "price": 166.78,
+      "change": -4.55,
+      "changePercent": -2.66,
+      "chg": -2.66,
       "history": [
-        171.47,
         171.26,
         171.24,
         171.39,
@@ -187,10 +186,10 @@
         167.69,
         167.77,
         167.37,
-        167.18
+        167.29,
+        166.78
       ],
       "sp": [
-        171.47,
         171.26,
         171.24,
         171.39,
@@ -207,7 +206,8 @@
         167.69,
         167.77,
         167.37,
-        167.18
+        167.29,
+        166.78
       ],
       "sd": [
         0,
@@ -234,24 +234,23 @@
         {
           "title": "Why Capital One\u2019s (COF) U.S. Credit Card Write-Off Rate Rose From 4.02% to 4.64% in November",
           "source": "Insider Monkey",
-          "date": "Dec 30, 2026",
+          "date": "Dec 31, 2026",
           "snippet": "Capital One Financial Corporation (NYSE:COF) ranks tenth on our list of 10 Hedge Fund Favorites With the Most Upside if They Return to Their 2026 Highs in 2027. Suppose a stock falls 60% and then gains 60%. An investor who started with $10,000 would be down to $4,000 after the slide and back up to [\u2026]"
         },
         {
           "title": "$100,000 In American Express Became $474,000 In A Decade",
           "source": "Trefis",
-          "date": "Dec 30, 2026",
+          "date": "Dec 31, 2026",
           "snippet": "American Express is the kind of stock people buy and keep for decades, for its famous card and its rising dividend. Over the past ten years it beat the market. But owning it has also meant two waits of about five years to get back to even. We think it has been a good long-term stock, and that those waits matter more the sooner you will live on the money."
         }
       ]
     },
     "SCHD": {
-      "price": 34.69,
-      "change": -0.28,
-      "changePercent": -0.8,
-      "chg": -0.8,
+      "price": 34.71,
+      "change": -0.22,
+      "changePercent": -0.63,
+      "chg": -0.63,
       "history": [
-        34.95,
         34.94,
         34.96,
         34.93,
@@ -268,10 +267,10 @@
         34.79,
         34.77,
         34.71,
-        34.69
+        34.72,
+        34.71
       ],
       "sp": [
-        34.95,
         34.94,
         34.96,
         34.93,
@@ -288,7 +287,8 @@
         34.79,
         34.77,
         34.71,
-        34.69
+        34.72,
+        34.71
       ],
       "sd": [
         0,
@@ -315,24 +315,23 @@
         {
           "title": "SCHD And Social Security: A Couple Owes $350 In Tax, The Survivor $6,729. Move Money To A Roth Now?",
           "source": "Trefis",
-          "date": "Dec 30, 2026",
+          "date": "Dec 31, 2026",
           "snippet": "You and your spouse live on two things. One is the dividends from SCHD, a fund of large US companies that pay steady dividends. The other is two Social Security checks. SCHD sends you $80,000 a year. Hardly any of your income goes to tax."
         },
         {
           "title": "Same Cash For 10 Years: Dividend Fund SCHD Left $434,000 Less Than An S&P 500 Fund",
           "source": "Trefis",
-          "date": "Dec 30, 2026",
+          "date": "Dec 31, 2026",
           "snippet": "Say you stop working with $1 million, and you want it to pay you. Many people pick SCHD. It owns about a hundred US companies that pay steady dividends, such as Procter & Gamble and Coca-Cola."
         }
       ]
     },
     "KO": {
-      "price": 94.19,
-      "change": -0.51,
-      "changePercent": -0.54,
-      "chg": -0.54,
+      "price": 94.07,
+      "change": -0.79,
+      "changePercent": -0.83,
+      "chg": -0.83,
       "history": [
-        95.11,
         95.08,
         95.06,
         94.87,
@@ -349,10 +348,10 @@
         94.17,
         94.22,
         94.22,
-        94.19
+        94.15,
+        94.07
       ],
       "sp": [
-        95.11,
         95.08,
         95.06,
         94.87,
@@ -369,7 +368,8 @@
         94.17,
         94.22,
         94.22,
-        94.19
+        94.15,
+        94.07
       ],
       "sd": [
         0,
@@ -394,26 +394,25 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "5 Stocks From Warren Buffett\u2019s Final Portfolio as CEO That Beat Coca-Cola on Dividend Growth",
-          "source": "Insider Monkey",
-          "date": "Dec 30, 2026",
-          "snippet": "Suppose you owned 100 shares of each of the two fastest dividend growers in Warren Buffett\u2019s final portfolio as CEO. In the third quarter of 2026, their combined dividends still fell short of the $53 you\u2019d have collected from 100 shares of Buffett\u2019s longtime soft drink holding. All five stocks on this list more than [\u2026]"
+          "title": "The S&P 500 and Dow Are Flirting With a Correction. 3 Blue Chip Stocks Built for Times Like These.",
+          "source": "Motley Fool",
+          "date": "Dec 31, 2026",
+          "snippet": "The market is increasingly volatile, so you may want to buy some boring consumer staples stocks."
         },
         {
-          "title": "How to Build a $100-a-Month Dividend Portfolio in 2027 With 3 Stocks That Pay Quarterly",
-          "source": "Motley Fool",
-          "date": "Dec 30, 2026",
-          "snippet": "Getting a dividend payment every month is surprisingly easy, but one of these stocks makes it fairly expensive."
+          "title": "5 Stocks From Warren Buffett\u2019s Final Portfolio as CEO That Beat Coca-Cola on Dividend Growth",
+          "source": "Insider Monkey",
+          "date": "Dec 31, 2026",
+          "snippet": "Suppose you owned 100 shares of each of the two fastest dividend growers in Warren Buffett\u2019s final portfolio as CEO. In the third quarter of 2026, their combined dividends still fell short of the $53 you\u2019d have collected from 100 shares of Buffett\u2019s longtime soft drink holding. All five stocks on this list more than [\u2026]"
         }
       ]
     },
     "MSFT": {
-      "price": 459.57,
-      "change": -2.27,
-      "changePercent": -0.49,
-      "chg": -0.49,
+      "price": 461.76,
+      "change": -1.97,
+      "changePercent": -0.42,
+      "chg": -0.42,
       "history": [
-        465.05,
         465.45,
         464.99,
         464.37,
@@ -430,10 +429,10 @@
         462.86,
         460.3,
         458.57,
-        459.57
+        460.01,
+        461.76
       ],
       "sp": [
-        465.05,
         465.45,
         464.99,
         464.37,
@@ -450,7 +449,8 @@
         462.86,
         460.3,
         458.57,
-        459.57
+        460.01,
+        461.76
       ],
       "sd": [
         0,
@@ -477,24 +477,23 @@
         {
           "title": "Microsoft's AI chief makes 15 bold predictions for 2027",
           "source": "Yahoo Finance Video",
-          "date": "Dec 30, 2026",
+          "date": "Dec 31, 2026",
           "snippet": "Microsoft (MSFT) AI CEO Mustafa Suleyman has unveiled his 15 Predictions for AI in 2027, forecasting a year defined by AI systems outsmarting humans, major medical breakthroughs, widespread automation of white-collar tasks, and escalating cybersecurity risks.\n\nThe 8:30 hosts, Julie Hyman and Jake Conley, welcome Interactive Brokers Chief Strategist Steve Sosnick to break down Suleyman's predictions and explore what they could mean for businesses, workers, and investors."
         },
         {
-          "title": "AI threats send CrowdStrike, Okta, and other cybersecurity stocks higher",
-          "source": "Yahoo Finance",
-          "date": "Dec 30, 2026",
-          "snippet": "AI now enables attacks \"on an industrial scale,\" France's prime minister warned. Cybersecurity stocks are jumping."
+          "title": "Aggressive: Hold AI Labs Liable \u201cfor the Rules They Are Already Breaking,\u201d Demands Bill Gurley. Anthropic Is First Up",
+          "source": "TIKR",
+          "date": "Dec 31, 2026",
+          "snippet": "Key TakeawaysAnthropic (ANT) announced it was removing a device-data collection test from Claude Desktop following user backlash. The test ran on fewer than 10% of individual Claude Desktop accounts."
         }
       ]
     },
     "NVDA": {
-      "price": 135.91,
-      "change": -4.2,
-      "changePercent": -3.0,
-      "chg": -3.0,
+      "price": 136.57,
+      "change": -5.28,
+      "changePercent": -3.72,
+      "chg": -3.72,
       "history": [
-        140.14,
         140.39,
         140.99,
         141.9,
@@ -511,10 +510,10 @@
         137.0,
         136.68,
         135.51,
-        135.91
+        136.28,
+        136.57
       ],
       "sp": [
-        140.14,
         140.39,
         140.99,
         141.9,
@@ -531,7 +530,8 @@
         137.0,
         136.68,
         135.51,
-        135.91
+        136.28,
+        136.57
       ],
       "sd": [
         0,
@@ -556,26 +556,25 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "In a record year for inflows, who were 2026's biggest ETF winners?",
+          "title": "Hydra Host co-founder thinks OpenAI Jalapeno chip unlikely to dent Nvidia's lead",
           "source": "Yahoo Finance Video",
-          "date": "Dec 30, 2026",
-          "snippet": "As part of this week's ETF Report, Interactive Brokers chief strategist Steve Sosnick joins Julie Hyman and Jake Conley on The 8:30 to look back on the record net inflows that ETFs reached in 2026, eyeing the year's biggest ETF winners and losers."
+          "date": "Dec 31, 2026",
+          "snippet": "Hydra Host co-founder Aaron Ginn joins Yahoo Finance's Deirdre Bosa to discuss Oracle's (ORCL) $15.7 billion borrowing from Broadcom (AVGO), OpenAI's (OPAI.PVT) custom chips, GPU pricing, and the chip export controls bill."
         },
         {
-          "title": "Broadcom reportedly lending Oracle $15.7B to buy OpenAI chips",
+          "title": "OpenAI's chip bet could change its IPO story",
           "source": "Yahoo Finance Video",
-          "date": "Dec 30, 2026",
-          "snippet": "Yahoo Finance's Julie Hyman and Jake Conley welcome Interactive Brokers Chief Strategist Steve Sosnick to \"The 8:30\" to discuss The Information reporting that Broadcom (AVGO) is the lender behind the $15.7 billion Oracle (ORCL) is borrowing to buy OpenAI (OPAI.PVT)-designed chips."
+          "date": "Dec 31, 2026",
+          "snippet": "Google (GOOG) showed with Gemini 4 Neon how custom silicon can deliver an edge on cost and pricing, and now OpenAI (OPAI.PVT) wants the same with Jalape\u00f1o. Deirdre Bosa argues the chip may not fix OpenAI's (OPAI.PVT) losses before an IPO, but it could change the narrative. Daniel Newman, CEO of The Futurum Group, joins to discuss the chip race and the Big Tech balance sheets behind it."
         }
       ]
     },
     "UAL": {
-      "price": 110.23,
-      "change": 2.35,
-      "changePercent": 2.18,
-      "chg": 2.18,
+      "price": 109.92,
+      "change": 1.82,
+      "changePercent": 1.68,
+      "chg": 1.68,
       "history": [
-        108.01,
         107.79,
         108.08,
         108.02,
@@ -592,10 +591,10 @@
         109.95,
         109.88,
         110.13,
-        110.23
+        110.63,
+        109.92
       ],
       "sp": [
-        108.01,
         107.79,
         108.08,
         108.02,
@@ -612,7 +611,8 @@
         109.95,
         109.88,
         110.13,
-        110.23
+        110.63,
+        109.92
       ],
       "sd": [
         0,
@@ -637,26 +637,25 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "LATAM Airlines Eyes Higher Margins: Is LTM Stock Worth Holding?",
+          "title": "United Airlines (UAL) Rises As Market Takes a Dip: Key Facts",
           "source": "Zacks",
-          "date": "Dec 30, 2026",
-          "snippet": "LTM's premium growth and margin goals support its outlook, but fuel volatility and weaker 2027 earnings revisions warrant caution."
+          "date": "Dec 31, 2026",
+          "snippet": "In the most recent trading session, United Airlines (UAL) closed at $109.9, indicating a +1.87% shift from the previous trading day."
         },
         {
-          "title": "U.S. Strikes on Cuba Rattle Travel Stocks, But Cruise Lines May Have an Edge",
-          "source": "MarketBeat",
-          "date": "Dec 30, 2026",
-          "snippet": "After U.S. strikes near Havana triggered airspace restrictions, airlines like Delta face rerouting costs, while cruise lines like Carnival show fewer disruptions and strong forward bookings."
+          "title": "How to Play Airline Stocks as Cuba Strike Thrusts United Shares Into Volatility",
+          "source": "Barchart",
+          "date": "Dec 31, 2026",
+          "snippet": "United Airlines stock sinks as the U.S. confirmed a military strike against Cuba. Here\u2019s why UAL shares are worth buying on the dip."
         }
       ]
     },
     "GOOGL": {
-      "price": 281.02,
-      "change": -4.53,
-      "changePercent": -1.59,
-      "chg": -1.59,
+      "price": 281.82,
+      "change": -8.34,
+      "changePercent": -2.87,
+      "chg": -2.87,
       "history": [
-        289.58,
         290.42,
         290.8,
         290.6,
@@ -673,10 +672,10 @@
         281.98,
         280.99,
         280.12,
-        281.02
+        281.73,
+        281.82
       ],
       "sp": [
-        289.58,
         290.42,
         290.8,
         290.6,
@@ -693,7 +692,8 @@
         281.98,
         280.99,
         280.12,
-        281.02
+        281.73,
+        281.82
       ],
       "sd": [
         0,
@@ -718,26 +718,25 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "Why Okta Stock Rallied on Wednesday",
+          "title": "Why Rubrik Stock Crushed the Market on Wednesday",
           "source": "Motley Fool",
-          "date": "Dec 30, 2026",
-          "snippet": "The ongoing wave of cyberattacks and intrusions claimed another high-profile victim, pushing the identity and access management specialist higher."
+          "date": "Dec 31, 2026",
+          "snippet": "Following news of hacking attempts on AI models, investors rushed to buy shares of cybersecurity companies."
         },
         {
-          "title": "YouTube TV delivers bad news to sports fans ahead of March Madness",
-          "source": "TheStreet",
-          "date": "Dec 30, 2026",
-          "snippet": "A popular streaming feature is disappearing from select devices just as subscribers prepare to pay another $84 a year."
+          "title": "Cisco Systems (CSCO) Sees Fresh Cybersecurity Demand From AI Security Concerns",
+          "source": "Simply Wall St.",
+          "date": "Dec 31, 2026",
+          "snippet": "Cisco Systems (NasdaqGS:CSCO) is seeing stronger cybersecurity inquiries after a Google AI breach exposed sensitive model training data in December 2026. Enterprise clients are requesting combined networking and security reviews from Cisco that cover AI data centers and model access controls. Channel partners report fresh interest in Cisco zero trust and workload protection tools specifically for AI development and inference environments. The surge in cybersecurity demand for Cisco following..."
         }
       ]
     },
     "CCL": {
-      "price": 30.0,
-      "change": 0.15,
-      "changePercent": 0.5,
-      "chg": 0.5,
+      "price": 30.21,
+      "change": 0.29,
+      "changePercent": 0.97,
+      "chg": 0.97,
       "history": [
-        29.92,
         29.86,
         29.95,
         29.82,
@@ -754,10 +753,10 @@
         29.67,
         29.72,
         29.64,
-        30.0
+        30.22,
+        30.21
       ],
       "sp": [
-        29.92,
         29.86,
         29.95,
         29.82,
@@ -774,7 +773,8 @@
         29.67,
         29.72,
         29.64,
-        30.0
+        30.22,
+        30.21
       ],
       "sd": [
         0,
@@ -799,26 +799,25 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "Cuba strikes hit cruise line stocks as ships change course",
+          "title": "Royal Caribbean, Carnival, Norwegian stock hurt by Cuba strikes",
           "source": "TheStreet",
-          "date": "Dec 30, 2026",
-          "snippet": "Carnival, Royal Caribbean, and Norwegian passengers are still sailing, but investors are looking at a different map."
+          "date": "Dec 31, 2026",
+          "snippet": "Here\u2019s how major cruise lines are reacting to the military action in the Caribbean."
         },
         {
           "title": "Wells Fargo Spots a Surprise Opportunity in 3 Cruise Stocks",
           "source": "GuruFocus.com",
-          "date": "Dec 30, 2026",
+          "date": "Dec 31, 2026",
           "snippet": "Caribbean travel uncertainty could conceal a longer-term growth opportunity."
         }
       ]
     },
     "SCLX": {
-      "price": 0.55,
-      "change": -0.11,
-      "changePercent": -16.77,
-      "chg": -16.77,
+      "price": 0.53,
+      "change": -0.2,
+      "changePercent": -27.43,
+      "chg": -27.43,
       "history": [
-        0.71,
         0.69,
         0.68,
         0.71,
@@ -826,7 +825,7 @@
         0.67,
         0.66,
         0.65,
-        0.66,
+        0.65,
         0.65,
         0.66,
         0.65,
@@ -835,10 +834,10 @@
         0.54,
         0.54,
         0.56,
-        0.55
+        0.54,
+        0.53
       ],
       "sp": [
-        0.71,
         0.69,
         0.68,
         0.71,
@@ -846,7 +845,7 @@
         0.67,
         0.66,
         0.65,
-        0.66,
+        0.65,
         0.65,
         0.66,
         0.65,
@@ -855,7 +854,8 @@
         0.54,
         0.54,
         0.56,
-        0.55
+        0.54,
+        0.53
       ],
       "sd": [
         0,
@@ -882,13 +882,13 @@
         {
           "title": "Datavault AI Stock Jumps 31% Even as Its Bitcoin Sits Stuck at Biconomy",
           "source": "Unchained",
-          "date": "Dec 30, 2026",
+          "date": "Dec 31, 2026",
           "snippet": "Its restatement takes every reported bitcoin off the books, including 837 BTC Scilex agreed to buy in June. No definitive deal has been disclosed."
         },
         {
           "title": "Bitcoin Treasury Datavault AI Says It Can\u2019t Access Its BTC, Stock Tanks",
           "source": "decrypt",
-          "date": "Dec 30, 2026",
+          "date": "Dec 31, 2026",
           "snippet": "Datavault AI says it has been unable to withdraw its Bitcoin from Biconomy since June and will restate four financial reports tied to a $150 million Scilex deal."
         }
       ]
@@ -989,7 +989,7 @@
         {
           "title": "Is Fidelity Growth Company (FDGRX) a Strong Mutual Fund Pick Right Now?",
           "source": "Zacks",
-          "date": "Dec 30, 2026",
+          "date": "Dec 31, 2026",
           "snippet": "Mutual Fund Report for FDGRX"
         }
       ]
@@ -1022,7 +1022,7 @@
         {
           "title": "Is Vanguard Target Retirement 2030 Fund (VTHRX) a Strong Mutual Fund Pick Right Now?",
           "source": "Zacks",
-          "date": "Dec 30, 2026",
+          "date": "Dec 31, 2026",
           "snippet": "Mutual Fund Report for VTHRX"
         }
       ]
