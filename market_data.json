@@ -1,51 +1,51 @@
 {
-  "updatedAt": "2026-12-31T01:07:45.350328+00:00",
-  "updated": "2026-12-31T01:07:45.350335+00:00",
+  "updatedAt": "2026-12-31T20:25:36.471386+00:00",
+  "updated": "2026-12-31T20:25:36.471395+00:00",
   "quotes": {
     "AAPL": {
-      "price": 339.81,
-      "change": -3.95,
-      "changePercent": -1.15,
-      "chg": -1.15,
+      "price": 337.14,
+      "change": -2.84,
+      "changePercent": -0.84,
+      "chg": -0.84,
       "history": [
-        344.35,
-        344.73,
-        344.17,
-        343.77,
-        343.66,
-        343.97,
         342.33,
         343.43,
         343.19,
         343.12,
-        343.38,
+        343.41,
         341.67,
         339.91,
         340.02,
         338.34,
         338.48,
         339.27,
-        339.81
+        339.81,
+        338.65,
+        336.06,
+        336.45,
+        336.24,
+        336.72,
+        337.14
       ],
       "sp": [
-        344.35,
-        344.73,
-        344.17,
-        343.77,
-        343.66,
-        343.97,
         342.33,
         343.43,
         343.19,
         343.12,
-        343.38,
+        343.41,
         341.67,
         339.91,
         340.02,
         338.34,
         338.48,
         339.27,
-        339.81
+        339.81,
+        338.65,
+        336.06,
+        336.45,
+        336.24,
+        336.72,
+        337.14
       ],
       "sd": [
         0,
@@ -70,31 +70,25 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "Does the AI risk feel 'more existential' for the first time?",
-          "source": "Yahoo Finance Video",
-          "date": "Dec 31, 2026",
-          "snippet": "Yahoo Finance's Jake Conley and his panel of experts consider whether AI's rapid gains now suggest an \"existential\" risk for the first time, threatening jobs such as accounting, while AI-driven cyberattack risks emerge in banking.\n\nToday's panel includes Mike Rode, FAS Wealth Partners Chief Investment Strategist; Thomas DiFazio, Roundhill Investments ETF Strategist; Ethan Feller, Zacks Investment Research Stock Strategist; and Hope King, Macro Talk News Founder."
-        },
-        {
-          "title": "Apple's memory costs are surging \u2014 why that's a warning for Micron and Samsung",
+          "title": "AI was supposed to kill cybersecurity stocks. Now they're 2026's top AI trade.",
           "source": "Yahoo Finance",
           "date": "Dec 31, 2026",
-          "snippet": "Apple is paying up and stockpiling parts. The last time its inventory jumped like this, Micron's stock was cut in half."
+          "snippet": "Memory stocks like Micron led the AI trade for nearly all of the year until cybersecurity names caught up with one session to go."
+        },
+        {
+          "title": "What Apple needs to do \u2014 and not just say \u2014 about AI\u00a0in 2027",
+          "source": "Yahoo Finance",
+          "date": "Dec 31, 2026",
+          "snippet": "On its last earnings call, Apple talked about artificial intelligence more than it has in years. In 2027, the tech giant will have to prove it can do more than talk."
         }
       ]
     },
     "CSCO": {
-      "price": 137.33,
-      "change": 5.13,
-      "changePercent": 3.88,
-      "chg": 3.88,
+      "price": 134.57,
+      "change": -2.81,
+      "changePercent": -2.05,
+      "chg": -2.05,
       "history": [
-        132.28,
-        132.56,
-        132.21,
-        132.19,
-        134.45,
-        134.96,
         134.6,
         134.91,
         134.34,
@@ -106,15 +100,15 @@
         137.98,
         136.85,
         136.88,
-        137.33
+        137.33,
+        135.26,
+        134.27,
+        134.26,
+        133.93,
+        134.29,
+        134.57
       ],
       "sp": [
-        132.28,
-        132.56,
-        132.21,
-        132.19,
-        134.45,
-        134.96,
         134.6,
         134.91,
         134.34,
@@ -126,7 +120,13 @@
         137.98,
         136.85,
         136.88,
-        137.33
+        137.33,
+        135.26,
+        134.27,
+        134.26,
+        133.93,
+        134.29,
+        134.57
       ],
       "sd": [
         0,
@@ -151,31 +151,25 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "Cisco Systems (CSCO) Sees Fresh Cybersecurity Demand From AI Security Concerns",
-          "source": "Simply Wall St.",
+          "title": "Arista Is Up 74% in 2026 at Record Highs: Take Profits, or Buy More?",
+          "source": "TIKR",
           "date": "Dec 31, 2026",
-          "snippet": "Cisco Systems (NasdaqGS:CSCO) is seeing stronger cybersecurity inquiries after a Google AI breach exposed sensitive model training data in December 2026. Enterprise clients are requesting combined networking and security reviews from Cisco that cover AI data centers and model access controls. Channel partners report fresh interest in Cisco zero trust and workload protection tools specifically for AI development and inference environments. The surge in cybersecurity demand for Cisco following..."
+          "snippet": "Key TakeawaysArista Networks is up 74. 2% in 2026 near record highs, though Cisco did even better at 80."
         },
         {
-          "title": "Why Cisco Stock Bumped Higher Today",
-          "source": "Motley Fool",
+          "title": "Best Momentum Stocks to Buy for December 31st",
+          "source": "Zacks",
           "date": "Dec 31, 2026",
-          "snippet": "There were reports of major hacking incidents against Google and Anthropic."
+          "snippet": "CSCO made it to the Zacks Rank #1 (Strong Buy) momentum stocks list on December 31st, 2026."
         }
       ]
     },
     "COF": {
-      "price": 166.78,
-      "change": -4.55,
-      "changePercent": -2.66,
-      "chg": -2.66,
+      "price": 166.4,
+      "change": -0.39,
+      "changePercent": -0.23,
+      "chg": -0.23,
       "history": [
-        171.26,
-        171.24,
-        171.39,
-        171.32,
-        170.44,
-        170.02,
         170.11,
         169.71,
         169.79,
@@ -187,15 +181,15 @@
         167.77,
         167.37,
         167.29,
-        166.78
+        166.78,
+        166.37,
+        166.03,
+        165.74,
+        165.62,
+        165.91,
+        166.4
       ],
       "sp": [
-        171.26,
-        171.24,
-        171.39,
-        171.32,
-        170.44,
-        170.02,
         170.11,
         169.71,
         169.79,
@@ -207,7 +201,13 @@
         167.77,
         167.37,
         167.29,
-        166.78
+        166.78,
+        166.37,
+        166.03,
+        165.74,
+        165.62,
+        165.91,
+        166.4
       ],
       "sd": [
         0,
@@ -246,17 +246,11 @@
       ]
     },
     "SCHD": {
-      "price": 34.71,
-      "change": -0.22,
-      "changePercent": -0.63,
-      "chg": -0.63,
+      "price": 34.51,
+      "change": -0.2,
+      "changePercent": -0.58,
+      "chg": -0.58,
       "history": [
-        34.94,
-        34.96,
-        34.93,
-        34.92,
-        34.88,
-        34.88,
         34.91,
         34.91,
         34.9,
@@ -268,15 +262,15 @@
         34.77,
         34.71,
         34.72,
-        34.71
+        34.71,
+        34.58,
+        34.42,
+        34.43,
+        34.42,
+        34.46,
+        34.51
       ],
       "sp": [
-        34.94,
-        34.96,
-        34.93,
-        34.92,
-        34.88,
-        34.88,
         34.91,
         34.91,
         34.9,
@@ -288,7 +282,13 @@
         34.77,
         34.71,
         34.72,
-        34.71
+        34.71,
+        34.58,
+        34.42,
+        34.43,
+        34.42,
+        34.46,
+        34.51
       ],
       "sd": [
         0,
@@ -313,31 +313,25 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "SCHD And Social Security: A Couple Owes $350 In Tax, The Survivor $6,729. Move Money To A Roth Now?",
-          "source": "Trefis",
+          "title": "Investing $1,000 Per Month in 3 ETFs (SPY, VGT, and SCHD) Could Grow to $1 Million in 21 Years. Here's the Math.",
+          "source": "Motley Fool",
           "date": "Dec 31, 2026",
-          "snippet": "You and your spouse live on two things. One is the dividends from SCHD, a fund of large US companies that pay steady dividends. The other is two Social Security checks. SCHD sends you $80,000 a year. Hardly any of your income goes to tax."
+          "snippet": "Three ordinary index funds have the potential to turn a combined $1,000 per month into $1 million. See how this could happen based on historical returns."
         },
         {
-          "title": "Same Cash For 10 Years: Dividend Fund SCHD Left $434,000 Less Than An S&P 500 Fund",
-          "source": "Trefis",
+          "title": "Schwab's Dividend ETF Is Beating the S&P 500 by Its Widest Annual Margin Ever. Here's Which One I Expect to Win in 2027.",
+          "source": "Motley Fool",
           "date": "Dec 31, 2026",
-          "snippet": "Say you stop working with $1 million, and you want it to pay you. Many people pick SCHD. It owns about a hundred US companies that pay steady dividends, such as Procter & Gamble and Coca-Cola."
+          "snippet": "Interestingly, the fund that's losing by a wide margin this year raised its dividend by far more."
         }
       ]
     },
     "KO": {
-      "price": 94.07,
-      "change": -0.79,
-      "changePercent": -0.83,
-      "chg": -0.83,
+      "price": 93.27,
+      "change": -0.84,
+      "changePercent": -0.89,
+      "chg": -0.89,
       "history": [
-        95.08,
-        95.06,
-        94.87,
-        94.84,
-        94.11,
-        94.54,
         94.62,
         94.64,
         94.7,
@@ -349,15 +343,15 @@
         94.22,
         94.22,
         94.15,
-        94.07
+        94.07,
+        93.68,
+        93.34,
+        93.28,
+        93.21,
+        93.35,
+        93.27
       ],
       "sp": [
-        95.08,
-        95.06,
-        94.87,
-        94.84,
-        94.11,
-        94.54,
         94.62,
         94.64,
         94.7,
@@ -369,7 +363,13 @@
         94.22,
         94.22,
         94.15,
-        94.07
+        94.07,
+        93.68,
+        93.34,
+        93.28,
+        93.21,
+        93.35,
+        93.27
       ],
       "sd": [
         0,
@@ -394,31 +394,25 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "The S&P 500 and Dow Are Flirting With a Correction. 3 Blue Chip Stocks Built for Times Like These.",
-          "source": "Motley Fool",
+          "title": "Better Dividend Stock: Clorox vs. Coca-Cola",
+          "source": "TIKR",
           "date": "Dec 31, 2026",
-          "snippet": "The market is increasingly volatile, so you may want to buy some boring consumer staples stocks."
+          "snippet": "Key TakeawaysClorox declared an unchanged $1. 25 quarterly dividend on Dec."
         },
         {
-          "title": "5 Stocks From Warren Buffett\u2019s Final Portfolio as CEO That Beat Coca-Cola on Dividend Growth",
-          "source": "Insider Monkey",
+          "title": "Berkshire Is Beating the S&P 500 by 23 Points Since September",
+          "source": "24/7 Wall St.",
           "date": "Dec 31, 2026",
-          "snippet": "Suppose you owned 100 shares of each of the two fastest dividend growers in Warren Buffett\u2019s final portfolio as CEO. In the third quarter of 2026, their combined dividends still fell short of the $53 you\u2019d have collected from 100 shares of Buffett\u2019s longtime soft drink holding. All five stocks on this list more than [\u2026]"
+          "snippet": "Berkshire's late-year surge sits just shy of a record close, and one trading session could rewrite the record book. Behind the rally, a weak insurance quarter and a quiet buyback question could decide whether Abel's price is a bargain or a stretch."
         }
       ]
     },
     "MSFT": {
-      "price": 461.76,
-      "change": -1.97,
-      "changePercent": -0.42,
-      "chg": -0.42,
+      "price": 456.98,
+      "change": -5.19,
+      "changePercent": -1.12,
+      "chg": -1.12,
       "history": [
-        465.45,
-        464.99,
-        464.37,
-        463.67,
-        462.55,
-        461.67,
         460.15,
         459.72,
         460.6,
@@ -430,15 +424,15 @@
         460.3,
         458.57,
         460.01,
-        461.76
+        461.76,
+        458.11,
+        455.6,
+        454.52,
+        454.41,
+        455.01,
+        456.98
       ],
       "sp": [
-        465.45,
-        464.99,
-        464.37,
-        463.67,
-        462.55,
-        461.67,
         460.15,
         459.72,
         460.6,
@@ -450,7 +444,13 @@
         460.3,
         458.57,
         460.01,
-        461.76
+        461.76,
+        458.11,
+        455.6,
+        454.52,
+        454.41,
+        455.01,
+        456.98
       ],
       "sd": [
         0,
@@ -475,31 +475,25 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "Microsoft's AI chief makes 15 bold predictions for 2027",
-          "source": "Yahoo Finance Video",
+          "title": "Amazon stock crushes Microsoft, Alphabet, Meta, and Oracle in 2026 as AWS fuels its AI comeback",
+          "source": "Yahoo Finance",
           "date": "Dec 31, 2026",
-          "snippet": "Microsoft (MSFT) AI CEO Mustafa Suleyman has unveiled his 15 Predictions for AI in 2027, forecasting a year defined by AI systems outsmarting humans, major medical breakthroughs, widespread automation of white-collar tasks, and escalating cybersecurity risks.\n\nThe 8:30 hosts, Julie Hyman and Jake Conley, welcome Interactive Brokers Chief Strategist Steve Sosnick to break down Suleyman's predictions and explore what they could mean for businesses, workers, and investors."
+          "snippet": "Amazon has had quite the year despite being under the radar."
         },
         {
-          "title": "Aggressive: Hold AI Labs Liable \u201cfor the Rules They Are Already Breaking,\u201d Demands Bill Gurley. Anthropic Is First Up",
-          "source": "TIKR",
+          "title": "IonQ\u2019s Index Inclusion Is Not Why I\u2019m Bullish on the Stock",
+          "source": "TipRanks",
           "date": "Dec 31, 2026",
-          "snippet": "Key TakeawaysAnthropic (ANT) announced it was removing a device-data collection test from Claude Desktop following user backlash. The test ran on fewer than 10% of individual Claude Desktop accounts."
+          "snippet": "IonQ\u2019s (IONQ) index inclusion is not why I\u2019m Bullish on the stock, even if its recent rally suggests Wall Street is treating it like the main event. The U.S.-based quantum computing company is set to join the S&P MidCap 400 Index before the market opens on January 4, 2027, per an S&P Dow Jones Indices press release on December 28. This sent IONQ shares jumping 8.4% to close at $32.05 in regular trading on December 29, before adding another 5.8% to close at $33.92 on December 30, a roughly 15% tw"
         }
       ]
     },
     "NVDA": {
-      "price": 136.57,
-      "change": -5.28,
-      "changePercent": -3.72,
-      "chg": -3.72,
+      "price": 135.03,
+      "change": -1.64,
+      "changePercent": -1.2,
+      "chg": -1.2,
       "history": [
-        140.39,
-        140.99,
-        141.9,
-        141.87,
-        142.16,
-        141.07,
         140.15,
         139.71,
         139.53,
@@ -511,15 +505,15 @@
         136.68,
         135.51,
         136.28,
-        136.57
+        136.57,
+        135.66,
+        134.8,
+        134.58,
+        134.23,
+        134.13,
+        135.03
       ],
       "sp": [
-        140.39,
-        140.99,
-        141.9,
-        141.87,
-        142.16,
-        141.07,
         140.15,
         139.71,
         139.53,
@@ -531,7 +525,13 @@
         136.68,
         135.51,
         136.28,
-        136.57
+        136.57,
+        135.66,
+        134.8,
+        134.58,
+        134.23,
+        134.13,
+        135.03
       ],
       "sd": [
         0,
@@ -556,31 +556,25 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "Hydra Host co-founder thinks OpenAI Jalapeno chip unlikely to dent Nvidia's lead",
-          "source": "Yahoo Finance Video",
+          "title": "Growth stocks got punched in the mouth in 2026. Don't count them out.",
+          "source": "Yahoo Finance",
           "date": "Dec 31, 2026",
-          "snippet": "Hydra Host co-founder Aaron Ginn joins Yahoo Finance's Deirdre Bosa to discuss Oracle's (ORCL) $15.7 billion borrowing from Broadcom (AVGO), OpenAI's (OPAI.PVT) custom chips, GPU pricing, and the chip export controls bill."
+          "snippet": "Don't rule out a growth stock comeback."
         },
         {
-          "title": "OpenAI's chip bet could change its IPO story",
-          "source": "Yahoo Finance Video",
+          "title": "Nvidia lost the stock market crown. History says that usually ends in a rebound: Chart of the Day",
+          "source": "Yahoo Finance",
           "date": "Dec 31, 2026",
-          "snippet": "Google (GOOG) showed with Gemini 4 Neon how custom silicon can deliver an edge on cost and pricing, and now OpenAI (OPAI.PVT) wants the same with Jalape\u00f1o. Deirdre Bosa argues the chip may not fix OpenAI's (OPAI.PVT) losses before an IPO, but it could change the narrative. Daniel Newman, CEO of The Futurum Group, joins to discuss the chip race and the Big Tech balance sheets behind it."
+          "snippet": "Nvidia got knocked off the top of the stock market in 2026. Here's what happened to other top stocks that took similar dives in previous years."
         }
       ]
     },
     "UAL": {
-      "price": 109.92,
-      "change": 1.82,
-      "changePercent": 1.68,
-      "chg": 1.68,
+      "price": 105.15,
+      "change": -4.79,
+      "changePercent": -4.36,
+      "chg": -4.36,
       "history": [
-        107.79,
-        108.08,
-        108.02,
-        108.12,
-        107.12,
-        107.05,
         107.45,
         107.13,
         107.09,
@@ -592,15 +586,15 @@
         109.88,
         110.13,
         110.63,
-        109.92
+        109.92,
+        105.77,
+        104.99,
+        104.51,
+        104.29,
+        105.24,
+        105.15
       ],
       "sp": [
-        107.79,
-        108.08,
-        108.02,
-        108.12,
-        107.12,
-        107.05,
         107.45,
         107.13,
         107.09,
@@ -612,7 +606,13 @@
         109.88,
         110.13,
         110.63,
-        109.92
+        109.92,
+        105.77,
+        104.99,
+        104.51,
+        104.29,
+        105.24,
+        105.15
       ],
       "sd": [
         0,
@@ -637,31 +637,25 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "United Airlines (UAL) Rises As Market Takes a Dip: Key Facts",
-          "source": "Zacks",
+          "title": "JetBlue and Frontier plunge over 11% as oil\u2019s surge hits airline and cruise stocks",
+          "source": "Investing.com",
           "date": "Dec 31, 2026",
-          "snippet": "In the most recent trading session, United Airlines (UAL) closed at $109.9, indicating a +1.87% shift from the previous trading day."
+          "snippet": "Investing.com -- Airline and cruise stocks tumbled Thursday as oil prices jumped 6% on the last trading day of 2026, reviving fears that rising fuel bills will eat into profits on trips already booked for next year."
         },
         {
-          "title": "How to Play Airline Stocks as Cuba Strike Thrusts United Shares Into Volatility",
-          "source": "Barchart",
+          "title": "Cheaper Oil Is a Gift to Airlines. Here\u2019s How Much United Airlines Stands to Gain.",
+          "source": "24/7 Wall St.",
           "date": "Dec 31, 2026",
-          "snippet": "United Airlines stock sinks as the U.S. confirmed a military strike against Cuba. Here\u2019s why UAL shares are worth buying on the dip."
+          "snippet": "Crude has slid from its spring peak, yet United's stock has barely budged. Management is still planning for expensive fuel in 2027, and that gap could matter far more to shareholders than the market seems to realize."
         }
       ]
     },
     "GOOGL": {
-      "price": 281.82,
-      "change": -8.34,
-      "changePercent": -2.87,
-      "chg": -2.87,
+      "price": 280.67,
+      "change": -1.38,
+      "changePercent": -0.49,
+      "chg": -0.49,
       "history": [
-        290.42,
-        290.8,
-        290.6,
-        290.11,
-        287.74,
-        286.15,
         286.68,
         285.52,
         284.89,
@@ -673,15 +667,15 @@
         280.99,
         280.12,
         281.73,
-        281.82
+        281.82,
+        280.4,
+        278.92,
+        278.54,
+        278.42,
+        279.73,
+        280.67
       ],
       "sp": [
-        290.42,
-        290.8,
-        290.6,
-        290.11,
-        287.74,
-        286.15,
         286.68,
         285.52,
         284.89,
@@ -693,7 +687,13 @@
         280.99,
         280.12,
         281.73,
-        281.82
+        281.82,
+        280.4,
+        278.92,
+        278.54,
+        278.42,
+        279.73,
+        280.67
       ],
       "sd": [
         0,
@@ -718,31 +718,25 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "Why Rubrik Stock Crushed the Market on Wednesday",
-          "source": "Motley Fool",
+          "title": "A hacker stole Gemini AI code from Google. What comes next?",
+          "source": "Yahoo Finance Video",
           "date": "Dec 31, 2026",
-          "snippet": "Following news of hacking attempts on AI models, investors rushed to buy shares of cybersecurity companies."
+          "snippet": "Google says a hacker used an employee credential to copy code from two Gemini 4 AI models on Dec. 24 and 25, and Alphabet disclosed the breach in an SEC filing. Host Ejaaz Ahamadeen breaks down what was taken, the open question of model weights and why the hack has split AI safety and open source camps."
         },
         {
-          "title": "Cisco Systems (CSCO) Sees Fresh Cybersecurity Demand From AI Security Concerns",
+          "title": "What Is Driving Palo Alto Networks (PANW) Shares Higher On AI Cyberattack Fears?",
           "source": "Simply Wall St.",
           "date": "Dec 31, 2026",
-          "snippet": "Cisco Systems (NasdaqGS:CSCO) is seeing stronger cybersecurity inquiries after a Google AI breach exposed sensitive model training data in December 2026. Enterprise clients are requesting combined networking and security reviews from Cisco that cover AI data centers and model access controls. Channel partners report fresh interest in Cisco zero trust and workload protection tools specifically for AI development and inference environments. The surge in cybersecurity demand for Cisco following..."
+          "snippet": "Palo Alto Networks (NasdaqGS:PANW) trades higher as cybersecurity stocks rally after the Google Gemini AI code theft disclosure. Investors point to a sharp rise in AI-driven cyberattacks following the Gemini breach as a catalyst for fresh security demand. Public agencies and large enterprises are reported to be accelerating cybersecurity budgets, expanding the addressable market for Palo Alto Networks and peers. The surge linked to the Google Gemini code theft only tells part of the Palo..."
         }
       ]
     },
     "CCL": {
-      "price": 30.21,
-      "change": 0.29,
-      "changePercent": 0.97,
-      "chg": 0.97,
+      "price": 28.88,
+      "change": -1.35,
+      "changePercent": -4.47,
+      "chg": -4.47,
       "history": [
-        29.86,
-        29.95,
-        29.82,
-        29.92,
-        29.67,
-        29.67,
         29.73,
         29.59,
         29.67,
@@ -754,15 +748,15 @@
         29.72,
         29.64,
         30.22,
-        30.21
+        30.21,
+        29.07,
+        28.86,
+        28.66,
+        28.62,
+        28.73,
+        28.88
       ],
       "sp": [
-        29.86,
-        29.95,
-        29.82,
-        29.92,
-        29.67,
-        29.67,
         29.73,
         29.59,
         29.67,
@@ -774,7 +768,13 @@
         29.72,
         29.64,
         30.22,
-        30.21
+        30.21,
+        29.07,
+        28.86,
+        28.66,
+        28.62,
+        28.73,
+        28.88
       ],
       "sd": [
         0,
@@ -799,33 +799,27 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "Royal Caribbean, Carnival, Norwegian stock hurt by Cuba strikes",
-          "source": "TheStreet",
+          "title": "Sector Update: Consumer Stocks Lower in Late Afternoon Trading",
+          "source": "MT Newswires",
           "date": "Dec 31, 2026",
-          "snippet": "Here\u2019s how major cruise lines are reacting to the military action in the Caribbean."
+          "snippet": "Consumer stocks declined late Thursday afternoon with the State Street Consumer Staples Select Secto"
         },
         {
-          "title": "Wells Fargo Spots a Surprise Opportunity in 3 Cruise Stocks",
-          "source": "GuruFocus.com",
+          "title": "JetBlue and Frontier plunge over 11% as oil\u2019s surge hits airline and cruise stocks",
+          "source": "Investing.com",
           "date": "Dec 31, 2026",
-          "snippet": "Caribbean travel uncertainty could conceal a longer-term growth opportunity."
+          "snippet": "Investing.com -- Airline and cruise stocks tumbled Thursday as oil prices jumped 6% on the last trading day of 2026, reviving fears that rising fuel bills will eat into profits on trips already booked for next year."
         }
       ]
     },
     "SCLX": {
-      "price": 0.53,
-      "change": -0.2,
-      "changePercent": -27.43,
-      "chg": -27.43,
+      "price": 0.58,
+      "change": 0.05,
+      "changePercent": 9.38,
+      "chg": 9.38,
       "history": [
-        0.69,
-        0.68,
-        0.71,
-        0.71,
-        0.67,
+        0.65,
         0.66,
-        0.65,
-        0.65,
         0.65,
         0.66,
         0.65,
@@ -835,17 +829,17 @@
         0.54,
         0.56,
         0.54,
-        0.53
+        0.53,
+        0.53,
+        0.53,
+        0.55,
+        0.55,
+        0.59,
+        0.58
       ],
       "sp": [
-        0.69,
-        0.68,
-        0.71,
-        0.71,
-        0.67,
+        0.65,
         0.66,
-        0.65,
-        0.65,
         0.65,
         0.66,
         0.65,
@@ -855,7 +849,13 @@
         0.54,
         0.56,
         0.54,
-        0.53
+        0.53,
+        0.53,
+        0.53,
+        0.55,
+        0.55,
+        0.59,
+        0.58
       ],
       "sd": [
         0,
@@ -962,21 +962,21 @@
       "headlines": []
     },
     "FDGRX": {
-      "price": 48.97,
-      "change": -0.28,
-      "changePercent": -0.57,
-      "chg": -0.57,
+      "price": 48.68,
+      "change": -0.29,
+      "changePercent": -0.59,
+      "chg": -0.59,
       "history": [
-        54.88,
         55.18,
         49.25,
-        48.97
+        48.97,
+        48.68
       ],
       "sp": [
-        54.88,
         55.18,
         49.25,
-        48.97
+        48.97,
+        48.68
       ],
       "sd": [
         0,
@@ -984,7 +984,7 @@
         2,
         3
       ],
-      "anchorReturn": -7.3065,
+      "anchorReturn": -7.8554,
       "headlines": [
         {
           "title": "Is Fidelity Growth Company (FDGRX) a Strong Mutual Fund Pick Right Now?",
@@ -995,21 +995,21 @@
       ]
     },
     "VTHRX": {
-      "price": 41.76,
-      "change": -0.08,
-      "changePercent": -0.19,
-      "chg": -0.19,
+      "price": 41.6,
+      "change": -0.16,
+      "changePercent": -0.38,
+      "chg": -0.38,
       "history": [
-        41.76,
         41.89,
         41.84,
-        41.76
+        41.76,
+        41.6
       ],
       "sp": [
-        41.76,
         41.89,
         41.84,
-        41.76
+        41.76,
+        41.6
       ],
       "sd": [
         0,
@@ -1017,7 +1017,7 @@
         2,
         3
       ],
-      "anchorReturn": -5.4348,
+      "anchorReturn": -5.7971,
       "headlines": [
         {
           "title": "Is Vanguard Target Retirement 2030 Fund (VTHRX) a Strong Mutual Fund Pick Right Now?",
