@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2027-01-01T01:39:13.447344+00:00",
-  "updated": "2027-01-01T01:39:13.447353+00:00",
+  "updatedAt": "2027-01-01T20:41:13.504480+00:00",
+  "updated": "2027-01-01T20:41:13.504493+00:00",
   "quotes": {
     "AAPL": {
       "price": 336.84,
-      "change": -6.56,
-      "changePercent": -1.91,
-      "chg": -1.91,
+      "change": -3.14,
+      "changePercent": -0.92,
+      "chg": -0.92,
       "history": [
         343.43,
         343.19,
         343.12,
-        343.38,
+        343.41,
         341.67,
         339.91,
         340.02,
@@ -31,7 +31,7 @@
         343.43,
         343.19,
         343.12,
-        343.38,
+        343.41,
         341.67,
         339.91,
         340.02,
@@ -70,24 +70,24 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "AI was supposed to kill cybersecurity stocks. Now they're 2026's top AI trade.",
-          "source": "Yahoo Finance",
+          "title": "The Worst-Performing \"Magnificent Seven\" Stock of 2026 Could Be the List's Best in  2027",
+          "source": "Motley Fool",
           "date": "Jan 01, 2027",
-          "snippet": "Memory stocks like Micron led the AI trade for nearly all of the year until cybersecurity names caught up with one session to go."
+          "snippet": "Nvidia struggled in the final quarter of 2026, but a comeback could be on the horizon."
         },
         {
-          "title": "What Apple needs to do \u2014 and not just say \u2014 about AI\u00a0in 2027",
-          "source": "Yahoo Finance",
+          "title": "How Much Risk is AI Market Concentration Posing?",
+          "source": "Kiplinger",
           "date": "Jan 01, 2027",
-          "snippet": "On its last earnings call, Apple talked about artificial intelligence more than it has in years. In 2027, the tech giant will have to prove it can do more than talk."
+          "snippet": "In this excerpt from his new book, \"Investing Through the Storm,\" Martin Pelletier discusses market concentration and emerging valuation risk."
         }
       ]
     },
     "CSCO": {
       "price": 134.25,
-      "change": -0.7,
-      "changePercent": -0.52,
-      "chg": -0.52,
+      "change": -3.13,
+      "changePercent": -2.28,
+      "chg": -2.28,
       "history": [
         134.91,
         134.34,
@@ -150,25 +150,25 @@
       ],
       "anchorReturn": null,
       "headlines": [
+        {
+          "title": "Nvidia Or Anthropic? Being Right Can Still Cost You",
+          "source": "Trefis",
+          "date": "Jan 01, 2027",
+          "snippet": "You believe in AI and want shares of Nvidia or Claude's maker, Anthropic. In 2000, people believed in the internet and bought Cisco at its peak. They were right. More than 12 years later, their shares were still down 80."
+        },
         {
           "title": "These Were the Hottest S&P 500 Stocks of 2026",
           "source": "Kiplinger",
           "date": "Jan 01, 2027",
           "snippet": "Tech names dominate the list of the S&P 500's top 25 stocks of 2026, but some of the winners might surprise you."
-        },
-        {
-          "title": "Arista Is Up 74% in 2026 at Record Highs: Take Profits, or Buy More?",
-          "source": "TIKR",
-          "date": "Jan 01, 2027",
-          "snippet": "Key TakeawaysArista Networks is up 74. 2% in 2026 near record highs, though Cisco did even better at 80."
         }
       ]
     },
     "COF": {
       "price": 166.28,
-      "change": -3.3,
-      "changePercent": -1.95,
-      "chg": -1.95,
+      "change": -0.51,
+      "changePercent": -0.31,
+      "chg": -0.31,
       "history": [
         169.71,
         169.79,
@@ -231,25 +231,25 @@
       ],
       "anchorReturn": null,
       "headlines": [
+        {
+          "title": "AmEx Stock Is 22% Off Its Record at 15 Times Forward Earnings. Buy the Dip?",
+          "source": "24/7 Wall St.",
+          "date": "Jan 01, 2027",
+          "snippet": "American Express just endured its roughest year since 2015, yet fees keep climbing and profits keep growing. Sellers have three solid arguments for fleeing the stock, but each may have a surprisingly good rebuttal."
+        },
         {
           "title": "Why Capital One\u2019s (COF) U.S. Credit Card Write-Off Rate Rose From 4.02% to 4.64% in November",
           "source": "Insider Monkey",
           "date": "Jan 01, 2027",
           "snippet": "Capital One Financial Corporation (NYSE:COF) ranks tenth on our list of 10 Hedge Fund Favorites With the Most Upside if They Return to Their 2026 Highs in 2027. Suppose a stock falls 60% and then gains 60%. An investor who started with $10,000 would be down to $4,000 after the slide and back up to [\u2026]"
-        },
-        {
-          "title": "$100,000 In American Express Became $474,000 In A Decade",
-          "source": "Trefis",
-          "date": "Jan 01, 2027",
-          "snippet": "American Express is the kind of stock people buy and keep for decades, for its famous card and its rising dividend. Over the past ten years it beat the market. But owning it has also meant two waits of about five years to get back to even. We think it has been a good long-term stock, and that those waits matter more the sooner you will live on the money."
         }
       ]
     },
     "SCHD": {
       "price": 34.53,
-      "change": -0.44,
-      "changePercent": -1.26,
-      "chg": -1.26,
+      "change": -0.18,
+      "changePercent": -0.52,
+      "chg": -0.52,
       "history": [
         34.91,
         34.9,
@@ -313,24 +313,24 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "Investing $1,000 Per Month in 3 ETFs (SPY, VGT, and SCHD) Could Grow to $1 Million in 21 Years. Here's the Math.",
-          "source": "Motley Fool",
+          "title": "SCHD Just Gave Its Smallest Raise Ever. For Someone Who Put In $500,000 a Year Ago, It Came to About $12 a Month",
+          "source": "24/7 Wall St.",
           "date": "Jan 01, 2027",
-          "snippet": "Three ordinary index funds have the potential to turn a combined $1,000 per month into $1 million. See how this could happen based on historical returns."
+          "snippet": "SCHD's dividend has grown like clockwork for years, until this one. A retiree with half a million invested now faces a harder question: how much money does the same paycheck demand at different yields, and what do higher payouts really cost?"
         },
         {
-          "title": "Schwab's Dividend ETF Is Beating the S&P 500 by Its Widest Annual Margin Ever. Here's Which One I Expect to Win in 2027.",
-          "source": "Motley Fool",
+          "title": "First IRA Withdrawal: Should You Wait Until April?",
+          "source": "Trefis",
           "date": "Jan 01, 2027",
-          "snippet": "Interestingly, the fund that's losing by a wide margin this year raised its dividend by far more."
+          "snippet": "Say you turned 73 in 2026. The IRS now makes you take money out of your traditional IRA every year, because most of that money has never been taxed."
         }
       ]
     },
     "KO": {
       "price": 93.24,
-      "change": -1.46,
-      "changePercent": -1.54,
-      "chg": -1.54,
+      "change": -0.87,
+      "changePercent": -0.92,
+      "chg": -0.92,
       "history": [
         94.64,
         94.7,
@@ -394,24 +394,24 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "What Are the Dogs of the Dow for 2027?",
-          "source": "Kiplinger",
+          "title": "Leaving PepsiCo? Its Stock Fell Nearly 19% Since February",
+          "source": "Trefis",
           "date": "Jan 01, 2027",
-          "snippet": "It's time for followers of the Dogs of the Dow stock-picking strategy to rebalance their portfolios."
+          "snippet": "If you are about to leave PepsiCo after many years, you probably see its stock as the safe part of your money. The company has raised its dividend 10 times since 2017 without a cut. Yet the stock is almost a fifth below its February price, its highest close of the past year. Once you retire, a good company can still be the wrong place for money you will need soon."
         },
         {
-          "title": "Better Dividend Stock: Clorox vs. Coca-Cola",
-          "source": "TIKR",
+          "title": "Sugar Water Beat AI Again as Coca-Cola Is Now Worth More Than Oracle",
+          "source": "24/7 Wall St.",
           "date": "Jan 01, 2027",
-          "snippet": "Key TakeawaysClorox declared an unchanged $1. 25 quarterly dividend on Dec."
+          "snippet": "Oracle has the bigger revenue, the bigger profit, and a $638 billion backlog, yet the market is quietly siding with a soda maker. One number on the balance sheet explains why investors are choosing boring over booming."
         }
       ]
     },
     "MSFT": {
       "price": 456.99,
-      "change": -4.85,
-      "changePercent": -1.05,
-      "chg": -1.05,
+      "change": -5.18,
+      "changePercent": -1.12,
+      "chg": -1.12,
       "history": [
         459.72,
         460.6,
@@ -475,24 +475,24 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "Amazon stock crushes Microsoft, Alphabet, Meta, and Oracle in 2026 as AWS fuels its AI comeback",
-          "source": "Yahoo Finance",
+          "title": "The Worst-Performing \"Magnificent Seven\" Stock of 2026 Could Be the List's Best in  2027",
+          "source": "Motley Fool",
           "date": "Jan 01, 2027",
-          "snippet": "Amazon has had quite the year despite being under the radar."
+          "snippet": "Nvidia struggled in the final quarter of 2026, but a comeback could be on the horizon."
         },
         {
-          "title": "Microsoft (MSFT) Declines More Than Market: Some Information for Investors",
-          "source": "Zacks",
+          "title": "How Much Risk is AI Market Concentration Posing?",
+          "source": "Kiplinger",
           "date": "Jan 01, 2027",
-          "snippet": "In the closing of the recent trading day, Microsoft (MSFT) stood at $457.11, denoting a -1.09% move from the preceding trading day."
+          "snippet": "In this excerpt from his new book, \"Investing Through the Storm,\" Martin Pelletier discusses market concentration and emerging valuation risk."
         }
       ]
     },
     "NVDA": {
-      "price": 134.78,
-      "change": -5.33,
-      "changePercent": -3.8,
-      "chg": -3.8,
+      "price": 134.84,
+      "change": -1.83,
+      "changePercent": -1.34,
+      "chg": -1.34,
       "history": [
         139.71,
         139.53,
@@ -511,7 +511,7 @@
         134.23,
         134.13,
         135.02,
-        134.78
+        134.84
       ],
       "sp": [
         139.71,
@@ -531,7 +531,7 @@
         134.23,
         134.13,
         135.02,
-        134.78
+        134.84
       ],
       "sd": [
         0,
@@ -556,24 +556,24 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "Growth stocks got punched in the mouth in 2026. Don't count them out.",
+          "title": "Nvidia, Tesla, Anthropic, and crypto taught me 5 investing lessons for the New Year",
           "source": "Yahoo Finance",
           "date": "Jan 01, 2027",
-          "snippet": "Don't rule out a growth stock comeback."
+          "snippet": "It's a new year and a new day for your portfolio."
         },
         {
-          "title": "Nvidia lost the stock market crown. History says that usually ends in a rebound: Chart of the Day",
-          "source": "Yahoo Finance",
+          "title": "2 Quantum Computing Stocks That Could Help Make You a Fortune",
+          "source": "Motley Fool",
           "date": "Jan 01, 2027",
-          "snippet": "Nvidia got knocked off the top of the stock market in 2026. Here's what happened to other top stocks that took similar dives in previous years."
+          "snippet": "IonQ and Quantinuum are chasing the same quantum prize from two different directions, and owning both could be a smart way to spread the risk."
         }
       ]
     },
     "UAL": {
       "price": 105.28,
-      "change": -2.6,
-      "changePercent": -2.41,
-      "chg": -2.41,
+      "change": -4.66,
+      "changePercent": -4.24,
+      "chg": -4.24,
       "history": [
         107.13,
         107.09,
@@ -652,9 +652,9 @@
     },
     "GOOGL": {
       "price": 281.04,
-      "change": -4.51,
-      "changePercent": -1.58,
-      "chg": -1.58,
+      "change": -1.01,
+      "changePercent": -0.36,
+      "chg": -0.36,
       "history": [
         285.52,
         284.89,
@@ -718,24 +718,24 @@
       "anchorReturn": null,
       "headlines": [
         {
-          "title": "A hacker stole Gemini AI code from Google. What comes next?",
-          "source": "Yahoo Finance Video",
+          "title": "Gemini Predicts Where Solana Could Be by the End of January",
+          "source": "24/7 Wall St.",
           "date": "Jan 01, 2027",
-          "snippet": "Google says a hacker used an employee credential to copy code from two Gemini 4 AI models on Dec. 24 and 25, and Alphabet disclosed the breach in an SEC filing. Host Ejaaz Ahamadeen breaks down what was taken, the open question of model weights and why the hack has split AI safety and open source camps."
+          "snippet": "Solana has shed half its value in 90 days, yet Google's AI sees a modest rebound taking shape. A stubborn resistance zone, stalled ETF flows, and a fund closure stand between SOL and that January target."
         },
         {
-          "title": "Musk on Google\u2019s Gemini: \u201cWe Probably Need the 3.6T to Match Neon 2.\u201d That\u2019s a Win for Alphabet",
-          "source": "TIKR",
+          "title": "Oracle vs. Alphabet: Which Is the Better AI Cloud Stock to Own for the Next 3 Years?",
+          "source": "Motley Fool",
           "date": "Jan 01, 2027",
-          "snippet": "Key TakeawaysElon Musk said SpaceX\u2019s Grok 4. 8 beats Google\u2019s first Gemini 4 Neon on several benchmarks, but SpaceX probably needs its 3."
+          "snippet": "Cloud demand is booming for both, but only one of these businesses is funding its AI build-out from strength."
         }
       ]
     },
     "CCL": {
       "price": 29.01,
-      "change": -0.84,
-      "changePercent": -2.81,
-      "chg": -2.81,
+      "change": -1.22,
+      "changePercent": -4.04,
+      "chg": -4.04,
       "history": [
         29.59,
         29.67,
@@ -814,11 +814,11 @@
     },
     "SCLX": {
       "price": 0.56,
-      "change": -0.1,
-      "changePercent": -15.24,
-      "chg": -15.24,
+      "change": 0.03,
+      "changePercent": 5.63,
+      "chg": 5.63,
       "history": [
-        0.65,
+        0.66,
         0.65,
         0.66,
         0.65,
@@ -838,7 +838,7 @@
         0.56
       ],
       "sp": [
-        0.65,
+        0.66,
         0.65,
         0.66,
         0.65,
@@ -962,29 +962,32 @@
       "headlines": []
     },
     "FDGRX": {
-      "price": 48.68,
-      "change": -0.29,
-      "changePercent": -0.59,
-      "chg": -0.59,
+      "price": 48.21,
+      "change": -0.47,
+      "changePercent": -0.97,
+      "chg": -0.97,
       "history": [
         55.18,
         49.25,
         48.97,
-        48.68
+        48.68,
+        48.21
       ],
       "sp": [
         55.18,
         49.25,
         48.97,
-        48.68
+        48.68,
+        48.21
       ],
       "sd": [
         0,
         1,
         2,
-        3
+        3,
+        4
       ],
-      "anchorReturn": -7.8554,
+      "anchorReturn": -8.745,
       "headlines": [
         {
           "title": "Is Fidelity Growth Company (FDGRX) a Strong Mutual Fund Pick Right Now?",
@@ -995,29 +998,32 @@
       ]
     },
     "VTHRX": {
-      "price": 41.6,
-      "change": -0.16,
-      "changePercent": -0.38,
-      "chg": -0.38,
+      "price": 41.34,
+      "change": -0.26,
+      "changePercent": -0.63,
+      "chg": -0.63,
       "history": [
         41.89,
         41.84,
         41.76,
-        41.6
+        41.6,
+        41.34
       ],
       "sp": [
         41.89,
         41.84,
         41.76,
-        41.6
+        41.6,
+        41.34
       ],
       "sd": [
         0,
         1,
         2,
-        3
+        3,
+        4
       ],
-      "anchorReturn": -5.7971,
+      "anchorReturn": -6.3859,
       "headlines": [
         {
           "title": "Is Vanguard Target Retirement 2030 Fund (VTHRX) a Strong Mutual Fund Pick Right Now?",
